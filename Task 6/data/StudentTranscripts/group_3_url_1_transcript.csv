@@ -1,0 +1,722 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+00:00:00,00:00:07,In een uithoek van Malaysia hebben 16 Vlamingen en Nederlanders een afspraak met het avontuur van hun leven.,"In a remote corner of Malaysia, 16 Flemish and Dutch people have an appointment with the adventure of their lives.",anticipation,happiness,moderate
+00:00:07,00:00:13,Zij werden uit duizenden kandidaten geselecteerd om gedropt te worden op een onbewoond eiland.,They were selected from thousands of candidates to be dropped on an uninhabited island.,anticipation,surprise,mild
+00:00:17,00:00:21,47 dagen zullen ze aan hun lot worden overgelaten.,For 47 days they will be left to their fate.,resignation,sadness,moderate
+00:00:31,00:00:35,Maar de deelnemers moeten zich niet alleen aanpassen aan de natuur.,But the participants must not only adapt to nature.,expectation,neutral,neutral
+00:00:35,00:00:42,"De aanpassing aan elkaar is minstens zo belangrijk, want om de paar dagen stemmen de expeditieleden één van hun kampgenoten weg.","The adjustment to each other is at least as important, because every few days the expedition members vote one of their campmates out.",apprehension,fear,moderate
+00:00:43,00:00:48,Totdat er één winnaar overblijft. Dit is Expeditie Robinson.,Until only one winner remains. This is Expedition Robinson.,anticipation,neutral,neutral
+00:00:49,00:00:51,Dit is hun verhaal.,This is their story.,anticipation,neutral,neutral
+00:01:00,00:01:10,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:01:30,00:01:40,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:01:46,00:01:53,"De 16 vrijwilligers worden met een vissersboot naar hun bestemming gebracht voor deze tweede, nog zwaardere, expeditie.","The 16 volunteers are taken to their destination by a fishing boat for this second, even tougher, expedition.",apprehension,fear,mild
+00:01:53,00:02:01,"De expeditieleden weten meteen waar ze aan toe zijn, want de twee groepen zullen elk op eigen kracht met een vlot hun eiland moeten bereiken.","The expedition members immediately know what to expect, because the two groups will each have to reach their island on their own with a raft.",anticipation,neutral,mild
+00:02:05,00:02:09,Als eerste zijn de leden van Kamp Noord aan de beurt.,"First, it is the turn of the members of Camp North.",anticipation,neutral,mild
+00:02:10,00:02:17,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:02:18,00:02:25,"En in Team Noord zit ook de oudste deelnemer van de expeditie, Erik Buijsink, 62 jaar, een managementadviseur uit Heemsterveen.","And in Team North is also the oldest participant of the expedition, Erik Buijsink, 62 years old, a management consultant from Heemsterveen.",information,neutral,neutral
+00:02:26,00:02:31,"Je springt in het water, je krijgt een peddel nagedonderd en je tas met spulletjes wordt bijna op je hoofd gemikt.","You jump into the water, you get a paddle thrown after you and your bag with stuff is almost thrown at your head.",irritation,anger,moderate
+00:02:32,00:02:37,"En dan moet je zwemmen en als je in het water ligt, is dat vlot heel ver weg.","And then you have to swim and when you're in the water, that raft is very far away.",apprehension,fear,moderate
+00:02:39,00:02:44,"In Kamp Noord zit ook Jennifer Smit, ze is 42 jaar en heeft een cadeauwinkel in Noord-Brabant.","In Camp North there is also Jennifer Smit, she is 42 years old and has a gift shop in North Brabant.",information,neutral,neutral
+00:02:47,00:02:52,"Jan van Hoof is 25 jaar, kunstenaar en voormalig topmodel uit het Belgische Ekeren.","Jan van Hoof is 25 years old, an artist and former top model from Belgian Ekeren.",description,neutral,neutral
+00:02:55,00:03:02,"De Vlaming Richard Makoviak, 44 jaar, is ervan overtuigd dat hij als ex-mijnwerker uit Bilzen best weet wat overleven is.","The Fleming Richard Makoviak, 44 years old, is convinced that as a former miner from Bilzen he knows very well what survival is.",confidence,happiness,moderate
+00:03:02,00:03:09,"Ik heb altijd een koe meegewerkt, het was dagelijks, het was leven voor het overleven zal ik maar zeggen.","I have always worked with a cow, it was daily, it was living for survival, so to speak.",resignation,sadness,moderate
+00:03:13,00:03:18,"Gwan van der Elzen, een 31-jarige ex-marinier en decorateur uit Noord-Brabant.","Gwan van der Elzen, a 31-year-old former marine and decorator from North Brabant.",neutrality,neutral,neutral
+00:03:21,00:03:25,De acht leden van Kamp Noord hebben elkaar voor deze boottocht nooit ontmoet.,The eight members of Camp North had never met each other before this boat trip.,curiosity,neutral,neutral
+00:03:25,00:03:31,"Maar Melanie Drent, de 21-jarige studenten uit Nijmegen, die als eerste het vlot bereikt, maakt zich daar geen zorgen om.","But Melanie Drent, the 21-year-old student from Nijmegen, who is the first to reach the raft, is not worried about that.",confidence,happiness,mild
+00:03:32,00:03:39,"Ik vind het absoluut niet eng om met vreemde mensen om te gaan, ik vind het juist heel erg leuk, want ik houd van mensen.","I absolutely don't find it scary to interact with strangers, I actually really enjoy it, because I love people.",affection,happiness,moderate
+00:03:46,00:03:51,Pascal Mertens is 28 jaar en directiesecretarisse uit Arendonk in België.,Pascal Mertens is 28 years old and an executive secretary from Arendonk in Belgium.,neutrality,neutral,neutral
+00:03:52,00:03:56,Hilde Jacobs uit Antwerpen is 36 jaar en heeft een eigen bakkerij.,Hilde Jacobs from Antwerp is 36 years old and has her own bakery.,pride,happiness,mild
+00:03:56,00:03:58,Voor het eerst in haar leven laat ze haar man en twee kinderen achter.,"For the first time in her life, she is leaving her husband and two children behind.",longing,sadness,moderate
+00:03:58,00:04:00,"Ofwel ga je ervoor, ofwel ga je er niet voor.","Either you go for it, or you don't go for it.",determination,neutral,neutral
+00:04:00,00:04:03,"Vind je het moeilijk, zit er weer een op het strand met een foto, want dat vind ik gewoon op los.","Do you find it difficult, there's someone on the beach with a photo again, because I just find that random.",confusion,neutral,mild
+00:04:03,00:04:05,Dan doe je daar niet aan mee.,Then you don't participate in that.,exclusion,sadness,mild
+00:04:11,00:04:14,Kamp Noord zal het volgende jaar weer opnieuw veranderen.,Camp North will change again next year.,expectation,neutral,neutral
+00:04:15,00:04:16,Oh!,Oh!,surprise,surprise,mild
+00:04:20,00:04:24,Kamp Noord zal het eerste deel van de expeditie doorbrengen op het eiland Simbang.,Camp North will spend the first part of the expedition on the island of Simbang.,expectation,neutral,neutral
+00:04:25,00:04:30,Ondertussen zetten de acht overige expeditieleden van Kamp Zuid koers naar hun eiland.,"Meanwhile, the eight remaining expedition members of Camp South set course for their island.",anticipation,neutral,mild
+00:04:30,00:04:33,Ook zij zullen op eigen kracht het eiland Lima moeten bereiken.,They too will have to reach the island of Lima on their own.,determination,neutral,mild
+00:04:34,00:04:41,"De fotografiestudenten Lobke Peers uit Antwerpen, 21 jaar, beseft meteen dat deze expeditie anders wordt.","The photography student Lobke Peers from Antwerp, 21 years old, immediately realizes that this expedition will be different.",realization,surprise,mild
+00:04:42,00:04:46,"Bij ons groeide het licht al op de zicht van oké, we gaan afzien.","With us, the light was already growing at the prospect of okay, we're going to suffer.",resignation,sadness,moderate
+00:04:50,00:04:54,"De andere Vlaams in Kamp Zuid is Nathalie Nyssen uit Gent, 37 jaar.","The other Flemish person in Camp South is Nathalie Nyssen from Ghent, 37 years old.",information,neutral,neutral
+00:04:54,00:04:57,"Een voormalige topatlete, nu werkzaam als courier.","A former top athlete, now working as a courier.",resignation,sadness,mild
+00:04:57,00:05:02,Gerrit van den Berge is ondernemer in de bouwsector en komt uit West-Vlaanderen.,Gerrit van den Berge is an entrepreneur in the construction sector and comes from West Flanders.,factuality,neutral,neutral
+00:05:07,00:05:12,Pieter de Haan uit Rotterdam is 35 jaar en deze accountmanager kent zijn zwakke plek.,Pieter de Haan from Rotterdam is 35 years old and this account manager knows his weak spot.,self-awareness,neutral,neutral
+00:05:13,00:05:14,Ik eet vrij veel.,I eat quite a lot.,acceptance,neutral,neutral
+00:05:15,00:05:18,Dus ik kan me indenken dat ik daar wel last van ga krijgen.,So I can imagine that I will be affected by that.,apprehension,fear,mild
+00:05:20,00:05:23,Martijn Diender is een 24-jaar-oud-manager.,Martijn Diender is a 24-year-old manager.,information,neutral,neutral
+00:05:24,00:05:30,Martijn Diender is een 24-jarige fysiotherapeut uit Groningen met een duidelijk doel.,Martijn Diender is a 24-year-old physiotherapist from Groningen with a clear goal.,determination,neutral,mild
+00:05:41,00:05:44,Ook de leden van Kamp Zuid kenden elkaar niet voor deze tocht.,The members of Camp South also did not know each other before this journey.,unfamiliarity,neutral,neutral
+00:05:44,00:05:50,"Voor het eerst gaan ze kennis maken met Jascha van der Wel, een 23-jarige psychologie-studenten uit Amsterdam.","For the first time, they are going to meet Jascha van der Wel, a 23-year-old psychology student from Amsterdam.",curiosity,surprise,mild
+00:05:54,00:05:58,Christine Kollaris is 36 jaar en politieagent in Heerlen.,Christine Kollaris is 36 years old and a police officer in Heerlen.,neutrality,neutral,neutral
+00:05:59,00:06:03,En Koenraad Schwagte is met zijn 44 jaar de oudste deelnemer van Kamp Zuid.,"And Koenraad Schwagte, at 44 years old, is the oldest participant of Camp South.",acknowledgment,neutral,neutral
+00:06:03,00:06:06,Kinderschirurg en altijd op zoek naar de ultieme uitdaging.,Pediatric surgeon and always looking for the ultimate challenge.,ambition,happiness,moderate
+00:06:07,00:06:12,Hoe ver kan ik daar gaan? Hoe ver raak ik daar psychisch? Hoe ver raak ik daar fysisch?,How far can I go there? How far will I get there psychologically? How far will I get there physically?,uncertainty,fear,moderate
+00:06:12,00:06:16,"En ja, kan ik mij daar doorslaan?","And yes, can I get through that?",uncertainty,fear,mild
+00:06:23,00:06:24,We hebben een roeije open.,We have a red one open.,anticipation,happiness,mild
+00:06:27,00:06:31,Na meer dan één uur roeien bereikt Kamp Noord het eiland Simbang.,"After more than one hour of rowing, Camp North reaches the island of Simbang.",accomplishment,happiness,mild
+00:06:42,00:06:46,"We gaan eindelijk op dat tropische eiland aan, naar Vilgerpeddel.","We are finally arriving at that tropical island, to Vilgerpeddel.",anticipation,happiness,moderate
+00:06:46,00:06:48,En ik was blij dat we er waren.,And I was happy that we were there.,contentment,happiness,mild
+00:06:49,00:06:52,"Ik weet niet, eigenlijk begon toen pas het avontuur voor mij.","I don't know, actually that's when the adventure really began for me.",uncertainty,neutral,mild
+00:06:53,00:06:56,"Ik vind het gelijk een krachtje, want anders gaat het niet. Gelijk een krachtje.","I think it's immediately a push, because otherwise it won't work. Immediately a push.",determination,happiness,moderate
+00:06:56,00:06:59,De deelnemers moeten nu nog het loodzware vlot aan land krijgen.,The participants still have to get the extremely heavy raft ashore.,determination,neutral,moderate
+00:06:59,00:07:02,Maar door de uitputtingslag op zee is er van euforie geen sprake.,"But because of the exhausting battle at sea, there is no question of euphoria.",fatigue,sadness,moderate
+00:07:02,00:07:10,"Het gekke was dat ik verwacht had dat dat op het landkommoment, dat dat een groots moment zou zijn.","The strange thing was that I had expected that at the moment of landing, that it would be a grand moment.",expectation,surprise,mild
+00:07:10,00:07:12,Juichend elkaar in de armen vallen.,"Cheering, falling into each other's arms.",celebration,happiness,moderate
+00:07:13,00:07:17,Bijna alle acht vonden we het nodig om voor dat vlot te gaan zorgen.,Almost all eight of us thought it was necessary to take care of that raft.,responsibility,neutral,mild
+00:07:18,00:07:20,Niemand staat er eigenlijk hier.,"Actually, no one is really standing here.",isolation,sadness,mild
+00:07:20,00:07:22,En dat je dan voor de eerste keer aankomt op een eiland.,And then you arrive on an island for the first time.,curiosity,surprise,mild
+00:07:22,00:07:24,"Dat je dan zegt, komaan mannen.","Then you say, come on guys.",encouragement,happiness,mild
+00:07:24,00:07:27,En dat gebeurde er gewoon weer niet. En dat vond ik wel spijtig.,And that just didn't happen again. And I found that rather unfortunate.,disappointment,sadness,moderate
+00:07:33,00:07:37,"Niet veel later bereikt ook Kamp Zuid uitgeput zijn eiland, Lima.","Not much later, Camp South also reaches its island, Lima, exhausted.",fatigue,sadness,moderate
+00:07:48,00:07:50,"Ja, en nu?","Yes, and now?",uncertainty,fear,mild
+00:07:51,00:07:53,"Nou, Bacardi Cola hè? Ja.","Well, Bacardi Cola, right? Yes.",humor,happiness,mild
+00:07:53,00:07:55,Doe mee met hem naar Pinacanada.,Join him to Pinacanada.,invitation,neutral,neutral
+00:07:56,00:08:00,"Ik voel me echt aangespoeld. Drijfnat, uitgeput.","I really feel washed ashore. Soaking wet, exhausted.",fatigue,sadness,moderate
+00:08:00,00:08:03,En dan maar redden met wat je vindt.,And then just survive with what you find.,resignation,sadness,mild
+00:08:08,00:08:10,Kamp Noord en Kamp Zuid zijn aangekomen.,Camp North and Camp South have arrived.,arrival,neutral,neutral
+00:08:10,00:08:14,Ze zijn uitgeput en het zal niet lang meer duren voordat het donker wordt.,They are exhausted and it won't be long before it gets dark.,weariness,sadness,moderate
+00:08:14,00:08:16,In deze eerste paar uren op het eiland...,In these first few hours on the island...,uncertainty,fear,mild
+00:08:16,00:08:19,zal de basis worden gelegd voor de verhoudingen binnen het kamp.,the foundation will be laid for the relationships within the camp.,expectation,neutral,neutral
+00:08:19,00:08:22,Wie neemt de leiding? Waar liggen de prioriteiten?,Who takes the lead? Where do the priorities lie?,uncertainty,fear,mild
+00:08:22,00:08:26,"En vooral, hoe gaan ze om met de weinige middelen die ze tot hun beschikking hebben?","And above all, how do they cope with the few resources they have at their disposal?",curiosity,neutral,mild
+00:08:34,00:08:38,Op Simwang gaat Kamp Noord meteen op zoek naar wat het eiland te bieden heeft.,"On Simwang, Camp North immediately goes looking for what the island has to offer.",curiosity,neutral,mild
+00:08:38,00:08:41,De expeditieleden verwachten een uitgebreide survival kit.,The expedition members expect an extensive survival kit.,expectation,neutral,neutral
+00:08:41,00:08:44,Maar ook dat valt tegen in deze tweede expeditie.,But even that is disappointing in this second expedition.,disappointment,sadness,moderate
+00:08:52,00:08:54,Elk kamp krijgt het uiterste minimum.,Each camp gets the bare minimum.,resentment,anger,moderate
+00:08:54,00:08:57,Eén bijl en twee kerosinelampen.,One axe and two kerosene lamps.,curiosity,neutral,neutral
+00:08:58,00:09:00,Dank u.,Thank you.,gratitude,happiness,mild
+00:09:00,00:09:02,Is dat patroon?,Is that a pattern?,curiosity,neutral,mild
+00:09:02,00:09:04,"Ja, dat is het.","Yes, that's it.",acceptance,neutral,neutral
+00:09:06,00:09:08,Jezus.,Jesus.,exclamation,surprise,mild
+00:09:10,00:09:12,Teleurstelling al over.,Disappointment already over.,resignation,sadness,mild
+00:09:12,00:09:15,Je denkt dat je een kist vindt met daar wat te eten in.,You think you find a chest with some food in it.,hope,happiness,mild
+00:09:15,00:09:18,Dat je een vuurtje kan maken.,That you can make a fire.,pride,happiness,mild
+00:09:18,00:09:21,"Nou, dus die euforie was gauw voorbij.","Well, so that euphoria was over quickly.",disappointment,sadness,mild
+00:09:23,00:09:26,In de kist zitten geen magnesiumsticks of lucifers.,There are no magnesium sticks or matches in the box.,disappointment,sadness,mild
+00:09:26,00:09:29,Er is dus geen gereedschap om vuur te maken.,So there are no tools to make fire.,resignation,sadness,mild
+00:09:29,00:09:31,"Ja, maar waar is die vuursteen?","Yes, but where is the flint?",confusion,surprise,mild
+00:09:31,00:09:37,Omdat we wisten van tevoren dat er vuursteentjes of iets dergelijks voor ons aanwezig zou zijn...,Because we knew in advance that there would be flints or something like that present for us...,expectation,neutral,mild
+00:09:37,00:09:40,...heeft niemand zich echt verdiept in het vuur maken.,...no one has really delved into making fire.,disappointment,sadness,mild
+00:09:42,00:09:45,"Kijk, hier zit een puntje aan. Dat is open, denk ik.","Look, there's a little point on this. That's open, I think.",curiosity,surprise,mild
+00:09:45,00:09:47,En zo is hij dicht.,And so it is closed.,acceptance,neutral,neutral
+00:09:47,00:09:50,Ik denk dat we dat morgen moeten gaan uitzoeken.,I think we should figure that out tomorrow.,anticipation,neutral,mild
+00:09:50,00:09:53,We hebben geen vuur vanavond.,We have no fire tonight.,disappointment,sadness,mild
+00:09:53.093991,00:09:55.093991,Dus daar moet een lusje voor bij.,So a loop needs to be added for that.,determination,neutral,neutral
+00:10:03.093991,00:10:07.093991,Op Lima is Kamp Zuid begonnen met het verzamelen van bouwmateriaal voor een hut.,"At Lima, Camp South has started collecting building materials for a hut.",initiative,neutral,neutral
+00:10:07.093991,00:10:11.093991,Ook hun basisuitrusting bestaat uit één bijl en twee lampen.,Their basic equipment also consists of one axe and two lamps.,description,neutral,neutral
+00:10:12.093991,00:10:14.093991,"Ik dacht, ik ga opnieuw, want...","I thought, I'll start again, because...",hesitation,neutral,mild
+00:10:15.093991,00:10:17.093991,Je kunt het wel naar de camera doen.,You can do it to the camera.,encouragement,happiness,mild
+00:10:17.093991,00:10:19.093991,"Om dat aan te steken, denk ik.","To light that, I think.",contemplation,neutral,neutral
+00:10:19.093991,00:10:24.093991,Dus ik denk echt dat we moeten gaan proberen om vuur te maken op de overwetse manier.,So I really think we should try to make fire in the old-fashioned way.,determination,neutral,moderate
+00:10:24.093991,00:10:25.093991,Niet?,Not?,confusion,surprise,mild
+00:10:25.093991,00:10:26.093991,Ja.,Yes.,agreement,neutral,neutral
+00:10:31.093991,00:10:36.093991,Door de wrijving van hart op zachthout proberen Gerrit en Koenraad vuur te maken voor de nacht.,"By rubbing hard wood on soft wood, Gerrit and Koenraad try to make fire for the night.",determination,neutral,mild
+00:10:45.093991,00:10:46.673991,Schuim.,Foam.,neutrality,neutral,neutral
+00:10:52.093991,00:10:54.093991,Schuim.,Foam.,neutrality,neutral,neutral
+00:11:00.093991,00:11:01.133991,Schuim.,Foam.,neutrality,neutral,neutral
+00:11:07.093991,00:11:09.133991,Pleasme.,Pleasme.,confusion,neutral,neutral
+00:11:09.133991,00:11:10.133991,Schuim.,Foam.,neutrality,neutral,neutral
+00:11:14.133991,00:11:15.133991,Blauw.,Blue.,neutrality,neutral,neutral
+00:11:22.133991,00:11:27.133991,"Met een houten balk, met een stok, even slepen zo.","With a wooden beam, with a stick, just dragging like this.",focus,neutral,neutral
+00:11:27.133991,00:11:29.133991,Dan moet je ontzettend veel energie insteken.,Then you have to put in an incredible amount of energy.,resignation,sadness,moderate
+00:11:29.133991,00:11:31.133991,Dan ga je een dagje energie in kwijt.,Then you lose a day's worth of energy to it.,resignation,sadness,mild
+00:11:32.133991,00:11:34.133991,"Ja, blauw, blauw, blauw.","Yes, blue, blue, blue.",agreement,neutral,neutral
+00:11:34.133991,00:11:35.133991,Blauw.,Blue.,statement,neutral,neutral
+00:11:36.133991,00:11:37.133991,Blauw.,Blue.,statement,neutral,neutral
+00:11:37.133991,00:11:38.133991,"Ja, dat is richtig.","Yes, that is correct.",confirmation,neutral,neutral
+00:11:42.133991,00:11:45.133991,"Zonder het vuur, weet je, het is zo donker.","Without the fire, you know, it's so dark.",gloom,sadness,mild
+00:11:45.133991,00:11:47.133991,Het is ook gezellig.,It is also cozy.,comfort,happiness,mild
+00:11:47.133991,00:11:50.133991,Het is gewoon heel demotiverend als iets de hele tijd niet lukt.,It's just very demotivating when something doesn't work all the time.,discouragement,sadness,moderate
+00:11:50.133991,00:11:52.133991,En dat we niet kunnen eten.,And that we can't eat.,frustration,sadness,moderate
+00:11:53.133991,00:11:55.133991,Dat is van die kleine koffertjes.,That's from those little suitcases.,observation,neutral,neutral
+00:11:55.133991,00:11:57.133991,Van die kleine koffertjes.,From those little suitcases.,observation,neutral,neutral
+00:11:57.133991,00:11:58.133991,Hoi.,Hi.,greeting,happiness,mild
+00:12:02.132991,00:12:04.132991,Er is helemaal rook in mijn mond.,There is smoke all in my mouth.,discomfort,disgust,mild
+00:12:05.132991,00:12:06.132991,Op de 6.,On the 6.,statement,neutral,neutral
+00:12:10.132991,00:12:13.132991,Vuur of eten heeft Zuid die avond niet.,South did not have fire or food that evening.,deprivation,sadness,moderate
+00:12:13.132991,00:12:17.132991,Maar de kampleden hoeven de eerste nacht niet op de grond door te brengen.,But the camp members do not have to spend the first night on the ground.,relief,happiness,mild
+00:12:17.132991,00:12:19.132991,Want de basis van hun hut staat er al.,Because the base of their hut is already there.,reassurance,happiness,mild
+00:12:19.132991,00:12:24.132991,Op Simbang gaat kamp Noord op zoek naar wat eetwaars voor de nacht valt.,"At Simbang, camp North goes looking for some food before night falls.",purposefulness,neutral,neutral
+00:12:25.132991,00:12:26.132991,Ik zie niks.,I see nothing.,confusion,sadness,mild
+00:12:30.132991,00:12:31.132991,Zeg.,Say.,attention,neutral,neutral
+00:12:31.132991,00:12:32.132991,Deze?,This one?,inquiry,neutral,neutral
+00:12:32.132991,00:12:34.132991,"Die kunnen we opeten, denk je?","We can eat those, do you think?",curiosity,neutral,mild
+00:12:35.132991,00:12:37.132991,Dat kunnen we volgens mij ook doen.,I think we can do that too.,confidence,happiness,mild
+00:12:37.132991,00:12:39.132991,Ik heb al eten gevonden.,I have already found food.,satisfaction,happiness,mild
+00:12:43.132991,00:12:44.132991,Ik heb al eten gevonden.,I have already found food.,satisfaction,happiness,mild
+00:12:44.132991,00:12:46.132991,Dat had ik niet gedacht.,I did not expect that.,surprise,surprise,mild
+00:12:47.132991,00:12:48.132991,Dat smaakt goed.,That tastes good.,satisfaction,happiness,mild
+00:12:48.132991,00:12:50.132991,Dat smaakt echt goed.,That tastes really good.,satisfaction,happiness,mild
+00:12:50.132991,00:12:51.132991,Dat is echt goed.,That is really good.,appreciation,happiness,mild
+00:12:51.132991,00:12:53.132991,Ik heb al eten gevonden.,I have already found food.,satisfaction,happiness,mild
+00:12:53.132991,00:12:55.132991,"Dat is echt goed. En dat is dat, hè?","That is really good. And that's that, right?",satisfaction,happiness,mild
+00:12:55.132991,00:12:57.132991,"Ja, maar je moet even de groen eraf doen.","Yes, but you have to take the green off for a moment.",instruction,neutral,neutral
+00:12:57.132991,00:12:59.132991,"Ja, dat is prima.","Yes, that's fine.",acceptance,happiness,mild
+00:13:05.132991,00:13:06.132991,Bingo.,Bingo.,satisfaction,happiness,mild
+00:13:07.132991,00:13:08.132991,"Suikerriet, jongens.","Sugarcane, boys.",curiosity,neutral,neutral
+00:13:10.132991,00:13:11.132991,Lekker.,Tasty.,satisfaction,happiness,mild
+00:13:11.132991,00:13:12.132991,Suikerriet.,Sugarcane.,neutrality,neutral,neutral
+00:13:12.132991,00:13:15.132991,Palmsteuten en suikerriet stillen de eerste honger.,Palm shoots and sugarcane satisfy the first hunger.,satisfaction,happiness,mild
+00:13:15.132991,00:13:18.132991,Maar er is niemand die de leiding neemt bij de bouw van de hut.,But there is no one taking the lead in building the hut.,frustration,anger,moderate
+00:13:18.132991,00:13:22.132991,Ook de oudere en meer ervaren Erik houdt zich op de achtergrond.,Even the older and more experienced Erik keeps to the background.,reserve,neutral,mild
+00:13:23.132991,00:13:26.132991,"We hebben nog twee uur licht, dames en heren.","We have two hours of light left, ladies and gentlemen.",anticipation,neutral,mild
+00:13:26.132991,00:13:31.132991,"Erik is iemand die ook een rol kan spelen, maar niet in het bouwen van een hut.","Erik is someone who can also play a role, but not in building a hut.",exclusion,sadness,mild
+00:13:31.132991,00:13:33.132991,"Niet zo van, we gaan nu dit doen.","Not like, we're going to do this now.",reluctance,disgust,mild
+00:13:33.132991,00:13:36.132991,"Dit is stap A, dit is stap B, dit is stap C.","This is step A, this is step B, this is step C.",instruction,neutral,neutral
+00:13:36.132991,00:13:38.132991,En koppen met spijkers slaan.,And hitting nails with heads.,determination,neutral,neutral
+00:13:38.132991,00:13:41.132991,"Ik vind hem meer iemand die zegt, er wordt verteld wat we gaan doen.","I think he's more someone who says, we are told what we're going to do.",judgment,neutral,mild
+00:13:41.132991,00:13:44.132991,"En dan gaat hij zeggen, ga jij maar even doen.","And then he's going to say, you go ahead and do it.",resentment,anger,moderate
+00:13:44.132991,00:13:47.132991,Ik doe alles wat me opgedragen wordt.,I do everything that is ordered of me.,resignation,sadness,moderate
+00:13:49.132991,00:13:51.132991,Ik geef wel prikkels.,I do give stimuli.,assertion,neutral,neutral
+00:13:52.132991,00:13:55.132991,Maar ik neem geen touwtjes in handen.,But I don't take matters into my own hands.,resignation,sadness,mild
+00:13:55.132991,00:13:57.132991,Ik denk dat dat niet goed is.,I think that is not good.,concern,fear,mild
+00:13:58.132991,00:14:00.132991,"Ik zou het wel kunnen, maar...","I could do it, but...",hesitation,fear,mild
+00:14:01.132991,00:14:02.132991,"Nee, ik doe dat nog niet.","No, I don't do that yet.",hesitation,neutral,neutral
+00:14:02.132991,00:14:05.132991,We gaan rustig bij elkaar zitten en alles bespreken.,We are going to sit together calmly and discuss everything.,calm,neutral,mild
+00:14:05.132991,00:14:07.132991,Want ze zijn allemaal aan het kakelen.,Because they are all cackling.,annoyance,anger,mild
+00:14:08.132991,00:14:10.133991,Maar we hebben maar twee uur licht.,But we only have two hours of light.,concern,fear,moderate
+00:14:10.133991,00:14:14.133991,"Dat is maar een voorstel, ik wil niet de leider gaan spelen.","That's just a suggestion, I don't want to play the leader.",reluctance,neutral,mild
+00:14:14.133991,00:14:16.133991,Maar ik denk dat we best op de rotsen slapen vanavond.,But I think we should sleep on the rocks tonight.,acceptance,neutral,neutral
+00:14:16.133991,00:14:18.133991,Daar heb je allemaal rotsen.,There you have all rocks.,indifference,neutral,neutral
+00:14:18.133991,00:14:21.133991,En we zien dat we een beetje uit de wind zijn.,And we see that we are a bit out of the wind.,relief,happiness,mild
+00:14:21.133991,00:14:25.133991,"Om nu nog een hele vloer te bouwen, ik denk dat dat een beetje gek is.","To build an entire floor now, I think that's a bit crazy.",skepticism,surprise,mild
+00:14:28.133991,00:14:32.133991,"Het kamp volgt Jans voorstel om niet op het strand, maar op de rotsen te slapen.","The camp follows Jan's suggestion to sleep not on the beach, but on the rocks.",acceptance,neutral,neutral
+00:14:32.133991,00:14:36.133991,Daar hopen ze geen last te hebben van insecten en ongedierte.,There they hope not to be bothered by insects and vermin.,hope,happiness,mild
+00:14:36.133991,00:14:39.133991,Jan loodst het kamp naar een volgens hem geschikte plek.,Jan guides the camp to a place he considers suitable.,determination,neutral,mild
+00:14:39.133991,00:14:42.133991,Misschien dat we hier iets kunnen organiseren.,Maybe we can organize something here.,hope,happiness,mild
+00:14:42.133991,00:14:45.133991,"Maar ik zie zand en gras, absoluut niet schitterend.","But I see sand and grass, absolutely not brilliant.",disappointment,sadness,moderate
+00:14:45.133991,00:14:46.133991,"Goed, jongens.","Good, guys.",encouragement,happiness,mild
+00:14:46.133991,00:14:49.133991,Ik denk even snel een beetje egaliseren.,I think I'll just quickly do a bit of leveling.,determination,neutral,mild
+00:14:50.133991,00:14:52.133991,Laat iedereen maar voor zich een plekje bouwen.,Let everyone just build a place for themselves.,resignation,sadness,mild
+00:14:52.133991,00:14:57.133991,"En als je maar zorgt dat je onder je heupen en onder je kont een gaatje, een kuiltje hebt.","And as long as you make sure that you have a little hole, a little hollow under your hips and under your butt.",instruction,neutral,neutral
+00:14:58.133991,00:15:01.133991,Makkelijk zeggen voor de man met een luchtbed natuurlijk.,"Easy to say for the man with an air mattress, of course.",resentment,anger,mild
+00:15:03.133991,00:15:05.133991,"Zo is het wel heel verdeeld in het leven, jongens.","That's how life is really divided, guys.",resignation,sadness,mild
+00:15:05.133991,00:15:07.133991,"Ja, dat is iets hè.","Yes, that's something, isn't it.",resignation,neutral,mild
+00:15:20.133991,00:15:25.133991,De expeditieleden hebben hun eerste nacht op het eiland achter de rug.,The expedition members have spent their first night on the island.,acceptance,neutral,neutral
+00:15:26.133991,00:15:28.133991,Ik denk dat dit...,I think that this...,uncertainty,neutral,mild
+00:15:28.133991,00:15:31.133991,Dit is echt tegen die lijn hangen.,This is really hanging against that line.,frustration,anger,mild
+00:15:31.133991,00:15:34.133991,Met die twee bomen kunnen we alles al een beetje drogen.,With those two trees we can already dry everything a little bit.,hopefulness,happiness,mild
+00:15:34.133991,00:15:35.133991,"Ja, dat is plezant.","Yes, that's fun.",enjoyment,happiness,mild
+00:15:35.133991,00:15:38.133991,Het pipt de moraal ook een beetje op.,It also perks up the morale a bit.,uplift,happiness,mild
+00:15:38.133991,00:15:41.133991,Voor Kampnoord wordt het een zware dag.,For Kampnoord it will be a tough day.,apprehension,fear,moderate
+00:15:41.133991,00:15:45.133991,Er is nog geen hut en er moet dringend organisatie komen in het kamp.,There is still no hut and urgent organization is needed in the camp.,urgency,fear,moderate
+00:15:46.133991,00:15:49.133991,Wil je ook meer vreugde zoeken of doe je liever het anders?,Do you also want to seek more joy or would you rather do it differently?,curiosity,neutral,mild
+00:15:49.133991,00:15:50.133991,Alles is goed.,Everything is good.,contentment,happiness,mild
+00:15:50.133991,00:15:51.133991,Jij is ook gelijk.,You are also right.,validation,happiness,mild
+00:15:57.133991,00:15:59.133991,Ik heb geen minuut geslapen.,I haven't slept a minute.,exhaustion,sadness,moderate
+00:16:00.133991,00:16:04.133991,"Ik weet niet of je dat kunt indenken, dat je niet slaapt.","I don't know if you can imagine that, not sleeping.",unease,sadness,moderate
+00:16:04.133991,00:16:07.133991,Dat je elke minuut van de nacht meemaakt.,That you experience every minute of the night.,restlessness,sadness,moderate
+00:16:07.133991,00:16:10.133991,En dat je weet dat je vroeg op moet om een kamp te maken.,And that you know you have to get up early to make a camp.,anticipation,neutral,mild
+00:16:10.133991,00:16:12.133991,En dat je ook niks hebt om een kamp te maken.,And that you also have nothing to make a camp with.,helplessness,sadness,moderate
+00:16:12.133991,00:16:14.133991,Dat is gewoon heel primitief.,That is just very primitive.,contempt,disgust,moderate
+00:16:16.133991,00:16:18.133991,Ik vind het een perfect ontbijt.,I think it's a perfect breakfast.,satisfaction,happiness,mild
+00:16:18.133991,00:16:20.133991,Kokosmelk met suiker.,Coconut milk with sugar.,neutrality,neutral,neutral
+00:16:21.133991,00:16:23.133991,Hoe gaat het met de volgende kokosnood?,How is the next coconut doing?,curiosity,neutral,mild
+00:16:23.133991,00:16:25.133991,"Ja, we zijn bijna klaar.","Yes, we are almost done.",relief,happiness,mild
+00:16:25.133991,00:16:27.133991,Ik vind het belangrijk dat we vanavond een kamp hebben.,I think it's important that we have a camp tonight.,importance,neutral,mild
+00:16:27.133991,00:16:29.133991,En ik wil namelijk aan bamboe beginnen.,And I actually want to start with bamboo.,interest,happiness,mild
+00:16:29.133991,00:16:32.133991,En alles wat er is om naar de strand te sleuren.,And everything there is to drag to the beach.,resignation,neutral,neutral
+00:16:32.133991,00:16:34.133991,Om te beginnen te bouwen.,To start building.,anticipation,neutral,mild
+00:16:45.133991,00:16:49.133991,Kamp Zuid heeft op een eerste expeditie wat vruchten verzameld op Lima.,Camp South has collected some fruits on Lima during a first expedition.,curiosity,neutral,neutral
+00:16:49.133991,00:16:51.133991,Maar zijn ze ook eetbaar?,But are they also edible?,curiosity,neutral,mild
+00:16:51.133991,00:16:53.133991,Dit kunnen we dus echt wel opeten.,We can really eat this.,confidence,happiness,mild
+00:16:53.133991,00:16:55.133991,Ziet er heel lekker uit.,Looks very tasty.,appreciation,happiness,mild
+00:16:56.133991,00:16:57.133991,Maar ik weet het niet.,But I don't know.,uncertainty,fear,mild
+00:16:57.133991,00:16:59.133991,Spannend.,Exciting.,anticipation,surprise,mild
+00:17:01.133991,00:17:03.133991,Op koeien eten ze wel altijd.,They always eat on cows.,curiosity,neutral,neutral
+00:17:03.133991,00:17:04.133991,Deze is heel smeer.,This one is very greasy.,displeasure,disgust,moderate
+00:17:04.133991,00:17:05.133991,Vies?,Ugly?,disdain,disgust,mild
+00:17:05.133991,00:17:06.133991,Ja?,Yes?,curiosity,neutral,neutral
+00:17:06.133991,00:17:07.133991,Bitter?,Bitter?,resentment,anger,mild
+00:17:07.133991,00:17:08.133991,Bitter.,Bitter.,resentment,anger,moderate
+00:17:08.133991,00:17:09.133991,Spuug uit.,Spit it out.,impatience,anger,moderate
+00:17:12.133991,00:17:13.133991,Heerlijk.,Delicious.,pleasure,happiness,mild
+00:17:16.133991,00:17:18.133991,We hebben van die knollen.,We have those tubers.,matter-of-factness,neutral,neutral
+00:17:18.133991,00:17:20.133991,Maar we zijn erachter dat je die toch moet koken.,But we found out that you still have to cook those.,realization,surprise,mild
+00:17:20.133991,00:17:23.133991,En dat je dan waarschijnlijk iets aardappelachtigs krijgt.,And that you will probably get something potato-like.,expectation,neutral,mild
+00:17:23.133991,00:17:25.133991,Alleen het vuur wil niet zo lukken.,Only the fire doesn't want to work so well.,frustration,sadness,mild
+00:17:40.133991,00:17:42.133991,Zo close als gisteren.,As close as yesterday.,nostalgia,sadness,mild
+00:17:43.133991,00:17:45.133991,Het begint weer te reuken.,It is starting to smell again.,displeasure,disgust,mild
+00:17:49.133991,00:17:51.133991,Geef op.,Give up.,resignation,sadness,moderate
+00:18:01.133991,00:18:03.133991,Noord is begonnen aan de bouw van een hut.,Noord has started building a hut.,initiative,neutral,neutral
+00:18:03.133991,00:18:08.133991,Na de eerste nacht zonder beschutting is dit voor alle expeditieleden een belangrijke prioriteit.,"After the first night without shelter, this is an important priority for all expedition members.",concern,fear,moderate
+00:18:09.133991,00:18:11.133991,Wij moeten een hut hebben vanavond.,We need to have a cabin tonight.,urgency,fear,moderate
+00:18:11.133991,00:18:18.133991,We moeten liggen 50 centimeter van de grond op een mooi plat stuk.,We have to lie 50 centimeters above the ground on a nice flat piece.,instruction,neutral,neutral
+00:18:18.133991,00:18:21.133991,En ik heb natuurlijk makkelijk praten met mijn luchtbed.,"And of course, it's easy for me to talk with my air mattress.",self-deprecation,neutral,mild
+00:18:21.133991,00:18:26.132991,Maar ik vind dat de anderen recht hebben op een door de groep gemaakt lichtplaats.,But I think that the others are entitled to a light spot made by the group.,fairness,neutral,moderate
+00:18:26.132991,00:18:28.132991,Wat is het belangrijkste nu?,What is the most important thing now?,curiosity,neutral,neutral
+00:18:28.132991,00:18:29.132991,Stenen?,Stones?,curiosity,neutral,neutral
+00:18:29.132991,00:18:30.132991,Of iets anders?,Or something else?,curiosity,neutral,mild
+00:18:30.132991,00:18:31.132991,Ja.,Yes.,agreement,neutral,neutral
+00:18:31.132991,00:18:32.132991,Meer dan stenen.,More than stones.,reverence,neutral,mild
+00:18:33.132991,00:18:35.132991,Ik zal uitleggen.,I will explain.,determination,neutral,neutral
+00:18:35.132991,00:18:38.132991,"We moeten 1, 2, 3, 4, 5, 6, 8...","We have to 1, 2, 3, 4, 5, 6, 8...",anticipation,neutral,mild
+00:18:39.132991,00:18:42.132991,Gaten moeten we volmaken met stenen en zand.,We have to fill the holes with stones and sand.,determination,neutral,neutral
+00:18:42.132991,00:18:46.132991,Ik vind het heel belangrijk voor mij dat ik goed kan slapen.,I find it very important for me that I can sleep well.,concern,fear,moderate
+00:18:46.132991,00:18:49.132991,Dat vind ik meer belangrijk dan eten te vinden.,I find that more important than finding food.,priority,neutral,mild
+00:18:49.132991,00:18:50.132991,Bijna slapen.,Almost sleeping.,calm,neutral,neutral
+00:18:52.132991,00:18:54.132991,Daar staat mijn tas waarschijnlijk.,My bag is probably over there.,uncertainty,neutral,mild
+00:18:56.132991,00:18:57.132991,"Ja, dat is goed.","Yes, that's good.",acceptance,happiness,mild
+00:18:57.132991,00:18:58.132991,Het is goed.,It is good.,acceptance,happiness,mild
+00:18:58.132991,00:18:59.132991,Niet te hoog maken.,Don't make it too high.,concern,fear,mild
+00:18:59.132991,00:19:02.132991,Dat de impacten ook veel kleiner zijn van de wind en zo.,That the impacts are also much smaller from the wind and such.,observation,neutral,neutral
+00:19:02.132991,00:19:03.132991,Precies.,Exactly.,agreement,neutral,neutral
+00:19:03.132991,00:19:04.132991,Oké.,Oké.,acceptance,neutral,neutral
+00:19:04.132991,00:19:07.132991,Kan er iemand van jullie koraal gaan halen ofzo?,Can one of you go get some coral or something?,request,neutral,neutral
+00:19:07.132991,00:19:10.132991,De leiding bij de bouw van de hut ligt duidelijk bij Jan.,The leadership in the construction of the hut is clearly with Jan.,assertion,neutral,neutral
+00:19:11.132991,00:19:14.132991,Het beste is een klein vierkant of een rond.,The best is a small square or a round one.,preference,neutral,neutral
+00:19:14.132991,00:19:18.132991,Misschien ligt het in mijn karakter dat ik de leiding wil nemen.,Maybe it's in my character that I want to take the lead.,self-reflection,neutral,neutral
+00:19:18.132991,00:19:20.132991,Ik ben wel een beetje perfectionistisch.,I am a bit of a perfectionist.,self-consciousness,neutral,mild
+00:19:20.132991,00:19:21.132991,Heel perfectionistisch.,Very perfectionistic.,self-criticism,neutral,mild
+00:19:22.132991,00:19:23.132991,We doen het geweldig.,We are doing great.,pride,happiness,moderate
+00:19:25.132991,00:19:27.132991,Iedereen draagt zijn steentje bij.,Everyone does their part.,cooperation,neutral,neutral
+00:19:27.132991,00:19:30.132991,In het begin dachten we dat we een hut konden bouwen.,In the beginning we thought we could build a hut.,hope,happiness,mild
+00:19:30.132991,00:19:33.132991,Maar achteraf blijkt dat Jan een wereldgozer is.,"But in retrospect, it turns out that Jan is a great guy.",admiration,happiness,mild
+00:19:33.132991,00:19:35.132991,Hij kan dat bouwen en tekenen.,He can build and draw that.,confidence,neutral,neutral
+00:19:35.132991,00:19:37.132991,Hij heeft een hele mooie hut gemaakt.,He has made a very beautiful hut.,admiration,happiness,mild
+00:19:37.132991,00:19:39.132991,"En dan vind ik, laat hem.","And then I think, let him.",resignation,neutral,mild
+00:19:39.132991,00:19:41.132991,En vertel ons maar wat we moeten doen.,And just tell us what we need to do.,resignation,neutral,neutral
+00:19:41.132991,00:19:44.132991,Al moet ik het hele bos leeg halen met bamboe scheuten en takken.,Even if I have to clear the whole forest with bamboo shoots and branches.,determination,anger,intense
+00:19:44.132991,00:19:45.132991,Ik haal het wel leeg.,I'll empty it.,resignation,neutral,neutral
+00:19:46.187982,00:19:49.187982,We hebben waarschijnlijk een dak boven ons hoofd en dat is dan dankzij Jan.,We probably have a roof over our heads and that's thanks to Jan.,gratitude,happiness,mild
+00:19:52.187982,00:19:55.187982,De expeditieleden hebben de eerste 24 uur moeten overleven...,The expedition members had to survive the first 24 hours...,tension,fear,moderate
+00:19:55.187982,00:19:58.187982,met slechts één bijl en twee kerosinelampen.,with only one axe and two kerosene lamps.,limitation,neutral,neutral
+00:19:58.187982,00:20:00.187982,Maar de behoefte aan meer gereedschap is groot.,But the need for more tools is great.,yearning,sadness,moderate
+00:20:00.187982,00:20:03.187982,Wanneer er een helikopter aan de horizon verschijnt...,When a helicopter appears on the horizon...,anticipation,surprise,mild
+00:20:03.187982,00:20:05.187982,hopen de eilandbewoners op hulp.,do the islanders hope for help.,hope,happiness,mild
+00:20:07.187982,00:20:10.187982,De eilandbewoners kunnen meer gereedschap krijgen...,The islanders can get more tools...,expectation,neutral,mild
+00:20:10.187982,00:20:13.187982,als ze in staat zijn deze zak uit het water te halen...,if they are able to get this bag out of the water...,anticipation,neutral,mild
+00:20:13.187982,00:20:16.187982,voordat hij met de stroming verdwijnt of naar de zeebodem zingt.,before he disappears with the current or sinks to the seabed.,apprehension,fear,moderate
+00:20:33.187982,00:20:37.187982,Ook voor de kust van Lima wordt voor Kamp Zuid een zak in het water gedropt.,"Also off the coast of Lima, a bag is dropped into the water for Camp South.",neutrality,neutral,neutral
+00:20:43.187982,00:20:46.187982,Kamp Zuid slaagt erin de zak uit het water te halen...,Camp South manages to get the bag out of the water...,relief,happiness,mild
+00:20:46.187982,00:20:48.187982,voordat hij naar de bodem zingt.,before he sinks to the bottom.,foreboding,fear,moderate
+00:21:08.187982,00:21:12.187982,Voor de kust van Simbang is het de kampleden van Noord nog niet gelukt.,"Off the coast of Simbang, the camp members of North have not succeeded yet.",frustration,sadness,mild
+00:21:12.187982,00:21:14.187982,Om de gedropte zak te vinden.,To find the dropped bag.,focus,neutral,neutral
+00:21:37.187982,00:21:41.187982,Noord moet in tegenstelling tot Kamp Zuid verder zonder noodransoen.,"North must, unlike Camp South, continue without emergency rations.",resignation,sadness,mild
+00:21:43.187982,00:21:45.187982,Wat is dit?,What is this?,curiosity,neutral,neutral
+00:21:45.187982,00:21:48.187982,Er wordt vooral gehoopt op één ding.,There is mainly hope for one thing.,hope,happiness,mild
+00:21:48.187982,00:21:50.187982,Gereedschap om vuur te maken.,Tools to make fire.,practicality,neutral,neutral
+00:21:56.187982,00:22:00.187982,"Maar ja, ik ben nog steeds heel blij met al die andere dingen.","But yes, I am still very happy with all those other things.",contentment,happiness,moderate
+00:22:00.187982,00:22:03.187982,"Echt hartstikke blij. Ik bedoel, tuurlijk.","Really very happy. I mean, of course.",joy,happiness,intense
+00:22:03.187982,00:22:06.187982,Maar zonder vuur kunnen we nog steeds niet beginnen.,But without fire we still can't start.,frustration,sadness,mild
+00:22:07.187982,00:22:09.187982,Test op dat het niet rauw is.,Check that it is not raw.,concern,fear,mild
+00:22:09.187982,00:22:11.187982,Het is een soort garnalen of zo.,It's a kind of shrimp or something.,uncertainty,neutral,mild
+00:22:11.187982,00:22:13.187982,Dat is wel mijn probleem dan.,That is my problem then.,resignation,sadness,mild
+00:22:14.187982,00:22:17.187982,Veel ideeën om te gaan eten. Er zijn dingen die moeten gekookt worden.,Many ideas for things to eat. There are things that need to be cooked.,planning,neutral,neutral
+00:22:17.187982,00:22:20.187982,"We hebben die rijst, we hebben die bloem, olie.","We have that rice, we have that flour, oil.",listing,neutral,neutral
+00:22:20.187982,00:22:25.187982,"Ik bedoel, dat zijn zaken die je niet zomaar in brute vorm tot je lichaam neemt.","I mean, those are things you don't just take into your body in raw form.",caution,fear,mild
+00:22:27.187982,00:22:29.187982,Een blik is nooit eens in sloeg.,A can never just ended up in it.,confusion,neutral,mild
+00:22:29.187982,00:22:31.187982,Jammie.,Yummy.,appetite,happiness,mild
+00:22:31.187982,00:22:34.187982,"Lubber, maar misschien zit dat eronder.","Blubber, but maybe that's underneath.",speculation,neutral,mild
+00:22:34.187982,00:22:36.187982,"Dat is blubber, dat is vet.","That's blubber, that's fat.",disgust,disgust,mild
+00:22:36.187982,00:22:38.187982,"Wacht, wacht, wacht.","Wait, wait, wait.",anticipation,surprise,mild
+00:22:38.187982,00:22:40.187982,"O, champignons.","Oh, mushrooms.",recognition,surprise,mild
+00:22:40.187982,00:22:43.187982,"Mocht je willen, dat is een soort rups.","If you want, that's a kind of caterpillar.",suggestion,neutral,neutral
+00:22:43.187982,00:22:45.187982,"Nee, dat is geen champignons.","No, that's not mushrooms.",correction,neutral,neutral
+00:22:45.187982,00:22:47.187982,"Dat is een rups, joh.","That's a caterpillar, man.",clarification,neutral,neutral
+00:22:47.187982,00:22:49.187982,Kan dat echt rauw?,Can that really be raw?,doubt,surprise,mild
+00:22:49.187982,00:22:51.187982,Dat is toch allemaal gekookt?,"That's all cooked, right?",uncertainty,neutral,mild
+00:22:51.187982,00:22:53.187982,"O, blikjes.","Oh, cans.",recognition,surprise,mild
+00:22:56.187982,00:22:58.187982,"Moet kou, hè?","Needs to be cold, right?",preference,neutral,neutral
+00:22:58.187982,00:23:01.187982,Is het een hond?,Is it a dog?,curiosity,surprise,mild
+00:23:01.187982,00:23:03.187982,Hond is dit.,This is dog.,disbelief,surprise,moderate
+00:23:03.187982,00:23:05.187982,Vlees.,Meat.,neutrality,neutral,neutral
+00:23:05.187982,00:23:07.187982,Die eet het onwaardelijk.,The diet is unworthy.,disappointment,sadness,mild
+00:23:07.187982,00:23:11.187982,Vet met een lang randje vlees.,Fat with a long strip of meat.,indifference,neutral,neutral
+00:23:20.187982,00:23:24.187982,Het niet vinden van het gedropte noodransoen is een domper voor Kampnoord.,Not finding the dropped emergency ration is a setback for Kampnoord.,disappointment,sadness,moderate
+00:23:24.187982,00:23:28.187982,Maar er is één man die er minder problemen mee heeft.,But there is one man who has less trouble with it.,indifference,neutral,mild
+00:23:28.187982,00:23:30.187982,Je moet zeggen dat hij alles eet.,You have to say that he eats everything.,insistence,neutral,mild
+00:23:30.187982,00:23:32.187982,"Ja, ik ook.","Yes, me too.",agreement,neutral,neutral
+00:23:33.187982,00:23:36.187982,"O, dat is een leuke keuken, zie je?","Oh, that's a nice kitchen, you see?",appreciation,happiness,mild
+00:23:36.187982,00:23:38.187982,"Mmm, smaakt dat lekker?","Mmm, does that taste good?",curiosity,neutral,mild
+00:23:40.187982,00:23:43.187982,Wat? Ik heb vandaag mijn vitamine naar binnen.,What? I took my vitamins today.,confusion,surprise,mild
+00:23:43.187982,00:23:46.187982,Hoe proef je dat? Zout? Wat smaakt dat aan?,How do you taste that? Salt? What does that taste like?,curiosity,neutral,mild
+00:23:46.187982,00:23:48.187982,"Het smaakt naar kip, hè?","It tastes like chicken, right?",curiosity,neutral,mild
+00:23:48.187982,00:23:50.187982,Lekker?,Tasty?,curiosity,neutral,neutral
+00:23:50.187982,00:23:52.187982,Lekker.,Tasty.,satisfaction,happiness,mild
+00:23:52.187982,00:23:54.187982,Hoe proef je dat?,How do you taste that?,curiosity,neutral,mild
+00:23:54.187982,00:23:56.187982,Een kip dat benaderd is.,A chicken that has been approached.,unease,fear,mild
+00:23:56.187982,00:23:58.187982,Een kip dat benaderd is.,A chicken that has been approached.,unease,fear,mild
+00:23:58.187982,00:24:01.187982,"Als het overleven gaat, blijf ik overleven.","When it comes to survival, I keep surviving.",determination,neutral,moderate
+00:24:01.187982,00:24:04.187982,Mijn jongen is het. Hij zal een andere rol hebben.,He is my boy. He will have a different role.,acceptance,neutral,neutral
+00:24:04.187982,00:24:06.187982,Ik niet. Mijn jongen is het.,Not me. It's my boy.,possessiveness,anger,moderate
+00:24:07.187982,00:24:08.187982,"Ja, kus.","Yes, kiss.",affection,happiness,mild
+00:24:08.187982,00:24:10.187982,Moet je een stukje hebben? Nee.,Do you want a piece? No.,rejection,neutral,neutral
+00:24:17.187982,00:24:19.187982,We moeten even nadenken.,We need to think for a moment.,contemplation,neutral,neutral
+00:24:19.187982,00:24:23.187982,Kampnoord hoopt voor het donker is de hut te kunnen afwerken.,Camp North hopes to be able to finish the hut before dark.,hope,happiness,mild
+00:24:23.187982,00:24:26.187982,Maar Hilde is er niet bij met haar gedachten.,But Hilde is not present with her thoughts.,distraction,neutral,mild
+00:24:26.187982,00:24:29.187982,Dit is de eerste keer vandaag dat ik zit.,This is the first time today that I am sitting.,relief,happiness,mild
+00:24:31.187982,00:24:35.187982,Vandaag heeft mijn dochter een uitslag gekregen in de school.,Today my daughter received a result at school.,anticipation,neutral,neutral
+00:24:35.187982,00:24:37.187982,Of ze erover mag of niet.,Whether she is allowed to or not.,uncertainty,neutral,neutral
+00:24:37.187982,00:24:39.187982,"Ze zal dat nu weten, denk ik.","She will know that now, I think.",assurance,neutral,mild
+00:24:39.187982,00:24:41.187982,Het zal na de middag zijn.,It will be after noon.,expectation,neutral,neutral
+00:24:42.187982,00:24:44.187982,Ik was wel aan het denken van...,I was thinking of...,rumination,neutral,neutral
+00:24:45.187982,00:24:47.187982,Of ze erover mag gaan of niet.,Whether she is allowed to go or not.,uncertainty,neutral,neutral
+00:24:51.187982,00:24:53.187982,Ik ben al een beetje moe.,I am already a little tired.,fatigue,sadness,mild
+00:25:01.187982,00:25:08.187982,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:25:08.187982,00:25:12.187982,Ieder expeditielid mocht een voorwerp meenemen naar het eiland.,Each expedition member was allowed to bring an object to the island.,anticipation,neutral,neutral
+00:25:12.187982,00:25:14.187982,Gerrits voorwerp is een werkkijker.,Gerrit's object is a work viewer.,identification,neutral,neutral
+00:25:14.187982,00:25:18.187982,Misschien is dat een mogelijkheid om Kamp Zuid aan vuur te helden.,Maybe that's a way to set Camp South on fire.,contemplation,neutral,mild
+00:25:18.187982,00:25:19.187982,"Yes, got it.","Yes, got it.",satisfaction,happiness,mild
+00:25:22.187982,00:25:24.187982,Hopelijk zit hij niet los.,Hopefully it is not loose.,worry,fear,mild
+00:25:27.187982,00:25:28.187982,Yep.,Yep.,agreement,neutral,neutral
+00:25:29.187982,00:25:30.187982,Oh.,Oh.,disappointment,sadness,mild
+00:25:32.187982,00:25:35.187982,We hebben nu een lens uit de werkkijker.,We now have a lens out of the work viewer.,progress,neutral,neutral
+00:25:35.187982,00:25:39.187982,"Vandaag, als er zon is, hebben we vuur. Geen enkel probleem.","Today, if there is sun, we have fire. No problem at all.",confidence,happiness,mild
+00:25:39.187982,00:25:48.187982,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:25:48.187982,00:25:50.187982,Oh my god. Good.,Oh my god. Good.,relief,happiness,moderate
+00:25:50.187982,00:25:51.187982,Ja.,Yes.,agreement,neutral,neutral
+00:25:53.187982,00:25:56.187982,"Warm eten vanavond, jongens. Warm eten vanavond.","Hot food tonight, guys. Hot food tonight.",anticipation,happiness,mild
+00:25:56.187982,00:25:57.187982,Ja.,Yes.,agreement,neutral,neutral
+00:25:59.187982,00:26:01.187982,"Christina, Pieter, willen jullie dat missen?","Christina, Pieter, do you want to miss that?",curiosity,neutral,mild
+00:26:01.187982,00:26:02.187982,Missen.,Missing.,longing,sadness,mild
+00:26:06.187982,00:26:07.187982,Voordringen.,Cutting in line.,irritation,anger,mild
+00:26:08.187982,00:26:09.187982,Rook.,Rook.,neutrality,neutral,neutral
+00:26:09.187982,00:26:10.187982,Rook.,Rook.,neutrality,neutral,neutral
+00:26:12.187982,00:26:14.187982,We hebben het echt nodig.,We really need it.,yearning,sadness,moderate
+00:26:14.187982,00:26:19.187982,"Het begon te smeulen, de eerste ervaring met vuur terug.","It began to smolder, the first experience with fire returned.",nostalgia,sadness,mild
+00:26:19.187982,00:26:23.187982,Maar het beperkte zich tot het zwart branden van papier en wat goud.,But it was limited to burning paper black and some gold.,resignation,neutral,mild
+00:26:24.187982,00:26:32.187982,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:26:37.187982,00:26:41.187982,Een dreigende storm die nacht is de expeditieleden bespaard gebleven.,A threatening storm that night was spared the expedition members.,relief,happiness,mild
+00:26:41.187982,00:26:45.187982,Maar de eerste zware dagen van de expeditie beginnen voelbaar te worden.,But the first tough days of the expedition are starting to be felt.,weariness,sadness,moderate
+00:26:46.187982,00:26:50.187982,Ik vind het heel belangrijk voor mij dat ik goed kan slapen.,I find it very important for me that I can sleep well.,concern,fear,moderate
+00:26:50.187982,00:26:53.187982,Dat vind ik meer belangrijk dan eten te vinden.,I find that more important than finding food.,priority,neutral,neutral
+00:26:53.187982,00:26:54.187982,Bijna slapen.,Almost sleeping.,drowsiness,neutral,mild
+00:26:58.187982,00:27:01.187982,"Als ik geslapen heb, word ik wat duizelig.","When I have slept, I get a bit dizzy.",discomfort,sadness,mild
+00:27:01.187982,00:27:03.187982,Dat is dan weer weg.,Then that's gone again.,relief,happiness,mild
+00:27:03.187982,00:27:07.187982,"En als ik flink veel drink, is dat overwonnen.","And if I drink a lot, that is overcome.",recovery,happiness,mild
+00:27:07.187982,00:27:10.187982,"Maar dat wordt erger, want we hebben nog niks.","But it gets worse, because we still have nothing.",worry,fear,moderate
+00:27:10.187982,00:27:13.187982,We kunnen niks kopen en bakken.,We can't buy or bake anything.,helplessness,sadness,moderate
+00:27:13.187982,00:27:17.187982,"Of vissen hebben we geen tijd voor, want we zijn een hut aan het bouwen.","We don't have time for fishing, because we are building a hut.",focus,neutral,neutral
+00:27:17.187982,00:27:20.187982,Ik denk dat we gisteren te hevig gedaan hebben met deze hier.,I think we overdid it with this one yesterday.,regret,sadness,mild
+00:27:20.187982,00:27:22.187982,"Te veel, hè? Heel te veel.","Too much, right? Way too much.",overwhelm,sadness,moderate
+00:27:22.187982,00:27:24.187982,"Ineens veel, ineens veel.","Suddenly a lot, suddenly a lot.",overload,surprise,moderate
+00:27:25.187982,00:27:27.187982,Het is er misselijk.,It is nauseous there.,nausea,disgust,mild
+00:27:27.187982,00:27:29.187982,Gewoon moe.,Just tired.,fatigue,sadness,mild
+00:27:29.187982,00:27:31.187982,Heb jij dat niet diep genoeg?,Don't you have that deep enough?,curiosity,neutral,mild
+00:27:31.187982,00:27:35.187982,"Nee, ik had gisteren heel veel koppel en dat komt van te weinig eten.","No, I had a lot of cramps yesterday and that's because of not eating enough.",discomfort,sadness,moderate
+00:27:35.187982,00:27:36.187982,Ja.,Yes.,agreement,neutral,neutral
+00:27:36.187982,00:27:39.187982,Weet je wat je lastig is? Je hebt ze niet gevonden.,Do you know what's difficult? You haven't found them.,frustration,sadness,moderate
+00:27:40.187982,00:27:42.187982,Ik weet het niet.,I don't know.,uncertainty,neutral,neutral
+00:27:43.187982,00:27:46.187982,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:27:48.187982,00:27:51.187982,Het is tijd voor de eerste eliminatieproef.,It's time for the first elimination challenge.,anticipation,fear,mild
+00:27:51.187982,00:27:54.187982,"Het team dat deze proef verliest, gaat naar de eilandraad...",The team that loses this challenge will go to the island council...,apprehension,fear,moderate
+00:27:54.187982,00:27:58.187982,waar de kampleden iemand uit het eigen team naar huis moeten stemmen.,where the camp members have to vote someone from their own team out.,apprehension,fear,mild
+00:27:58.187982,00:28:02.187982,"De proeven moet ik winnen. Zolang ik win, hoef ik niemand weg te jagen.","I have to win the challenges. As long as I win, I don't have to send anyone away.",determination,neutral,moderate
+00:28:02.187982,00:28:04.187982,"Als niemand wegjaagt, ben ik gelukkig.","If no one chases me away, I am happy.",contentment,happiness,mild
+00:28:06.187982,00:28:10.187982,"We gaan gewoon tot het uiterste, tot het hart, tot hier zit.","We just go to the extreme, to the heart, to right here.",determination,happiness,intense
+00:28:10.187982,00:28:11.187982,"Kom op, jongens.","Come on, guys.",encouragement,happiness,mild
+00:28:11.187982,00:28:14.187982,"Eén, twee, drie.","One, two, three.",neutrality,neutral,neutral
+00:28:14.187982,00:28:15.187982,Ja!,Yes!,enthusiasm,happiness,intense
+00:28:18.187982,00:28:23.187982,We hebben het idee dat wij fysiek het sterkste team zouden moeten zijn.,We have the idea that we should be the physically strongest team.,confidence,happiness,mild
+00:28:25.187982,00:28:26.187982,Wij willen echt die winnen.,We really want to win that one.,determination,happiness,moderate
+00:28:26.187982,00:28:31.187982,"Ik denk dat wij vrijwel alles zullen doen, ook dingen die we anders nooit zouden doen.","I think that we will do almost everything, even things we would never do otherwise.",anticipation,surprise,moderate
+00:28:33.187982,00:28:36.187982,In deze eerste eliminatieproef gaat het om kracht en teamwork.,"In this first elimination challenge, it's about strength and teamwork.",anticipation,neutral,neutral
+00:28:36.187982,00:28:39.187982,De teams moeten eerst een vier meter hoge menselijke toren bouwen...,The teams must first build a four-meter-high human tower...,anticipation,neutral,mild
+00:28:39.187982,00:28:41.187982,om deze sleutelbos te pakken.,to grab this bunch of keys.,determination,neutral,neutral
+00:28:41.187982,00:28:44.187982,Met een van deze sleutels kunnen ze een kist openen.,"With one of these keys, they can open a chest.",expectation,neutral,neutral
+00:28:44.187982,00:28:47.187982,"Het touw dat in de kist zit, moet over een balk gegooid worden.",The rope that is in the chest must be thrown over a beam.,instruction,neutral,neutral
+00:28:47.187982,00:28:51.187982,Zo wordt één van de teamleden met het touw door de anderen opgehezen.,This is how one of the team members is lifted up with the rope by the others.,cooperation,neutral,neutral
+00:28:51.187982,00:28:55.187982,"Wie als eerste deze koker in handen heeft, wint de proef en een bijzondere prijs.",Whoever gets this tube in their hands first wins the challenge and a special prize.,anticipation,happiness,moderate
+00:28:58.187982,00:29:02.187982,Jullie hebben de afgelopen dagen geworsteld met het maken van vuur.,You have struggled to make fire in the past few days.,frustration,sadness,moderate
+00:29:02.187982,00:29:05.187982,Naar de prijs van vandaag zal dat in ieder geval oplossen.,"At today's price, that will solve it anyway.",assurance,neutral,neutral
+00:29:05.187982,00:29:10.187982,Vijftien waterbestendige lucifers voor de winnaar.,Fifteen waterproof matches for the winner.,anticipation,happiness,mild
+00:29:10.187982,00:29:13.187982,De verliezers zien we morgen terug bij de eilandraad.,We will see the losers again tomorrow at the island council.,resignation,sadness,mild
+00:29:14.187982,00:29:19.187982,"Om die sleutels te bereiken, moeten jullie een menselijke toren bouwen.","To reach those keys, you must build a human tower.",determination,neutral,mild
+00:29:19.187982,00:29:24.187982,Ik geef jullie zo één minuut de tijd om te beslissen hoe jullie die toren gaan organiseren.,I'll give you one minute to decide how you are going to organize that tower.,anticipation,neutral,mild
+00:29:24.187982,00:29:26.187982,Duidelijk?,Clear?,uncertainty,neutral,mild
+00:29:27.187982,00:29:29.187982,Dan gaat de minuut nu in.,Then the minute starts now.,anticipation,neutral,neutral
+00:29:29.187982,00:29:32.187982,"Hij klimt ook snel, ik niet. Ik klim niet snel.","He also climbs fast, I don't. I don't climb fast.",inadequacy,sadness,mild
+00:29:32.187982,00:29:34.187982,Eén met twee naar boven en één naar boven.,One with two up and one up.,confusion,neutral,neutral
+00:29:34.187982,00:29:36.187982,Hij zet het grootste in wieken bij.,He adds the largest to the blades.,neutrality,neutral,neutral
+00:29:37.187982,00:29:38.187982,Ja?,Yes?,curiosity,neutral,neutral
+00:29:39.281995,00:29:41.281995,En daarna proberen ze snel mogelijk naar buiten te klimmen.,And then they try to climb outside as quickly as possible.,urgency,fear,moderate
+00:29:41.281995,00:29:42.281995,En jij springt.,And you jump.,expectation,neutral,neutral
+00:29:42.281995,00:29:44.281995,En jij komt er dan op.,And then you come up with it.,expectation,neutral,neutral
+00:29:47.281995,00:29:49.281995,De laatste moet als een soort kaars eruit komen.,The last one should come out like a kind of candle.,expectation,neutral,mild
+00:29:50.281995,00:29:51.281995,Zijn jullie klaar?,Are you ready?,anticipation,surprise,mild
+00:29:53.281995,00:29:54.281995,Start!,Start!,anticipation,happiness,mild
+00:30:09.281995,00:30:10.281995,Ko Duty Koopwagen!,Hey Duty Koopwagen!,greeting,neutral,neutral
+00:30:11.281995,00:30:12.281995,"Koopwagen, koopwagen.","Shopping cart, shopping cart.",neutrality,neutral,neutral
+00:30:25.281995,00:30:26.281995,Koopwagen.,Shopping cart.,neutrality,neutral,neutral
+00:30:32.281995,00:30:33.281995,"Willy, Willy, willy.","Willy, Willy, willy.",affection,happiness,mild
+00:30:36.281995,00:30:38.281995,"Koopwagen, koopwagen, koopwagen!","Buy car, buy car, buy car!",excitement,happiness,intense
+00:30:40.281995,00:30:41.281995,Koopwagen!,Shopping cart!,excitement,happiness,mild
+00:30:52.281995,00:30:53.281995,Koopwagen!,Shopping cart!,excitement,happiness,mild
+00:30:55.281995,00:30:56.281995,Koopwagon.,Koopwagon.,neutrality,neutral,neutral
+00:31:06.281995,00:31:08.281995,Je moet het pakken.,You have to take it.,insistence,neutral,moderate
+00:31:09.281995,00:31:10.281995,Je moet het pakken.,You have to take it.,insistence,neutral,mild
+00:31:11.281995,00:31:12.281995,Je moet het pakken.,You have to take it.,insistence,anger,moderate
+00:31:17.281995,00:31:18.281995,Kom op!,Come on!,encouragement,happiness,moderate
+00:31:39.281995,00:31:40.281995,Koop.,Koop.,neutrality,neutral,neutral
+00:31:41.281995,00:31:42.281995,Koop!,Koop!,excitement,happiness,mild
+00:31:45.281995,00:31:46.281995,Koop!,Koop!,excitement,happiness,moderate
+00:31:47.281995,00:31:48.281995,Koop!,Koop!,excitement,happiness,moderate
+00:31:49.281995,00:31:50.281995,Koop!,Koop!,excitement,happiness,mild
+00:32:04.281995,00:32:05.281995,Koop!,Koop!,excitement,happiness,moderate
+00:32:06.281995,00:32:07.281995,Oké.,Oké.,acceptance,neutral,neutral
+00:32:07.281995,00:32:08.281995,Koop!,Koop!,excitement,happiness,mild
+00:32:08.281995,00:32:09.281995,Koop!,Koop!,excitement,happiness,moderate
+00:32:14.281995,00:32:18.281995,Wij dachten dat wij fysiek de sterkste groep waren.,We thought that we were physically the strongest group.,confidence,happiness,mild
+00:32:18.281995,00:32:21.281995,En nu blijkt dat dat eigenlijk niet waar is.,And now it turns out that that's actually not true.,disappointment,sadness,moderate
+00:32:21.281995,00:32:24.281995,Dus dat we echt wel rekening moeten houden met Kamp Noord.,So we really have to take Kamp Noord into account.,concern,fear,mild
+00:32:27.281995,00:32:28.281995,Team Noord.,Team Noord.,neutrality,neutral,neutral
+00:32:28.281995,00:32:29.281995,Heel goed.,Very good.,approval,happiness,mild
+00:32:30.281995,00:32:31.281995,Jullie winnen de eerste proef.,You win the first challenge.,pride,happiness,mild
+00:32:31.281995,00:32:33.281995,En immuniteit.,And immunity.,detachment,neutral,neutral
+00:32:34.281995,00:32:35.281995,Wie neemt de middelpank?,Who takes the middle bench?,curiosity,neutral,neutral
+00:32:35.281995,00:32:36.281995,Ik.,I.,neutrality,neutral,neutral
+00:32:40.281995,00:32:43.281995,"1, 2, 3, 4!","1, 2, 3, 4!",excitement,happiness,mild
+00:32:45.281995,00:32:47.281995,"Water dicht, water dicht.","Water tight, water tight.",reassurance,neutral,neutral
+00:32:51.281995,00:32:53.281995,Toen zag je het een beetje afbrokkelen.,Then you saw it crumble a little.,disappointment,sadness,mild
+00:32:53.281995,00:32:58.281995,Dat mensen stil werden en zich afgingen zonder bijna een traan moesten laten.,That people became silent and left without having to shed almost a single tear.,resignation,sadness,moderate
+00:32:58.281995,00:33:00.281995,Of misschien ook gedaan hebben.,Or maybe have done it too.,uncertainty,neutral,mild
+00:33:00.281995,00:33:03.281995,Er hing een beetje een stemming van...,There was a bit of an atmosphere of...,uncertainty,neutral,mild
+00:33:03.281995,00:33:05.281995,Wordt het nog wel wat?,Will it still work out?,doubt,fear,mild
+00:33:07.281995,00:33:09.281995,"Verliezers, helaas.","Losers, unfortunately.",disappointment,sadness,mild
+00:33:09.281995,00:33:12.281995,We zien jullie morgen bij de eilandruip.,We will see you tomorrow at the island shed.,anticipation,happiness,mild
+00:33:12.281995,00:33:13.281995,Tot morgen.,See you tomorrow.,expectation,happiness,mild
+00:33:30.281995,00:33:34.281995,Kamp Noord heeft 15 lucifers waarmee ze heel zuinig zullen moeten omspringen...,Camp North has 15 matches with which they will have to be very frugal...,concern,fear,mild
+00:33:34.281995,00:33:37.281995,om het gedurende de hele expeditie mee uit te komen.,to make do with it throughout the entire expedition.,resignation,neutral,neutral
+00:33:38.281995,00:33:40.281995,Let even op de wind.,Pay attention to the wind for a moment.,caution,fear,mild
+00:33:40.281995,00:33:42.281995,Dat je het aan je hand houdt.,That you hold it in your hand.,expectation,neutral,neutral
+00:33:49.281995,00:33:53.281995,"1, 2, 3, vliegen!","1, 2, 3, fly!",excitement,happiness,moderate
+00:33:55.281995,00:33:59.281995,"En onze volgende juil wordt 1, 2, 3, reis!","And our next howl will be 1, 2, 3, go!",anticipation,happiness,moderate
+00:33:59.281995,00:34:01.281995,"Ja, mag zitten. Ja, reis.","Yes, you may sit. Yes, travel.",permission,neutral,neutral
+00:34:03.281995,00:34:05.281995,"O jongens, wat is dit prachtig.","Oh guys, this is beautiful.",admiration,happiness,moderate
+00:34:08.281995,00:34:12.281995,"Het kamp heeft geen materialen mee te koken, maar kan wel wat krabben roosteren.","The camp doesn't have any materials to cook with, but can roast some crabs.",resignation,sadness,mild
+00:34:14.281995,00:34:18.281995,"Het kamp is in veestemming, maar Hilde is met haar gedachten ergens anders.","The camp is in a festive mood, but Hilde's mind is elsewhere.",detachment,sadness,mild
+00:34:18.281995,00:34:20.281995,Ik wil zeggen dat ik...,I want to say that I...,hesitation,neutral,mild
+00:34:22.281995,00:34:25.281995,Ik heb al gemerkt dat ik me hier heel droog voel.,I have already noticed that I feel very dry here.,discomfort,disgust,moderate
+00:34:25.281995,00:34:27.281995,Dat komt niet door jullie.,That's not because of you.,reassurance,neutral,mild
+00:34:27.281995,00:34:31.281995,Dat vind ik. Ik weet dat ik een kik ben. Echt waar.,That's what I think. I know that I am a chick. Really.,self-assurance,happiness,mild
+00:34:32.281995,00:34:36.281995,Het is ook de eerste keer dat ik van huis weg ben.,It is also the first time that I am away from home.,uncertainty,fear,mild
+00:34:36.281995,00:34:38.281995,Ik ben ook nooit een dag van huis geweest.,I have also never been away from home for a day.,insecurity,fear,mild
+00:34:40.281995,00:34:43.281995,Ik heb echt heel veel nagedacht en nagedacht.,I have really thought a lot and thought and thought.,rumination,neutral,moderate
+00:34:45.281995,00:34:47.281995,En ik heb eigenlijk nu...,And I actually have now...,hesitation,neutral,mild
+00:34:49.281995,00:34:51.281995,Eigenlijk nu...,Actually now...,hesitation,neutral,mild
+00:34:51.281995,00:34:56.281995,vernomen in mijzelf dat ik toch gelukkiger thuis ben.,realized within myself that I am actually happier at home.,contentment,happiness,mild
+00:34:56.281995,00:34:57.281995,Dan hier.,Then here.,expectation,neutral,neutral
+00:34:57.281995,00:35:01.281995,Ik was zo vol enthousiasme opeens begonnen.,I suddenly started so full of enthusiasm.,enthusiasm,happiness,intense
+00:35:01.281995,00:35:03.281995,Ik ging er echt voor.,I really went for it.,determination,happiness,moderate
+00:35:03.281995,00:35:06.281995,En ik besef nu dat dat toch wel echt mijn leven is.,And I realize now that that really is my life.,realization,neutral,mild
+00:35:06.281995,00:35:09.281995,Dat werken samen met mijn man en met mijn kinderen.,That working together with my husband and with my children.,contentment,happiness,mild
+00:35:09.281995,00:35:13.281995,En meer plezier uitputten uit de dag.,And get more pleasure out of the day.,desire,happiness,mild
+00:35:13.281995,00:35:17.281995,"Dat je er leeft met je werk, je dagelijkse problemen en je sleur.","That you live there with your work, your daily problems and your routine.",resignation,sadness,mild
+00:35:18.281995,00:35:22.281995,Dat dat dan toch meer voor mij refereert dan hier te zitten.,That that then refers more to me than sitting here.,alienation,sadness,mild
+00:35:23.281995,00:35:27.281995,Ik denk dat ik hier nog veel langer zou blijven.,I think I would stay here much longer.,contentment,happiness,mild
+00:35:27.281995,00:35:29.281995,Dat ik gewoon dood ga gaan verdienen.,That I simply deserve to die.,despair,sadness,intense
+00:35:38.281995,00:35:42.281995,Hildes mededeling van de vorige avond heeft het kamp aan het denken gezet.,Hilde's announcement from the previous evening has set the camp thinking.,contemplation,neutral,mild
+00:35:44.281995,00:35:46.281995,Normaal waren dat onze zaken.,Normally those were our affairs.,nostalgia,sadness,mild
+00:35:46.281995,00:35:48.281995,Dat moet hier dan ook aan ons niet komen.,That shouldn't come to us here either.,rejection,disgust,moderate
+00:35:48.281995,00:35:50.281995,Normaal waren dat onze zaken.,Normally those were our affairs.,nostalgia,sadness,mild
+00:35:50.281995,00:35:52.281995,Dat moet hier dan ook aan ons niet komen vertellen.,They shouldn't come here to tell us that.,resentment,anger,moderate
+00:35:52.281995,00:35:54.281995,We hadden wel wat problemen genoeg.,We did have enough problems.,resignation,sadness,moderate
+00:35:54.281995,00:35:56.281995,Dat moet ook tijden verlicht worden.,That must also be illuminated at times.,expectation,neutral,neutral
+00:35:56.281995,00:35:59.281995,En als je dan een bepaalde situatie zit...,And if you are in a certain situation...,uncertainty,fear,mild
+00:35:59.281995,00:36:04.281995,wordt er dus meer tijd ingestoken met praten en praten.,So more time is spent talking and talking.,frustration,anger,moderate
+00:36:07.281995,00:36:10.281995,Ik ben een heel harde...,I am a very tough...,pride,happiness,mild
+00:36:11.281995,00:36:13.281995,met veel doorzettingsvermogen.,with a lot of perseverance.,determination,neutral,moderate
+00:36:13.281995,00:36:16.281995,Een vrouw die weet wat ze kan.,A woman who knows what she can do.,confidence,happiness,mild
+00:36:16.281995,00:36:18.281995,Die dat al heel wat bereikt heeft.,Who has already achieved quite a lot.,admiration,happiness,mild
+00:36:20.281995,00:36:24.281995,Maar iets knakt hier af in mij.,But something breaks off inside me here.,heartbreak,sadness,moderate
+00:36:25.281995,00:36:29.281995,Ik vind dat de moraal naar beneden afvalt.,I think that morale is dropping.,disappointment,sadness,moderate
+00:36:29.281995,00:36:31.281995,"Ja, ze haalt de moraal wat naar beneden.","Yes, she brings the morale down a bit.",disappointment,sadness,mild
+00:36:31.281995,00:36:33.281995,Dat kost ons heel veel energie.,That costs us a lot of energy.,exhaustion,sadness,moderate
+00:36:33.281995,00:36:35.281995,"Om de hele tijd mee te trekken, op te tippen.","To keep dragging along all the time, to keep tipping.",weariness,sadness,moderate
+00:36:35.281995,00:36:38.281995,De groep is zo sterk als de zwakste schakel.,The group is only as strong as its weakest link.,reflection,neutral,neutral
+00:36:38.281995,00:36:41.281995,Nu hebben we de eerste zwakke schakel.,Now we have the first weak link.,resignation,sadness,mild
+00:36:41.281995,00:36:43.281995,En dan laten we hem vallen.,And then we drop it.,anticipation,surprise,mild
+00:36:43.281995,00:36:47.281995,Ik ga mijn moraal er echt niet voor opgeven.,I'm really not going to give up my morals for it.,determination,anger,moderate
+00:36:48.281995,00:36:50.281995,In wat voor opzet?,In what kind of setup?,curiosity,neutral,neutral
+00:36:50.281995,00:36:52.281995,We voelen ons allemaal nu goed.,We all feel good now.,contentment,happiness,mild
+00:36:52.281995,00:36:54.281995,Als dat bij jou niet verandert...,If that doesn't change with you...,doubt,fear,mild
+00:36:54.281995,00:36:57.281995,ga ik dat zeker niet de sfeer laten verzien.,I will definitely not let that ruin the atmosphere.,determination,neutral,moderate
+00:37:06.281995,00:37:10.281995,Kampsuit blijft geloven in de mogelijkheid om vuur te maken met Gerrit Lens.,Kampsuit continues to believe in the possibility of making fire with Gerrit Lens.,hope,happiness,mild
+00:37:10.281995,00:37:12.281995,"Blijven blijven, jongens.","Keep staying, guys.",encouragement,happiness,mild
+00:37:14.281995,00:37:16.281995,Goed.,Good.,acceptance,neutral,neutral
+00:37:16.281995,00:37:18.281995,Wauw.,Wauw.,amazement,surprise,mild
+00:37:18.281995,00:37:20.281995,Goeie materialen.,Good materials.,satisfaction,happiness,mild
+00:37:20.281995,00:37:22.281995,Dat leek te gaan lukken.,That seemed to be going to work.,hope,happiness,mild
+00:37:22.281995,00:37:24.281995,Het ging nog heel moeizaam.,It was still very difficult.,struggle,sadness,moderate
+00:37:24.281995,00:37:28.281995,We konden niet de vlam echt in het hout krijgen.,We couldn't really get the flame into the wood.,frustration,sadness,mild
+00:37:28.281995,00:37:31.281995,Op een bepaald moment hebben we alles op alles gezet.,"At a certain moment, we gave it everything we had.",determination,neutral,moderate
+00:37:31.281995,00:37:33.281995,Gerrit en ik.,Gerrit and I.,neutrality,neutral,neutral
+00:37:37.281995,00:37:39.281995,Een beetje van dit. Binnen van dit.,A little bit of this. Inside of this.,confusion,neutral,mild
+00:37:39.281995,00:37:42.281995,"Shit, ik deus je. Ja, ik ook.","Shit, I miss you. Yes, me too.",longing,sadness,moderate
+00:37:44.281995,00:37:46.281995,Ja!,Yes!,enthusiasm,happiness,intense
+00:37:56.281995,00:37:59.281995,Die vlam en die geur.,The flame and the scent.,nostalgia,happiness,mild
+00:37:59.281995,00:38:02.281995,Het is een heerlijke geur. Ongelooflijk.,It is a wonderful scent. Unbelievable.,admiration,happiness,moderate
+00:38:08.281995,00:38:10.281995,Fantastisch gevoel.,Fantastic feeling.,elation,happiness,intense
+00:38:10.281995,00:38:13.281995,Die frustratie is erbij. Het is allemaal weg.,That frustration is there. It's all gone.,frustration,sadness,moderate
+00:38:13.281995,00:38:17.281995,Zeker met de eliminatie in 1981 is het nog even een oppapper.,"Certainly with the elimination in 1981, it's still a bit of a downer.",disappointment,sadness,mild
+00:38:17.281995,00:38:19.281995,We did it.,We did it.,pride,happiness,moderate
+00:38:21.281995,00:38:23.281995,"Pak die rijst maar, zou ik zeggen.","Just grab the rice, I would say.",indifference,neutral,neutral
+00:38:23.281995,00:38:26.281995,Nu weten we dat we verder kunnen.,Now we know that we can continue.,relief,happiness,mild
+00:38:26.281995,00:38:29.281995,Dat we eindelijk iets warms kunnen eten.,That we can finally eat something warm.,relief,happiness,moderate
+00:38:29.281995,00:38:31.281995,Een warme maaltijd.,A warm meal.,comfort,happiness,mild
+00:38:31.281995,00:38:34.281995,Zuid kan nu de rijst uit het noodrandzoen koken.,South can now cook the rice from the emergency ration.,relief,happiness,mild
+00:38:34.281995,00:38:38.281995,Maar de hoeveelheid te koken rijst biedt stop voor de discussie.,But the amount of rice to cook puts a stop to the discussion.,resolution,neutral,neutral
+00:38:38.281995,00:38:40.281995,Wat heb je vanavond te eten?,What do you have to eat tonight?,curiosity,neutral,neutral
+00:38:40.281995,00:38:42.281995,Een derde.,One third.,neutrality,neutral,neutral
+00:38:42.281995,00:38:45.281995,Een derde van wat? Wat je hierin zet?,A third of what? What you put in here?,confusion,surprise,mild
+00:38:45.281995,00:38:47.281995,Een derde van elf. Veel te veel.,A third of eleven. Far too much.,exasperation,disgust,moderate
+00:38:47.281995,00:38:49.281995,Een derde van elf.,A third of eleven.,curiosity,neutral,neutral
+00:38:49.281995,00:38:52.281995,Acht man. Ik hoef het niet alleen over te beslissen.,Oh man. I don't have to decide about it alone.,relief,happiness,mild
+00:38:52.281995,00:38:56.281995,Dan mikken we een beetje uit wat een kopje per persoon is.,Then we estimate a bit what a cup per person is.,calculation,neutral,neutral
+00:38:58.281995,00:39:00.281995,"Nee, dit is geen kopje.","No, this is not a cup.",denial,neutral,neutral
+00:39:03.281995,00:39:05.281995,Dat is echt te veel.,That is really too much.,overwhelm,sadness,intense
+00:39:05.281995,00:39:08.281995,"Als we dat acht keer gaan doen, dan is het echt te veel.","If we are going to do that eight times, then it is really too much.",overwhelm,sadness,moderate
+00:39:08.281995,00:39:11.281995,Doe gewoon die deksel een beetje vol.,Just fill that lid a little bit.,impatience,anger,mild
+00:39:11.281995,00:39:13.281995,En dan zien we het wel.,And then we'll see.,uncertainty,neutral,mild
+00:39:13.281995,00:39:15.281995,Dit is te weinig.,This is too little.,dissatisfaction,sadness,moderate
+00:39:15.281995,00:39:17.281995,"Acht man, kom op.","Oh man, come on.",frustration,anger,mild
+00:39:17.281995,00:39:19.281995,Acht mannen.,Eight men.,neutrality,neutral,neutral
+00:39:19.281995,00:39:21.281995,"Christine, het ratelt maar door.","Christine, it just keeps rattling on.",annoyance,anger,mild
+00:39:23.281995,00:39:25.281995,Het is niet tegen te houden.,It cannot be stopped.,resignation,sadness,moderate
+00:39:25.281995,00:39:29.281995,"Ze wil heel veel, maar niet alles wat ze wil gaat door.","She wants a lot, but not everything she wants happens.",disappointment,sadness,mild
+00:39:29.281995,00:39:31.281995,Het gaat om het idee.,It's about the idea.,resignation,neutral,neutral
+00:39:32.375986,00:39:35.355986,Straks moet Kamp Zuid naar de eilandraad.,"Soon, Camp South has to go to the island council.",apprehension,fear,mild
+00:39:35.375986,00:39:38.355986,De vraag die iedereen bezighoudt is...,The question that occupies everyone is...,curiosity,neutral,mild
+00:39:38.375986,00:39:41.355986,wie moet als eerste de expeditie verlaten?,who has to leave the expedition first?,curiosity,neutral,neutral
+00:39:51.375986,00:39:53.355986,Ik zou dat echt een rem vinden.,I would really find that a brake.,reluctance,disgust,moderate
+00:39:53.375986,00:39:57.355986,"Niet voor mijn trots, maar omdat ik nog niet genoeg heb overleefd.","Not for my pride, but because I have not survived enough yet.",resilience,sadness,moderate
+00:39:57.375986,00:40:00.375986,Ik heb nog geen vliezen te zee gesleurd en gekust.,I have not yet dragged and kissed membranes at sea.,yearning,sadness,mild
+00:40:01.375986,00:40:04.355986,Ik moet nog zoveel doen en ik ben nog niet onderkomen.,I still have so much to do and I haven't found shelter yet.,anxiety,fear,moderate
+00:40:04.375986,00:40:08.355986,Ik ben mezelf nog niet tegengekomen en ik heb nog geen grens voor licht.,I have not yet encountered myself and I have not yet found a boundary for light.,contemplation,neutral,mild
+00:40:08.375986,00:40:10.355986,Dus ik zou echt een ramp vinden.,So I would really find it a disaster.,dread,fear,moderate
+00:40:11.375986,00:40:12.355986,Een ramp of...,A disaster or...,dread,fear,moderate
+00:40:12.375986,00:40:13.355986,Ja.,Yes.,agreement,neutral,neutral
+00:40:13.375986,00:40:15.355986,Echt een ramp? Een ramp.,Really a disaster? A disaster.,dismay,sadness,moderate
+00:40:15.375986,00:40:16.375986,Het zou jammer zijn.,It would be a pity.,regret,sadness,mild
+00:40:17.355986,00:40:18.355986,Dan zou je kunnen zeggen...,Then you could say...,anticipation,neutral,neutral
+00:40:18.375986,00:40:22.355986,"Het was heel tof om meegedaan te hebben, alles erop en eraan.","It was really cool to have participated, with everything included.",satisfaction,happiness,moderate
+00:40:22.375986,00:40:24.355986,Maar... We hebben weinig aan te doen.,But... There is little we can do about it.,helplessness,sadness,mild
+00:40:26.375986,00:40:28.355986,Ik ga op Coenraad stemmen.,I'm going to vote for Coenraad.,determination,neutral,neutral
+00:40:28.355986,00:40:34.334986,"Gewoon omdat hij degene is die het minst klikt in de groep, persoonlijk.","Simply because he is the one who fits in the least in the group, personally.",alienation,sadness,mild
+00:40:34.355986,00:40:38.334986,"Dat is echt een heel lieve meneer, een keigoed hart.","That is really a very kind man, a great heart.",admiration,happiness,moderate
+00:40:38.355986,00:40:42.334986,Maar ik denk gewoon dat hij een beetje te intelligent is voor ons.,But I just think that he is a bit too intelligent for us.,insecurity,sadness,mild
+00:40:42.355986,00:40:44.334986,Hij staat precies zo een niveau hoger.,He is exactly one level higher.,admiration,happiness,mild
+00:40:44.355986,00:40:46.334986,Hier mogen we met de vinger zitten.,Here we are allowed to sit with our finger.,permission,neutral,neutral
+00:40:47.355986,00:40:52.334986,"Aangezien ik moet stemmen, stem ik op Lopke.","Since I have to vote, I vote for Lopke.",resignation,neutral,mild
+00:40:52.355986,00:40:55.334986,Omdat zij de meest onervaren lijkt.,Because she seems the most inexperienced.,judgment,neutral,neutral
+00:40:56.334986,00:40:58.315986,Zij is wel vrij impulsief.,She is quite impulsive.,impulsiveness,neutral,mild
+00:41:00.334986,00:41:04.315986,Maar ik vrees dat zij gaat instorten een van de volgende dagen.,But I fear that she is going to collapse one of these days.,apprehension,fear,moderate
+00:41:11.334986,00:41:13.315986,Kamp Zuid op weg naar de eilandraad.,Camp South on the way to the island council.,anticipation,neutral,neutral
+00:41:13.334986,00:41:17.315986,De afgelopen dagen hebben ze moeten samenwerken om te kunnen overleven.,"In the past few days, they have had to work together in order to survive.",resilience,neutral,neutral
+00:41:17.334986,00:41:22.315986,Destemoeilijker wordt het als ze zo meteen op de eilandraad zelf moeten beslissen,It gets even more difficult when they soon have to decide for themselves at the island council,apprehension,fear,moderate
+00:41:22.334986,00:41:24.315986,wie er van het eiland wordt weggestuurd.,who is being sent away from the island.,apprehension,fear,mild
+00:41:24.315986,00:41:27.294986,Wie zijn hier je vrienden? Wie zijn hier je vijanden?,Who are your friends here? Who are your enemies here?,curiosity,neutral,mild
+00:41:27.315986,00:41:30.294986,Alleen de sterksten zullen die onzekerheid aankunnen.,Only the strongest will be able to handle that uncertainty.,challenge,fear,moderate
+00:41:33.315986,00:41:37.294986,Welkom op de eerste eilandraad van de nieuwe expeditie Robinson.,Welcome to the first tribal council of the new Expedition Robinson.,anticipation,neutral,mild
+00:41:37.315986,00:41:40.294986,"Valt het een beetje mee, dat eiland van jullie, Coenraad?","Is it not so bad, that island of yours, Coenraad?",curiosity,neutral,mild
+00:41:40.315986,00:41:43.294986,Qua voeding is er niet veel te vinden op dat eiland.,"In terms of food, there is not much to be found on that island.",disappointment,sadness,mild
+00:41:43.315986,00:41:46.294986,"Het is een mooi eiland, maar vrij rotzig.","It is a beautiful island, but quite messy.",disappointment,disgust,mild
+00:41:46.315986,00:41:49.294986,Maar qua sfeer is het optimaal.,"But in terms of atmosphere, it is optimal.",contentment,happiness,mild
+00:41:49.315986,00:41:52.294986,Jullie zijn er geen slacht om vuur te maken.,You are not capable of making fire.,criticism,anger,mild
+00:41:52.294986,00:41:54.274986,Hoe voelt dat? Lekker.,How does that feel? Good.,contentment,happiness,mild
+00:41:54.294986,00:41:58.274986,Eindelijk. We hebben er hart voor gezweet.,Finally. We sweated hard for it.,relief,happiness,moderate
+00:41:58.294986,00:42:02.274986,Met die lenses is het deze morgen toch gelukt.,"With those lenses, it worked out this morning after all.",relief,happiness,mild
+00:42:02.294986,00:42:05.274986,We hebben al lekker rijst gegeten vandaag.,We already ate delicious rice today.,contentment,happiness,mild
+00:42:05.294986,00:42:08.274986,Het voelt al iets beter in de maag.,It already feels a little better in the stomach.,relief,happiness,mild
+00:42:08.294986,00:42:11.274986,"Martijn, was het gemakkelijk om vuur te maken?","Martijn, was it easy to make fire?",curiosity,neutral,neutral
+00:42:11.294986,00:42:13.274986,"Niet zo heel gemakkelijk, nee.","Not so very easy, no.",reluctance,sadness,mild
+00:42:13.294986,00:42:16.274986,"We hebben afgelopen dagen zwaar gehad, weinig gegeten.","We have had a hard time the past few days, eaten little.",exhaustion,sadness,moderate
+00:42:16.294986,00:42:19.274986,"Dit hadden we nodig, zeker met deze stemming erbij.","We needed this, especially with this mood added.",relief,happiness,mild
+00:42:19.294986,00:42:21.274986,Het doet ons goed.,It does us good.,contentment,happiness,mild
+00:42:21.274986,00:42:26.255986,"Jullie hebben vuur, maar de omstandigheden op jullie eiland zijn vrij hard.","You have fire, but the conditions on your island are quite harsh.",concern,fear,mild
+00:42:26.274986,00:42:29.255986,"Gaan jullie het daaruit houden, Lopke?","Are you going to keep it out of there, Lopke?",curiosity,neutral,mild
+00:42:29.274986,00:42:30.274986,Ja.,Yes.,agreement,neutral,neutral
+00:42:30.274986,00:42:32.255986,Daar ben je van overtuigd? Ja.,Are you convinced of that? Yes.,certainty,neutral,neutral
+00:42:32.274986,00:42:34.255986,"Ja, we kunnen vissen.","Yes, we can fish.",agreement,happiness,mild
+00:42:34.274986,00:42:37.255986,"We hebben die grote, fretachtige vruchten.","We have those large, ferret-like fruits.",curiosity,neutral,neutral
+00:42:37.274986,00:42:40.255986,"Die zijn niet lekker, maar je kunt ze wel eten.","They are not tasty, but you can eat them.",disappointment,disgust,mild
+00:42:40.274986,00:42:42.255986,"Dus uiteindelijk, ja.","So in the end, yes.",acceptance,neutral,neutral
+00:42:42.274986,00:42:45.255986,"Wie jullie willen wegstemmen van het eiland,","Who you want to vote off the island,",anticipation,neutral,mild
+00:42:45.274986,00:42:48.255986,dat is iets wat jullie zelf moeten uitmaken.,that is something you have to figure out yourselves.,detachment,neutral,neutral
+00:42:48.255986,00:42:51.235986,Is het gemakkelijk om iemand aan te duiden?,Is it easy to point someone out?,curiosity,neutral,neutral
+00:42:51.255986,00:42:52.235986,Heel moeilijk.,Very difficult.,frustration,sadness,moderate
+00:42:52.255986,00:42:56.235986,"Op dit moment kunnen wij nog niet zeggen, of ik voor mezelf,","At this moment we cannot yet say, or I for myself,",uncertainty,fear,mild
+00:42:56.255986,00:42:59.235986,kan ik nog niet zeggen van die moet weg.,I can't say yet that that one has to go.,uncertainty,neutral,mild
+00:42:59.255986,00:43:03.235986,"Ik kan het zijn, Martijn kan het zijn, iedereen kan het zijn.","It could be me, it could be Martijn, it could be anyone.",uncertainty,fear,mild
+00:43:03.255986,00:43:07.235986,"Ik denk dat we dat allemaal wel hebben, dat gevoel.",I think we all have that feeling.,empathy,neutral,mild
+00:43:07.255986,00:43:10.235986,Ik denk dat we kunnen overgaan tot de stemming.,I think we can proceed to the vote.,readiness,neutral,neutral
+00:43:10.255986,00:43:14.235986,Ik vraag of jullie één voor één jullie stem willen uitbrengen.,I ask that you cast your votes one by one.,request,neutral,neutral
+00:43:14.255986,00:43:16.235986,"Te beginnen met Jascha, vooraan.","To begin with Jascha, in front.",anticipation,neutral,neutral
+00:43:19.255986,00:43:25.255986,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:43:29.255986,00:43:32.235986,"Sorry, maar ik moest toch een keuze maken.","Sorry, but I still had to make a choice.",regret,sadness,mild
+00:43:32.255986,00:43:38.255986,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:43:49.255986,00:43:51.234986,Te weinig geslapen.,Slept too little.,fatigue,sadness,moderate
+00:43:51.255986,00:43:53.234986,Te onervaren.,Too inexperienced.,dismissal,disgust,mild
+00:43:53.255986,00:43:59.255986,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:44:18.255986,00:44:24.255986,MUZIEK,MUSIC,neutrality,neutral,neutral
+00:44:29.255986,00:44:32.234986,De eerste stem van deze expeditie...,The first vote of this expedition...,anticipation,surprise,mild
+00:44:32.255986,00:44:34.234986,is voor Koen Draaij.,is for Koen Draaij.,neutrality,neutral,neutral
+00:44:36.255986,00:44:38.234986,De tweede stem...,The second voice...,curiosity,neutral,mild
+00:44:38.255986,00:44:40.234986,Koen Draaij.,Koen Draaij.,neutrality,neutral,neutral
+00:44:43.255986,00:44:45.234986,De derde stem...,The third voice...,curiosity,neutral,mild
+00:44:45.255986,00:44:47.234986,is voor Lopke.,is for Lopke.,neutrality,neutral,neutral
+00:44:48.234986,00:44:50.214986,Vierde stem...,Fourth voice...,anticipation,surprise,mild
+00:44:50.234986,00:44:52.214986,is voor Koen Draaij.,is for Koen Draaij.,neutrality,neutral,neutral
+00:44:53.234986,00:44:56.214986,"Drie voor Koen Draaij, één voor Lopke.","Three for Koen Draaij, one for Lopke.",acknowledgment,neutral,neutral
+00:44:57.234986,00:44:59.214986,De vijfde stem...,The fifth voice...,curiosity,neutral,mild
+00:44:59.234986,00:45:01.214986,is voor Lopke.,is for Lopke.,neutrality,neutral,neutral
+00:45:03.234986,00:45:05.214986,De zesde stem...,The sixth voice...,curiosity,neutral,mild
+00:45:06.234986,00:45:08.214986,is ook voor Lopke.,is also for Lopke.,inclusion,neutral,neutral
+00:45:08.234986,00:45:10.214986,3-3.,3-3.,neutrality,neutral,neutral
+00:45:10.234986,00:45:12.214986,De zevende stem...,The seventh voice...,curiosity,neutral,mild
+00:45:12.234986,00:45:14.214986,opnieuw Lopke.,again Lopke.,impatience,anger,mild
+00:45:15.214986,00:45:17.195986,Opnieuw Lopke.,Again Lopke.,resignation,neutral,neutral
+00:45:18.214986,00:45:20.195986,De laatste...,The last one...,anticipation,surprise,mild
+00:45:24.214986,00:45:26.214986,is voor Koen Draaij.,is for Koen Draaij.,neutrality,neutral,neutral
+00:45:29.195986,00:45:33.195986,"Vier stemmen voor Lopke, vier stemmen voor Koen Draaij.","Four votes for Lopke, four votes for Koen Draaij.",tension,surprise,moderate
+00:45:33.214986,00:45:37.195986,Dat betekent dat ik de twee namen in de urn ga doen.,That means I am going to put the two names in the urn.,anticipation,neutral,neutral
+00:45:38.214986,00:45:41.195986,En daarna van het lot beslissen...,And then let fate decide...,resignation,neutral,mild
+00:45:41.195986,00:45:46.174986,wie van jullie twee de eerste eilandbewoner is die naar huis moet.,which of you two is the first islander who has to go home.,apprehension,fear,moderate
+00:45:48.195986,00:45:50.174986,"Koen Draaij, één keer.","Koen Draaij, one time.",expectation,neutral,neutral
+00:45:54.195986,00:45:56.174986,Lopke.,Lopke.,neutrality,neutral,neutral
+00:46:12.195986,00:46:17.174986,De expeditielid van Expeditie Robinson 2001 die naar huis moet...,The expedition member of Expeditie Robinson 2001 who has to go home...,resignation,sadness,mild
+00:46:18.195986,00:46:20.174986,is Lopke.,is Lopke.,neutrality,neutral,neutral
+00:46:42.195986,00:46:44.174986,Lopke.,Lopke.,neutrality,neutral,neutral
+00:46:45.195986,00:46:47.174986,Lopke.,Lopke.,neutrality,neutral,neutral
+00:46:57.195986,00:47:01.174986,Het is een spel en we hebben het er uitgebreid over gehad.,It is a game and we have discussed it extensively.,reflection,neutral,neutral
+00:47:01.195986,00:47:03.174986,Iedereen stond op gelijke hoogte.,Everyone was on equal footing.,equanimity,neutral,neutral
+00:47:03.195986,00:47:06.174986,Ik wist dat het ging spannen tussen hem en mij.,I knew that things were going to get tense between him and me.,apprehension,fear,moderate
+00:47:06.195986,00:47:08.174986,Omdat wij net iets minder klikten.,Because we just clicked a little less.,alienation,sadness,mild
+00:47:08.174986,00:47:11.154986,Ik heb meer tijd nodig om mijn plek te vinden.,I need more time to find my place.,uncertainty,fear,mild
+00:47:11.174986,00:47:15.154986,En na drie dagen is het te kort om elkaar te kennen.,And after three days it's too short to get to know each other.,reservation,neutral,mild
+00:47:15.174986,00:47:17.154986,"Het is echt jammer, maar...","It's really a pity, but...",disappointment,sadness,moderate
+00:47:17.174986,00:47:19.154986,"Tijd om afscheid te nemen, Lopke.","Time to say goodbye, Lopke.",farewell,sadness,moderate
+00:47:19.174986,00:47:21.154986,Na jou. Oké.,After you. Okay.,resignation,neutral,neutral
+00:47:29.174986,00:47:33.154986,Je kan het als een signaal beschouwen dat je vier stemmen tegenkrijgt.,You can consider it a signal that you are getting four votes against you.,warning,surprise,mild
+00:47:33.174986,00:47:37.154986,Maar ik denk dat het alsnog een vals signaal is.,But I think it's still a false signal.,skepticism,neutral,mild
+00:47:37.154986,00:47:39.135986,Helaas moet er gestemd worden.,"Unfortunately, there has to be a vote.",reluctance,sadness,mild
+00:47:40.154986,00:47:43.135986,Met haar kan ik het minst goed communiceren.,"With her, I can communicate the least well.",frustration,sadness,mild
+00:47:43.154986,00:47:45.135986,Daar kan ze ook niks aan doen.,She can't do anything about that either.,acceptance,neutral,neutral
+00:47:45.154986,00:47:48.135986,Maar ze heeft een extreem Antwerpse dialect.,But she has an extremely Antwerp dialect.,observation,neutral,neutral
+00:47:48.154986,00:47:50.135986,En ik versta er helemaal niks van.,And I don't understand any of it at all.,confusion,sadness,mild
+00:47:50.154986,00:47:53.135986,"En haar gedrag, ik vind haar een beetje...","And her behavior, I find her a bit...",hesitation,neutral,neutral
+00:47:53.154986,00:47:55.135986,Onverwachte dingen doet ze.,She does unexpected things.,unpredictability,surprise,mild
+00:47:55.154986,00:47:57.135986,Denkt niet goed na over dingen.,Doesn't think things through well.,criticism,disgust,mild
+00:47:57.154986,00:48:00.135986,Begint met een kapmes in een noot te hakken.,Starts hacking a nut with a machete.,disbelief,surprise,mild
+00:48:00.154986,00:48:02.135986,En hakt bijna de hand af.,And almost chops off the hand.,alarm,fear,moderate
+00:48:02.154986,00:48:04.135986,Dat soort dingen is bij elkaar genomen.,That kind of thing is taken together.,acceptance,neutral,neutral
+00:48:04.154986,00:48:06.135986,Dan ben ik tevreden met mijn keuze.,Then I am satisfied with my choice.,satisfaction,happiness,mild
+00:48:07.155986,00:48:10.135986,Maar ik vind het wel een plezier om te gaan.,But I do find it a pleasure to go.,enjoyment,happiness,mild
+00:48:10.155986,00:48:11.155986,Gaat het?,Are you okay?,concern,fear,mild
+00:48:26.135986,00:48:28.155986,Volgende week in Expeditie Robinson.,Next week on Expeditie Robinson.,anticipation,surprise,mild
+00:48:28.155986,00:48:31.155986,Een onsmakelijke opdracht voor Jennifer en Christine,An unappetizing task for Jennifer and Christine,displeasure,disgust,mild
+00:48:31.155986,00:48:33.135986,drijft hen tot het uiterste.,drives them to the extreme.,pressure,fear,intense
+00:48:33.155986,00:48:36.155986,Op Camp Noord dreigt een eerste confrontatie,"At Camp North, a first confrontation is looming",apprehension,fear,moderate
+00:48:36.155986,00:48:39.155986,"met een diep dalkom, dat ik eruit geklouterd ben","with a deep valley, that I have climbed out of",relief,happiness,moderate
+00:48:39.155986,00:48:42.155986,en dat ik moeilijk de hielden ben van vroeger.,and that I have difficulty holding on to the past.,nostalgia,sadness,mild
+00:48:42.155986,00:48:44.155986,Sterke hielden van vroeger.,Strong ones loved the past.,nostalgia,sadness,mild
+00:48:52.155986,00:48:55.155986,Ik denk dat er in deze groep een harde kern zit,I think there is a hard core in this group,suspicion,fear,mild
+00:48:55.155986,00:48:58.155986,die echt wel niet kapot te krijgen is.,that really can't be broken.,admiration,happiness,mild
+00:48:58.155986,00:49:01.155986,En dat de mensen die niet tot die harde kern behoren,And that the people who do not belong to that hard core,exclusion,sadness,mild
+00:49:01.155986,00:49:03.155986,er een voor een stil gaan uitvliegen,one by one they quietly start to fly away,melancholy,sadness,mild
+00:49:03.155986,00:49:06.155986,zonder dat die echt een kans gaan krijgen.,without them really getting a chance.,resignation,sadness,mild
+00:49:08.155986,00:49:11.155986,"Wat ik het meest vind op het eiland, was mezelf.",What I found most on the island was myself.,self-discovery,happiness,moderate
+00:49:11.155986,00:49:15.155986,Dat ik de kans niet heb gekregen om te laten zien wie ik was.,That I did not get the chance to show who I was.,regret,sadness,moderate
+00:49:15.155986,00:49:16.155986,Dat ik in mijn mar zit.,That I am sitting in my mar.,contemplation,neutral,neutral
+00:49:16.155986,00:49:18.155986,En dat vind ik echt jammer.,And I really think that's a pity.,disappointment,sadness,moderate
+00:49:18.155986,00:49:20.155986,Dat vind ik echt spijtig.,I really think that's a pity.,regret,sadness,moderate

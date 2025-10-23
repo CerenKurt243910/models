@@ -1,0 +1,1006 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+1900-01-01 00:00:00,1900-01-01 00:00:04,"Ако приемаш моите извинения, просто ме пригърни.","If you accept my apologies, just hug me.",remorse,sadness,moderate
+1900-01-01 00:00:06,1900-01-01 00:00:08,"Трябвам това, че си ме пригърни.",I need you to hug me.,longing,sadness,moderate
+1900-01-01 00:00:08,1900-01-01 00:00:11,С теб всеки миски е прекрасен. Обичам.,"With you, every moment is wonderful. I love.",affection,happiness,moderate
+1900-01-01 00:00:11,1900-01-01 00:00:16,Аз наистина ги гледам по страни и се вълнувам за тези хора.,I really look at them from the side and get excited for these people.,excitement,happiness,moderate
+1900-01-01 00:00:16,1900-01-01 00:00:19,"Ти избра играта, а аз избрах любовта.","You chose the game, and I chose love.",disappointment,sadness,moderate
+1900-01-01 00:00:19,1900-01-01 00:00:22,Не е така. По-скоро бих казал това на теб.,It's not like that. I'd rather say this to you.,defensiveness,anger,mild
+1900-01-01 00:00:23,1900-01-01 00:00:27,"Днес ви очаквам, че възможността си възможност,","Today I am expecting you, that the opportunity is an opportunity,",expectation,neutral,mild
+1900-01-01 00:00:27,1900-01-01 00:00:29,аз избрах това на теб.,I chose this for you.,consideration,happiness,mild
+1900-01-01 00:00:29,1900-01-01 00:00:32,Днес ви очаква ключова битка за гривни.,Today you are facing a key battle for bracelets.,anticipation,surprise,moderate
+1900-01-01 00:00:32,1900-01-01 00:00:34,"Това си избираме, уверяй.","This is what we choose, trust me.",assurance,happiness,mild
+1900-01-01 00:00:34,1900-01-01 00:00:36,Някой да ме ощипе.,Someone pinch me.,disbelief,surprise,moderate
+1900-01-01 00:00:36,1900-01-01 00:00:38,Аз имам дежавю.,I have déjà vu.,recognition,surprise,mild
+1900-01-01 00:00:38,1900-01-01 00:00:40,Старт!,Start!,anticipation,surprise,mild
+1900-01-01 00:00:41,1900-01-01 00:00:44,"Оле, брато, брато, това не е нормално.","Oh, bro, bro, this is not normal.",alarm,fear,moderate
+1900-01-01 00:00:44,1900-01-01 00:00:47,Големите победители – Ники и Джулия.,The big winners – Niki and Julia.,pride,happiness,moderate
+1900-01-01 00:00:49,1900-01-01 00:00:53,"Ти много се примири с някои неща, които той почна да ти ги говори.",You really resigned yourself to some things that he started telling you.,resignation,sadness,moderate
+1900-01-01 00:00:53,1900-01-01 00:00:56,Трябва да имам респект към теб.,I should have respect for you.,respect,neutral,mild
+1900-01-01 00:00:56,1900-01-01 00:00:59,Това са хора без живота. Жал ми е за тези хора.,These are people without life. I feel sorry for these people.,pity,sadness,moderate
+1900-01-01 00:00:59,1900-01-01 00:01:02,"Няма човек в къщата, който би спасил Джулия и ей.",There is no one in the house who would save Julia and her.,hopelessness,sadness,moderate
+1900-01-01 00:01:02,1900-01-01 00:01:05,Аз ще пусна троянския към лъдиви и красиви.,I will release the Trojan to the greedy and the beautiful.,threat,anger,moderate
+1900-01-01 00:01:20,1900-01-01 00:01:23,"Всяка сутрин ми започва отлично, защото тук не спя сам.","Every morning starts great for me, because I don't sleep alone here.",contentment,happiness,mild
+1900-01-01 00:01:23,1900-01-01 00:01:26,"Тук спя с жена, с жена, която харесвам.","Here I sleep with a woman, with a woman I like.",affection,happiness,moderate
+1900-01-01 00:01:26,1900-01-01 00:01:30,"И не завиждам на тези хора, които са в същото помещение,","And I do not envy those people who are in the same room,",resentment,disgust,mild
+1900-01-01 00:01:30,1900-01-01 00:01:33,"но не спят до човека, когато наистина харесват.",but they don't sleep next to the person when they really like them.,affection,happiness,mild
+1900-01-01 00:01:38,1900-01-01 00:01:42,"Усещанета от вчера до някъде отминаха, до някъде не.","The feelings from yesterday have somewhat passed, but somewhat not.",ambivalence,neutral,mild
+1900-01-01 00:01:42,1900-01-01 00:01:45,Усещам Елвира леко дистанцирана.,I feel Elvira is slightly distant.,detachment,sadness,mild
+1900-01-01 00:01:47,1900-01-01 00:01:51,Той остави Радо без никакъв проблем да говори с мен.,He let Rado talk to me without any problem.,acceptance,neutral,neutral
+1900-01-01 00:01:51,1900-01-01 00:01:55,Марио нямаше никакъв проблем с това.,Mario had no problem with that.,acceptance,neutral,neutral
+1900-01-01 00:01:55,1900-01-01 00:01:58,По никакъв начин не се застъпи зад мен.,In no way did he stand up for me.,betrayal,sadness,moderate
+1900-01-01 00:02:04,1900-01-01 00:02:07,"Имаме една хубава, спокойна сутрин.","We have a nice, calm morning.",serenity,happiness,mild
+1900-01-01 00:02:07,1900-01-01 00:02:10,Наспокойствие от всичко и всички.,Restlessness from everything and everyone.,restlessness,sadness,moderate
+1900-01-01 00:02:10,1900-01-01 00:02:15,И въобще ме интересува в жените какви стратегии правят за тези гривни.,"And in general, I'm interested in what strategies women use for these bracelets.",curiosity,neutral,mild
+1900-01-01 00:02:15,1900-01-01 00:02:18,Аз съм си добре и отивам на аквапарка.,I'm fine and I'm going to the water park.,contentment,happiness,mild
+1900-01-01 00:02:52,1900-01-01 00:02:55,Пускал ли си по зиплайн?,Have you ever ridden a zipline?,curiosity,neutral,mild
+1900-01-01 00:02:55,1900-01-01 00:02:58,Какво е зиплайн?,What is a zipline?,curiosity,neutral,mild
+1900-01-01 00:02:58,1900-01-01 00:03:01,"Не беше голям се пускал, съм се няколко пъти при това.","He wasn't very brave, I've let myself go a few times at that.",self-doubt,sadness,mild
+1900-01-01 00:03:01,1900-01-01 00:03:04,Аз по какво не съм се пускал?,What have I not tried?,curiosity,neutral,neutral
+1900-01-01 00:03:04,1900-01-01 00:03:07,Страшно ли е?,Is it scary?,apprehension,fear,mild
+1900-01-01 00:03:07,1900-01-01 00:03:10,Аз страшен ли съм?,Am I scary?,insecurity,fear,mild
+1900-01-01 00:03:10,1900-01-01 00:03:13,Това е по-страшно от мен.,This is scarier than me.,apprehension,fear,moderate
+1900-01-01 00:03:13,1900-01-01 00:03:16,Сега ще дам една каска и на тебе.,Now I will give you a helmet too.,generosity,happiness,mild
+1900-01-01 00:03:16,1900-01-01 00:03:19,Теб страх ли те?,Are you afraid?,apprehension,fear,mild
+1900-01-01 00:03:20,1900-01-01 00:03:23,Сигурна ли си?,Are you sure?,doubt,fear,mild
+1900-01-01 00:03:23,1900-01-01 00:03:26,Нищо ми е страх.,I am afraid of nothing.,apprehension,fear,mild
+1900-01-01 00:03:26,1900-01-01 00:03:29,Ако някой ще пишти това ще ти...,"If someone is going to scream, this will to you...",threat,anger,moderate
+1900-01-01 00:03:32,1900-01-01 00:03:35,"Зиплайн, нещо което имам опит в него.","Zipline, something I have experience with.",confidence,happiness,mild
+1900-01-01 00:03:35,1900-01-01 00:03:38,Пускал съм се нямалко пъти до момента.,I have let myself go quite a few times so far.,resignation,sadness,moderate
+1900-01-01 00:03:38,1900-01-01 00:03:41,"Престои да сменат нещата, така деце вика.","Things are about to change, as they say.",anticipation,surprise,mild
+1900-01-01 00:03:41,1900-01-01 00:03:44,И да започваме.,And let's begin.,readiness,neutral,neutral
+1900-01-01 00:03:44,1900-01-01 00:03:47,Много смело беше долу. Сега какво става?,It was very brave down there. What is happening now?,uncertainty,fear,moderate
+1900-01-01 00:03:48,1900-01-01 00:03:51,Ама ще е някъде. Няма да е страшно.,But it will be somewhere. It won't be scary.,reassurance,happiness,mild
+1900-01-01 00:03:51,1900-01-01 00:03:54,Ще е страшно.,It will be scary.,apprehension,fear,moderate
+1900-01-01 00:03:54,1900-01-01 00:03:57,"Тъпните ли казаха, че е страшно?",Did the idiots say it's scary?,skepticism,neutral,mild
+1900-01-01 00:03:57,1900-01-01 00:04:00,Ти искаш да ме наплашиш?,Do you want to scare me?,suspicion,fear,moderate
+1900-01-01 00:04:00,1900-01-01 00:04:03,"Не, просто искам да...","No, I just want to...",hesitation,neutral,mild
+1900-01-01 00:04:03,1900-01-01 00:04:06,Какво?,What?,confusion,surprise,mild
+1900-01-01 00:04:06,1900-01-01 00:04:09,"Да го изпитаме, да забравяме за всички неща,","Let's try it, let's forget about everything,",hope,happiness,mild
+1900-01-01 00:04:09,1900-01-01 00:04:12,които са случвали в къщата.,which have happened in the house.,recollection,neutral,neutral
+1900-01-01 00:04:12,1900-01-01 00:04:15,Не мога да разбера дали ще бъде толкова адреналин.,I can't figure out if it will be that much adrenaline.,uncertainty,fear,mild
+1900-01-01 00:04:15,1900-01-01 00:04:18,Изглежда супер красиво.,It looks super beautiful.,admiration,happiness,moderate
+1900-01-01 00:04:18,1900-01-01 00:04:21,Гледайте невероятно. Долу не е прекалено бързо.,"Watch, it's incredible. Down there, it's not too fast.",admiration,happiness,mild
+1900-01-01 00:04:24,1900-01-01 00:04:27,Док! Айде!,Doc! Come on!,impatience,anger,moderate
+1900-01-01 00:04:27,1900-01-01 00:04:30,Уху!,Woohoo!,excitement,happiness,intense
+1900-01-01 00:04:34,1900-01-01 00:04:37,Той е!,He is!,affirmation,happiness,mild
+1900-01-01 00:04:45,1900-01-01 00:04:49,Уху!,Woohoo!,excitement,happiness,intense
+1900-01-01 00:05:15,1900-01-01 00:05:18,Уху!,Woohoo!,excitement,happiness,intense
+1900-01-01 00:05:20,1900-01-01 00:05:23,Смятаме да завъртим много очно текила парк,We plan to throw a very flashy tequila party,excitement,happiness,moderate
+1900-01-01 00:05:23,1900-01-01 00:05:26,край басейна и да се насладим на времето си,by the pool and to enjoy our time,contentment,happiness,mild
+1900-01-01 00:05:26,1900-01-01 00:05:29,без Джулия и Николай.,without Julia and Nikolai.,absence,sadness,mild
+1900-01-01 00:05:37,1900-01-01 00:05:40,Носим ви комплимент от заведението.,We are bringing you a compliment from the establishment.,courtesy,happiness,mild
+1900-01-01 00:05:45,1900-01-01 00:05:48,Ами сега покоряхме въздуха.,"Well, now we have conquered the air.",pride,happiness,mild
+1900-01-01 00:05:48,1900-01-01 00:05:51,"О, и сега водата.","Oh, and now the water.",resignation,sadness,mild
+1900-01-01 00:05:51,1900-01-01 00:05:54,И сега да покориме водата.,And now let's conquer the water.,determination,happiness,moderate
+1900-01-01 00:06:15,1900-01-01 00:06:18,Уху!,Woohoo!,excitement,happiness,intense
+1900-01-01 00:06:28,1900-01-01 00:06:31,Беше много яко. Сега сме супер гладни.,It was really cool. Now we are super hungry.,enthusiasm,happiness,moderate
+1900-01-01 00:06:31,1900-01-01 00:06:34,"Да имаш толкова забавен живот, наистина е много изненадълно.","To have such a fun life, it really is very surprising.",amazement,surprise,moderate
+1900-01-01 00:06:35,1900-01-01 00:06:38,"Беше супер, нали? Да, беше супер.","It was great, wasn't it? Yes, it was great.",satisfaction,happiness,moderate
+1900-01-01 00:06:40,1900-01-01 00:06:43,"Аз го усетих това малко с нея, брат, вчера.","I felt that a little with her, bro, yesterday.",nostalgia,happiness,mild
+1900-01-01 00:06:43,1900-01-01 00:06:46,"В разговорите си негативна е малко, не знам.","In conversations, she is a little negative, I don't know.",doubt,sadness,mild
+1900-01-01 00:06:46,1900-01-01 00:06:49,"Дали от средата, дали просто, защото това е потиска.","Whether it's because of the environment, or simply because it oppresses her.",oppression,sadness,moderate
+1900-01-01 00:06:49,1900-01-01 00:06:52,Не искам да се чувствам притеснат.,I don't want to feel anxious.,anxiety,fear,moderate
+1900-01-01 00:06:52,1900-01-01 00:06:55,"Аз, като съм казал, обичам те.","Me, when I say it, I love you.",affection,happiness,moderate
+1900-01-01 00:06:55,1900-01-01 00:06:58,"Да се чувствам притеснат, брат, че съм дал обещание.","I feel anxious, brother, because I made a promise.",anxiety,fear,moderate
+1900-01-01 00:06:58,1900-01-01 00:07:01,"Както видях и в писмото ми, аз ненапразно","As I saw in my letter, I did not do it in vain",justification,neutral,mild
+1900-01-01 00:07:01,1900-01-01 00:07:04,"написах, че не искам да дам обещание за утре, брат,","I wrote that I don't want to make a promise for tomorrow, brother,",reluctance,neutral,mild
+1900-01-01 00:07:04,1900-01-01 00:07:07,"защото аз не знам утре, какво ще става.",because I don't know what will happen tomorrow.,uncertainty,fear,moderate
+1900-01-01 00:07:07,1900-01-01 00:07:10,"Но, когато замикна, съм бил неискрен в любовта си.","But when I fall silent, I have been insincere in my love.",regret,sadness,moderate
+1900-01-01 00:07:10,1900-01-01 00:07:13,"Това, че заявих бързо, за мен е нещо, което","The fact that I stated quickly, for me, is something that",reflection,neutral,neutral
+1900-01-01 00:07:13,1900-01-01 00:07:16,"трябва всеки ден да прави и не трябва да бъде нещо,","He has to do it every day and it shouldn't be something,",obligation,neutral,neutral
+1900-01-01 00:07:16,1900-01-01 00:07:19,което е лошо.,which is bad.,disapproval,disgust,mild
+1900-01-01 00:07:22,1900-01-01 00:07:25,"Ти си човек, който държи на това,","You are a person who cares about that,",respect,neutral,mild
+1900-01-01 00:07:25,1900-01-01 00:07:28,"нещата да са истински такива, каквито са.",things to be truly as they are.,acceptance,neutral,neutral
+1900-01-01 00:07:28,1900-01-01 00:07:31,"Ти видя и забеляза, че началото на Джулия и Николай",You saw and noticed that the beginning of Julia and Nikolay,curiosity,neutral,mild
+1900-01-01 00:07:31,1900-01-01 00:07:34,тръгна много ударно и гръмно.,It started very forcefully and loudly.,excitement,surprise,moderate
+1900-01-01 00:07:34,1900-01-01 00:07:37,"И в момента, когато си върна,","And at the moment when I get it back,",anticipation,happiness,mild
+1900-01-01 00:07:37,1900-01-01 00:07:40,"мисля, че играят някаква игра.",I think they are playing some kind of game.,curiosity,neutral,mild
+1900-01-01 00:07:40,1900-01-01 00:07:43,"Аз ѝ казах онзи ден, че не",I told her the other day that I don't,hesitation,neutral,mild
+1900-01-01 00:07:43,1900-01-01 00:07:46,одобрявам постъпката и във момчетата.,I approve of the action and of the boys as well.,approval,happiness,mild
+1900-01-01 00:07:46,1900-01-01 00:07:49,Значи ставаме две.,So that makes two of us.,solidarity,happiness,mild
+1900-01-01 00:07:49,1900-01-01 00:07:52,"Не, виж сега, мен идеята ми не е това да ѝ казваш,","No, look, my idea is not for you to tell her that,",frustration,anger,mild
+1900-01-01 00:07:52,1900-01-01 00:07:55,да го одобряваш или не.,to approve it or not.,indecision,neutral,neutral
+1900-01-01 00:07:55,1900-01-01 00:07:58,"По-скоро, мен би ме интересувало, как е започнало","Rather, I would be interested in how it started",curiosity,neutral,mild
+1900-01-01 00:07:58,1900-01-01 00:08:01,това между тях. Просто да се поинтересуваш,this between them. Just to show some interest,curiosity,neutral,mild
+1900-01-01 00:08:01,1900-01-01 00:08:04,и тъй като те ще имат някаква веща,and since they will have some object,expectation,neutral,neutral
+1900-01-01 00:08:04,1900-01-01 00:08:07,"от чисто женска гледна точка,","from a purely female point of view,",perspective,neutral,neutral
+1900-01-01 00:08:07,1900-01-01 00:08:10,ако след това тя реши да се подели и за това,if after that she decides to share and about that too,uncertainty,neutral,mild
+1900-01-01 00:08:10,1900-01-01 00:08:13,и за това да я питаш.,and ask her about that too.,curiosity,neutral,neutral
+1900-01-01 00:08:13,1900-01-01 00:08:16,"Чисто човешка гледна точка. Смятам, че човека, който е бил логан 12 дни,","Purely human point of view. I think that the person who was Logan for 12 days,",reflection,neutral,mild
+1900-01-01 00:08:16,1900-01-01 00:08:19,поне има право и заслужава да знае,at least he has the right and deserves to know,entitlement,neutral,mild
+1900-01-01 00:08:19,1900-01-01 00:08:22,как е започвано. Разбираш ли?,How was it started. Do you understand?,curiosity,neutral,mild
+1900-01-01 00:08:22,1900-01-01 00:08:25,Евидентно.,Evidently.,certainty,neutral,neutral
+1900-01-01 00:08:23.074989,1900-01-01 00:08:28.074989,"Евгения малко е загубила тази увереност, която имаше в началото.",Eugenia has lost a bit of the confidence she had at the beginning.,doubt,sadness,mild
+1900-01-01 00:08:28.074989,1900-01-01 00:08:35.074989,"Реших да проведа разговор с нея, тъй като смятам, че ми била полезна.","I decided to have a conversation with her, because I think she has been useful to me.",appreciation,happiness,mild
+1900-01-01 00:08:35.074989,1900-01-01 00:08:40.074989,"Тя също каза няколко пъти, че не одобрява това, което се случва между Джулия и Николай",She also said several times that she does not approve of what is happening between Julia and Nikolai,disapproval,disgust,moderate
+1900-01-01 00:08:40.074989,1900-01-01 00:08:42.074989,и е много разочарована и от двамата.,And she is very disappointed in both of them.,disappointment,sadness,intense
+1900-01-01 00:08:42.074989,1900-01-01 00:08:47.074989,"Така че просто ако всичките сме в един отбор, защото просто не разберем каква е истината.","So just if we are all on the same team, because we simply don't understand what the truth is.",confusion,sadness,mild
+1900-01-01 00:08:47.074989,1900-01-01 00:08:56.074989,"Изиска са много усилия, брати, време, човек да е осъзнат, да разбера чувствата си, да разбере емоциите си.","It takes a lot of effort, brother, time, for a person to be aware, to understand their feelings, to understand their emotions.",reflection,neutral,mild
+1900-01-01 00:08:56.074989,1900-01-01 00:08:59.074989,"Тя трябва непрестоянно да задава въпроса, защо се чувствам така.","She must constantly ask the question, why do I feel this way.",reflection,neutral,neutral
+1900-01-01 00:08:59.074989,1900-01-01 00:09:01.074989,"Защо? Смятам, че...",Why? I think that...,confusion,surprise,mild
+1900-01-01 00:09:01.074989,1900-01-01 00:09:02.074989,Виждаш ли го в някакъв момент?,Do you see him at any point?,curiosity,neutral,mild
+1900-01-01 00:09:02.074989,1900-01-01 00:09:03.074989,Ами...,Well...,hesitation,neutral,mild
+1900-01-01 00:09:03.074989,1900-01-01 00:09:04.074989,Честно?,Honestly?,skepticism,surprise,mild
+1900-01-01 00:09:04.074989,1900-01-01 00:09:05.074989,Не.,No.,refusal,anger,mild
+1900-01-01 00:09:05.074989,1900-01-01 00:09:08.074989,Тази саморефлексия не е виждана в някакъв момент.,This self-reflection has not been seen at any point.,curiosity,surprise,mild
+1900-01-01 00:09:08.074989,1900-01-01 00:09:11.074989,"По-скоро виждаш, че няма тръсане в себе си, по-скоро има...","Rather, you see that there is no searching within oneself, rather there is...",resignation,neutral,mild
+1900-01-01 00:09:11.074989,1900-01-01 00:09:13.074989,Реакция на обстоятелството.,Reaction to the circumstance.,acceptance,neutral,neutral
+1900-01-01 00:09:13.074989,1900-01-01 00:09:15.074989,"Да, реакция на обстоятелството.","Yes, a reaction to the circumstance.",acceptance,neutral,neutral
+1900-01-01 00:09:15.074989,1900-01-01 00:09:16.074989,И...,And...,hesitation,neutral,neutral
+1900-01-01 00:09:16.074989,1900-01-01 00:09:17.074989,Това е едно...,This is one...,uncertainty,neutral,neutral
+1900-01-01 00:09:17.074989,1900-01-01 00:09:19.074989,"Това е една програма, научена програма.","This is a program, a learned program.",objectivity,neutral,neutral
+1900-01-01 00:09:19.074989,1900-01-01 00:09:20.074989,Да.,Yes.,agreement,neutral,neutral
+1900-01-01 00:09:20.074989,1900-01-01 00:09:21.074989,Една самота...,A loneliness...,loneliness,sadness,moderate
+1900-01-01 00:09:21.074989,1900-01-01 00:09:23.074989,"Самота, брат, така...","Loneliness, brother, like this...",loneliness,sadness,moderate
+1900-01-01 00:09:23.074989,1900-01-01 00:09:26.074989,"Само просто това, брат, това са сексуалните неща...","It's just that, bro, these are the sexual things...",awkwardness,neutral,mild
+1900-01-01 00:09:26.074989,1900-01-01 00:09:28.074989,Това е едно...,This is one...,uncertainty,neutral,neutral
+1900-01-01 00:09:28.074989,1900-01-01 00:09:29.074989,Едно ще ми се даде.,One will be given to me.,expectation,neutral,mild
+1900-01-01 00:09:29.074989,1900-01-01 00:09:30.074989,Това е едно...,This is one...,uncertainty,neutral,neutral
+1900-01-01 00:09:30.074989,1900-01-01 00:09:31.074989,Винаги аз ще го...,I will always...,determination,neutral,mild
+1900-01-01 00:09:31.074989,1900-01-01 00:09:32.074989,Не съм го заслужил и така.,I haven't deserved it anyway.,unworthiness,sadness,moderate
+1900-01-01 00:09:32.074989,1900-01-01 00:09:34.074989,"Виждам, а е тъп, ма...","I see, but he's dumb, though...",contempt,disgust,mild
+1900-01-01 00:09:34.074989,1900-01-01 00:09:37.074989,"Така ли го и ще го представя наистина, като го заслужиш?","Will I really present it like that, only when you deserve it?",doubt,surprise,mild
+1900-01-01 00:09:37.074989,1900-01-01 00:09:39.074989,"Брат, ти не виждаш ли?","Brother, don't you see?",frustration,anger,moderate
+1900-01-01 00:09:39.074989,1900-01-01 00:09:41.074989,До сега са едно...,Until now they are one...,uncertainty,neutral,mild
+1900-01-01 00:09:41.074989,1900-01-01 00:09:44.074989,"Това нещо е нещо мега свято, което само тя го дава,","This thing is something super sacred, which only she gives,",reverence,happiness,moderate
+1900-01-01 00:09:44.074989,1900-01-01 00:09:48.074989,"пък аз съм прасе, което трябва да го получи, брат.","But I'm a pig who has to get it, bro.",resignation,sadness,mild
+1900-01-01 00:09:48.074989,1900-01-01 00:09:49.074989,Ако заслужаваш.,If you deserve it.,judgment,neutral,neutral
+1900-01-01 00:09:49.074989,1900-01-01 00:09:50.074989,Ако заслужаваш.,If you deserve it.,doubt,neutral,mild
+1900-01-01 00:09:50.074989,1900-01-01 00:09:52.074989,Изобщо или като чакам.,At all or when I wait.,impatience,anger,mild
+1900-01-01 00:09:52.074989,1900-01-01 00:09:53.074989,Като чакам...,As I wait...,anticipation,neutral,mild
+1900-01-01 00:09:53.074989,1900-01-01 00:09:54.074989,Потърпиш още малко.,Endure a little longer.,patience,neutral,mild
+1900-01-01 00:09:54.074989,1900-01-01 00:09:55.074989,Потърпи.,Be patient.,patience,neutral,mild
+1900-01-01 00:09:55.074989,1900-01-01 00:09:57.074989,"Брат, секс е...","Bro, sex is...",curiosity,neutral,mild
+1900-01-01 00:09:57.074989,1900-01-01 00:10:01.074989,"Близостта, интимността не е нещо, което трябва да чакаш,","Closeness, intimacy is not something you should wait for,",yearning,sadness,mild
+1900-01-01 00:10:01.074989,1900-01-01 00:10:03.074989,"да търпиш, бе, брат.","to endure, man, brother.",resignation,sadness,mild
+1900-01-01 00:10:03.074989,1900-01-01 00:10:05.074989,"Еми да, и плюс това е някакво такова взаимно.","Well yes, and besides, it's kind of mutual.",agreement,neutral,mild
+1900-01-01 00:10:05.074989,1900-01-01 00:10:07.074989,Не е един да дава на другия нещо.,It is not the same for one to give something to another.,indifference,neutral,neutral
+1900-01-01 00:10:07.074989,1900-01-01 00:10:08.074989,Това е някакво...,This is some kind of...,confusion,surprise,mild
+1900-01-01 00:10:08.074989,1900-01-01 00:10:09.074989,Това е много...,This is very...,anticipation,neutral,mild
+1900-01-01 00:10:09.074989,1900-01-01 00:10:11.074989,Това е много ред фракцията в принцип за секс.,This is a very rare fraction in principle for sex.,confusion,neutral,mild
+1900-01-01 00:10:11.074989,1900-01-01 00:10:13.074989,"Усещам го, че...","I feel it, that...",intuition,neutral,mild
+1900-01-01 00:10:13.074989,1900-01-01 00:10:17.074989,"Бе, че не изпитва същата емоция към жени.","Well, that he doesn't feel the same emotion towards women.",indifference,neutral,mild
+1900-01-01 00:10:17.074989,1900-01-01 00:10:20.074989,"Усещам, че е настроен по-негативно към нея,","I feel that he is more negatively disposed towards her,",suspicion,sadness,mild
+1900-01-01 00:10:20.074989,1900-01-01 00:10:21.074989,не се чувства щастлив.,does not feel happy.,disappointment,sadness,moderate
+1900-01-01 00:10:21.074989,1900-01-01 00:10:24.074989,"Той споменава, че се чувства и сам на моменти в къщата.",He mentions that he also feels alone at times in the house.,loneliness,sadness,moderate
+1900-01-01 00:10:24.074989,1900-01-01 00:10:28.074989,"И предполагам, че е по-друга емоция към нея.",And I suppose it's a different emotion towards her.,curiosity,neutral,mild
+1900-01-01 00:10:28.074989,1900-01-01 00:10:29.074989,И...,And...,anticipation,neutral,mild
+1900-01-01 00:10:29.074989,1900-01-01 00:10:32.074989,Не виждам как биха продължили заедно.,I don't see how they could continue together.,doubt,sadness,moderate
+1900-01-01 00:10:32.074989,1900-01-01 00:10:36.074989,Вечер,Evening,neutrality,neutral,neutral
+1900-01-01 00:10:36.074989,1900-01-01 00:10:38.074989,"Освен въпросът, който е това за началото,","Besides the question, which is the one for the beginning,",curiosity,neutral,mild
+1900-01-01 00:10:38.074989,1900-01-01 00:10:42.074989,просто разпитай горе-долу в вечерта какво се ви е случило.,just ask more or less what happened to you in the evening.,curiosity,neutral,neutral
+1900-01-01 00:10:42.074989,1900-01-01 00:10:44.074989,Че просто...,"What, just...",confusion,surprise,mild
+1900-01-01 00:10:44.074989,1900-01-01 00:10:46.074989,Нали...,Right...,uncertainty,neutral,mild
+1900-01-01 00:10:46.074989,1900-01-01 00:10:48.074989,"Дали като се е върнала на коптейла,","Did she, when she returned to the cocktail,",curiosity,neutral,mild
+1900-01-01 00:10:48.074989,1900-01-01 00:10:50.074989,"тя вече е знаела, че...",she already knew that...,anticipation,neutral,mild
+1900-01-01 00:10:50.074989,1900-01-01 00:10:53.074989,Дали вече са били се едно официално заедно?,Have they already been officially together as if they were one?,curiosity,neutral,mild
+1900-01-01 00:10:53.074989,1900-01-01 00:10:55.074989,"Не, каза, че не е знаела.","No, she said she didn't know.",denial,neutral,neutral
+1900-01-01 00:10:55.074989,1900-01-01 00:10:56.074989,Кога са се разбрали?,When did they come to an understanding?,curiosity,neutral,mild
+1900-01-01 00:10:56.074989,1900-01-01 00:10:57.074989,Кво са си говорили на сутрината?,What did they talk about in the morning?,curiosity,neutral,mild
+1900-01-01 00:10:57.074989,1900-01-01 00:10:58.074989,Примерно...,Approximately...,uncertainty,neutral,mild
+1900-01-01 00:10:58.074989,1900-01-01 00:11:01.074989,"Не, тя, че с Бужин, може би не се е чувствала както...","No, she, that with Buzhin, maybe she didn't feel the same as...",uncertainty,neutral,mild
+1900-01-01 00:11:01.074989,1900-01-01 00:11:03.074989,Иска...,Wants...,desire,neutral,neutral
+1900-01-01 00:11:03.074989,1900-01-01 00:11:05.074989,Тя няма да се върне.,She will not come back.,resignation,sadness,moderate
+1900-01-01 00:11:05.074989,1900-01-01 00:11:09.074989,"И другото, колко долен човек трябва си да постъпиш по такъв начин, нали?","And another thing, how low of a person do you have to be to act like that, right?",contempt,disgust,moderate
+1900-01-01 00:11:11.074989,1900-01-01 00:11:13.074989,Аз просто искам да разбера дали...,I just want to understand if...,curiosity,neutral,mild
+1900-01-01 00:11:13.074989,1900-01-01 00:11:15.074989,Дали хората са влезнали с...,Did the people go in with...,curiosity,neutral,mild
+1900-01-01 00:11:15.074989,1900-01-01 00:11:17.074989,Чисто намерение тук.,Pure intention here.,sincerity,neutral,neutral
+1900-01-01 00:11:17.074989,1900-01-01 00:11:19.074989,"Както аз съм влезнала, както Ренета е влезнала,","Just as I have entered, just as Reneta has entered,",comparison,neutral,neutral
+1900-01-01 00:11:19.074989,1900-01-01 00:11:22.074989,както предполагам и други хора са влезнали в това предаване.,"As I suppose, other people have also entered this show.",curiosity,neutral,mild
+1900-01-01 00:11:25.074989,1900-01-01 00:11:28.074989,Заради тази игра и този...,Because of this game and this one...,resentment,anger,mild
+1900-01-01 00:11:28.074989,1900-01-01 00:11:31.074989,Не знам колко е вял и колко е сериозен интерес на Радо,I don't know how weak or how serious Rado's interest is,uncertainty,neutral,mild
+1900-01-01 00:11:31.074989,1900-01-01 00:11:34.074989,да ослъти отношенията ни.,to ruin our relationship.,resentment,anger,moderate
+1900-01-01 00:11:35.074989,1900-01-01 00:11:40.074989,"След, честно казвам, хубавото писмо, което ти ми написа,","After, honestly, the nice letter you wrote to me,",appreciation,happiness,mild
+1900-01-01 00:11:40.074989,1900-01-01 00:11:42.074989,ми се струваше...,it seemed to me...,uncertainty,neutral,mild
+1900-01-01 00:11:42.074989,1900-01-01 00:11:44.074989,"Абе, напрегнаме. Напрегнаме цялата мисъл.","Man, it made me tense. It tensed up my whole mind.",tension,fear,moderate
+1900-01-01 00:11:44.074989,1900-01-01 00:11:45.074989,Напрегнаме цялата идея.,The whole idea made me tense.,tension,fear,moderate
+1900-01-01 00:11:45.074989,1900-01-01 00:11:48.074989,"Усещах в теб една лека доза несигурност,","I sensed a slight dose of uncertainty in you,",uncertainty,fear,mild
+1900-01-01 00:11:48.074989,1900-01-01 00:11:51.074989,която не виждам причина защо да я имаш.,which I see no reason for you to have.,skepticism,disgust,mild
+1900-01-01 00:11:51.074989,1900-01-01 00:11:55.074989,И реално дори не е било само в тази ситуация.,"And really, it wasn't just in this situation.",resignation,sadness,mild
+1900-01-01 00:11:55.074989,1900-01-01 00:11:58.074989,И друг път съм те усещала така.,I have felt you like this before.,familiarity,neutral,mild
+1900-01-01 00:11:58.074989,1900-01-01 00:12:00.074989,Просто се беше отказал все едно.,"He had just given up, as if it didn't matter.",resignation,sadness,moderate
+1900-01-01 00:12:00.074989,1900-01-01 00:12:04.074989,"Месото да усеща този хъс и това надъхване от твоя страна,","The meat should feel this drive and motivation from your side,",motivation,happiness,moderate
+1900-01-01 00:12:04.074989,1900-01-01 00:12:07.074989,че просто все едно се беше отказал.,that it was just as if he had given up.,resignation,sadness,moderate
+1900-01-01 00:12:10.074989,1900-01-01 00:12:13.074989,"Аз искам да бъда честен към теб,","I want to be honest with you,",sincerity,neutral,mild
+1900-01-01 00:12:13.074989,1900-01-01 00:12:15.074989,защото те обичам.,because I love you.,affection,happiness,moderate
+1900-01-01 00:12:15.074989,1900-01-01 00:12:18.074989,И това нещо няма да се промени.,And this thing will not change.,resignation,sadness,moderate
+1900-01-01 00:12:18.074989,1900-01-01 00:12:20.074989,Така или иначе.,One way or another.,resignation,neutral,neutral
+1900-01-01 00:12:21.074989,1900-01-01 00:12:24.074989,"Но имам някакви усещания,","But I have some feelings,",uncertainty,neutral,mild
+1900-01-01 00:12:24.074989,1900-01-01 00:12:27.074989,че не съм подходящ човек за теб.,that I am not the right person for you.,rejection,sadness,moderate
+1900-01-01 00:12:27.074989,1900-01-01 00:12:30.074989,"Мисля, че имам разминаления в светогледа като цяло,","I think I have differences in worldview in general,",uncertainty,sadness,mild
+1900-01-01 00:12:30.074989,1900-01-01 00:12:32.074989,"в стърмежите си,","in their aspirations,",hope,happiness,mild
+1900-01-01 00:12:32.074989,1900-01-01 00:12:35.074989,защото имам дори просто виждания цялостни.,"because I even have just simple, holistic views.",confidence,neutral,mild
+1900-01-01 00:12:35.074989,1900-01-01 00:12:39.074989,Не съм убеден дали също с Доната не се опитаме да се нагодим,I'm not sure if Donata and I are also trying to adapt ourselves,uncertainty,fear,mild
+1900-01-01 00:12:39.074989,1900-01-01 00:12:41.074989,"един спрям от друг,","one straight from the other,",confusion,neutral,neutral
+1900-01-01 00:12:41.074989,1900-01-01 00:12:43.074989,"потвърдя много,","confirm a lot,",certainty,neutral,mild
+1900-01-01 00:12:43.074989,1900-01-01 00:12:45.074989,само и само за да се получи.,just to make it work.,determination,neutral,mild
+1900-01-01 00:12:45.074989,1900-01-01 00:12:47.074989,"По принцип мисля, че трябва, ако има чувство,","In principle, I think it should, if there is feeling,",uncertainty,neutral,mild
+1900-01-01 00:12:47.074989,1900-01-01 00:12:49.074989,да се работи в една връзка.,to work on a relationship.,commitment,neutral,neutral
+1900-01-01 00:12:51.074989,1900-01-01 00:12:53.074989,Аз не съм на това мнение.,I do not share that opinion.,disagreement,neutral,mild
+1900-01-01 00:12:53.074989,1900-01-01 00:12:56.074989,Аз не мога да се променя с себе си.,I cannot change with myself.,resignation,sadness,moderate
+1900-01-01 00:12:56.074989,1900-01-01 00:12:58.074989,"Аз ще искам да се забавлявам,","I will want to have fun,",anticipation,happiness,mild
+1900-01-01 00:12:58.074989,1900-01-01 00:13:00.074989,ще искам да...,I will want to...,desire,happiness,mild
+1900-01-01 00:13:00.074989,1900-01-01 00:13:03.074989,"Ти казах, семейството за мен не е нещо задължително,","I told you, for me family is not something mandatory,",detachment,neutral,mild
+1900-01-01 00:13:03.074989,1900-01-01 00:13:05.074989,не е нещо важно.,it's not something important.,indifference,neutral,neutral
+1900-01-01 00:13:05.074989,1900-01-01 00:13:07.074989,"Ако харесваш някой, ако обичаш някой,","If you like someone, if you love someone,",affection,happiness,mild
+1900-01-01 00:13:07.074989,1900-01-01 00:13:10.074989,"се стараеш нещата да се получат,","you try to make things work,",hope,happiness,mild
+1900-01-01 00:13:10.074989,1900-01-01 00:13:12.074989,ако не се и получат майната му.,"If it doesn't work out, to hell with it.",resignation,sadness,mild
+1900-01-01 00:13:12.074989,1900-01-01 00:13:14.074989,"Имам опасение, че няма да се получат.",I have a fear that they won't work out.,apprehension,fear,moderate
+1900-01-01 00:13:14.074989,1900-01-01 00:13:15.074989,И кво?,So what?,indifference,neutral,mild
+1900-01-01 00:13:15.074989,1900-01-01 00:13:17.074989,Имам такива усещания.,I have such feelings.,uncertainty,neutral,mild
+1900-01-01 00:13:17.074989,1900-01-01 00:13:19.074989,"Аз съм направила всичко, квото мога,","I have done everything I can,",resignation,sadness,mild
+1900-01-01 00:13:19.074989,1900-01-01 00:13:21.074989,"за да ти покажа, че те обичам,","to show you that I love you,",affection,happiness,mild
+1900-01-01 00:13:21.074989,1900-01-01 00:13:23.074989,че те харесвам.,that I like you.,affection,happiness,mild
+1900-01-01 00:13:23.074989,1900-01-01 00:13:26.074989,"Ако той самия по някакъв начин не тръгне към мене,","If he himself doesn't come towards me in any way,",uncertainty,fear,mild
+1900-01-01 00:13:26.074989,1900-01-01 00:13:29.074989,аз няма да тръгна към него.,I will not go to him.,resistance,anger,mild
+1900-01-01 00:13:29.074989,1900-01-01 00:13:31.074989,"Аз няма какво да ти кажа,","I have nothing to say to you,",detachment,neutral,neutral
+1900-01-01 00:13:31.074989,1900-01-01 00:13:33.074989,няма как да викам по теб...,there's no way I can yell at you...,resignation,sadness,mild
+1900-01-01 00:13:33.074989,1900-01-01 00:13:35.074989,"Да, но тези игри са напрежение.","Yes, but these games are tension.",tension,fear,moderate
+1900-01-01 00:13:35.074989,1900-01-01 00:13:37.074989,Ти няма как да не бъдеш поставен в напрежение.,There is no way you won't be put under pressure.,pressure,fear,moderate
+1900-01-01 00:13:37.074989,1900-01-01 00:13:39.074989,"С сигурност. Ама аз пак ти казвам,","For sure. But I'm telling you again,",insistence,neutral,mild
+1900-01-01 00:13:39.074989,1900-01-01 00:13:41.074989,"когато виждам, че нещата са извън твоите сили",when I see that things are beyond your strength,concern,sadness,mild
+1900-01-01 00:13:41.074989,1900-01-01 00:13:43.074989,и ти правиш каквото можеш...,and you do what you can...,resignation,sadness,mild
+1900-01-01 00:13:43.074989,1900-01-01 00:13:45.074989,"Ама ти не знаеш, че не е завършила играта все още.",But you don't know that the game isn't over yet.,uncertainty,surprise,mild
+1900-01-01 00:13:45.074989,1900-01-01 00:13:47.074989,Аз просто не знам дали и в живота,I just don't know if it's the same in life,uncertainty,sadness,mild
+1900-01-01 00:13:47.074989,1900-01-01 00:13:49.074989,"имаш такава ситуация, в която","you have such a situation, in which",uncertainty,neutral,neutral
+1900-01-01 00:13:49.074989,1900-01-01 00:13:51.074989,вместо да се бориш за своето,instead of fighting for what is yours,resignation,sadness,mild
+1900-01-01 00:13:51.074989,1900-01-01 00:13:53.074989,"и да отстояваш своето,","and to stand up for yourself,",determination,happiness,mild
+1900-01-01 00:13:53.074989,1900-01-01 00:13:55.074989,"ти би се задоволил с това,","you would be satisfied with that,",resignation,neutral,mild
+1900-01-01 00:13:55.074989,1900-01-01 00:13:57.074989,което ти се дава.,what is given to you.,acceptance,neutral,neutral
+1900-01-01 00:13:57.074989,1900-01-01 00:13:59.074989,"И нещо, което също коменцирах вчера,","And something that I also commented on yesterday,",reflection,neutral,neutral
+1900-01-01 00:13:59.074989,1900-01-01 00:14:01.074989,"беше ситуацията с Радо,","it was the situation with Rado,",curiosity,neutral,neutral
+1900-01-01 00:14:01.074989,1900-01-01 00:14:03.074989,че много,that's a lot,overwhelm,surprise,moderate
+1900-01-01 00:14:03.074989,1900-01-01 00:14:05.074989,спокойно приече,calmly bro,calm,neutral,mild
+1900-01-01 00:14:05.074989,1900-01-01 00:14:07.074989,той,he,neutrality,neutral,neutral
+1900-01-01 00:14:07.074989,1900-01-01 00:14:09.074989,проявява някакъв интерес към мен.,shows some interest in me.,curiosity,happiness,mild
+1900-01-01 00:14:09.074989,1900-01-01 00:14:11.074989,И аз си създадох,And I created for myself,reflection,neutral,neutral
+1900-01-01 00:14:11.074989,1900-01-01 00:14:13.074989,"в главата една такава ситуация,","in the head, such a situation,",contemplation,neutral,neutral
+1900-01-01 00:14:13.074989,1900-01-01 00:14:15.074989,в която примерно ние двамата,"in which, for example, the two of us",contemplation,neutral,neutral
+1900-01-01 00:14:15.074989,1900-01-01 00:14:17.074989,сме навън,we are outside,contentment,happiness,mild
+1900-01-01 00:14:17.074989,1900-01-01 00:14:19.074989,на клуб или бар или нещо такова,to a club or bar or something like that,curiosity,neutral,mild
+1900-01-01 00:14:19.074989,1900-01-01 00:14:21.074989,и някой човек,and some person,neutrality,neutral,neutral
+1900-01-01 00:14:21.074989,1900-01-01 00:14:23.074989,"идва и ме заговаря, че как би реагирал.","He comes and starts talking to me, like how would you react.",curiosity,surprise,mild
+1900-01-01 00:14:23.074989,1900-01-01 00:14:25.074989,"Да, брат, няма проблем,","Yes, brother, no problem,",reassurance,happiness,mild
+1900-01-01 00:14:25.074989,1900-01-01 00:14:27.074989,поговори с нея.,talk to her.,encouragement,neutral,neutral
+1900-01-01 00:14:27.074989,1900-01-01 00:14:29.074989,Или би,Or would,uncertainty,neutral,neutral
+1900-01-01 00:14:29.074989,1900-01-01 00:14:31.074989,проявил някакво чувство за,showed some kind of feeling for,curiosity,neutral,mild
+1900-01-01 00:14:31.074989,1900-01-01 00:14:33.074989,собственост. Аз със сигурност искам,Property. I definitely want,desire,happiness,moderate
+1900-01-01 00:14:33.074989,1900-01-01 00:14:35.074989,"мъжа до мен да е по-уверен,","the man next to me to be more confident,",wishfulness,neutral,mild
+1900-01-01 00:14:35.074989,1900-01-01 00:14:37.074989,"да е по-смел,","to be braver,",encouragement,happiness,mild
+1900-01-01 00:14:37.074989,1900-01-01 00:14:39.074989,да,yes,acceptance,neutral,neutral
+1900-01-01 00:14:39.074989,1900-01-01 00:14:41.074989,иска много от живота,wants a lot from life,ambition,happiness,moderate
+1900-01-01 00:14:41.074989,1900-01-01 00:14:43.074989,"и силен,","and strong,",confidence,happiness,mild
+1900-01-01 00:14:43.074989,1900-01-01 00:14:45.074989,да има позиция.,to have a position.,expectation,neutral,neutral
+1900-01-01 00:14:45.074989,1900-01-01 00:14:47.074989,Ти обичаш ли ме?,Do you love me?,insecurity,fear,moderate
+1900-01-01 00:14:47.074989,1900-01-01 00:14:49.074989,Обичаш ли ме?,Do you love me?,longing,fear,moderate
+1900-01-01 00:14:49.074989,1900-01-01 00:14:51.074989,"И да те обичам, това няма да промени","And even if I love you, that won't change anything",resignation,sadness,mild
+1900-01-01 00:14:51.074989,1900-01-01 00:14:53.074989,решението. Тогава си не ме обичаш.,The decision. Then you don't love me.,rejection,sadness,moderate
+1900-01-01 00:14:53.074989,1900-01-01 00:14:55.074989,"Питам те, обичаш ли ме сега? Да!","I'm asking you, do you love me now? Yes!",longing,happiness,moderate
+1900-01-01 00:14:55.074989,1900-01-01 00:14:57.074989,Защо ти е толкова трудно,Why is it so hard for you,frustration,anger,moderate
+1900-01-01 00:14:57.074989,1900-01-01 00:14:59.074989,"да го кажеш? Защо, когато трябва","to say it? Why, when you have to",hesitation,fear,mild
+1900-01-01 00:14:59.074989,1900-01-01 00:15:01.074989,да говорим за чувства и за усещания,let's talk about feelings and sensations,openness,neutral,neutral
+1900-01-01 00:15:01.074989,1900-01-01 00:15:03.074989,"и за някакви неща, винаги","and for some things, always",resignation,sadness,mild
+1900-01-01 00:15:03.074989,1900-01-01 00:15:05.074989,"има някакво раздразнение в тебе, което","there is some irritation in you, which",irritation,anger,mild
+1900-01-01 00:15:05.074989,1900-01-01 00:15:07.074989,тръшка не е и така нататък?,"Trushka is not, and so on?",confusion,surprise,mild
+1900-01-01 00:15:07.074989,1900-01-01 00:15:09.074989,"Добре, за мен не е правилно.","Okay, for me it is not right.",disagreement,anger,mild
+1900-01-01 00:15:09.074989,1900-01-01 00:15:11.074989,"Ако имаш някакви съмнения, дай да ги","If you have any doubts, let me know",uncertainty,fear,mild
+1900-01-01 00:15:11.074989,1900-01-01 00:15:13.074989,"гладим, дай да ги оправим, дай да","let's iron, let us fix them, let us",determination,neutral,mild
+1900-01-01 00:15:13.074989,1900-01-01 00:15:15.074989,на мен време и пространство не ми трябва,I don't need time or space,detachment,neutral,neutral
+1900-01-01 00:15:15.074989,1900-01-01 00:15:17.074989,за да знам дали обичам някой и искам да бъда с нея.,so that I know whether I love someone and want to be with her.,uncertainty,neutral,mild
+1900-01-01 00:15:17.074989,1900-01-01 00:15:19.074989,"Знам, че осложнявам нещата.",I know that I am complicating things.,self-blame,sadness,mild
+1900-01-01 00:15:19.074989,1900-01-01 00:15:21.074989,Ето за тези разлики ти говорех,These are the differences I was talking about,assertion,neutral,neutral
+1900-01-01 00:15:21.074989,1900-01-01 00:15:23.074989,във вижданята не.,not in the views.,dismissal,neutral,neutral
+1900-01-01 00:15:23.074989,1900-01-01 00:15:25.074989,"Да, за мен нещата са така. Обичаш","Yes, that's how things are for me. You love",acceptance,neutral,mild
+1900-01-01 00:15:25.074989,1900-01-01 00:15:27.074989,"някой, бориш се за него,","someone, you fight for him,",longing,sadness,mild
+1900-01-01 00:15:27.074989,1900-01-01 00:15:29.074989,оправяйте си връзката и оправяйте,Fix your connection and fix it,irritation,anger,moderate
+1900-01-01 00:15:29.074989,1900-01-01 00:15:31.074989,"си отношенията, не бягаш от тях. Защо ми викаш?","You deal with relationships, you don't run from them. Why are you yelling at me?",confrontation,anger,moderate
+1900-01-01 00:15:31.074989,1900-01-01 00:15:33.074989,"Не, защото не мога ти разбира","No, because I can't understand you",confusion,sadness,moderate
+1900-01-01 00:15:33.074989,1900-01-01 00:15:35.074989,начина на мислене.,way of thinking.,contemplation,neutral,neutral
+1900-01-01 00:15:35.074989,1900-01-01 00:15:37.074989,"Наистина не мога да го разбера. Добре,","I really can't understand it. Okay,",confusion,sadness,moderate
+1900-01-01 00:15:37.074989,1900-01-01 00:15:39.074989,толкова време ги говорим,We've been talking about them for so long,frustration,anger,moderate
+1900-01-01 00:15:39.074989,1900-01-01 00:15:41.074989,тези неща и ти,these things and you,neutrality,neutral,neutral
+1900-01-01 00:15:41.074989,1900-01-01 00:15:43.074989,до сега си,so far you are,curiosity,neutral,neutral
+1900-01-01 00:15:43.074989,1900-01-01 00:15:45.074989,"ме разбирала, така ли? И сега изглежда, че не мога да ме разбера.","You understood me, is that so? And now it seems that I can't understand myself.",confusion,sadness,moderate
+1900-01-01 00:15:45.074989,1900-01-01 00:15:47.074989,"Не, не мога да разбера това нещо. Обичаш ме,","No, I can't understand this thing. You love me,",confusion,sadness,moderate
+1900-01-01 00:15:47.074989,1900-01-01 00:15:49.074989,"ама не искаш да си с мен, не искаш","but you don't want to be with me, you don't want to",rejection,sadness,moderate
+1900-01-01 00:15:49.074989,1900-01-01 00:15:51.074989,"това, не искаш онова, никой","this, you don't want that, nobody",rejection,sadness,mild
+1900-01-01 00:15:51.074989,1900-01-01 00:15:53.074989,не мога да разбере какво искаш.,I can't understand what you want.,confusion,neutral,moderate
+1900-01-01 00:15:53.074989,1900-01-01 00:15:55.074989,Ти сами разбираш ли си какво искаш.,Do you even understand what you want yourself.,confusion,neutral,mild
+1900-01-01 00:15:59.074989,1900-01-01 00:16:01.074989,Пред теб той в момента с Джулия също ли е фалшив?,"In front of you, is he also fake with Julia right now?",suspicion,fear,moderate
+1900-01-01 00:16:01.074989,1900-01-01 00:16:03.074989,"За мен, ако","For me, if",anticipation,neutral,neutral
+1900-01-01 00:16:03.074989,1900-01-01 00:16:05.074989,"ти си припкаш оттук, оттук и си","you just pop in here, here and you're gone",dismissiveness,neutral,mild
+1900-01-01 00:16:05.074989,1900-01-01 00:16:07.074989,"пеперутка, това не сеща,","butterfly, this does not feel,",detachment,neutral,neutral
+1900-01-01 00:16:07.074989,1900-01-01 00:16:09.074989,че от хората ще се види.,that it will be seen from the people.,uncertainty,neutral,neutral
+1900-01-01 00:16:09.074989,1900-01-01 00:16:11.074989,"Той се заяви, че е",He stated that he is,assertiveness,neutral,neutral
+1900-01-01 00:16:11.074989,1900-01-01 00:16:13.074989,"първено да търси,","first to search,",expectation,neutral,neutral
+1900-01-01 00:16:13.074989,1900-01-01 00:16:15.074989,"че иска да послуша сърце,","that wants to listen to a heart,",yearning,happiness,mild
+1900-01-01 00:16:15.074989,1900-01-01 00:16:17.074989,къде не е разност в,where is there no difference in,confusion,neutral,mild
+1900-01-01 00:16:17.074989,1900-01-01 00:16:19.074989,взаимоотношенията си с Джулия.,my relationship with Julia.,reflection,neutral,neutral
+1900-01-01 00:16:19.074989,1900-01-01 00:16:21.074989,И искам да вия дали това нещо е така.,And I want to see if this thing is so.,curiosity,neutral,mild
+1900-01-01 00:16:21.074989,1900-01-01 00:16:23.074989,"Ще разберем. За Джулия знам, че е","We will find out. About Julia, I know that she is",curiosity,neutral,mild
+1900-01-01 00:16:23.074989,1900-01-01 00:16:25.074989,"фалшива, това е отден едно.","Fake, this is from day one.",skepticism,disgust,moderate
+1900-01-01 00:16:25.074989,1900-01-01 00:16:27.074989,"Аз бях момичето, с което отден едно",I was the girl from day one,nostalgia,sadness,mild
+1900-01-01 00:16:27.074989,1900-01-01 00:16:29.074989,тя не се разбираше.,She was not understood.,alienation,sadness,moderate
+1900-01-01 00:16:29.074989,1900-01-01 00:16:31.074989,Единствено с мен.,Only with me.,possessiveness,neutral,mild
+1900-01-01 00:16:31.074989,1900-01-01 00:16:33.074989,"Сега тя дали има капан,","Now does she have a trap,",suspicion,fear,mild
+1900-01-01 00:16:33.074989,1900-01-01 00:16:35.074989,"дали има някакви планове,","are there any plans,",curiosity,neutral,mild
+1900-01-01 00:16:35.074989,1900-01-01 00:16:37.074989,"дали е влит манипулация,","is it manipulation,",suspicion,fear,mild
+1900-01-01 00:16:37.074989,1900-01-01 00:16:39.074989,"това съм си го мислил,","I have thought about this myself,",reflection,neutral,mild
+1900-01-01 00:16:39.074989,1900-01-01 00:16:41.074989,"но пък аз не съм такъв глупак,","but I'm not such a fool,",defensiveness,anger,mild
+1900-01-01 00:16:41.074989,1900-01-01 00:16:43.074989,който ще,who will,anticipation,neutral,mild
+1900-01-01 00:16:43.074989,1900-01-01 00:16:45.074989,попадне в нечи лапи.,fall into someone's clutches.,apprehension,fear,moderate
+1900-01-01 00:16:45.074989,1900-01-01 00:16:47.074989,Вече зависи от ренете колко ще позволи това да...,Now it depends on Rene how much he will allow this to...,uncertainty,neutral,mild
+1900-01-01 00:16:46.150000,1900-01-01 00:16:48.150000,Стигне до мен.,It reaches me.,anticipation,surprise,mild
+1900-01-01 00:16:48.150000,1900-01-01 00:16:50.150000,"Чувствай това, което чувстваш.",Feel what you feel.,acceptance,neutral,neutral
+1900-01-01 00:16:50.150000,1900-01-01 00:16:52.150000,И аз знам какво чувствам.,And I know what I feel.,certainty,neutral,mild
+1900-01-01 00:16:52.150000,1900-01-01 00:16:54.150000,"Чувствам, че искам просто",I feel like I just want to,yearning,sadness,moderate
+1900-01-01 00:16:54.150000,1900-01-01 00:16:56.150000,да прекрата целият този фарс.,to put an end to this whole farce.,frustration,anger,moderate
+1900-01-01 00:16:56.150000,1900-01-01 00:16:58.150000,Кой е фарс?,Who is a farce?,confusion,neutral,mild
+1900-01-01 00:16:58.150000,1900-01-01 00:17:00.150000,Всичкото това.,All of this.,resignation,sadness,mild
+1900-01-01 00:17:00.150000,1900-01-01 00:17:02.150000,Наричаш това фарс?,You call this a farce?,contempt,disgust,moderate
+1900-01-01 00:17:02.150000,1900-01-01 00:17:04.150000,Наричаш любовта?,Do you call it love?,curiosity,neutral,mild
+1900-01-01 00:17:04.150000,1900-01-01 00:17:06.150000,"Не, цялото нещо.","No, the whole thing.",insistence,anger,mild
+1900-01-01 00:17:06.150000,1900-01-01 00:17:08.150000,Цялото нещо не събра и изкарахме,The whole thing didn't fit and we took it out,disappointment,sadness,mild
+1900-01-01 00:17:08.150000,1900-01-01 00:17:10.150000,някакви брутално яки дни.,some brutally awesome days.,excitement,happiness,intense
+1900-01-01 00:17:10.150000,1900-01-01 00:17:12.150000,"Това за теб е фарс, така ли?","Is this a farce to you, is that so?",confrontation,anger,moderate
+1900-01-01 00:17:12.150000,1900-01-01 00:17:14.150000,Ти не можеш...,You can't...,doubt,sadness,mild
+1900-01-01 00:17:14.150000,1900-01-01 00:17:16.150000,"Аз искам, ти не можеш да ми гледеш.","I want, you can't watch me.",frustration,anger,moderate
+1900-01-01 00:17:16.150000,1900-01-01 00:17:18.150000,Искам да се махна от това разговор.,I want to get out of this conversation.,aversion,disgust,moderate
+1900-01-01 00:17:18.150000,1900-01-01 00:17:20.150000,Искам да се махна от тази къща.,I want to get out of this house.,frustration,anger,moderate
+1900-01-01 00:17:22.150000,1900-01-01 00:17:24.150000,"Усещам, че съм е наранил.",I feel that I have hurt her.,remorse,sadness,moderate
+1900-01-01 00:17:24.150000,1900-01-01 00:17:26.150000,"Но това е за добро,","But this is for the best,",reassurance,happiness,mild
+1900-01-01 00:17:26.150000,1900-01-01 00:17:28.150000,"защото ако не бях го направил,","because if I hadn't done it,",regret,sadness,mild
+1900-01-01 00:17:28.150000,1900-01-01 00:17:30.150000,"егвизъм, заблуждаване,","egoism, deception,",distrust,disgust,moderate
+1900-01-01 00:17:30.150000,1900-01-01 00:17:32.150000,"манипулация още по-голяма,","manipulation even greater,",suspicion,disgust,moderate
+1900-01-01 00:17:32.150000,1900-01-01 00:17:34.150000,която ще ми доведе до бъдещи,which will lead me to future,anticipation,happiness,mild
+1900-01-01 00:17:34.150000,1900-01-01 00:17:36.150000,още по-трудни моменти.,even more difficult moments.,struggle,sadness,moderate
+1900-01-01 00:17:36.150000,1900-01-01 00:17:38.150000,Дай ми време.,Give me time.,request,neutral,neutral
+1900-01-01 00:17:38.150000,1900-01-01 00:17:40.150000,Дай ми не знам си к'во. Разбираш ли ме?,Give me I don't know what. Do you understand me?,confusion,neutral,mild
+1900-01-01 00:17:40.150000,1900-01-01 00:17:42.150000,Сърдиш ли ми се?,Are you mad at me?,apprehension,fear,mild
+1900-01-01 00:17:42.150000,1900-01-01 00:17:44.150000,Аз съм тука на някакъв тест постоянно.,I'm here on some kind of test all the time.,resignation,sadness,mild
+1900-01-01 00:17:46.150000,1900-01-01 00:17:48.150000,"Ох, колко съм глупава, че просто ми писва от себе си.","Oh, how stupid I am, I'm just fed up with myself.",self-disgust,disgust,intense
+1900-01-01 00:18:12.150000,1900-01-01 00:18:14.150000,Добър вечер!,Good evening!,greeting,neutral,neutral
+1900-01-01 00:18:36.150000,1900-01-01 00:18:38.150000,Добър вечер!,Good evening!,greeting,neutral,neutral
+1900-01-01 00:18:38.150000,1900-01-01 00:18:40.150000,Добър вечер!,Good evening!,greeting,neutral,neutral
+1900-01-01 00:18:40.150000,1900-01-01 00:18:42.150000,Много благодарим ви!,Thank you very much!,gratitude,happiness,moderate
+1900-01-01 00:18:42.150000,1900-01-01 00:18:44.150000,"Благодарим, благодарим.","Thank you, thank you.",gratitude,happiness,mild
+1900-01-01 00:18:46.150000,1900-01-01 00:18:48.150000,Заповядайте!,Here you go!,politeness,neutral,neutral
+1900-01-01 00:18:48.150000,1900-01-01 00:18:50.150000,На здраве!,Cheers!,celebration,happiness,mild
+1900-01-01 00:18:50.150000,1900-01-01 00:18:52.150000,Аз и Ники в този ден,Me and Niki on this day,nostalgia,happiness,mild
+1900-01-01 00:18:52.150000,1900-01-01 00:18:54.150000,"е най-доброто нещо,","is the best thing,",admiration,happiness,mild
+1900-01-01 00:18:54.150000,1900-01-01 00:18:56.150000,което може да ми се случи.,which can happen to me.,uncertainty,fear,mild
+1900-01-01 00:18:56.150000,1900-01-01 00:18:58.150000,Позволете ми да ви представя,Allow me to introduce you,courtesy,neutral,neutral
+1900-01-01 00:18:58.150000,1900-01-01 00:19:00.150000,"салатите, които предготвихме за вас.",the salads we prepared for you.,service,neutral,neutral
+1900-01-01 00:19:00.150000,1900-01-01 00:19:02.150000,Това е салата Босфор,This is Bosphorus salad,neutrality,neutral,neutral
+1900-01-01 00:19:02.150000,1900-01-01 00:19:04.150000,"с зелена ябълка, нар","with green apple, pomegranate",neutrality,neutral,neutral
+1900-01-01 00:19:04.150000,1900-01-01 00:19:06.150000,и домашна коза сирене.,and homemade goat cheese.,neutrality,neutral,neutral
+1900-01-01 00:19:06.150000,1900-01-01 00:19:08.150000,С господина приготвихме салата Цезар,"With the gentleman, we prepared a Caesar salad",calm,neutral,neutral
+1900-01-01 00:19:08.150000,1900-01-01 00:19:10.150000,с печен пиле.,with roast chicken.,neutrality,neutral,neutral
+1900-01-01 00:19:10.150000,1900-01-01 00:19:12.150000,Супер! Много благодарим!,Super! Thank you very much!,gratitude,happiness,moderate
+1900-01-01 00:19:12.150000,1900-01-01 00:19:14.150000,Заповядайте!,Here you go!,politeness,neutral,neutral
+1900-01-01 00:19:14.150000,1900-01-01 00:19:16.150000,"А, това е тарамата.","Ah, this is the tarama.",recognition,neutral,neutral
+1900-01-01 00:19:16.150000,1900-01-01 00:19:18.150000,Това е най-доброто.,This is the best.,admiration,happiness,moderate
+1900-01-01 00:19:18.150000,1900-01-01 00:19:20.150000,Тарамата е версия с италиански грезини.,Taramata is a version with Italian mistakes.,confusion,neutral,mild
+1900-01-01 00:19:20.150000,1900-01-01 00:19:22.150000,"Днес съм приготвил октопод Карпач,","Today I have prepared octopus Carpaccio,",pride,happiness,mild
+1900-01-01 00:19:22.150000,1900-01-01 00:19:24.150000,който представлява октопод нарязан на много тънко,which is an octopus cut very thinly,description,neutral,neutral
+1900-01-01 00:19:24.150000,1900-01-01 00:19:26.150000,"със сушен домат, каперси","with sun-dried tomato, capers",neutrality,neutral,neutral
+1900-01-01 00:19:26.150000,1900-01-01 00:19:28.150000,и сос немо.,and suck nemo.,confusion,neutral,neutral
+1900-01-01 00:19:28.150000,1900-01-01 00:19:30.150000,Добър апетит!,Enjoy your meal!,warmth,happiness,mild
+1900-01-01 00:19:30.150000,1900-01-01 00:19:32.150000,Много благодарим!,Thank you very much!,gratitude,happiness,moderate
+1900-01-01 00:19:32.150000,1900-01-01 00:19:34.150000,Усещаш ли напрежение от останалите?,Do you feel tension from the others?,tension,fear,moderate
+1900-01-01 00:19:34.150000,1900-01-01 00:19:36.150000,Спрямо мен?,Towards me?,curiosity,neutral,mild
+1900-01-01 00:19:36.150000,1900-01-01 00:19:38.150000,Много.,A lot.,neutrality,neutral,neutral
+1900-01-01 00:19:38.150000,1900-01-01 00:19:40.150000,Чувствам се много по-добре.,I feel much better.,relief,happiness,moderate
+1900-01-01 00:19:40.150000,1900-01-01 00:19:42.150000,Много по-спокойно се чувствам.,I feel much calmer.,calm,happiness,mild
+1900-01-01 00:19:42.150000,1900-01-01 00:19:44.150000,Много по-приятно.,Much more pleasant.,pleasure,happiness,mild
+1900-01-01 00:19:44.150000,1900-01-01 00:19:46.150000,Моя престои тук депърва се подобрява.,My stay here is just starting to get better.,optimism,happiness,mild
+1900-01-01 00:19:46.150000,1900-01-01 00:19:48.150000,"Жалко, че вече оставам мъничко.",It's a pity that I'm only staying a little longer now.,regret,sadness,mild
+1900-01-01 00:19:48.150000,1900-01-01 00:19:50.150000,"Честно казвам, надявам се в някакъв момент","Honestly, I hope at some point",hope,happiness,mild
+1900-01-01 00:19:50.150000,1900-01-01 00:19:52.150000,и Ивелина да се успокои,and Ivelina should calm down,concern,fear,mild
+1900-01-01 00:19:52.150000,1900-01-01 00:19:54.150000,и да разбере малко повече,and to understand a little more,curiosity,neutral,mild
+1900-01-01 00:19:54.150000,1900-01-01 00:19:56.150000,ситуацията.,the situation.,neutrality,neutral,neutral
+1900-01-01 00:19:56.150000,1900-01-01 00:19:58.150000,"Квото е станало, станало.",What's done is done.,acceptance,neutral,neutral
+1900-01-01 00:19:58.150000,1900-01-01 00:20:00.150000,Аз се опитах пред всички.,I tried in front of everyone.,vulnerability,sadness,moderate
+1900-01-01 00:20:00.150000,1900-01-01 00:20:02.150000,"Ако има нещо да разбират, то да бъде от мен.","If there is something to understand, let it be from me.",responsibility,neutral,mild
+1900-01-01 00:20:02.150000,1900-01-01 00:20:04.150000,"Ти сметаш ли, че Ивелина имаше",Do you think that Ivelina had,curiosity,neutral,mild
+1900-01-01 00:20:04.150000,1900-01-01 00:20:06.150000,чувства към теб или от нега страна беше,Feelings towards you or was it from his side,confusion,neutral,mild
+1900-01-01 00:20:06.150000,1900-01-01 00:20:08.150000,както твое към нея?,How is yours towards her?,curiosity,neutral,mild
+1900-01-01 00:20:08.150000,1900-01-01 00:20:10.150000,Аз не съм усетил такова нещо.,I haven't felt such a thing.,detachment,neutral,neutral
+1900-01-01 00:20:10.150000,1900-01-01 00:20:12.150000,"Тя казва, че имаше. Аз просто казвам, че",She says that there was. I just say that,uncertainty,neutral,mild
+1900-01-01 00:20:12.150000,1900-01-01 00:20:14.150000,"не съм го усетил, което не означава, че","I haven't felt it, which doesn't mean that",uncertainty,neutral,mild
+1900-01-01 00:20:14.150000,1900-01-01 00:20:16.150000,може да греша.,I may be wrong.,uncertainty,fear,mild
+1900-01-01 00:20:16.150000,1900-01-01 00:20:18.150000,Но,But,hesitation,neutral,neutral
+1900-01-01 00:20:18.150000,1900-01-01 00:20:20.150000,моята интуиция и моят усет ми,my intuition and my sense to me,intuition,neutral,neutral
+1900-01-01 00:20:20.150000,1900-01-01 00:20:22.150000,"показват, че",show that,anticipation,neutral,neutral
+1900-01-01 00:20:22.150000,1900-01-01 00:20:24.150000,"нямаше, всякаш нямаше чувства","there was none, as if there were no feelings",emptiness,neutral,neutral
+1900-01-01 00:20:24.150000,1900-01-01 00:20:26.150000,от нито една страна. Надявам се Ивелина,"from neither side. I hope, Ivelina",hope,happiness,mild
+1900-01-01 00:20:26.150000,1900-01-01 00:20:28.150000,"някакъв ден да разбере, че Николай всъщност",someday to find out that Nikolay actually,anticipation,surprise,mild
+1900-01-01 00:20:28.150000,1900-01-01 00:20:30.150000,"е най-правилното решение както за него,","is the best decision for him as well,",certainty,neutral,neutral
+1900-01-01 00:20:30.150000,1900-01-01 00:20:32.150000,така и за нея самата.,so it is for her herself.,reflection,neutral,neutral
+1900-01-01 00:20:34.150000,1900-01-01 00:20:36.150000,"Просто изподелих своите опасения,","I just shared my concerns,",concern,fear,mild
+1900-01-01 00:20:36.150000,1900-01-01 00:20:38.150000,"нещата, които съм почувствал",the things I have felt,reflection,neutral,neutral
+1900-01-01 00:20:38.150000,1900-01-01 00:20:40.150000,и така нататък.,and so on.,indifference,neutral,neutral
+1900-01-01 00:20:40.150000,1900-01-01 00:20:42.150000,И срещнах,And I met,curiosity,surprise,mild
+1900-01-01 00:20:42.150000,1900-01-01 00:20:44.150000,отръцание и негативност.,denial and negativity.,negativity,sadness,moderate
+1900-01-01 00:20:44.150000,1900-01-01 00:20:46.150000,Все едно,It's all the same,indifference,neutral,neutral
+1900-01-01 00:20:46.150000,1900-01-01 00:20:48.150000,не се боря аз,I am not fighting,resignation,sadness,mild
+1900-01-01 00:20:48.150000,1900-01-01 00:20:50.150000,за нещата. Трябва,about things. I must,obligation,neutral,neutral
+1900-01-01 00:20:50.150000,1900-01-01 00:20:52.150000,като се чувства нещо да се бори човек.,"When a person feels something, they should fight.",determination,happiness,mild
+1900-01-01 00:20:52.150000,1900-01-01 00:20:54.150000,Не напразно.,Not in vain.,validation,happiness,mild
+1900-01-01 00:20:54.150000,1900-01-01 00:20:56.150000,Письмото ми беше без обещания,My letter was without promises,detachment,neutral,neutral
+1900-01-01 00:20:56.150000,1900-01-01 00:20:58.150000,"за утрешният ден и тя ми каза,","about tomorrow and she told me,",curiosity,neutral,neutral
+1900-01-01 00:20:58.150000,1900-01-01 00:21:00.150000,аз няма как да бъда,I can't be,resignation,sadness,moderate
+1900-01-01 00:21:00.150000,1900-01-01 00:21:02.150000,"с човек, който живее",with a person who lives,neutrality,neutral,neutral
+1900-01-01 00:21:02.150000,1900-01-01 00:21:04.150000,не само за днес. Абсолютно.,not just for today. Absolutely.,certainty,neutral,neutral
+1900-01-01 00:21:04.150000,1900-01-01 00:21:06.150000,"Трябвало и човек за утре,","A person was needed for tomorrow,",expectation,neutral,neutral
+1900-01-01 00:21:06.150000,1900-01-01 00:21:08.150000,"трябвало и това, трябвало и това.","It was necessary for this, it was necessary for that.",resignation,sadness,mild
+1900-01-01 00:21:08.150000,1900-01-01 00:21:10.150000,Няма такива,There are no such,dismissal,neutral,neutral
+1900-01-01 00:21:10.150000,1900-01-01 00:21:12.150000,много негативни неща.,a lot of negative things.,pessimism,sadness,moderate
+1900-01-01 00:21:12.150000,1900-01-01 00:21:14.150000,"И казах, аз съм искрен и ти споделям.","And I said, I am sincere and I am sharing with you.",openness,neutral,mild
+1900-01-01 00:21:14.150000,1900-01-01 00:21:16.150000,И искам,And I want,desire,happiness,mild
+1900-01-01 00:21:16.150000,1900-01-01 00:21:18.150000,и те обичам със сигурност. Ти обичаш ли ма?,And I love you for sure. Do you love me?,affection,happiness,moderate
+1900-01-01 00:21:18.150000,1900-01-01 00:21:20.150000,"Ма аз, ма такова, ма такова.","Well, me, well, this and that, this and that.",confusion,neutral,mild
+1900-01-01 00:21:20.150000,1900-01-01 00:21:22.150000,"Викам, обичаш ли ме? Да, обичам те.","I say, do you love me? Yes, I love you.",affection,happiness,moderate
+1900-01-01 00:21:22.150000,1900-01-01 00:21:24.150000,Толкова ли е трудно? Толкова ли е трудно да го кажеш?,Is it that hard? Is it that hard to say it?,frustration,anger,moderate
+1900-01-01 00:21:24.150000,1900-01-01 00:21:26.150000,Толкова ли е трудно? Тига да не е,Is it really that hard? It can't be.,frustration,anger,moderate
+1900-01-01 00:21:26.150000,1900-01-01 00:21:28.150000,"по-принудно някакси, вътрешно.","Somehow more forced, internally.",resistance,disgust,moderate
+1900-01-01 00:21:28.150000,1900-01-01 00:21:30.150000,Аз го усещам като по-принудно.,I feel it as more forced.,discomfort,disgust,moderate
+1900-01-01 00:21:30.150000,1900-01-01 00:21:32.150000,"Все едно, добре да ти обида. Възпрежда","As if, it's good to insult you. Vuzprezhda",contempt,disgust,moderate
+1900-01-01 00:21:32.150000,1900-01-01 00:21:34.150000,когово ище да ме питаш.,Who else are you going to ask me about?,defensiveness,anger,mild
+1900-01-01 00:21:34.150000,1900-01-01 00:21:36.150000,"И казах и на бежен, има нещо, което","And I told Bejen too, there is something that",confession,neutral,neutral
+1900-01-01 00:21:36.150000,1900-01-01 00:21:38.150000,бих искал да,I would like to,desire,neutral,mild
+1900-01-01 00:21:38.150000,1900-01-01 00:21:40.150000,имам възможността да опозная малко.,I have the opportunity to get to know a little.,curiosity,neutral,mild
+1900-01-01 00:21:40.150000,1900-01-01 00:21:42.150000,Някога.,Once.,nostalgia,sadness,mild
+1900-01-01 00:21:42.150000,1900-01-01 00:21:44.150000,Кой човек,Which person,curiosity,neutral,neutral
+1900-01-01 00:21:44.150000,1900-01-01 00:21:46.150000,да заяви,to declare,determination,neutral,neutral
+1900-01-01 00:21:46.150000,1900-01-01 00:21:48.150000,своите симпатии?,your sympathies?,curiosity,neutral,neutral
+1900-01-01 00:21:48.150000,1900-01-01 00:21:50.150000,"Слушай, заяви своите симпатии","Listen, state your sympathies",curiosity,neutral,mild
+1900-01-01 00:21:50.150000,1900-01-01 00:21:52.150000,"ясно, точно,","clear, exactly,",certainty,neutral,neutral
+1900-01-01 00:21:52.150000,1900-01-01 00:21:54.150000,"осъзнато,","consciously,",awareness,neutral,neutral
+1900-01-01 00:21:54.150000,1900-01-01 00:21:56.150000,без да се,without to,uncertainty,neutral,neutral
+1900-01-01 00:21:56.150000,1900-01-01 00:21:58.150000,"изисква,","requires,",expectation,neutral,neutral
+1900-01-01 00:21:58.150000,1900-01-01 00:22:00.150000,"без да има срам,","without any shame,",shamelessness,neutral,neutral
+1900-01-01 00:22:00.150000,1900-01-01 00:22:02.150000,без да има страх.,without fear.,calm,neutral,neutral
+1900-01-01 00:22:02.150000,1900-01-01 00:22:04.150000,"Те овират да няма опасния на това,","They assure that there is no danger in this,",reassurance,neutral,mild
+1900-01-01 00:22:04.150000,1900-01-01 00:22:06.150000,"което търси, но мен не съм няма.","which is searching, but I am not there.",absence,sadness,mild
+1900-01-01 00:22:06.150000,1900-01-01 00:22:08.150000,За мен той не трябва да оставя вигения.,"For me, he should not leave Vigenia.",disapproval,anger,mild
+1900-01-01 00:22:12.150000,1900-01-01 00:22:14.150000,"Не съм тези ламечета,","I am not these little blades,",alienation,sadness,mild
+1900-01-01 00:22:14.150000,1900-01-01 00:22:16.150000,"които харесвам, не съм.","The ones I like, I am not.",regret,sadness,mild
+1900-01-01 00:22:16.150000,1900-01-01 00:22:18.150000,Какво могат да трябва от тебе?,What could they need from you?,curiosity,neutral,neutral
+1900-01-01 00:22:18.150000,1900-01-01 00:22:20.150000,Няма да е заедно.,It won't be together.,disappointment,sadness,moderate
+1900-01-01 00:22:20.150000,1900-01-01 00:22:22.150000,Все е нещо друго.,It's always something else.,resignation,sadness,mild
+1900-01-01 00:22:22.150000,1900-01-01 00:22:24.150000,"Ако случва нещо,","If something is happening,",uncertainty,fear,mild
+1900-01-01 00:22:24.150000,1900-01-01 00:22:26.150000,тогава са сега скъпи.,then they are now expensive.,resignation,sadness,mild
+1900-01-01 00:22:26.150000,1900-01-01 00:22:28.150000,"По-нататък, няма да мога да те","Later on, I won't be able to",regret,sadness,mild
+1900-01-01 00:22:28.150000,1900-01-01 00:22:30.150000,"атакате, защото че обещаята е върна.","attack, because the promise will be returned.",determination,anger,moderate
+1900-01-01 00:22:30.150000,1900-01-01 00:22:32.150000,Разбираш ли?,Do you understand?,curiosity,neutral,neutral
+1900-01-01 00:22:32.150000,1900-01-01 00:22:34.150000,Тогава трябва да ти го кажа предвъртено.,Then I have to tell it to you twisted.,reluctance,neutral,mild
+1900-01-01 00:22:34.150000,1900-01-01 00:22:36.150000,"Но ако решиш, че е",But if you decide that it is,uncertainty,neutral,mild
+1900-01-01 00:22:36.150000,1900-01-01 00:22:38.150000,"ако си спорил, правяш компромис с себе си,","if you have argued, you are making a compromise with yourself,",resignation,sadness,mild
+1900-01-01 00:22:38.150000,1900-01-01 00:22:40.150000,"пък аз мисля, че така правиш в случайно.",But I think you do it by accident.,doubt,neutral,mild
+1900-01-01 00:22:40.150000,1900-01-01 00:22:42.150000,А защо?,But why?,curiosity,surprise,mild
+1900-01-01 00:22:42.150000,1900-01-01 00:22:44.150000,"Така мисля, няма конкретно цена.","I think so, there is no specific price.",uncertainty,neutral,mild
+1900-01-01 00:22:44.150000,1900-01-01 00:22:46.150000,И кажди ден?,And every day?,curiosity,neutral,mild
+1900-01-01 00:22:46.150000,1900-01-01 00:22:48.150000,"Защо, още вчера ти казах.","Why, I told you just yesterday.",impatience,anger,mild
+1900-01-01 00:22:48.150000,1900-01-01 00:22:50.150000,Ако дядата ти кривна,If your grandpa strays,concern,fear,mild
+1900-01-01 00:22:50.150000,1900-01-01 00:22:52.150000,"случайно, ще остана","by chance, I will stay",resignation,neutral,mild
+1900-01-01 00:22:52.150000,1900-01-01 00:22:54.150000,"защото не ми се тръгва на третия ден,","because I don't feel like leaving on the third day,",reluctance,sadness,mild
+1900-01-01 00:22:54.150000,1900-01-01 00:22:56.150000,"както съм до сега, ще отчакаме една година да дойда.","As I have been so far, we will wait a year for me to come.",resignation,sadness,mild
+1900-01-01 00:22:56.150000,1900-01-01 00:22:58.150000,"Ако ли решиш,","If you decide,",anticipation,neutral,mild
+1900-01-01 00:22:58.150000,1900-01-01 00:23:00.150000,"че върнаш мене нещо,","that you return something to me,",expectation,neutral,mild
+1900-01-01 00:23:00.150000,1900-01-01 00:23:02.150000,"което, мари, няма,","which, Mari, there isn't,",confusion,neutral,neutral
+1900-01-01 00:23:02.150000,1900-01-01 00:23:04.150000,"искаш да правим нещо по-вече,","you want us to do something more,",curiosity,neutral,mild
+1900-01-01 00:23:04.150000,1900-01-01 00:23:06.150000,"ще бъда с тебе до края, ще закарам на финал, гарантирателно.","I will be with you until the end, I will take you to the final, guaranteed.",commitment,happiness,moderate
+1900-01-01 00:23:06.150000,1900-01-01 00:23:08.150000,Ще сме нещо.,We will be something.,hope,happiness,mild
+1900-01-01 00:23:08.150000,1900-01-01 00:23:10.150000,"Единствено в тази къща, когато се представям,","Only in this house, when I introduce myself,",vulnerability,sadness,mild
+1900-01-01 00:23:10.150000,1900-01-01 00:23:12.150000,че може нещо да се случи.,that something might happen.,apprehension,fear,mild
+1900-01-01 00:23:12.150000,1900-01-01 00:23:14.150000,Друго няма.,There is nothing else.,resignation,sadness,mild
+1900-01-01 00:23:14.150000,1900-01-01 00:23:16.150000,За добро или за лошо.,For better or for worse.,uncertainty,neutral,neutral
+1900-01-01 00:23:16.150000,1900-01-01 00:23:18.150000,"Много зависим от тази цена. Мога днес как ще продължим,","We depend a lot on this price. I can today how we will continue,",uncertainty,fear,moderate
+1900-01-01 00:23:18.150000,1900-01-01 00:23:20.150000,за мен е и собствено да продължим нещо.,"For me, it is also natural to continue something.",acceptance,neutral,neutral
+1900-01-01 00:23:20.150000,1900-01-01 00:23:22.150000,Това ме кара,This makes me,anticipation,neutral,mild
+1900-01-01 00:23:22.150000,1900-01-01 00:23:24.150000,"да се чувствам добре,","to feel good,",contentment,happiness,mild
+1900-01-01 00:23:24.150000,1900-01-01 00:23:26.150000,"само че мисля, че се появява в много",But I think it appears in many,doubt,neutral,mild
+1900-01-01 00:23:26.150000,1900-01-01 00:23:28.150000,грешен момент.,wrong moment.,regret,sadness,mild
+1900-01-01 00:23:28.150000,1900-01-01 00:23:30.150000,Не мога да преценя още какво решение да взема.,I still can't decide what decision to make.,indecision,neutral,moderate
+1900-01-01 00:23:44.150000,1900-01-01 00:23:46.150000,Защо плачеш?,Why are you crying?,concern,sadness,mild
+1900-01-01 00:23:46.150000,1900-01-01 00:23:48.150000,Не искам да си ходиш.,I don't want you to leave.,longing,sadness,moderate
+1900-01-01 00:23:48.150000,1900-01-01 00:23:50.150000,"Ребята, не дей.","Guys, don't do it.",warning,fear,mild
+1900-01-01 00:23:50.150000,1900-01-01 00:23:52.150000,Моля те.,Please.,pleading,sadness,mild
+1900-01-01 00:23:52.150000,1900-01-01 00:23:54.150000,Не.,No.,refusal,anger,mild
+1900-01-01 00:23:54.150000,1900-01-01 00:23:56.150000,Не искам да си ходиш.,I don't want you to leave.,longing,sadness,moderate
+1900-01-01 00:23:58.150000,1900-01-01 00:24:00.150000,"Моля те, не дей.","Please, don't do it.",pleading,fear,moderate
+1900-01-01 00:24:00.150000,1900-01-01 00:24:02.150000,Така ме разстройваш и мен им е още по-гадно.,You upset me like this and I feel even worse.,distress,sadness,moderate
+1900-01-01 00:24:02.150000,1900-01-01 00:24:04.150000,Не дей.,Don't do it.,warning,fear,mild
+1900-01-01 00:24:04.150000,1900-01-01 00:24:06.150000,Всичко ще е наред.,Everything will be fine.,reassurance,happiness,mild
+1900-01-01 00:24:06.150000,1900-01-01 00:24:08.150000,Не дей как.,Don't do it like that.,disapproval,disgust,mild
+1900-01-01 00:24:08.150000,1900-01-01 00:24:10.150000,Спокойно.,Calmly.,calm,neutral,neutral
+1900-01-01 00:24:10.150000,1900-01-01 00:24:12.150000,Всичко ще е наред.,Everything will be fine.,reassurance,happiness,mild
+1900-01-01 00:24:12.150000,1900-01-01 00:24:14.150000,"Ако се тръгнеш, не искам.","If you leave, I don't want to.",dread,sadness,moderate
+1900-01-01 00:24:14.150000,1900-01-01 00:24:16.150000,"Както вика Божи, да се надяваме,","As Bozhi says, let's hope,",hope,happiness,mild
+1900-01-01 00:24:16.150000,1900-01-01 00:24:18.150000,че ще се свърне живота.,that life will end.,resignation,sadness,moderate
+1900-01-01 00:24:18.150000,1900-01-01 00:24:20.150000,Не дей да плачеш.,Don't cry.,consolation,sadness,mild
+1900-01-01 00:24:20.150000,1900-01-01 00:24:22.150000,"Моля те, не дей.","Please, don't do it.",pleading,fear,moderate
+1900-01-01 00:24:22.150000,1900-01-01 00:24:24.150000,Така ме разстройваш и мен е. Моля те.,You upset me like this too. Please.,distress,sadness,moderate
+1900-01-01 00:24:24.150000,1900-01-01 00:24:26.150000,"Поредното е изпитание, през което трябва да минам.",This is yet another ordeal I have to go through.,resignation,sadness,moderate
+1900-01-01 00:24:26.150000,1900-01-01 00:24:28.150000,"Да, ако се учедеш.","Yes, if you are surprised.",expectation,surprise,mild
+1900-01-01 00:24:28.150000,1900-01-01 00:24:30.150000,"Опитах се да я успокоя,","I tried to calm her down,",concern,happiness,mild
+1900-01-01 00:24:30.150000,1900-01-01 00:24:32.150000,"да я кажа, че трябва да приема",Should I say that I have to accept,resignation,sadness,mild
+1900-01-01 00:24:32.150000,1900-01-01 00:24:34.150000,"нещата такива, каквито са",things as they are,acceptance,neutral,neutral
+1900-01-01 00:24:34.150000,1900-01-01 00:24:36.150000,"и каквото и да се случи,","and whatever happens,",uncertainty,fear,mild
+1900-01-01 00:24:36.150000,1900-01-01 00:24:38.150000,да бъде готова.,to be ready.,expectation,neutral,neutral
+1900-01-01 00:24:38.150000,1900-01-01 00:24:40.150000,Аз ще я изчакам,I will wait for her,patience,neutral,mild
+1900-01-01 00:24:40.150000,1900-01-01 00:24:42.150000,и пак ще се срещнам.,and we will meet again.,hope,happiness,mild
+1900-01-01 00:24:44.150000,1900-01-01 00:24:46.150000,Ракетите ли ще се върнат?,Will the rockets return?,apprehension,fear,moderate
+1900-01-01 00:24:46.150000,1900-01-01 00:24:48.150000,За ме?,For me?,curiosity,surprise,mild
+1900-01-01 00:24:50.150000,1900-01-01 00:24:52.150000,"Не ми вървяха много добре битките,","My battles weren't going very well,",disappointment,sadness,mild
+1900-01-01 00:24:52.150000,1900-01-01 00:24:54.150000,"понякога началото е трудно,","sometimes the beginning is hard,",discouragement,sadness,mild
+1900-01-01 00:24:54.150000,1900-01-01 00:24:56.150000,"но когато му фанеш цаката, когато почна да си наслаждаваш на всичко,","but when you get the hang of it, when you start to enjoy everything,",contentment,happiness,mild
+1900-01-01 00:24:56.150000,1900-01-01 00:24:58.150000,тогава се случват хубавите неща.,then the good things happen.,hope,happiness,mild
+1900-01-01 00:24:58.150000,1900-01-01 00:25:00.150000,И въпреки той точно така.,"And yet, that's exactly how it is.",acceptance,neutral,neutral
+1900-01-01 00:25:00.150000,1900-01-01 00:25:02.150000,"Когато го правиш за победа,","When you do it for victory,",determination,happiness,moderate
+1900-01-01 00:25:02.150000,1900-01-01 00:25:04.150000,"просто за да си наслаждаваш и да се забаблаваш,","just to enjoy yourself and have fun,",enjoyment,happiness,mild
+1900-01-01 00:25:04.150000,1900-01-01 00:25:06.150000,тогава си получава най-добре.,then it turns out best.,confidence,happiness,mild
+1900-01-01 00:25:06.150000,1900-01-01 00:25:08.150000,Говоряки за наслаждаване.,Speaking of enjoyment.,interest,neutral,neutral
+1900-01-01 00:25:09.224989,1900-01-01 00:25:14.224989,Какво най-много ти харесва от цялото приживяване тук?,What do you like most about the whole experience here?,curiosity,neutral,mild
+1900-01-01 00:25:14.224989,1900-01-01 00:25:20.224989,"Аз обичам такива занимания с поделяне, да опознаваш хората малко повече.","I love such activities with sharing, to get to know people a little more.",affection,happiness,mild
+1900-01-01 00:25:20.224989,1900-01-01 00:25:24.224989,Защото точно в такива истории можеш да опознаеш много човек.,Because it is exactly in such stories that you can really get to know a person.,reflection,neutral,mild
+1900-01-01 00:25:26.224989,1900-01-01 00:25:32.224989,"Срещите с Джуля са ми по-приятни, защото в нейната компания се чувствам по-добре.",Meetings with Julia are more pleasant for me because I feel better in her company.,comfort,happiness,moderate
+1900-01-01 00:25:32.224989,1900-01-01 00:25:34.224989,"Чувствам се по-разбран, по-ислушан.","I feel more understood, more listened to.",validation,happiness,moderate
+1900-01-01 00:25:34.224989,1900-01-01 00:25:39.224989,"Ако срещнеш правилният човек, сърцето ти автоматично се отваря.","If you meet the right person, your heart automatically opens.",hope,happiness,mild
+1900-01-01 00:25:39.224989,1900-01-01 00:25:48.224989,"И няма нужда да си позволяваш, да си даваш, да чакаш, да очакваш.","And there is no need to allow yourself, to give yourself, to wait, to expect.",resignation,sadness,mild
+1900-01-01 00:25:48.224989,1900-01-01 00:25:58.224989,"Ако срещнеш този човек, правилният човек за теб в този момент, ти просто ще се чувстваш добре.","If you meet this person, the right person for you at this moment, you will simply feel good.",contentment,happiness,mild
+1900-01-01 00:25:58.224989,1900-01-01 00:26:00.224989,И нищо друго няма да има значение.,And nothing else will matter.,resignation,sadness,moderate
+1900-01-01 00:26:01.224989,1900-01-01 00:26:09.224989,"Няма да се изочудиш аз трябва ли да бъда с този човек, аз в момента давам ли всичко от себе си, достатъчно ли е това, което правя.","You won't be surprised, should I be with this person, am I giving everything of myself right now, is what I'm doing enough.",doubt,sadness,moderate
+1900-01-01 00:26:09.224989,1900-01-01 00:26:11.224989,Това са някакви глупости.,This is some nonsense.,dismissiveness,disgust,moderate
+1900-01-01 00:26:12.224989,1900-01-01 00:26:14.224989,"То става толкова натурално и естествено всичко, че...",It all becomes so natural and effortless that...,ease,happiness,mild
+1900-01-01 00:26:15.224989,1900-01-01 00:26:17.224989,"Да, това е много добър урок.","Yes, this is a very good lesson.",appreciation,happiness,mild
+1900-01-01 00:26:18.224989,1900-01-01 00:26:27.224989,"И всъщност, че тя не е усетила нищо с никого и е останала с затворено сърце за мъжете в тази къща.","And in fact, that she hasn't felt anything with anyone and has remained with a closed heart to the men in this house.",resignation,sadness,moderate
+1900-01-01 00:26:27.224989,1900-01-01 00:26:31.224989,"Ами няма проблем, но бъде има страшно много мъже, които...","Well, there's no problem, but there will be an awful lot of men who...",apprehension,fear,mild
+1900-01-01 00:26:33.224989,1900-01-01 00:26:37.224989,Които тя може да опознае и да срещне своят човек.,Whom she can get to know and meet her person.,hope,happiness,mild
+1900-01-01 00:26:37.224989,1900-01-01 00:26:40.224989,Чувствам се много развълнован след днешната среща.,I feel very excited after today's meeting.,excitement,happiness,intense
+1900-01-01 00:26:40.224989,1900-01-01 00:26:45.224989,"Беше ми наистина много приятно, много разпускаща след всичко това, което се случи тези дни.","It was really very pleasant for me, very relaxing after everything that happened these days.",relief,happiness,moderate
+1900-01-01 00:26:45.224989,1900-01-01 00:26:52.224989,"Определено имахме нужда с Джулия да си се видим, да си кажем нещата, да се усетим едни с друг и...","We definitely needed, with Julia, to see each other, to say things to each other, to feel each other and...",yearning,sadness,moderate
+1900-01-01 00:26:52.224989,1900-01-01 00:26:54.224989,"Това смятам, че е едно готино начало.",I think this is a cool start.,optimism,happiness,mild
+1900-01-01 00:26:57.224989,1900-01-01 00:27:00.224989,"Първият път, какво мога да мисля?","The first time, what can I think?",uncertainty,fear,mild
+1900-01-01 00:27:00.224989,1900-01-01 00:27:05.224989,Всички от нас са в днешната среща.,All of us are at today's meeting.,inclusion,neutral,neutral
+1900-01-01 00:27:06.224989,1900-01-01 00:27:13.224989,"В днешната среща, в днешната среща, в днешната среща, в днешната среща.","In today's meeting, in today's meeting, in today's meeting, in today's meeting.",repetition,neutral,neutral
+1900-01-01 00:27:27.224989,1900-01-01 00:27:28.224989,Цял ден не сте говорили?,You haven't spoken all day?,concern,surprise,mild
+1900-01-01 00:27:28.224989,1900-01-01 00:27:29.224989,Не.,No.,refusal,anger,mild
+1900-01-01 00:27:30.224989,1900-01-01 00:27:34.224989,"Всички са изредиха, за какво трябва да... и съм могъл.","Everyone has taken their turn, what should I... and I could have.",regret,sadness,moderate
+1900-01-01 00:27:35.224989,1900-01-01 00:27:37.224989,Няма да съм могъл на никой.,I won't be able to help anyone.,helplessness,sadness,moderate
+1900-01-01 00:27:38.224989,1900-01-01 00:27:40.224989,Няма да падам на нивото на някои хора.,I will not stoop to the level of some people.,dignity,anger,mild
+1900-01-01 00:27:42.224989,1900-01-01 00:27:43.224989,Каквото направи?,What did he do?,curiosity,neutral,neutral
+1900-01-01 00:27:48.224989,1900-01-01 00:27:52.224989,"Ние два пъти направихме оговорка, тя три пъти се отметна.","We made an arrangement twice, she backed out three times.",frustration,anger,moderate
+1900-01-01 00:27:52.224989,1900-01-01 00:27:58.224989,"Но дори ако да реши да ми даде тази вече гривна, знам вече на кой ще я дам.","But even if he decides to give me this bracelet now, I already know to whom I will give it.",determination,neutral,mild
+1900-01-01 00:27:59.224989,1900-01-01 00:28:00.224989,След това.,After that.,anticipation,neutral,neutral
+1900-01-01 00:28:00.224989,1900-01-01 00:28:01.224989,На кой?,To whom?,curiosity,neutral,mild
+1900-01-01 00:28:02.224989,1900-01-01 00:28:04.224989,"Да замеря силно запаза за момента, после ще ти кажа.","I will hold back strongly for now, I'll tell you later.",restraint,neutral,moderate
+1900-01-01 00:28:05.224989,1900-01-01 00:28:10.224989,"В случай, че тази вече раз получи гривна от Лора, е най-сигурно.","In case this time she already received a bracelet from Lora, it is the safest.",certainty,neutral,neutral
+1900-01-01 00:28:11.224989,1900-01-01 00:28:12.224989,Тя няма да я получи обратно.,She will not get it back.,resignation,sadness,moderate
+1900-01-01 00:28:13.224989,1900-01-01 00:28:15.224989,С проблемите имаш избор.,"With problems, you have a choice.",empowerment,neutral,neutral
+1900-01-01 00:28:15.224989,1900-01-01 00:28:23.224989,"Не е малък избор, така че просто трябва да решиш кой е по-подходящ за теб.","It's not a small choice, so you just have to decide which one is more suitable for you.",consideration,neutral,mild
+1900-01-01 00:28:24.224989,1900-01-01 00:28:26.224989,"Кой би ти върнал гривната, според мен.","Who would return the bracelet to you, in my opinion.",doubt,neutral,mild
+1900-01-01 00:28:26.224989,1900-01-01 00:28:28.224989,"Да, и двамата могат да върнат гривната.","Yes, both of them can return the bracelet.",acceptance,neutral,neutral
+1900-01-01 00:28:28.224989,1900-01-01 00:28:29.224989,Да.,Yes.,agreement,neutral,neutral
+1900-01-01 00:28:29.224989,1900-01-01 00:28:30.224989,Така че...,So...,uncertainty,neutral,neutral
+1900-01-01 00:28:30.224989,1900-01-01 00:28:31.224989,"Мисля, че много.","I think, a lot.",contemplation,neutral,mild
+1900-01-01 00:28:31.224989,1900-01-01 00:28:33.224989,Аминията в нас и Радо.,Aminiyata is with us and Rado.,calm,neutral,neutral
+1900-01-01 00:28:34.224989,1900-01-01 00:28:35.224989,Радо?,Gladly?,curiosity,neutral,mild
+1900-01-01 00:28:35.224989,1900-01-01 00:28:36.224989,Радо ти удали се.,"Rado, go away.",dismissal,anger,mild
+1900-01-01 00:28:37.224989,1900-01-01 00:28:38.224989,Сериозно?,Seriously?,skepticism,surprise,mild
+1900-01-01 00:28:38.224989,1900-01-01 00:28:42.224989,"Божи ми не е било това, защото божи ми е в ниската си вибрация в момента.","My God, it wasn't that, because my God is in his low vibration at the moment.",resignation,sadness,moderate
+1900-01-01 00:28:42.224989,1900-01-01 00:28:44.224989,"Трябва да се върна три пъти, че не е някакво.","I have to go back three times, it's not something.",frustration,anger,moderate
+1900-01-01 00:28:44.224989,1900-01-01 00:28:45.224989,"А, извинявайте.","Ah, sorry.",apology,sadness,mild
+1900-01-01 00:28:45.224989,1900-01-01 00:28:48.224989,И въпред мен е защо да говорим.,And in front of me is why to talk.,confusion,neutral,mild
+1900-01-01 00:28:48.224989,1900-01-01 00:28:49.224989,Който са?,Who are they?,curiosity,neutral,mild
+1900-01-01 00:28:49.224989,1900-01-01 00:28:50.224989,"Да, но с мен говори.","Yes, but talk to me.",insistence,anger,mild
+1900-01-01 00:28:51.224989,1900-01-01 00:28:52.224989,"Да, но с мен не.","Yes, but not with me.",exclusion,sadness,mild
+1900-01-01 00:28:52.224989,1900-01-01 00:28:53.224989,"Да, знам.","Yes, I know.",certainty,neutral,neutral
+1900-01-01 00:28:53.224989,1900-01-01 00:28:54.224989,"Аз знам, защо не.",I know why not.,certainty,neutral,neutral
+1900-01-01 00:28:54.224989,1900-01-01 00:28:55.224989,Защо?,Why?,confusion,sadness,mild
+1900-01-01 00:28:55.224989,1900-01-01 00:28:56.224989,Защото е мега объркан.,Because he is super confused.,confusion,sadness,intense
+1900-01-01 00:28:56.224989,1900-01-01 00:28:59.224989,"Той ти каза от самото начало, че е мега объркан.",He told you from the very beginning that he is super confused.,confusion,sadness,moderate
+1900-01-01 00:28:59.224989,1900-01-01 00:29:03.224989,Едва ли не иска да те кара да правиш каквото си искаш.,He almost wants to make you do whatever you want.,manipulation,anger,moderate
+1900-01-01 00:29:03.224989,1900-01-01 00:29:04.224989,Трябва да се върна.,I have to go back.,obligation,neutral,neutral
+1900-01-01 00:29:04.224989,1900-01-01 00:29:05.224989,Той е мега объркан.,He is mega confused.,confusion,fear,intense
+1900-01-01 00:29:05.224989,1900-01-01 00:29:11.224989,"Едва ли не иска да те кара да правиш нещо, за което решението по-скоро си е твое.","He almost wants to make you do something, for which the decision is rather yours.",resentment,anger,mild
+1900-01-01 00:29:11.224989,1900-01-01 00:29:13.224989,"Виж, просто имаш избор.","Look, you just have a choice.",encouragement,neutral,mild
+1900-01-01 00:29:13.224989,1900-01-01 00:29:14.224989,Ако решиш...,If you decide...,uncertainty,neutral,mild
+1900-01-01 00:29:14.224989,1900-01-01 00:29:16.224989,"Аз това му казах, че...",I told him that...,hesitation,neutral,mild
+1900-01-01 00:29:16.224989,1900-01-01 00:29:17.224989,Да спасиш божин.,To save Bozhin.,concern,fear,mild
+1900-01-01 00:29:17.224989,1900-01-01 00:29:18.224989,Аз възмислила още малко.,I thought a little more.,contemplation,neutral,mild
+1900-01-01 00:29:18.224989,1900-01-01 00:29:19.224989,Да.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:29:19.224989,1900-01-01 00:29:20.224989,Можеш да го спасеш.,You can save him.,hope,happiness,moderate
+1900-01-01 00:29:20.224989,1900-01-01 00:29:23.224989,Все още имаш тази възможност.,You still have this opportunity.,hope,happiness,mild
+1900-01-01 00:29:23.224989,1900-01-01 00:29:26.224989,"Ако ли не, избора ти е между радо и наско.","If not, your choice is between Rado and Nasko.",resignation,neutral,mild
+1900-01-01 00:29:26.224989,1900-01-01 00:29:27.224989,Просто наско.,Just Nasko.,neutrality,neutral,neutral
+1900-01-01 00:29:27.224989,1900-01-01 00:29:30.224989,"Радо човек според мен не е, че нещо е уверено.","In my opinion, Rado is not a person who is confident about something.",doubt,neutral,mild
+1900-01-01 00:29:30.224989,1900-01-01 00:29:32.224989,Няма да му даде гривна според мен.,"She won't give him a bracelet, in my opinion.",doubt,sadness,mild
+1900-01-01 00:29:32.224989,1900-01-01 00:29:34.224989,А ти ако му дадеш гривна...,And if you give him a bracelet...,anticipation,neutral,mild
+1900-01-01 00:29:34.224989,1900-01-01 00:29:36.224989,Той не знам дали по-същетива вървни.,He doesn't know if it will work out more substantially.,uncertainty,fear,mild
+1900-01-01 00:29:36.224989,1900-01-01 00:29:39.224989,Ли ще реши па да си смени посолката на игра?,Will Lee decide to change the direction of his game?,curiosity,neutral,mild
+1900-01-01 00:29:39.224989,1900-01-01 00:29:42.224989,"Не, въпросът тук не е за играта, а за любовта.","No, the question here is not about the game, but about love.",affection,happiness,mild
+1900-01-01 00:29:42.224989,1900-01-01 00:29:44.224989,Ще направиш год по-зголямо.,You will make the year bigger.,expectation,neutral,neutral
+1900-01-01 00:29:44.224989,1900-01-01 00:29:45.224989,Повервай ми.,Trust me.,reassurance,happiness,mild
+1900-01-01 00:29:45.224989,1900-01-01 00:29:47.224989,От тази игра сме от доста време.,We've been out of this game for quite a while.,resignation,sadness,mild
+1900-01-01 00:29:47.224989,1900-01-01 00:29:50.224989,Виж сега винаги можеш да зададеш гривната на божина.,"Look, you can always set the bracelet to Bozhina.",suggestion,neutral,neutral
+1900-01-01 00:29:50.224989,1900-01-01 00:29:53.224989,"Ако той е реално се взел решението да си ходи, ще ти каже...","If he has really made the decision to leave, he will tell you...",uncertainty,neutral,mild
+1900-01-01 00:29:53.224989,1900-01-01 00:29:54.224989,"Да, ако ми откажа.","Yes, if they refuse me.",apprehension,fear,mild
+1900-01-01 00:29:54.224989,1900-01-01 00:29:55.224989,Ще ти каже...,He/She will tell you...,expectation,neutral,mild
+1900-01-01 00:29:55.224989,1900-01-01 00:29:56.224989,"Благодаря ти, Лора.","Thank you, Lora.",gratitude,happiness,mild
+1900-01-01 00:29:56.224989,1900-01-01 00:29:58.224989,"Ако ти откажа, ще дадеш нещо друго.","If I refuse you, you will give something else.",expectation,neutral,mild
+1900-01-01 00:29:58.224989,1900-01-01 00:30:01.224989,Това ще бъде съспъмнижение да ѝ откажа гривната.,It will be an embarrassment to refuse her the bracelet.,embarrassment,sadness,moderate
+1900-01-01 00:30:01.224989,1900-01-01 00:30:05.224989,"Освен са човека, може го ли или не, може го да стане нещо.","Except for the person, whether it can or not, something can happen.",uncertainty,neutral,mild
+1900-01-01 00:30:05.224989,1900-01-01 00:30:08.224989,"Божин е човек, който бихте подмамил.",Bozhin is a person you would deceive.,contempt,disgust,moderate
+1900-01-01 00:30:08.224989,1900-01-01 00:30:11.224989,И бихте излъгал в дадена игра.,And you would lie in a certain game.,suspicion,disgust,mild
+1900-01-01 00:30:11.224989,1900-01-01 00:30:13.224989,И помни се си добре.,And remember yourself well.,reminder,neutral,neutral
+1900-01-01 00:30:13.224989,1900-01-01 00:30:15.224989,Да не съжаляваме по-после.,So that we don't regret it later.,apprehension,fear,mild
+1900-01-01 00:30:29.224989,1900-01-01 00:30:33.224989,България,Bulgaria,neutrality,neutral,neutral
+1900-01-01 00:30:34.224989,1900-01-01 00:30:37.224989,България,Bulgaria,neutrality,neutral,neutral
+1900-01-01 00:30:57.224989,1900-01-01 00:31:00.224989,Добре дошли на поредната церемония в Диви и красиви.,Welcome to another ceremony in Wild and Beautiful.,welcome,happiness,mild
+1900-01-01 00:31:00.224989,1900-01-01 00:31:02.224989,Любовта не е само в думите.,Love is not only in words.,reflection,neutral,neutral
+1900-01-01 00:31:02.224989,1900-01-01 00:31:08.224989,"Тя е в погледите, тишината и в жестовете, които никой друг не разбира.","She is in the glances, the silence, and in the gestures that no one else understands.",longing,sadness,mild
+1900-01-01 00:31:08.224989,1900-01-01 00:31:15.224989,"Между мъжът и жената се ражда свят и стакан от доверие, страст и пълна отдаденост.","Between the man and the woman, a world and a glass of trust, passion, and complete devotion are born.",devotion,happiness,moderate
+1900-01-01 00:31:15.224989,1900-01-01 00:31:17.224989,"Да вярваш, когато е трудно.",To believe when it is hard.,perseverance,happiness,moderate
+1900-01-01 00:31:17.224989,1900-01-01 00:31:21.224989,"Да останеш, когато е по-лесно да си тръгнеш.",To stay when it is easier to leave.,perseverance,sadness,moderate
+1900-01-01 00:31:21.224989,1900-01-01 00:31:24.224989,Любовта е сила.,Love is strength.,admiration,happiness,mild
+1900-01-01 00:31:24.224989,1900-01-01 00:31:28.224989,Тиха е скрайна и истинска.,"She is quiet, extreme, and genuine.",admiration,happiness,mild
+1900-01-01 00:31:28.224989,1900-01-01 00:31:31.224989,"И когато е споделена, тя е всичко.","And when it is shared, it is everything.",appreciation,happiness,moderate
+1900-01-01 00:31:31.224989,1900-01-01 00:31:39.224989,"И преди да започнем, скъпи участници, искам да ви питам какво се случва при вас в палата на любовта.","And before we begin, dear participants, I want to ask you what is happening with you in the palace of love.",curiosity,neutral,mild
+1900-01-01 00:31:39.224989,1900-01-01 00:31:42.224989,"Евгения, какво се случи с Ники?","Eugenia, what happened to Niki?",concern,fear,moderate
+1900-01-01 00:31:42.224989,1900-01-01 00:31:50.224989,"Ами имахме разговор, при който установихме, че за момента той иска да си дадем време.","Well, we had a conversation in which we established that for now he wants us to give each other some time.",resignation,sadness,moderate
+1900-01-01 00:31:50.224989,1900-01-01 00:31:54.224989,"Какво означава, когато един мъж иска да си даде време?",What does it mean when a man wants to give himself time?,curiosity,neutral,mild
+1900-01-01 00:31:54.224989,1900-01-01 00:31:57.224989,"Ники, ти казах, че обичаш Евгения.","Niki, you said that you love Evgenia.",confession,happiness,mild
+1900-01-01 00:31:57.224989,1900-01-01 00:31:59.224989,"Да, все още обичам.","Yes, I still love.",longing,happiness,moderate
+1900-01-01 00:31:59.224989,1900-01-01 00:32:02.224989,"Трудно ми е наистина, но това е правилното нещо.","It's really hard for me, but it's the right thing to do.",resignation,sadness,moderate
+1900-01-01 00:32:02.224989,1900-01-01 00:32:07.224989,"Евгения ще го оцени, но на по-късен етап.","Eugenia will appreciate it, but at a later stage.",patience,neutral,mild
+1900-01-01 00:32:07.224989,1900-01-01 00:32:10.224989,"Какво би спряло един мъж, когато обича тогава?","What would stop a man, when he loves then?",curiosity,neutral,mild
+1900-01-01 00:32:10.224989,1900-01-01 00:32:19.224989,"Любовта е нещо, което се усеща, но за да бъде пълноценно съжителството с някой го, има неща, които трябва да бъдат проверени.","Love is something that is felt, but in order for living together with someone to be fulfilling, there are things that need to be checked.",reflection,neutral,neutral
+1900-01-01 00:32:19.224989,1900-01-01 00:32:23.224989,"Николай, има ли намесен трети човек във вашите отношения?","Nikolay, is there a third person involved in your relationship?",suspicion,fear,moderate
+1900-01-01 00:32:23.224989,1900-01-01 00:32:27.224989,"В къщата има човек, който ми направи силно впечатление.",There is a person in the house who made a strong impression on me.,curiosity,surprise,moderate
+1900-01-01 00:32:27.224989,1900-01-01 00:32:28.224989,Кой е този човек?,Who is this person?,curiosity,neutral,mild
+1900-01-01 00:32:28.224989,1900-01-01 00:32:29.224989,Това е Озера.,This is Ozera.,neutrality,neutral,neutral
+1900-01-01 00:32:32.224989,1900-01-01 00:32:39.224989,"Евгения, кажи ми, може ли един мъж, който обича да се захластне по друга жена? Просто е така?","Eugenia, tell me, can a man who loves become infatuated with another woman? Just like that?",doubt,sadness,moderate
+1900-01-01 00:32:39.224989,1900-01-01 00:32:45.224989,"Какво да кажа? Не съм обидена, той има правото да харесва който прецени.","What can I say? I'm not offended, he has the right to like whoever he chooses.",acceptance,neutral,mild
+1900-01-01 00:32:45.224989,1900-01-01 00:32:47.224989,Разочарована ли си?,Are you disappointed?,disappointment,sadness,moderate
+1900-01-01 00:32:47.224989,1900-01-01 00:32:51.224989,"Естествено, че съм разочарована. Всяка жена на мое място би била.",Of course I'm disappointed. Any woman in my place would be.,disappointment,sadness,moderate
+1900-01-01 00:32:51.224989,1900-01-01 00:32:57.224989,"Елвира, може би е редно да питам и теб. Как се чувстваш от това признание на Николай?","Elvira, maybe it's right to ask you too. How do you feel about this confession from Nikolay?",curiosity,neutral,mild
+1900-01-01 00:32:57.224989,1900-01-01 00:33:05.224989,"Чувствам се безразлично, честно казано, защото моята женска солидарност е много по-силна от каквито и да е било симпатии.","I feel indifferent, honestly, because my female solidarity is much stronger than any sympathies.",indifference,neutral,neutral
+1900-01-01 00:33:05.224989,1900-01-01 00:33:16.224989,"Това, което съм заявила първия ден е, че чисто визуално има хора, които ми харесват, но това не означава, че може да има нещо повече между нас.","What I stated on the first day is that, purely visually, there are people I like, but that doesn't mean there can be anything more between us.",reservation,neutral,mild
+1900-01-01 00:33:20.224989,1900-01-01 00:33:23.224989,"Не съм се съмнявал, че Елвира ще отреже Николай.",I never doubted that Elvira would reject Nikolay.,certainty,neutral,neutral
+1900-01-01 00:33:23.224989,1900-01-01 00:33:26.224989,"Това, което ме очудва е наглостта му.",What surprises me is his audacity.,astonishment,surprise,moderate
+1900-01-01 00:33:26.224989,1900-01-01 00:33:32.224989,"Или делузията, която го е завладяла. Не знам какъва фишка.",Or the delusion that has taken over him. I don't know what kind of trick.,confusion,sadness,moderate
+1900-01-01 00:33:32.300000,1900-01-01 00:33:34.300000,"имаш момиче, което те обича",you have a girl who loves you,affection,happiness,mild
+1900-01-01 00:33:34.300000,1900-01-01 00:33:36.300000,"и тръгваш след момиче,","and you follow after a girl,",longing,sadness,mild
+1900-01-01 00:33:36.300000,1900-01-01 00:33:38.300000,"което е казало,","which has said,",curiosity,neutral,neutral
+1900-01-01 00:33:38.300000,1900-01-01 00:33:40.300000,че изглеждаш незле,that you look not bad,compliment,happiness,mild
+1900-01-01 00:33:40.300000,1900-01-01 00:33:42.300000,на първия ден на вашето запознанство.,on the first day of your acquaintance.,nostalgia,happiness,mild
+1900-01-01 00:33:46.300000,1900-01-01 00:33:48.300000,"Божин, знам, че си тежен за Джулия.","Bozhin, I know you are a burden for Julia.",guilt,sadness,moderate
+1900-01-01 00:33:48.300000,1900-01-01 00:33:50.300000,"Това, което мога да кажа на Джулия",What I can say to Julia,contemplation,neutral,neutral
+1900-01-01 00:33:50.300000,1900-01-01 00:33:52.300000,"е, че аз",is that I,uncertainty,neutral,neutral
+1900-01-01 00:33:52.300000,1900-01-01 00:33:54.300000,не смятам да приемам,I do not intend to accept,determination,anger,moderate
+1900-01-01 00:33:54.300000,1900-01-01 00:33:56.300000,"гривна от Лора, ако ми предложи.","A bracelet from Lora, if she offers me one.",hope,happiness,mild
+1900-01-01 00:33:56.300000,1900-01-01 00:33:58.300000,"Освен ако Лора не е наясно,","Unless Laura is aware,",uncertainty,fear,mild
+1900-01-01 00:33:58.300000,1900-01-01 00:34:00.300000,"че аз,","what about me,",insecurity,sadness,mild
+1900-01-01 00:34:00.300000,1900-01-01 00:34:02.300000,"макар, че си душичка",even though you are a sweetheart,affection,happiness,mild
+1900-01-01 00:34:02.300000,1900-01-01 00:34:04.300000,"и си глотина, няма как","and you are cool, there's no way (otherwise)",admiration,happiness,mild
+1900-01-01 00:34:04.300000,1900-01-01 00:34:06.300000,да се случи нищо между нас.,for nothing to happen between us.,resignation,sadness,moderate
+1900-01-01 00:34:06.300000,1900-01-01 00:34:08.300000,"Единствената причина,","The only reason,",anticipation,neutral,mild
+1900-01-01 00:34:08.300000,1900-01-01 00:34:10.300000,"която бих ти взел гривна,","which I would get you a bracelet,",affection,happiness,mild
+1900-01-01 00:34:10.300000,1900-01-01 00:34:12.300000,е да остане да се боря за Джулия.,is to stay and fight for Julia.,determination,happiness,moderate
+1900-01-01 00:34:12.300000,1900-01-01 00:34:14.300000,"Божин, готов ли си","Bozhin, are you ready",curiosity,neutral,neutral
+1900-01-01 00:34:14.300000,1900-01-01 00:34:16.300000,да се бориш за Джулия?,to fight for Julia?,curiosity,neutral,mild
+1900-01-01 00:34:16.300000,1900-01-01 00:34:18.300000,Готов съм.,I'm ready.,readiness,neutral,neutral
+1900-01-01 00:34:18.300000,1900-01-01 00:34:20.300000,Какво би дало,What would it give,curiosity,neutral,mild
+1900-01-01 00:34:20.300000,1900-01-01 00:34:22.300000,за Джулия?,for Julia?,curiosity,neutral,mild
+1900-01-01 00:34:22.300000,1900-01-01 00:34:24.300000,Характера си.,Your character.,neutrality,neutral,neutral
+1900-01-01 00:34:24.300000,1900-01-01 00:34:26.300000,Какво би дало.,What would it give.,curiosity,neutral,neutral
+1900-01-01 00:34:26.300000,1900-01-01 00:34:28.300000,Себе си.,Yourself.,introspection,neutral,neutral
+1900-01-01 00:34:28.300000,1900-01-01 00:34:30.300000,Какво се чувстваш от думите на Божин?,What do you feel from Bozhin's words?,curiosity,neutral,mild
+1900-01-01 00:34:30.300000,1900-01-01 00:34:32.300000,"И това, че той е готов да се бори",And the fact that he is ready to fight,determination,happiness,moderate
+1900-01-01 00:34:32.300000,1900-01-01 00:34:34.300000,за теб.,for you.,affection,happiness,mild
+1900-01-01 00:34:38.300000,1900-01-01 00:34:40.300000,"Това, което аз съзнах за себе си,","What I realized about myself,",reflection,neutral,mild
+1900-01-01 00:34:40.300000,1900-01-01 00:34:42.300000,"е, че емоцията,","is that the emotion,",uncertainty,neutral,neutral
+1900-01-01 00:34:42.300000,1900-01-01 00:34:44.300000,която се трябва да се изпитва с човека,which must be experienced with the person,expectation,neutral,neutral
+1900-01-01 00:34:44.300000,1900-01-01 00:34:46.300000,"с поглото си,","with his swallow,",uncertainty,neutral,neutral
+1900-01-01 00:34:46.300000,1900-01-01 00:34:48.300000,аз не я изпитвам към теб.,I do not feel it towards you.,detachment,neutral,neutral
+1900-01-01 00:34:48.300000,1900-01-01 00:34:50.300000,Какво е разликата между Николай и Божин?,What is the difference between Nikolay and Bozhin?,curiosity,neutral,neutral
+1900-01-01 00:34:50.300000,1900-01-01 00:34:52.300000,С Божин се чувствам спокойна,With Bozhin I feel calm,calm,happiness,mild
+1900-01-01 00:34:52.300000,1900-01-01 00:34:54.300000,и слушана.,and listened to.,acceptance,happiness,mild
+1900-01-01 00:34:54.300000,1900-01-01 00:34:56.300000,А с Николай,And with Nikolai,curiosity,neutral,mild
+1900-01-01 00:34:56.300000,1900-01-01 00:34:58.300000,съм като малко дете.,I am like a little child.,innocence,happiness,mild
+1900-01-01 00:34:58.300000,1900-01-01 00:35:00.300000,А какво ще кажеш за химията? Привлечението?,And what about chemistry? The attraction?,curiosity,neutral,mild
+1900-01-01 00:35:00.300000,1900-01-01 00:35:02.300000,"Някакси, понякога човек","Somehow, sometimes a person",contemplation,neutral,neutral
+1900-01-01 00:35:02.300000,1900-01-01 00:35:04.300000,"има страшно много прекрасни черти,","has an awfully lot of wonderful features,",admiration,happiness,moderate
+1900-01-01 00:35:04.300000,1900-01-01 00:35:06.300000,но,but,hesitation,neutral,neutral
+1900-01-01 00:35:06.300000,1900-01-01 00:35:08.300000,"ако най-важното не е там,","if the most important thing is not there,",doubt,sadness,mild
+1900-01-01 00:35:08.300000,1900-01-01 00:35:10.300000,няма как да се получи.,It can't work out.,resignation,sadness,moderate
+1900-01-01 00:35:14.300000,1900-01-01 00:35:16.300000,Ти носи спонтанност?,Do you bring spontaneity?,curiosity,neutral,mild
+1900-01-01 00:35:16.300000,1900-01-01 00:35:18.300000,Непъновеност? Неистина?,Unreality? Untruth?,confusion,surprise,mild
+1900-01-01 00:35:18.300000,1900-01-01 00:35:20.300000,"Съжалявам. Някакси, по друг начин","I'm sorry. Somehow, in a different way",regret,sadness,mild
+1900-01-01 00:35:20.300000,1900-01-01 00:35:22.300000,"не мога, че го обясня.",I can't explain it.,frustration,sadness,mild
+1900-01-01 00:35:22.300000,1900-01-01 00:35:24.300000,"Аз мисля, че ти го казвам,","I think that I am telling you,",hesitation,neutral,mild
+1900-01-01 00:35:24.300000,1900-01-01 00:35:26.300000,"аз мисля, че казва за химията",I think he is talking about chemistry,curiosity,neutral,mild
+1900-01-01 00:35:26.300000,1900-01-01 00:35:28.300000,е по-вече достатъчно обяснение.,it's more than enough explanation.,impatience,anger,mild
+1900-01-01 00:35:28.300000,1900-01-01 00:35:30.300000,"С една дума мисля, че",In one word I think that,contemplation,neutral,neutral
+1900-01-01 00:35:30.300000,1900-01-01 00:35:32.300000,нещата са ясни.,Things are clear.,certainty,neutral,neutral
+1900-01-01 00:35:32.300000,1900-01-01 00:35:34.300000,"Да, но въпреки това, аз съдоверявам на усещането си","Yes, but nevertheless, I trust my feeling",confidence,happiness,mild
+1900-01-01 00:35:34.300000,1900-01-01 00:35:36.300000,и знам какво да направит като го казвам.,And I know what to do when I say it.,certainty,neutral,neutral
+1900-01-01 00:35:36.300000,1900-01-01 00:35:38.300000,А да забирам твоето било на точка на момента,And to take yours to the point at the moment,confusion,neutral,mild
+1900-01-01 00:35:38.300000,1900-01-01 00:35:40.300000,в случая не е така.,"In this case, it is not so.",disagreement,neutral,mild
+1900-01-01 00:35:40.300000,1900-01-01 00:35:42.300000,"Когато една жена каже,","When a woman says,",anticipation,neutral,neutral
+1900-01-01 00:35:42.300000,1900-01-01 00:35:44.300000,че не желае,that he does not want,reluctance,sadness,mild
+1900-01-01 00:35:44.300000,1900-01-01 00:35:46.300000,продължение на отношенията си,continuation of your relationship,hope,happiness,mild
+1900-01-01 00:35:46.300000,1900-01-01 00:35:48.300000,"с един мъж,","with a man,",curiosity,neutral,neutral
+1900-01-01 00:35:48.300000,1900-01-01 00:35:50.300000,един мъж отстъпва. Точка.,A man steps back. Period.,resignation,sadness,mild
+1900-01-01 00:35:50.300000,1900-01-01 00:35:52.300000,"Ивелина, ти си най-близкият човек на Божин","Ivelina, you are the closest person to Bozhin",affection,happiness,mild
+1900-01-01 00:35:52.300000,1900-01-01 00:35:54.300000,в пълната на любовта.,in the fullness of love.,affection,happiness,mild
+1900-01-01 00:35:54.300000,1900-01-01 00:35:56.300000,Какво мислиш?,What do you think?,curiosity,neutral,neutral
+1900-01-01 00:35:56.300000,1900-01-01 00:35:58.300000,Трябва ли Божин да продължи,Should Bozhin continue,uncertainty,neutral,neutral
+1900-01-01 00:35:58.300000,1900-01-01 00:36:00.300000,да се бори?,to fight?,uncertainty,fear,mild
+1900-01-01 00:36:00.300000,1900-01-01 00:36:02.300000,Съпер мен трябва.,I need Superman.,yearning,sadness,mild
+1900-01-01 00:36:02.300000,1900-01-01 00:36:04.300000,"Защото като най-близкият човек на Божин,","Because as the closest person to Bozhin,",affiliation,neutral,neutral
+1900-01-01 00:36:04.300000,1900-01-01 00:36:06.300000,аз видях той какво,I saw what he did,curiosity,neutral,neutral
+1900-01-01 00:36:06.300000,1900-01-01 00:36:08.300000,сърце и душа има,There is heart and soul,warmth,happiness,mild
+1900-01-01 00:36:08.300000,1900-01-01 00:36:10.300000,и знам на какво е способен.,and I know what he is capable of.,certainty,neutral,neutral
+1900-01-01 00:36:10.300000,1900-01-01 00:36:12.300000,"Знам, че си осъзнал",I know that you have realized,certainty,neutral,mild
+1900-01-01 00:36:12.300000,1900-01-01 00:36:14.300000,някакво от грешките,some of the mistakes,confusion,neutral,neutral
+1900-01-01 00:36:14.300000,1900-01-01 00:36:16.300000,и знам какво може да покаже.,and I know what it can show.,certainty,neutral,neutral
+1900-01-01 00:36:16.300000,1900-01-01 00:36:18.300000,"Ивелина, не сметаш ли, че любовта трябва да бъде споделена?","Ivelina, don't you think that love should be shared?",curiosity,neutral,mild
+1900-01-01 00:36:18.300000,1900-01-01 00:36:20.300000,За да има смисъл човек да се бори.,For there to be a reason for a person to fight.,purposefulness,neutral,neutral
+1900-01-01 00:36:20.300000,1900-01-01 00:36:22.300000,"Просто не знаеш някои неща,","You just don't know some things,",uncertainty,neutral,mild
+1900-01-01 00:36:22.300000,1900-01-01 00:36:24.300000,които съм си обсъдила с него,which I have discussed with him,reflection,neutral,neutral
+1900-01-01 00:36:24.300000,1900-01-01 00:36:26.300000,и не само с него.,and not only with him.,exclusion,neutral,neutral
+1900-01-01 00:36:26.300000,1900-01-01 00:36:28.300000,"Защо не дадеш ти шанс на Божин в такъв случай,","Why don't you give Bozhin a chance in that case,",curiosity,neutral,mild
+1900-01-01 00:36:28.300000,1900-01-01 00:36:30.300000,като знаеш колко добро си цяло?,When you know how good you are as a whole?,curiosity,neutral,mild
+1900-01-01 00:36:30.300000,1900-01-01 00:36:32.300000,Защото с Божин сме приятели,Because Bozhin and I are friends,affection,happiness,mild
+1900-01-01 00:36:32.300000,1900-01-01 00:36:34.300000,от ден едно.,from day one.,anticipation,neutral,neutral
+1900-01-01 00:36:34.300000,1900-01-01 00:36:36.300000,Ако ти познаваш Божин...,If you know Bozhin...,curiosity,neutral,mild
+1900-01-01 00:36:36.300000,1900-01-01 00:36:38.300000,И не съм като теб.,And I'm not like you.,defiance,anger,mild
+1900-01-01 00:36:38.300000,1900-01-01 00:36:40.300000,"Ако ти познаваш Божин добре,","If you know Bozhin well,",curiosity,neutral,mild
+1900-01-01 00:36:40.300000,1900-01-01 00:36:42.300000,трябва да ти е,it should be for you,expectation,neutral,neutral
+1900-01-01 00:36:42.300000,1900-01-01 00:36:44.300000,"танало ясно,","it became clear,",realization,surprise,mild
+1900-01-01 00:36:44.300000,1900-01-01 00:36:46.300000,"че когато човекът срещу него няма интерес,","that when the person opposite him is not interested,",disappointment,sadness,mild
+1900-01-01 00:36:46.300000,1900-01-01 00:36:48.300000,е най-добре като приятел,is best as a friend,acceptance,neutral,neutral
+1900-01-01 00:36:48.300000,1900-01-01 00:36:50.300000,"да го посоветваш да не се бори,","to advise him not to fight,",resignation,sadness,mild
+1900-01-01 00:36:50.300000,1900-01-01 00:36:52.300000,за да не се нарънявай.,so that you don't hurt yourself.,concern,fear,mild
+1900-01-01 00:36:52.300000,1900-01-01 00:36:54.300000,"Извинявай, не беше ли ти човекът, който каза,","Sorry, weren't you the one who said,",doubt,surprise,mild
+1900-01-01 00:36:54.300000,1900-01-01 00:36:56.300000,че в Божин не виждаш нищо мъжко в това?,that in Bozhin you don't see anything manly in that?,doubt,surprise,mild
+1900-01-01 00:36:56.300000,1900-01-01 00:36:58.300000,В момента не е ли мъжка постъпка от негова страна?,Isn't it a manly act on his part right now?,doubt,neutral,mild
+1900-01-01 00:36:58.300000,1900-01-01 00:37:00.300000,Ти адвокат ли си ме?,Are you my lawyer?,curiosity,neutral,mild
+1900-01-01 00:37:00.300000,1900-01-01 00:37:02.300000,"Не, просто питам.","No, I'm just asking.",curiosity,neutral,mild
+1900-01-01 00:37:02.300000,1900-01-01 00:37:04.300000,Аз няма нужда да коментирам с теб повече.,I don't need to comment with you anymore.,dismissal,anger,moderate
+1900-01-01 00:37:04.300000,1900-01-01 00:37:06.300000,"Когато ти задам въпрос, ти не искаш да коментираш.","When I ask you a question, you don't want to comment.",frustration,anger,mild
+1900-01-01 00:37:06.300000,1900-01-01 00:37:08.300000,"Когато ти ми зададеш въпрос, аз трябва да отговоря.","When you ask me a question, I have to answer.",obligation,neutral,neutral
+1900-01-01 00:37:08.300000,1900-01-01 00:37:10.300000,"Питам те, дали не виждаш","I'm asking you, don't you see",doubt,surprise,moderate
+1900-01-01 00:37:10.300000,1900-01-01 00:37:12.300000,"нищо мъжко в Божин в момента,","Nothing manly about Bozhin at the moment,",contempt,disgust,moderate
+1900-01-01 00:37:12.300000,1900-01-01 00:37:14.300000,защото той направи крачка към теб,because he took a step towards you,hope,happiness,mild
+1900-01-01 00:37:14.300000,1900-01-01 00:37:16.300000,многократно.,repeatedly.,resignation,neutral,neutral
+1900-01-01 00:37:16.300000,1900-01-01 00:37:18.300000,И ти всеки път играеш на топло и студено.,And you always play hot and cold every time.,frustration,anger,moderate
+1900-01-01 00:37:18.300000,1900-01-01 00:37:20.300000,"Добре, Ивана.","Okay, Ivana.",acceptance,neutral,neutral
+1900-01-01 00:37:20.300000,1900-01-01 00:37:22.300000,"Каза, че това, което ти липсва в Божин е мъжествено.",He said that what you miss in Bozhin is masculine.,longing,sadness,mild
+1900-01-01 00:37:22.300000,1900-01-01 00:37:24.300000,В момента той проявява мъжественост.,At the moment he is showing manliness.,pride,happiness,mild
+1900-01-01 00:37:24.300000,1900-01-01 00:37:26.300000,Иска да се бори за теб.,He wants to fight for you.,devotion,happiness,moderate
+1900-01-01 00:37:26.300000,1900-01-01 00:37:28.300000,"Да, в момента.","Yes, at the moment.",acceptance,neutral,neutral
+1900-01-01 00:37:28.300000,1900-01-01 00:37:30.300000,А кога?,And when?,impatience,anger,mild
+1900-01-01 00:37:30.300000,1900-01-01 00:37:32.300000,"Ивана, наистина не смятам,","Ivana, I really don't think,",reluctance,sadness,mild
+1900-01-01 00:37:32.300000,1900-01-01 00:37:34.300000,че ти си чуват какво трябва да се меси в Божин.,that you are being told what needs to be involved in Bozhin.,confusion,neutral,mild
+1900-01-01 00:37:34.300000,1900-01-01 00:37:36.300000,"Не се меся, питат ми, задават ми въпроси.","I don't interfere, they ask me, they ask me questions.",defensiveness,neutral,mild
+1900-01-01 00:37:36.300000,1900-01-01 00:37:38.300000,"Аз, извинявай.","Ah, sorry.",regret,sadness,mild
+1900-01-01 00:37:38.300000,1900-01-01 00:37:40.300000,"Да, мъкни, както винаги.","Yes, shut up, as always.",contempt,disgust,moderate
+1900-01-01 00:37:40.300000,1900-01-01 00:37:42.300000,"А, според мен, Ивалина","And, in my opinion, Ivalina",opinion,neutral,neutral
+1900-01-01 00:37:42.300000,1900-01-01 00:37:44.300000,просто може да,it just might,uncertainty,neutral,neutral
+1900-01-01 00:37:44.300000,1900-01-01 00:37:46.300000,преодолее ситуацията и,will overcome the situation and,determination,happiness,mild
+1900-01-01 00:37:46.300000,1900-01-01 00:37:48.300000,"да приеме,","to accept,",acceptance,neutral,neutral
+1900-01-01 00:37:48.300000,1900-01-01 00:37:50.300000,че те двамата са,that the two of them are,curiosity,neutral,mild
+1900-01-01 00:37:50.300000,1900-01-01 00:37:52.300000,"по-подходящи един за друг. Не смятам, че",more suitable for each other. I don't think that,doubt,sadness,mild
+1900-01-01 00:37:52.300000,1900-01-01 00:37:54.300000,е нужно да продължава това нещо.,This thing doesn't need to continue.,resignation,sadness,mild
+1900-01-01 00:37:56.300000,1900-01-01 00:37:58.300000,"Ренета, след като загубиш","Reneta, after you lose",anticipation,sadness,mild
+1900-01-01 00:37:58.300000,1900-01-01 00:38:00.300000,"своята гривна,","her bracelet,",nostalgia,sadness,mild
+1900-01-01 00:38:00.300000,1900-01-01 00:38:02.300000,"на индивидуалната битка днес,","at the individual battle today,",anticipation,neutral,mild
+1900-01-01 00:38:02.300000,1900-01-01 00:38:04.300000,ти няма да можеш да спросиш Асен.,You won't be able to ask Asen.,resignation,sadness,mild
+1900-01-01 00:38:04.300000,1900-01-01 00:38:06.300000,Асен?,Asen?,curiosity,neutral,neutral
+1900-01-01 00:38:06.300000,1900-01-01 00:38:08.300000,Няма ги.,They are not here.,absence,sadness,mild
+1900-01-01 00:38:08.300000,1900-01-01 00:38:10.300000,Претърпяхте,You suffered,resignation,sadness,mild
+1900-01-01 00:38:10.300000,1900-01-01 00:38:12.300000,бури от емоции с Ренета.,storms of emotions with Reneta.,turbulence,surprise,intense
+1900-01-01 00:38:12.300000,1900-01-01 00:38:14.300000,"Първо бяхте заедно,","First you were together,",nostalgia,sadness,mild
+1900-01-01 00:38:14.300000,1900-01-01 00:38:16.300000,после се разделихте.,then you broke up.,resignation,sadness,mild
+1900-01-01 00:38:16.300000,1900-01-01 00:38:18.300000,А днес отново сте заедно.,And today you are together again.,reunion,happiness,mild
+1900-01-01 00:38:18.300000,1900-01-01 00:38:20.300000,Да.,Yes.,agreement,neutral,neutral
+1900-01-01 00:38:20.300000,1900-01-01 00:38:22.300000,Какво се случва,What is happening,confusion,surprise,mild
+1900-01-01 00:38:22.300000,1900-01-01 00:38:24.300000,с аз?,with me?,confusion,surprise,mild
+1900-01-01 00:38:24.300000,1900-01-01 00:38:26.300000,"Ами, както казах и преди,","Well, as I said before,",repetition,neutral,neutral
+1900-01-01 00:38:26.300000,1900-01-01 00:38:28.300000,къща бездин няма.,There is no house without a foundation.,certainty,neutral,neutral
+1900-01-01 00:38:28.300000,1900-01-01 00:38:30.300000,"Претърпяхме си едни драми,","We went through some dramas,",resignation,sadness,mild
+1900-01-01 00:38:30.300000,1900-01-01 00:38:32.300000,"едни така, легки скандали,","just like that, minor scandals,",irritation,anger,mild
+1900-01-01 00:38:32.300000,1900-01-01 00:38:34.300000,разминавания.,warm-ups.,neutrality,neutral,neutral
+1900-01-01 00:38:34.300000,1900-01-01 00:38:36.300000,И отточнихме.,And we clarified.,resolution,neutral,neutral
+1900-01-01 00:38:36.300000,1900-01-01 00:38:38.300000,"Та просто беше явно част от,","It was just clearly part of,",resignation,neutral,neutral
+1900-01-01 00:38:38.300000,1900-01-01 00:38:40.300000,"не знам,","I don't know,",uncertainty,neutral,mild
+1900-01-01 00:38:40.300000,1900-01-01 00:38:42.300000,"плана на съдбата, така да заздрави","the plan of fate, so to strengthen",resignation,neutral,mild
+1900-01-01 00:38:42.300000,1900-01-01 00:38:44.300000,нашите отношения.,our relationship.,reflection,neutral,neutral
+1900-01-01 00:38:44.300000,1900-01-01 00:38:46.300000,И сега сме си още по-близки.,And now we are even closer.,closeness,happiness,mild
+1900-01-01 00:38:46.300000,1900-01-01 00:38:48.300000,"След тези хубави думи,","After these nice words,",appreciation,happiness,mild
+1900-01-01 00:38:48.300000,1900-01-01 00:38:50.300000,"мисля, че е време да пристъпим",I think it's time to proceed,readiness,neutral,mild
+1900-01-01 00:38:50.300000,1900-01-01 00:38:52.300000,към раздаването на гривни,towards the distribution of bracelets,anticipation,neutral,neutral
+1900-01-01 00:38:52.300000,1900-01-01 00:38:54.300000,и да видим какво ще се случи в Палата на любовта.,and let's see what will happen in the Palace of Love.,curiosity,surprise,mild
+1900-01-01 00:38:58.300000,1900-01-01 00:39:00.300000,"Припомням ви, че Джулия",I remind you that Julia,reminder,neutral,neutral
+1900-01-01 00:39:00.300000,1900-01-01 00:39:02.300000,и Ники си спечелиха,and Niki won,pride,happiness,mild
+1900-01-01 00:39:02.300000,1900-01-01 00:39:04.300000,индивидуалната игра.,the individual game.,neutrality,neutral,neutral
+1900-01-01 00:39:04.300000,1900-01-01 00:39:06.300000,"Това означава, че те са",That means that they are,anticipation,neutral,neutral
+1900-01-01 00:39:06.300000,1900-01-01 00:39:08.300000,имунизирани в днешната,immunized in today's,uncertainty,neutral,neutral
+1900-01-01 00:39:08.300000,1900-01-01 00:39:10.300000,"церемония. Джулия,","ceremony. Julia,",anticipation,neutral,neutral
+1900-01-01 00:39:10.300000,1900-01-01 00:39:12.300000,дай своята гривна на Ники.,Give your bracelet to Niki.,command,neutral,neutral
+1900-01-01 00:39:28.300000,1900-01-01 00:39:30.300000,"Ванеса,","Vanessa,",neutrality,neutral,neutral
+1900-01-01 00:39:30.300000,1900-01-01 00:39:32.300000,дай своята гривна.,give your bracelet.,demand,anger,mild
+1900-01-01 00:39:42.300000,1900-01-01 00:39:44.300000,"Елвира,","Elvira,",neutrality,neutral,neutral
+1900-01-01 00:39:44.300000,1900-01-01 00:39:46.300000,заповядай.,Here you go.,politeness,neutral,neutral
+1900-01-01 00:39:46.300000,1900-01-01 00:39:48.300000,Марио?,Mario?,curiosity,neutral,mild
+1900-01-01 00:40:00.300000,1900-01-01 00:40:02.300000,Да.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:40:04.300000,1900-01-01 00:40:06.300000,Аз много искам да приема,I really want to accept,desire,happiness,intense
+1900-01-01 00:40:06.300000,1900-01-01 00:40:08.300000,тази гривна от теб.,this bracelet from you.,nostalgia,sadness,mild
+1900-01-01 00:40:10.300000,1900-01-01 00:40:12.300000,"Но,","But,",anticipation,neutral,neutral
+1900-01-01 00:40:12.300000,1900-01-01 00:40:14.300000,"истината е, че",the truth is that,anticipation,neutral,neutral
+1900-01-01 00:40:14.300000,1900-01-01 00:40:16.300000,"това, което заводихме днес,","what we started today,",reflection,neutral,neutral
+1900-01-01 00:40:16.300000,1900-01-01 00:40:18.300000,ме накара,made me,resentment,anger,mild
+1900-01-01 00:40:18.300000,1900-01-01 00:40:20.300000,"да си помисли, че аз няма какво",to think that I have nothing,insecurity,sadness,mild
+1900-01-01 00:40:20.300000,1900-01-01 00:40:22.300000,"да покажа повече тук,","to show more here,",openness,neutral,neutral
+1900-01-01 00:40:22.300000,1900-01-01 00:40:24.300000,"което да те убеди в това,","something to convince you of that,",doubt,neutral,mild
+1900-01-01 00:40:24.300000,1900-01-01 00:40:26.300000,как се чувствам,how do I feel,uncertainty,neutral,neutral
+1900-01-01 00:40:26.300000,1900-01-01 00:40:28.300000,"и да докажа,","and to prove,",determination,happiness,mild
+1900-01-01 00:40:28.300000,1900-01-01 00:40:30.300000,"че нещата, които говоря,","that the things I say,",uncertainty,neutral,mild
+1900-01-01 00:40:30.300000,1900-01-01 00:40:32.300000,"не са различни от това, което мисля.",They are not different from what I think.,agreement,neutral,neutral
+1900-01-01 00:40:32.300000,1900-01-01 00:40:34.300000,"Аз смятам, че",I think that,contemplation,neutral,neutral
+1900-01-01 00:40:34.300000,1900-01-01 00:40:36.300000,в условията тук,in the conditions here,resignation,sadness,mild
+1900-01-01 00:40:36.300000,1900-01-01 00:40:38.300000,не мога да ти покажа своята,I can't show you mine,insecurity,fear,moderate
+1900-01-01 00:40:38.300000,1900-01-01 00:40:40.300000,решителност и не мога да ти покажа,determination and I can't show you,determination,neutral,mild
+1900-01-01 00:40:40.300000,1900-01-01 00:40:42.300000,как отстоявам принципите си.,how do I stand up for my principles.,determination,neutral,mild
+1900-01-01 00:40:42.300000,1900-01-01 00:40:44.300000,Това бих могъл да го направя,I could do that,confidence,happiness,mild
+1900-01-01 00:40:44.300000,1900-01-01 00:40:46.300000,отвън.,outside.,neutrality,neutral,neutral
+1900-01-01 00:40:46.300000,1900-01-01 00:40:48.300000,"Иначе, вярвай ми,","Otherwise, believe me,",insistence,neutral,mild
+1900-01-01 00:40:48.300000,1900-01-01 00:40:50.300000,"много искам да направя това,","I really want to do this,",desire,happiness,intense
+1900-01-01 00:40:50.300000,1900-01-01 00:40:52.300000,просто,just,indifference,neutral,neutral
+1900-01-01 00:40:52.300000,1900-01-01 00:40:54.300000,тук не е моето место.,This is not my place.,alienation,sadness,moderate
+1900-01-01 00:40:54.300000,1900-01-01 00:40:56.300000,Просто ние си говорихме,We were just talking,calm,neutral,neutral
+1900-01-01 00:40:56.300000,1900-01-01 00:40:58.300000,"последните няколко дни,","the last few days,",reflection,neutral,neutral
+1900-01-01 00:40:58.300000,1900-01-01 00:41:00.300000,че аз се сещам в теб една неувереност,that I sense an insecurity in you,insecurity,fear,moderate
+1900-01-01 00:41:00.300000,1900-01-01 00:41:02.300000,и ти в момента показваш точно това.,and you are showing exactly that right now.,assertion,neutral,neutral
+1900-01-01 00:41:02.300000,1900-01-01 00:41:04.300000,"Ако го приемаш така,","If you take it that way,",resignation,neutral,mild
+1900-01-01 00:41:06.300000,1900-01-01 00:41:08.300000,"вероятно,","probably,",uncertainty,neutral,mild
+1900-01-01 00:41:08.300000,1900-01-01 00:41:10.300000,"просто наистина не сме един за друг,","we just really aren't meant for each other,",resignation,sadness,moderate
+1900-01-01 00:41:10.300000,1900-01-01 00:41:12.300000,"но аз смятам, че това е единственият начин",but I think that this is the only way,resignation,sadness,mild
+1900-01-01 00:41:12.300000,1900-01-01 00:41:14.300000,"по който аз мога да ти покажа, че в този свят",in which I can show you that in this world,anticipation,happiness,mild
+1900-01-01 00:41:14.300000,1900-01-01 00:41:16.300000,аз не мога.,I can't.,helplessness,sadness,moderate
+1900-01-01 00:41:16.300000,1900-01-01 00:41:18.300000,Не мога. Съжалявам.,I can't. I'm sorry.,regret,sadness,moderate
+1900-01-01 00:41:18.300000,1900-01-01 00:41:20.300000,"Добре, няма проблем.","Okay, no problem.",acceptance,neutral,neutral
+1900-01-01 00:41:20.300000,1900-01-01 00:41:22.300000,"Марио, сигурен ли си, че отказваш","Mario, are you sure you refuse",doubt,fear,mild
+1900-01-01 00:41:22.300000,1900-01-01 00:41:24.300000,грибната на Аувира?,the mushroom of Auvira?,curiosity,neutral,mild
+1900-01-01 00:41:24.300000,1900-01-01 00:41:26.300000,"Сигурен съм, че ще откажа и всяка друга грибна,","I'm sure that I will refuse any other mushroom as well,",certainty,neutral,mild
+1900-01-01 00:41:26.300000,1900-01-01 00:41:28.300000,която би ми била предложена,which would have been offered to me,expectation,neutral,neutral
+1900-01-01 00:41:28.300000,1900-01-01 00:41:30.300000,от сега нататък.,from now on.,determination,neutral,neutral
+1900-01-01 00:41:30.300000,1900-01-01 00:41:32.300000,Няма за какво им прави.,There's nothing he does for them.,indifference,neutral,neutral
+1900-01-01 00:41:32.300000,1900-01-01 00:41:34.300000,Наистина.,Really.,skepticism,surprise,mild
+1900-01-01 00:41:34.300000,1900-01-01 00:41:36.300000,Разбирам те.,I understand you.,understanding,neutral,neutral
+1900-01-01 00:41:40.300000,1900-01-01 00:41:42.300000,Аз исках да дойда да намеря.,I wanted to come to find.,yearning,sadness,mild
+1900-01-01 00:41:55.374989,1900-01-01 00:41:57.374989,"Ей, Любов...","Hey, Lyubov...",addressing,neutral,neutral
+1900-01-01 00:42:02.094989,1900-01-01 00:42:04.094989,Това е!,This is it!,finality,neutral,neutral
+1900-01-01 00:42:04.094989,1900-01-01 00:42:06.094989,Ти все още имаш шанс да помери с Любов.,You still have a chance to make peace with Lyubov.,hope,happiness,mild
+1900-01-01 00:42:07.094989,1900-01-01 00:42:09.094989,Не го чувствам така.,I don't feel that way.,disagreement,neutral,mild
+1900-01-01 00:42:09.094989,1900-01-01 00:42:12.093989,А вярвам на емоциите и вярвам на усещанията си.,And I believe in emotions and I believe in my feelings.,trust,happiness,mild
+1900-01-01 00:42:14.093989,1900-01-01 00:42:17.093989,"Марио, благодарите, че беше тук с нас.","Mario, thank you for being here with us.",gratitude,happiness,mild
+1900-01-01 00:42:18.093989,1900-01-01 00:42:20.093989,И аз много благодаря.,And I thank you very much too.,gratitude,happiness,mild
+1900-01-01 00:42:20.093989,1900-01-01 00:42:22.093989,"Марио, това път е на там.","Mario, this time it's that way.",direction,neutral,neutral
+1900-01-01 00:42:23.093989,1900-01-01 00:42:25.093989,Палаца на Любовта за мен е дом.,The Palace of Love is home to me.,affection,happiness,mild
+1900-01-01 00:42:26.093989,1900-01-01 00:42:28.094989,Тръпка.,Thrill.,excitement,happiness,moderate
+1900-01-01 00:42:28.094989,1900-01-01 00:42:30.094989,Истина.,Truth.,certainty,neutral,neutral
+1900-01-01 00:42:30.094989,1900-01-01 00:42:33.094989,"Днеска седя и викам, няма какво повече да дам.","Today I sit and say, I have nothing more to give.",exhaustion,sadness,moderate
+1900-01-01 00:42:33.094989,1900-01-01 00:42:35.094989,Няма.,There isn't.,emptiness,sadness,mild
+1900-01-01 00:42:35.094989,1900-01-01 00:42:40.094989,"Няма човек, който не показва същински интерес към мен да вървя към финала.",There is no one who shows genuine interest in me making it to the final.,disappointment,sadness,moderate
+1900-01-01 00:42:40.094989,1900-01-01 00:42:43.094989,Няма смисъл. Няма смисъл да присъствам.,There is no point. There is no point in me being present.,hopelessness,sadness,intense
+1900-01-01 00:42:43.094989,1900-01-01 00:42:46.094989,Не виждам да се случва това нещо.,I don't see this thing happening.,doubt,sadness,mild
+1900-01-01 00:42:46.094989,1900-01-01 00:42:48.094989,Не виждам тя да ми търси очите.,I don't see her looking for my eyes.,disappointment,sadness,mild
+1900-01-01 00:42:48.094989,1900-01-01 00:42:51.094989,"Елвиря, Марио отказа твоята гривна.","Elvira, Mario refused your bracelet.",rejection,sadness,moderate
+1900-01-01 00:42:51.094989,1900-01-01 00:42:55.094989,Но ти все пак ще трябва да я върнеш на някоя от мъжете тук.,But you will still have to return it to one of the men here.,resignation,sadness,mild
+1900-01-01 00:42:56.094989,1900-01-01 00:42:59.094989,Трябва да отговаряме с гривната.,We have to respond with the bracelet.,obligation,neutral,neutral
+1900-01-01 00:43:07.094989,1900-01-01 00:43:11.094989,"Елвиря, Марио отказа твоята гривна.","Elvira, Mario refused your bracelet.",rejection,sadness,moderate
+1900-01-01 00:43:11.094989,1900-01-01 00:43:15.094989,Но ти все пак ще трябва да я върнеш на някой от мъжете тук.,But you will still have to return it to one of the men here.,resignation,sadness,mild
+1900-01-01 00:43:15.094989,1900-01-01 00:43:18.094989,Трябва да отговаряме с гривната.,We have to respond with the bracelet.,obligation,neutral,neutral
+1900-01-01 00:43:18.094989,1900-01-01 00:43:23.094989,"Добре, давам гривната на човек със риск той да не я приеме.","Okay, I am giving the bracelet to a person with the risk that he might not accept it.",apprehension,fear,moderate
+1900-01-01 00:43:23.094989,1900-01-01 00:43:25.094989,Но все пак.,But still.,hesitation,neutral,mild
+1900-01-01 00:43:25.814989,1900-01-01 00:43:27.814989,Ще дам на Радок.,I will give it to Radok.,determination,neutral,neutral
+1900-01-01 00:43:39.814989,1900-01-01 00:43:44.814989,"Скъпи участници, нека продължим церемонията по раздаване на грив.","Dear participants, let us continue the bracelet awarding ceremony.",formality,neutral,neutral
+1900-01-01 00:43:44.814989,1900-01-01 00:43:46.814989,"Евгения, какъв е твоят избор?","Eugenia, what is your choice?",curiosity,neutral,neutral
+1900-01-01 00:43:46.814989,1900-01-01 00:43:51.814989,"Моя избор е да дам свобода на човека, който я иска.",My choice is to give freedom to the person who wants it.,acceptance,neutral,mild
+1900-01-01 00:43:51.814989,1900-01-01 00:43:54.814989,И да си получа своята свобода.,And to get my freedom.,yearning,happiness,moderate
+1900-01-01 00:43:55.814989,1900-01-01 00:43:58.814989,"Трябва да отговаряме с гривната на човекът, който я иска.",We have to respond with the bracelet to the person who wants it.,obligation,neutral,neutral
+1900-01-01 00:43:58.814989,1900-01-01 00:44:01.814989,Си убива. Чакай малко.,He is killing himself. Wait a moment.,alarm,fear,intense
+1900-01-01 00:44:01.814989,1900-01-01 00:44:04.814989,Трябва да отговаряме с гривната.,We have to respond with the bracelet.,obligation,neutral,neutral
+1900-01-01 00:44:04.814989,1900-01-01 00:44:06.814989,Бъдете хубави.,Be beautiful.,encouragement,happiness,mild
+1900-01-01 00:44:06.814989,1900-01-01 00:44:11.814989,"Евгения, защо твой от избор беше Николай, след всичко, което чу тази вечер?","Eugenia, why was your choice Nikolay, after everything you heard tonight?",curiosity,neutral,mild
+1900-01-01 00:44:11.814989,1900-01-01 00:44:14.814989,Обичало ли съм? Обичам.,Have I ever loved? I love.,longing,happiness,moderate
+1900-01-01 00:44:14.814989,1900-01-01 00:44:19.814989,И му давам цялата свобода и избор да правя каквото решива в живота.,And I give him all the freedom and choice to do whatever he decides in life.,acceptance,happiness,mild
+1900-01-01 00:44:19.814989,1900-01-01 00:44:21.814989,Както и аз изимам своята.,Just as I take mine.,assertion,neutral,neutral
+1900-01-01 00:44:22.534989,1900-01-01 00:44:25.534989,"Николай, всичко е в твоите ръце от тук на така.","Nikolay, everything is in your hands from now on.",responsibility,neutral,mild
+1900-01-01 00:44:25.534989,1900-01-01 00:44:28.534989,"Лора, твое е рете. Запобядай.","Lora, it's your turn. Go ahead.",encouragement,neutral,mild
+1900-01-01 00:44:29.254989,1900-01-01 00:44:34.254989,"Мастер, манипулятор.","Master, manipulator.",contempt,disgust,moderate
+1900-01-01 00:44:36.254989,1900-01-01 00:44:40.254989,Поръсваме страниците на възможност.,We sprinkle the pages of possibility.,hope,happiness,mild
+1900-01-01 00:44:42.254989,1900-01-01 00:44:47.254989,Аз съм приятел или приятел?,Am I a friend or a friend?,confusion,neutral,mild
+1900-01-01 00:44:49.254989,1900-01-01 00:44:53.254989,"Лора, защо Атанас е твой от избор?","Lora, why is Atanas your choice?",curiosity,neutral,mild
+1900-01-01 00:44:53.974989,1900-01-01 00:44:58.974989,Защото искам да се опитам да усеща нещо от него.,Because I want to try to feel something from him.,yearning,sadness,mild
+1900-01-01 00:44:58.974989,1900-01-01 00:45:02.974989,И последната гривна е на ръката на Евелина.,And the last bracelet is on Evelina's hand.,finality,neutral,neutral
+1900-01-01 00:45:04.974989,1900-01-01 00:45:09.974989,"Мъжете, които са без гривна са Асен и Божин.",The men who are without a bracelet are Asen and Bozhin.,statement,neutral,neutral
+1900-01-01 00:45:14.974989,1900-01-01 00:45:17.974989,Силно се надявам Евелина да предпочите мен.,I strongly hope Evelina chooses me.,hope,happiness,intense
+1900-01-01 00:45:18.694989,1900-01-01 00:45:22.694989,Все пак силно приятелство имат с Ренета.,"After all, they have a strong friendship with Reneta.",affection,happiness,moderate
+1900-01-01 00:45:22.694989,1900-01-01 00:45:26.694989,"А пък Божин заяви, че няма место тук.",And Bozhin said that there is no place here.,rejection,sadness,moderate
+1900-01-01 00:45:29.694989,1900-01-01 00:45:37.694989,"Евелина, твой от избор ще бъде между това да се опиташ да спасиш любовта между Божин и Джулия.","Evelina, your choice will be between trying to save the love between Bozhin and Julia.",responsibility,neutral,mild
+1900-01-01 00:45:37.694989,1900-01-01 00:45:40.694989,И той да се опита да се пребори за нея.,And he should try to fight for her.,determination,happiness,moderate
+1900-01-01 00:45:40.694989,1900-01-01 00:45:42.694989,Или Асен и Ренета.,Or Asen and Reneta.,indecision,neutral,neutral
+1900-01-01 00:45:42.694989,1900-01-01 00:45:45.694989,Всичко е в твоите ръце.,Everything is in your hands.,empowerment,happiness,mild
+1900-01-01 00:45:46.413989,1900-01-01 00:45:49.413989,"Мисля, че Луини ще разбере това, което ще направя.",I think that Luini will understand what I am going to do.,expectation,neutral,mild
+1900-01-01 00:45:49.413989,1900-01-01 00:45:51.413989,И после ще ми благодаря.,And later you will thank me.,expectation,happiness,mild
+1900-01-01 00:45:51.413989,1900-01-01 00:45:53.413989,Гривната я давам на Асена.,I am giving the bracelet to Asena.,generosity,happiness,mild
+1900-01-01 00:45:56.413989,1900-01-01 00:45:58.413989,Много ти благодаря.,Thank you very much.,gratitude,happiness,moderate
+1900-01-01 00:45:58.413989,1900-01-01 00:46:00.413989,Асения лънко.,Aseniya lonko.,confusion,neutral,neutral
+1900-01-01 00:46:05.413989,1900-01-01 00:46:07.413989,"Ренета, как се чувстваш?","Reneta, how are you feeling?",curiosity,neutral,neutral
+1900-01-01 00:46:07.413989,1900-01-01 00:46:09.413989,"Нямам думи, смисъл.","I have no words, no meaning.",despair,sadness,intense
+1900-01-01 00:46:09.413989,1900-01-01 00:46:15.414989,Наистина съм много щастлива от избора ми за мъж предаването и за приятел.,I am really very happy with my choice of man on the show and as a friend.,contentment,happiness,intense
+1900-01-01 00:46:16.134989,1900-01-01 00:46:21.134989,"Божин, ти остана без гривна и без шанс да се бориш за любовта.","Bozhin, you are left without a bracelet and without a chance to fight for love.",disappointment,sadness,moderate
+1900-01-01 00:46:29.134989,1900-01-01 00:46:33.134989,Моето време дойде и аз съм готов да се тръгна.,My time has come and I am ready to leave.,acceptance,sadness,moderate
+1900-01-01 00:46:33.134989,1900-01-01 00:46:35.134989,Искаш ли да кажеш нещо финално на Джулия?,Do you want to say something final to Julia?,curiosity,neutral,mild
+1900-01-01 00:46:35.134989,1900-01-01 00:46:38.134989,Искам да кажа нещо финално на всички.,I want to say something final to everyone.,resolution,neutral,neutral
+1900-01-01 00:46:38.134989,1900-01-01 00:46:41.134989,Благодаря ви много за приживяването.,Thank you very much for the experience.,gratitude,happiness,mild
+1900-01-01 00:46:41.134989,1900-01-01 00:46:44.134989,"Че плаках с вас, че се смях.","That I cried with you, that I laughed.",nostalgia,happiness,moderate
+1900-01-01 00:46:44.854989,1900-01-01 00:46:47.854989,Доставихте ми невероятни емоции всички.,You all gave me incredible emotions.,gratitude,happiness,intense
+1900-01-01 00:46:52.854989,1900-01-01 00:46:54.854989,Успех ви желая.,I wish you success.,encouragement,happiness,mild
+1900-01-01 00:47:04.854989,1900-01-01 00:47:08.854989,"Ники, трябваше да направя това, което сещам.","Niki, I had to do what I felt.",resignation,sadness,mild
+1900-01-01 00:47:08.854989,1900-01-01 00:47:11.854989,"Но въпреки това, се надявам да си щастлив с Джулия.","But despite that, I hope you are happy with Julia.",bittersweetness,sadness,mild
+1900-01-01 00:47:12.574989,1900-01-01 00:47:16.574989,"Се надявам, че ти като мен си доверяваш на вътрешното си усещане.","I hope that you, like me, trust your inner feeling.",hope,happiness,mild
+1900-01-01 00:47:16.574989,1900-01-01 00:47:19.574989,Аз днес просто реших да направя същото.,Today I just decided to do the same.,acceptance,neutral,neutral
+1900-01-01 00:47:24.574989,1900-01-01 00:47:27.574989,"Тебе, Джулия, от някои моменти си сказах е супер.","You, Julia, from some moments I said it's super.",appreciation,happiness,mild
+1900-01-01 00:47:32.574989,1900-01-01 00:47:35.574989,"Божин, благодаря ти.","Bozhin, thank you.",gratitude,happiness,mild
+1900-01-01 00:47:35.574989,1900-01-01 00:47:37.574989,И аз благодаря.,"Thank you, too.",gratitude,happiness,mild
+1900-01-01 00:47:37.574989,1900-01-01 00:47:40.574989,Пожелавам ти да откриеш любовта навън.,I wish you to find love out there.,hope,happiness,mild
+1900-01-01 00:47:41.294989,1900-01-01 00:47:43.294989,От път на там.,On the way there.,anticipation,happiness,mild
+1900-01-01 00:47:43.294989,1900-01-01 00:47:46.294989,"Браво, браво, браво.","Bravo, bravo, bravo.",admiration,happiness,moderate
+1900-01-01 00:47:52.294989,1900-01-01 00:47:55.294989,"Направях това, което трябваше в церемонията.",I did what I had to do in the ceremony.,duty,neutral,neutral
+1900-01-01 00:47:55.294989,1900-01-01 00:47:59.294989,"И съм много голем, че намерих силата да го направя.",And I am very proud that I found the strength to do it.,pride,happiness,intense
+1900-01-01 00:48:04.294989,1900-01-01 00:48:07.294989,Мене са таки толкова трудности да променя идентичността,It is so difficult for me to change my identity,struggle,sadness,moderate
+1900-01-01 00:48:08.014989,1900-01-01 00:48:11.014989,"и да става това, което съм в момента.",and to become what I am at the moment.,acceptance,neutral,neutral
+1900-01-01 00:48:13.014989,1900-01-01 00:48:16.014989,Бях супер комплексиран.,I was super insecure.,insecurity,sadness,intense
+1900-01-01 00:48:16.014989,1900-01-01 00:48:19.014989,"Постоянно се страхувах, от това какво смислят хората за мен",I was constantly afraid of what people thought of me,insecurity,fear,intense
+1900-01-01 00:48:19.014989,1900-01-01 00:48:22.014989,и как трябва да се приемат.,and how should they be taken.,curiosity,neutral,neutral
+1900-01-01 00:48:22.014989,1900-01-01 00:48:25.014989,И ми трябваше супер много болезни експерименти.,And I needed a lot of painful experiments.,resignation,sadness,moderate
+1900-01-01 00:48:25.014989,1900-01-01 00:48:28.014989,"Пълно съзна, че няма значение хората какво си казват.",He fully realizes that it doesn't matter what people say.,resignation,sadness,moderate
+1900-01-01 00:48:28.014989,1900-01-01 00:48:31.014989,"И стога, че когато си искрен,","And therefore, when you are sincere,",sincerity,neutral,neutral
+1900-01-01 00:48:31.014989,1900-01-01 00:48:34.014989,"това е най-целното нещо, което мога да правиш в всяка ситуация.",This is the most purposeful thing you can do in any situation.,confidence,neutral,mild
+1900-01-01 00:48:34.733989,1900-01-01 00:48:37.733989,"Надявам се, че съм го показвал.",I hope I have shown it.,hope,happiness,mild
+1900-01-01 00:48:38.733989,1900-01-01 00:48:40.733989,Скъпи участници!,Dear participants!,address,neutral,neutral
+1900-01-01 00:48:40.733989,1900-01-01 00:48:42.733989,Гримната на любовта,The mask of love,longing,sadness,mild
+1900-01-01 00:48:42.733989,1900-01-01 00:48:45.733989,взе новите си две жертви.,took its two new victims.,remorse,sadness,moderate
+1900-01-01 00:48:49.733989,1900-01-01 00:48:52.733989,Дните до финала са все по-малко.,The days until the final are getting fewer and fewer.,anticipation,happiness,mild
+1900-01-01 00:48:52.733989,1900-01-01 00:48:55.733989,До краят ще стигнат само най-одадените.,Only the most dedicated will reach the end.,determination,neutral,moderate
+1900-01-01 00:48:55.733989,1900-01-01 00:48:58.733989,Това да открият своята перфектна половинка.,To find their perfect other half.,hope,happiness,mild
+1900-01-01 00:48:58.733989,1900-01-01 00:49:01.733989,"И тъй като ви казах, че тази церемония ще е по-специална,","And since I told you that this ceremony will be more special,",expectation,happiness,mild
+1900-01-01 00:49:02.453989,1900-01-01 00:49:05.453989,любовният път към финала преминава на нов етап.,The path of love to the finale moves to a new stage.,anticipation,happiness,mild
+1900-01-01 00:49:05.453989,1900-01-01 00:49:08.453989,От тук нататък вие ще продължите,"From here on, you will continue",expectation,neutral,neutral
+1900-01-01 00:49:08.453989,1900-01-01 00:49:11.453989,"единствено и сам, под двойки.","Alone and by myself, with failing grades.",loneliness,sadness,moderate
+1900-01-01 00:49:11.453989,1900-01-01 00:49:14.453989,"Дами, вие сте с една повече.","Ladies, you have one more.",acknowledgment,neutral,neutral
+1900-01-01 00:49:14.453989,1900-01-01 00:49:17.453989,Една от вас ще напусне палата на любовта.,One of you will leave the palace of love.,foreboding,fear,moderate
+1900-01-01 00:49:17.453989,1900-01-01 00:49:20.453989,Още сега.,Right now.,impatience,anger,mild
+1900-01-01 00:49:20.453989,1900-01-01 00:49:23.453989,А всичко е в ръцете на мъжете.,And everything is in the hands of the men.,resignation,sadness,mild
+1900-01-01 00:49:23.453989,1900-01-01 00:49:26.453989,Индивидуалните игри ще приключат.,The individual games will end.,resignation,sadness,mild
+1900-01-01 00:49:32.453989,1900-01-01 00:49:35.453989,Вие ще трябва да дадете своята гривна.,You will have to give your bracelet.,reluctance,sadness,mild
+1900-01-01 00:49:35.453989,1900-01-01 00:49:38.453989,На вашата избраница.,To your chosen one.,dedication,neutral,neutral
+1900-01-01 00:49:38.453989,1900-01-01 00:49:41.453989,Получи това куршум в сърцето.,Take this bullet in the heart.,hostility,anger,intense
+1900-01-01 00:49:41.453989,1900-01-01 00:49:44.453989,"Днес мислих се, че те са истинска двойка.",Today I thought that they are a real couple.,reflection,neutral,mild
+1900-01-01 00:49:44.453989,1900-01-01 00:49:47.453989,Разочарован съм. Не е мъжко и не го одобрявам.,I am disappointed. It's not manly and I don't approve of it.,disappointment,sadness,moderate
+1900-01-01 00:49:47.453989,1900-01-01 00:49:50.453989,От тук до финала се играе само по-двойки.,"From here to the final, only doubles are played.",anticipation,neutral,neutral
+1900-01-01 00:49:50.453989,1900-01-01 00:49:53.453989,"Поех този риск, помислих за себе си.","I took this risk, I thought about myself.",self-reflection,neutral,mild
+1900-01-01 00:49:53.453989,1900-01-01 00:49:56.453989,Много по-добро.,Much better.,relief,happiness,mild
+1900-01-01 00:49:56.453989,1900-01-01 00:49:59.453989,Много по-добро.,Much better.,relief,happiness,mild
+1900-01-01 00:50:00.173989,1900-01-01 00:50:03.173989,Почитах този риск. Помислих за себе си.,I respected this risk. I thought about myself.,reflection,neutral,mild
+1900-01-01 00:50:03.173989,1900-01-01 00:50:06.173989,Мало повярвам в днес какви обрати правим.,I can hardly believe the twists we're making today.,amazement,surprise,moderate
+1900-01-01 00:50:06.173989,1900-01-01 00:50:09.173989,"Аз съм имал съмнение, дали да дадам гривната на нея или на Ивелина.",I have had doubts about whether to give the bracelet to her or to Ivelina.,uncertainty,fear,mild
+1900-01-01 00:50:09.173989,1900-01-01 00:50:12.173989,Ивелина просто ме манипулира.,Ivelina is just manipulating me.,resentment,anger,moderate
+1900-01-01 00:50:12.173989,1900-01-01 00:50:15.173989,"Това може би, не е моя човек.",This may not be my person.,doubt,sadness,mild

@@ -1,0 +1,954 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+1900-01-01 00:00:00,1900-01-01 00:00:04,This was a mistake!,This was a mistake!,regret,sadness,moderate
+1900-01-01 00:00:04,1900-01-01 00:00:06,Shut up!,Shut up!,irritation,anger,intense
+1900-01-01 00:00:06,1900-01-01 00:00:08,horn honks,horn honks,alarm,surprise,moderate
+1900-01-01 00:00:10,1900-01-01 00:00:12,whoo!,whoo!,excitement,happiness,moderate
+1900-01-01 00:00:14,1900-01-01 00:00:16,Your mouth!,Your mouth!,annoyance,anger,mild
+1900-01-01 00:00:16,1900-01-01 00:00:18,Wow!,Wow!,amazement,surprise,moderate
+1900-01-01 00:00:18,1900-01-01 00:00:20,laughs,laughs,amusement,happiness,mild
+1900-01-01 00:00:24,1900-01-01 00:00:26,applause & cheers,applause & cheers,approval,happiness,moderate
+1900-01-01 00:00:30,1900-01-01 00:00:34,applause & cheers,applause & cheers,celebration,happiness,moderate
+1900-01-01 00:00:34,1900-01-01 00:00:38,"Hello! Thank you, I'm Greg Davis.","Hello! Thank you, I'm Greg Davis.",politeness,neutral,mild
+1900-01-01 00:00:38,1900-01-01 00:00:42,Welcome to this brand new series of Taskmaster!,Welcome to this brand new series of Taskmaster!,enthusiasm,happiness,moderate
+1900-01-01 00:00:42,1900-01-01 00:00:44,applause & cheers,applause & cheers,celebration,happiness,intense
+1900-01-01 00:00:44,1900-01-01 00:00:48,I have never felt so full of hope.,I have never felt so full of hope.,hope,happiness,intense
+1900-01-01 00:00:48,1900-01-01 00:00:50,"The tasks are new, the contestants are new,","The tasks are new, the contestants are new,",anticipation,happiness,mild
+1900-01-01 00:00:50,1900-01-01 00:00:54,"and whilst I was enjoying my single-origin espresso this morning,","and whilst I was enjoying my single-origin espresso this morning,",contentment,happiness,mild
+1900-01-01 00:00:54,1900-01-01 00:00:58,they were being shaved down and put through our 12-point hygiene programme.,they were being shaved down and put through our 12-point hygiene programme.,detachment,neutral,neutral
+1900-01-01 00:00:58,1900-01-01 00:01:02,"Ready for battle, so they all smell just great, for now.","Ready for battle, so they all smell just great, for now.",anticipation,happiness,mild
+1900-01-01 00:01:02,1900-01-01 00:01:06,"So let's meet the new recruits, ready to risk it all","So let's meet the new recruits, ready to risk it all",anticipation,happiness,moderate
+1900-01-01 00:01:06,1900-01-01 00:01:10,to take home Daddy's golden head.,to take home Daddy's golden head.,longing,sadness,moderate
+1900-01-01 00:01:10,1900-01-01 00:01:13,Daddy's golden head of destiny!,Daddy's golden head of destiny!,admiration,happiness,moderate
+1900-01-01 00:01:13,1900-01-01 00:01:16,It's a sentence I forgot I wrote.,It's a sentence I forgot I wrote.,nostalgia,surprise,mild
+1900-01-01 00:01:16,1900-01-01 00:01:18,Please welcome...,Please welcome...,anticipation,happiness,mild
+1900-01-01 00:01:18,1900-01-01 00:01:20,Fatiha El Ghori!,Fatiha El Ghori!,neutrality,neutral,neutral
+1900-01-01 00:01:20,1900-01-01 00:01:22,applause & cheers,applause & cheers,celebration,happiness,moderate
+1900-01-01 00:01:22,1900-01-01 00:01:24,Jason Manzuka!,Jason Manzuka!,excitement,happiness,mild
+1900-01-01 00:01:24,1900-01-01 00:01:26,applause & cheers,applause & cheers,celebration,happiness,intense
+1900-01-01 00:01:27,1900-01-01 00:01:29,Rosie Ramsey!,Rosie Ramsey!,excitement,happiness,moderate
+1900-01-01 00:01:29,1900-01-01 00:01:31,applause & cheers,applause & cheers,celebration,happiness,intense
+1900-01-01 00:01:31,1900-01-01 00:01:33,And Stevie Martin!,And Stevie Martin!,excitement,happiness,moderate
+1900-01-01 00:01:33,1900-01-01 00:01:35,applause & cheers,applause & cheers,celebration,happiness,moderate
+1900-01-01 00:01:35,1900-01-01 00:01:39,"And next to me, a man who is a lifelong supporter of Liverpool Football Club","And next to me, a man who is a lifelong supporter of Liverpool Football Club",pride,happiness,mild
+1900-01-01 00:01:39,1900-01-01 00:01:43,"and tells me that the only downside to that is meeting the other fans,","and tells me that the only downside to that is meeting the other fans,",reluctance,disgust,mild
+1900-01-01 00:01:43,1900-01-01 00:01:48,who he finds to be universally stupid and physically disgusting.,who he finds to be universally stupid and physically disgusting.,contempt,disgust,intense
+1900-01-01 00:01:48,1900-01-01 00:01:50,laughter,laughter,amusement,happiness,mild
+1900-01-01 00:01:50,1900-01-01 00:01:52,It's Lily-Alex Hall!,It's Lily-Alex Hall!,excitement,happiness,moderate
+1900-01-01 00:01:52,1900-01-01 00:01:54,applause & cheers,applause & cheers,celebration,happiness,intense
+1900-01-01 00:01:55,1900-01-01 00:01:57,"Hello, everyone.","Hello, everyone.",greeting,neutral,neutral
+1900-01-01 00:01:57,1900-01-01 00:02:00,"I've designed for episode one a brand-new magic trick,","I've designed for episode one a brand-new magic trick,",pride,happiness,mild
+1900-01-01 00:02:00,1900-01-01 00:02:02,and I know you love magic. I love magic.,and I know you love magic. I love magic.,affection,happiness,mild
+1900-01-01 00:02:02,1900-01-01 00:02:05,"Well, you're going to love this magic trick. It's called the Magic Pen.","Well, you're going to love this magic trick. It's called the Magic Pen.",anticipation,happiness,mild
+1900-01-01 00:02:05,1900-01-01 00:02:07,It looks like an ordinary pen. Mm-hm.,It looks like an ordinary pen. Mm-hm.,agreement,neutral,neutral
+1900-01-01 00:02:07,1900-01-01 00:02:11,But I've signed it using the pen.,But I've signed it using the pen.,defensiveness,anger,mild
+1900-01-01 00:02:11,1900-01-01 00:02:13,How?,How?,curiosity,neutral,mild
+1900-01-01 00:02:13,1900-01-01 00:02:15,I'll tell you how.,I'll tell you how.,anticipation,neutral,mild
+1900-01-01 00:02:15,1900-01-01 00:02:16,Magic.,Magic.,wonder,surprise,mild
+1900-01-01 00:02:16,1900-01-01 00:02:18,Magic.,Magic.,wonder,surprise,mild
+1900-01-01 00:02:18,1900-01-01 00:02:20,Magic. The Magic Pen.,Magic. The Magic Pen.,curiosity,surprise,mild
+1900-01-01 00:02:20,1900-01-01 00:02:22,How's it done?,How's it done?,curiosity,neutral,mild
+1900-01-01 00:02:22,1900-01-01 00:02:24,I know what you're thinking. Maybe I've used a second pen.,I know what you're thinking. Maybe I've used a second pen.,suspicion,surprise,mild
+1900-01-01 00:02:24,1900-01-01 00:02:27,"Well, look, here is another pen, also signed.","Well, look, here is another pen, also signed.",presentation,neutral,neutral
+1900-01-01 00:02:27,1900-01-01 00:02:29,How? I'll tell you how.,How? I'll tell you how.,impatience,anger,mild
+1900-01-01 00:02:29,1900-01-01 00:02:30,Magic.,Magic.,wonder,surprise,mild
+1900-01-01 00:02:30,1900-01-01 00:02:32,Magic.,Magic.,wonder,surprise,mild
+1900-01-01 00:02:32,1900-01-01 00:02:35,"Could there be another pen? Yes, but also signed.","Could there be another pen? Yes, but also signed.",uncertainty,neutral,mild
+1900-01-01 00:02:35,1900-01-01 00:02:37,Magic.,Magic.,wonder,surprise,mild
+1900-01-01 00:02:37,1900-01-01 00:02:41,"Yeah, I know the man well, and I wouldn't be surprised if there's a fourth pen.","Yeah, I know the man well, and I wouldn't be surprised if there's a fourth pen.",expectation,surprise,mild
+1900-01-01 00:02:43,1900-01-01 00:02:45,Magic.,Magic.,wonder,surprise,mild
+1900-01-01 00:02:45,1900-01-01 00:02:47,"I don't think you'd go to fifth, though.","I don't think you'd go to fifth, though.",doubt,sadness,mild
+1900-01-01 00:02:47,1900-01-01 00:02:50,"I did, actually, and I couldn't work out how to get it on this one.","I did, actually, and I couldn't work out how to get it on this one.",frustration,sadness,mild
+1900-01-01 00:02:51,1900-01-01 00:02:53,"Anyway, that's the magic trick.","Anyway, that's the magic trick.",revelation,surprise,mild
+1900-01-01 00:02:53,1900-01-01 00:02:56,An auspicious beginning to a new season.,An auspicious beginning to a new season.,hope,happiness,mild
+1900-01-01 00:02:56,1900-01-01 00:02:58,"Series, Jason.","Series, Jason.",neutrality,neutral,neutral
+1900-01-01 00:03:00,1900-01-01 00:03:03,I'm with him. You're a guest in this country.,I'm with him. You're a guest in this country.,assertion,neutral,moderate
+1900-01-01 00:03:03,1900-01-01 00:03:06,"You'll learn our ways by hook or crook, young man.","You'll learn our ways by hook or crook, young man.",determination,anger,moderate
+1900-01-01 00:03:08,1900-01-01 00:03:11,"OK, let's have our first prize task category, please.","OK, let's have our first prize task category, please.",anticipation,happiness,mild
+1900-01-01 00:03:11,1900-01-01 00:03:14,"OK, and we're starting the series with the object","OK, and we're starting the series with the object",anticipation,happiness,mild
+1900-01-01 00:03:14,1900-01-01 00:03:17,that reminds you of school the most in a good way.,that reminds you of school the most in a good way.,nostalgia,happiness,mild
+1900-01-01 00:03:17,1900-01-01 00:03:19,We all know Greg used to be a teacher.,We all know Greg used to be a teacher.,recognition,neutral,neutral
+1900-01-01 00:03:19,1900-01-01 00:03:21,"We also know Greg has played teachers on TV,","We also know Greg has played teachers on TV,",recognition,neutral,neutral
+1900-01-01 00:03:21,1900-01-01 00:03:24,"and as the taskmaster, he's sort of like a head teacher.","and as the taskmaster, he's sort of like a head teacher.",description,neutral,neutral
+1900-01-01 00:03:24,1900-01-01 00:03:26,"So, yes, Greg's got range.","So, yes, Greg's got range.",admiration,happiness,mild
+1900-01-01 00:03:26,1900-01-01 00:03:28,Five points...,Five points...,anticipation,surprise,mild
+1900-01-01 00:03:28,1900-01-01 00:03:30,I've not got range!,I've not got range!,frustration,sadness,moderate
+1900-01-01 00:03:30,1900-01-01 00:03:33,I'm amazed you're in showbiz.,I'm amazed you're in showbiz.,admiration,surprise,moderate
+1900-01-01 00:03:34,1900-01-01 00:03:37,You should be at most an assistant bank manager.,You should be at most an assistant bank manager.,condescension,anger,moderate
+1900-01-01 00:03:40,1900-01-01 00:03:43,"So, five points will be gifted to the bringer of the item Greg likes best,","So, five points will be gifted to the bringer of the item Greg likes best,",anticipation,happiness,mild
+1900-01-01 00:03:43,1900-01-01 00:03:46,and the winner of the episode will take home all five prizes,and the winner of the episode will take home all five prizes,anticipation,happiness,mild
+1900-01-01 00:03:46,1900-01-01 00:03:49,"in a great big school satchel. Peace out, men.","in a great big school satchel. Peace out, men.",farewell,happiness,mild
+1900-01-01 00:03:49,1900-01-01 00:03:52,"OK, Fatiha, welcome to Taskmaster. What have you brought me?","OK, Fatiha, welcome to Taskmaster. What have you brought me?",curiosity,neutral,mild
+1900-01-01 00:03:52,1900-01-01 00:03:54,"So, I brought in a golf club.","So, I brought in a golf club.",anticipation,neutral,neutral
+1900-01-01 00:03:54,1900-01-01 00:03:58,Here it is. That reminds her of school the most in a good way.,Here it is. That reminds her of school the most in a good way.,nostalgia,happiness,mild
+1900-01-01 00:03:58,1900-01-01 00:04:01,"As a kid, I used to be really naughty, and my mum had enough,","As a kid, I used to be really naughty, and my mum had enough,",reminiscence,neutral,mild
+1900-01-01 00:04:01,1900-01-01 00:04:04,"so she came up the school, and she goes to the teacher,","so she came up the school, and she goes to the teacher,",recollection,neutral,neutral
+1900-01-01 00:04:04,1900-01-01 00:04:06,"if Fatiha keeps on playing up, hit her.","if Fatiha keeps on playing up, hit her.",hostility,anger,moderate
+1900-01-01 00:04:06,1900-01-01 00:04:08,"And then he got this thing,","And then he got this thing,",curiosity,surprise,mild
+1900-01-01 00:04:08,1900-01-01 00:04:11,"and he put it as if he's going to do a golf move, and then...","and he put it as if he's going to do a golf move, and then...",anticipation,surprise,mild
+1900-01-01 00:04:11,1900-01-01 00:04:14,"And he would hit you with a golf club? No, he would pretend to.","And he would hit you with a golf club? No, he would pretend to.",apprehension,fear,mild
+1900-01-01 00:04:14,1900-01-01 00:04:16,Are you mad? Am I mad?,Are you mad? Am I mad?,confusion,surprise,moderate
+1900-01-01 00:04:18,1900-01-01 00:04:20,"No, he would pretend to, so he'd, like,","No, he would pretend to, so he'd, like,",deception,neutral,neutral
+1900-01-01 00:04:20,1900-01-01 00:04:22,try to scare me into being a good girl.,try to scare me into being a good girl.,defiance,anger,mild
+1900-01-01 00:04:22,1900-01-01 00:04:25,"So, the thing that you brought in that reminds you of school","So, the thing that you brought in that reminds you of school",curiosity,neutral,mild
+1900-01-01 00:04:25,1900-01-01 00:04:28,in a good way is a golf club that your teacher used to threaten you with.,in a good way is a golf club that your teacher used to threaten you with.,irony,surprise,mild
+1900-01-01 00:04:28,1900-01-01 00:04:31,"Yeah, cos I never got hit, so that's a good thing. Ah!","Yeah, cos I never got hit, so that's a good thing. Ah!",relief,happiness,moderate
+1900-01-01 00:04:32,1900-01-01 00:04:34,The glass is half full.,The glass is half full.,optimism,happiness,mild
+1900-01-01 00:04:35,1900-01-01 00:04:38,"Jason, what thing did you bring in to represent the good times?","Jason, what thing did you bring in to represent the good times?",curiosity,neutral,mild
+1900-01-01 00:04:38,1900-01-01 00:04:42,"This, for me, was something that was ubiquitous in my high school.","This, for me, was something that was ubiquitous in my high school.",nostalgia,neutral,mild
+1900-01-01 00:04:42,1900-01-01 00:04:45,"It is a map, but it's the kind of map that was mounted","It is a map, but it's the kind of map that was mounted",description,neutral,neutral
+1900-01-01 00:04:45,1900-01-01 00:04:48,"on the blackboard that you pulled down like this. Oh, sweet.","on the blackboard that you pulled down like this. Oh, sweet.",appreciation,happiness,mild
+1900-01-01 00:04:48,1900-01-01 00:04:50,"Right? See, I thought you might like that.","Right? See, I thought you might like that.",validation,happiness,mild
+1900-01-01 00:04:50,1900-01-01 00:04:53,"Here it is. Oh, yeah. Oh, yeah, nice.","Here it is. Oh, yeah. Oh, yeah, nice.",satisfaction,happiness,mild
+1900-01-01 00:04:53,1900-01-01 00:04:55,"I mean, how satisfying is that? That's nice.","I mean, how satisfying is that? That's nice.",satisfaction,happiness,moderate
+1900-01-01 00:04:55,1900-01-01 00:04:58,If I could just imagine myself in the world...,If I could just imagine myself in the world...,longing,sadness,mild
+1900-01-01 00:04:58,1900-01-01 00:05:01,"So, your childhood imagination just soared?","So, your childhood imagination just soared?",curiosity,surprise,mild
+1900-01-01 00:05:01,1900-01-01 00:05:05,Just wishing that I could get out and get here onto this stage.,Just wishing that I could get out and get here onto this stage.,longing,sadness,moderate
+1900-01-01 00:05:05,1900-01-01 00:05:08,Wow. It's both heart-warming and tragic.,Wow. It's both heart-warming and tragic.,bittersweetness,sadness,moderate
+1900-01-01 00:05:09,1900-01-01 00:05:12,"Who's next? Oh, I've got some facts about America, if you want.","Who's next? Oh, I've got some facts about America, if you want.",readiness,neutral,mild
+1900-01-01 00:05:12,1900-01-01 00:05:13,No facts.,No facts.,dismissal,neutral,neutral
+1900-01-01 00:05:14,1900-01-01 00:05:15,Matthew?,Matthew?,curiosity,neutral,neutral
+1900-01-01 00:05:15,1900-01-01 00:05:19,I have brought the TV trolley.,I have brought the TV trolley.,satisfaction,happiness,mild
+1900-01-01 00:05:19,1900-01-01 00:05:21,"Oh, yes!","Oh, yes!",enthusiasm,happiness,intense
+1900-01-01 00:05:21,1900-01-01 00:05:23,Another blinding move.,Another blinding move.,admiration,happiness,moderate
+1900-01-01 00:05:23,1900-01-01 00:05:25,This is sweet nostalgia.,This is sweet nostalgia.,nostalgia,happiness,mild
+1900-01-01 00:05:25,1900-01-01 00:05:30,"When this bad boy came out, you knew you were in for 45 minutes","When this bad boy came out, you knew you were in for 45 minutes",nostalgia,happiness,mild
+1900-01-01 00:05:30,1900-01-01 00:05:37,"of watching a probably late 70s, early 80s old episode of Equinox.","of watching a probably late 70s, early 80s old episode of Equinox.",nostalgia,happiness,mild
+1900-01-01 00:05:38,1900-01-01 00:05:39,Science documentary.,Science documentary.,neutrality,neutral,neutral
+1900-01-01 00:05:39,1900-01-01 00:05:41,And you would ignore the educational content,And you would ignore the educational content,disapproval,anger,mild
+1900-01-01 00:05:41,1900-01-01 00:05:44,and you would just be sort of laughing at the fashion.,and you would just be sort of laughing at the fashion.,amusement,happiness,mild
+1900-01-01 00:05:44,1900-01-01 00:05:47,"Well, having been a teacher, I can give you a bit of a glance","Well, having been a teacher, I can give you a bit of a glance",confidence,neutral,mild
+1900-01-01 00:05:47,1900-01-01 00:05:49,behind the magician's curtain here.,behind the magician's curtain here.,curiosity,surprise,mild
+1900-01-01 00:05:49,1900-01-01 00:05:52,Because normally you would see the film or the documentary,Because normally you would see the film or the documentary,expectation,neutral,neutral
+1900-01-01 00:05:52,1900-01-01 00:05:54,"on a Friday, and the reason for that is the teachers","on a Friday, and the reason for that is the teachers",explanation,neutral,neutral
+1900-01-01 00:05:54,1900-01-01 00:05:56,have all been to the pub.,have all been to the pub.,nostalgia,happiness,mild
+1900-01-01 00:05:56,1900-01-01 00:05:59,"And I'm proud to tell you, I did a five pint lunch.","And I'm proud to tell you, I did a five pint lunch.",pride,happiness,moderate
+1900-01-01 00:06:03,1900-01-01 00:06:04,Every Friday?,Every Friday?,curiosity,surprise,mild
+1900-01-01 00:06:04,1900-01-01 00:06:06,"And it was Guinness, too, so I was...","And it was Guinness, too, so I was...",nostalgia,happiness,mild
+1900-01-01 00:06:07,1900-01-01 00:06:08,Have it.,Have it.,impatience,anger,mild
+1900-01-01 00:06:10,1900-01-01 00:06:12,"Thank you, I like your trolley.","Thank you, I like your trolley.",appreciation,happiness,mild
+1900-01-01 00:06:12,1900-01-01 00:06:15,"I mean, I've got to say, the golf club's looking less and less appealing.","I mean, I've got to say, the golf club's looking less and less appealing.",disinterest,disgust,mild
+1900-01-01 00:06:17,1900-01-01 00:06:18,"Rosie, welcome.","Rosie, welcome.",warmth,happiness,mild
+1900-01-01 00:06:18,1900-01-01 00:06:19,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:06:19,1900-01-01 00:06:20,What have you brought in?,What have you brought in?,curiosity,neutral,mild
+1900-01-01 00:06:20,1900-01-01 00:06:22,I've brought me school dinner.,I've brought me school dinner.,contentment,happiness,mild
+1900-01-01 00:06:22,1900-01-01 00:06:23,Oh!,Oh!,surprise,surprise,mild
+1900-01-01 00:06:23,1900-01-01 00:06:25,So that's chicken with gravy.,So that's chicken with gravy.,acceptance,neutral,neutral
+1900-01-01 00:06:25,1900-01-01 00:06:26,Is it?,Is it?,doubt,surprise,mild
+1900-01-01 00:06:27,1900-01-01 00:06:30,The TV should not stand up.,The TV should not stand up.,concern,fear,mild
+1900-01-01 00:06:30,1900-01-01 00:06:33,It's all the way to the left next to the brown turd.,It's all the way to the left next to the brown turd.,disdain,disgust,mild
+1900-01-01 00:06:33,1900-01-01 00:06:35,"Oh, that's stuffing.","Oh, that's stuffing.",recognition,surprise,mild
+1900-01-01 00:06:35,1900-01-01 00:06:37,"Yeah, it's on the same thing as the main.","Yeah, it's on the same thing as the main.",agreement,neutral,neutral
+1900-01-01 00:06:37,1900-01-01 00:06:38,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:06:38,1900-01-01 00:06:39,So if E could go in your...,So if E could go in your...,curiosity,neutral,mild
+1900-01-01 00:06:39,1900-01-01 00:06:41,"That's all right, it all goes in the same stomach.","That's all right, it all goes in the same stomach.",acceptance,neutral,mild
+1900-01-01 00:06:41,1900-01-01 00:06:42,Bold.,Bold.,confidence,happiness,mild
+1900-01-01 00:06:42,1900-01-01 00:06:43,This is good.,This is good.,satisfaction,happiness,mild
+1900-01-01 00:06:43,1900-01-01 00:06:45,"Stevie, school, good times?","Stevie, school, good times?",nostalgia,happiness,mild
+1900-01-01 00:06:45,1900-01-01 00:06:50,"No, but I found, like, a sort of cultural cachet in my school,","No, but I found, like, a sort of cultural cachet in my school,",pride,happiness,mild
+1900-01-01 00:06:50,1900-01-01 00:06:52,which involves the prize task.,which involves the prize task.,anticipation,happiness,mild
+1900-01-01 00:06:52,1900-01-01 00:06:53,"Right, cultural cachet.","Right, cultural cachet.",acknowledgment,neutral,neutral
+1900-01-01 00:06:53,1900-01-01 00:06:54,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:06:54,1900-01-01 00:06:56,Is it hold it down to get the E acute?,Is it hold it down to get the E acute?,curiosity,neutral,neutral
+1900-01-01 00:06:59,1900-01-01 00:07:00,Stay with me.,Stay with me.,longing,sadness,moderate
+1900-01-01 00:07:03,1900-01-01 00:07:04,It is.,It is.,certainty,neutral,neutral
+1900-01-01 00:07:06,1900-01-01 00:07:07,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:07:09,1900-01-01 00:07:11,"So, scented gel pens.","So, scented gel pens.",nostalgia,happiness,mild
+1900-01-01 00:07:11,1900-01-01 00:07:14,So what people would do is draw their name,So what people would do is draw their name,explanation,neutral,neutral
+1900-01-01 00:07:14,1900-01-01 00:07:16,"for the person they were going out with,","for the person they were going out with,",consideration,neutral,neutral
+1900-01-01 00:07:16,1900-01-01 00:07:18,and then everyone would just walk around,and then everyone would just walk around,resignation,neutral,mild
+1900-01-01 00:07:18,1900-01-01 00:07:20,smelling the back of their hand all day.,smelling the back of their hand all day.,curiosity,neutral,mild
+1900-01-01 00:07:20,1900-01-01 00:07:23,"But the cultural cachet was that my name begins with S,","But the cultural cachet was that my name begins with S,",pride,happiness,mild
+1900-01-01 00:07:23,1900-01-01 00:07:25,"so I could do the Superman S thing, which was...","so I could do the Superman S thing, which was...",nostalgia,happiness,mild
+1900-01-01 00:07:25,1900-01-01 00:07:27,Do you know the Superman S thing?,Do you know the Superman S thing?,curiosity,neutral,mild
+1900-01-01 00:07:27,1900-01-01 00:07:28,"Yes, of course.","Yes, of course.",agreement,neutral,neutral
+1900-01-01 00:07:28,1900-01-01 00:07:29,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:07:29,1900-01-01 00:07:31,You said that you were in your 70s or something.,You said that you were in your 70s or something.,curiosity,neutral,neutral
+1900-01-01 00:07:31,1900-01-01 00:07:32,I don't know.,I don't know.,uncertainty,neutral,neutral
+1900-01-01 00:07:32,1900-01-01 00:07:34,"They had Superman, didn't they?","They had Superman, didn't they?",curiosity,neutral,mild
+1900-01-01 00:07:34,1900-01-01 00:07:35,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:07:37,1900-01-01 00:07:38,I'm not Victorian.,I'm not Victorian.,defensiveness,anger,mild
+1900-01-01 00:07:38,1900-01-01 00:07:39,Sorry.,Sorry.,remorse,sadness,mild
+1900-01-01 00:07:39,1900-01-01 00:07:40,"Sorry, yes, yes.","Sorry, yes, yes.",apology,sadness,mild
+1900-01-01 00:07:40,1900-01-01 00:07:42,"Five objects there, Greg.","Five objects there, Greg.",neutrality,neutral,neutral
+1900-01-01 00:07:42,1900-01-01 00:07:44,What reminds you of school in the least good way?,What reminds you of school in the least good way?,discomfort,disgust,mild
+1900-01-01 00:07:44,1900-01-01 00:07:47,"Well, obviously, being hit with a golf club.","Well, obviously, being hit with a golf club.",resentment,anger,moderate
+1900-01-01 00:07:47,1900-01-01 00:07:49,"One point to Fatty. Well done, we're off the mark.","One point to Fatty. Well done, we're off the mark.",satisfaction,happiness,mild
+1900-01-01 00:07:49,1900-01-01 00:07:51,"I guess I have to judge it on the things that made me go,","I guess I have to judge it on the things that made me go,",contemplation,neutral,mild
+1900-01-01 00:07:51,1900-01-01 00:07:53,"ah, the most, so I have to give Stevie two points,","ah, the most, so I have to give Stevie two points,",resignation,neutral,mild
+1900-01-01 00:07:53,1900-01-01 00:07:55,because gel pens are a little bit new for me.,because gel pens are a little bit new for me.,uncertainty,fear,mild
+1900-01-01 00:07:55,1900-01-01 00:07:56,Two to Stevie.,Two to Stevie.,neutrality,neutral,neutral
+1900-01-01 00:07:56,1900-01-01 00:07:58,Three to the school dinner.,Three to the school dinner.,neutrality,neutral,neutral
+1900-01-01 00:07:58,1900-01-01 00:07:59,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:07:59,1900-01-01 00:08:01,For no other reason than we need to move on.,For no other reason than we need to move on.,resignation,sadness,mild
+1900-01-01 00:08:01,1900-01-01 00:08:02,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:08:03,1900-01-01 00:08:05,"I love the VHS trolley,","I love the VHS trolley,",affection,happiness,mild
+1900-01-01 00:08:05,1900-01-01 00:08:08,but it also slightly reminds me of my own teaching days.,but it also slightly reminds me of my own teaching days.,nostalgia,happiness,mild
+1900-01-01 00:08:08,1900-01-01 00:08:10,I love the romance of the map.,I love the romance of the map.,affection,happiness,mild
+1900-01-01 00:08:10,1900-01-01 00:08:12,"So, five points to Jason, four points to Matthew.","So, five points to Jason, four points to Matthew.",impartiality,neutral,neutral
+1900-01-01 00:08:12,1900-01-01 00:08:14,"Well done, Jason, that's it, there's five points.","Well done, Jason, that's it, there's five points.",pride,happiness,mild
+1900-01-01 00:08:17,1900-01-01 00:08:19,"Right, let's get going. OK.","Right, let's get going. OK.",readiness,neutral,mild
+1900-01-01 00:08:19,1900-01-01 00:08:23,"Well, hands down and heads up as we kick off proceedings in the lab.","Well, hands down and heads up as we kick off proceedings in the lab.",anticipation,happiness,mild
+1900-01-01 00:08:32,1900-01-01 00:08:33,MUSIC PLAYS,MUSIC PLAYS,neutrality,neutral,neutral
+1900-01-01 00:08:37,1900-01-01 00:08:38,"Hello, hello, hello.","Hello, hello, hello.",greeting,neutral,neutral
+1900-01-01 00:08:38,1900-01-01 00:08:40,Fancy seeing you here.,Fancy seeing you here.,curiosity,surprise,mild
+1900-01-01 00:08:42,1900-01-01 00:08:43,Jason.,Jason.,neutrality,neutral,neutral
+1900-01-01 00:08:43,1900-01-01 00:08:44,Alex.,Alex.,neutrality,neutral,neutral
+1900-01-01 00:08:47,1900-01-01 00:08:48,Hi.,Hi.,greeting,neutral,neutral
+1900-01-01 00:08:48,1900-01-01 00:08:49,Excellent entrance.,Excellent entrance.,admiration,happiness,mild
+1900-01-01 00:08:49,1900-01-01 00:08:50,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:08:56,1900-01-01 00:08:57,Is this the lab?,Is this the lab?,uncertainty,surprise,mild
+1900-01-01 00:08:59,1900-01-01 00:09:01,"Wait, am I in the wrong room?","Wait, am I in the wrong room?",confusion,surprise,moderate
+1900-01-01 00:09:01,1900-01-01 00:09:03,"It's the lab, isn't it?","It's the lab, isn't it?",suspicion,fear,mild
+1900-01-01 00:09:05,1900-01-01 00:09:06,Bit weird.,Bit weird.,unease,surprise,mild
+1900-01-01 00:09:06,1900-01-01 00:09:07,I'm going to read this.,I'm going to read this.,determination,neutral,neutral
+1900-01-01 00:09:07,1900-01-01 00:09:08,Not wasting any time.,Not wasting any time.,determination,neutral,mild
+1900-01-01 00:09:08,1900-01-01 00:09:09,Right.,Right.,agreement,neutral,neutral
+1900-01-01 00:09:09,1900-01-01 00:09:10,Hello.,Hello.,greeting,neutral,neutral
+1900-01-01 00:09:10.715986,1900-01-01 00:09:13.715986,Stevie? Yes. Did you get lost? I went to the wrong room.,Stevie? Yes. Did you get lost? I went to the wrong room.,confusion,surprise,mild
+1900-01-01 00:09:14.715986,1900-01-01 00:09:15.715986,Let's go.,Let's go.,readiness,happiness,mild
+1900-01-01 00:09:17.715986,1900-01-01 00:09:19.715986,"Put your hands on the hands,","Put your hands on the hands,",instruction,neutral,neutral
+1900-01-01 00:09:19.715986,1900-01-01 00:09:23.715986,shut your eyes and keep them shut until you hear the whistle.,shut your eyes and keep them shut until you hear the whistle.,anticipation,fear,mild
+1900-01-01 00:09:23.715986,1900-01-01 00:09:26.715986,"The time starts now. Put your hands on the hands. Yes, please.","The time starts now. Put your hands on the hands. Yes, please.",readiness,neutral,neutral
+1900-01-01 00:09:26.715986,1900-01-01 00:09:28.715986,"Oh, I'm scared. OK.","Oh, I'm scared. OK.",apprehension,fear,moderate
+1900-01-01 00:09:32.715986,1900-01-01 00:09:34.715986,"Are they shut? Yeah, they're shut.","Are they shut? Yeah, they're shut.",reassurance,neutral,mild
+1900-01-01 00:09:35.715986,1900-01-01 00:09:36.715986,Marvellous.,Marvellous.,admiration,happiness,mild
+1900-01-01 00:09:36.715986,1900-01-01 00:09:38.715986,"Oh, God.","Oh, God.",dread,fear,moderate
+1900-01-01 00:09:39.715986,1900-01-01 00:09:41.715986,"Oi, don't make me look silly, innit?","Oi, don't make me look silly, innit?",defensiveness,anger,mild
+1900-01-01 00:09:41.715986,1900-01-01 00:09:43.715986,I wouldn't dream of it.,I wouldn't dream of it.,reassurance,neutral,mild
+1900-01-01 00:09:43.715986,1900-01-01 00:09:44.715986,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:09:46.715986,1900-01-01 00:09:48.715986,SHE LAUGHS,SHE LAUGHS,amusement,happiness,moderate
+1900-01-01 00:09:48.715986,1900-01-01 00:09:51.715986,"Can I open my eyes now? Yes, if you've heard the whistle.","Can I open my eyes now? Yes, if you've heard the whistle.",curiosity,neutral,mild
+1900-01-01 00:09:53.715986,1900-01-01 00:09:55.715986,SHE SCREAMS,SHE SCREAMS,alarm,fear,intense
+1900-01-01 00:09:55.715986,1900-01-01 00:09:57.715986,SHE LAUGHS,SHE LAUGHS,amusement,happiness,moderate
+1900-01-01 00:09:57.715986,1900-01-01 00:09:59.715986,What?! What is happening?!,What?! What is happening?!,confusion,surprise,intense
+1900-01-01 00:09:59.715986,1900-01-01 00:10:01.715986,"Yeah, that's what I thought.","Yeah, that's what I thought.",validation,neutral,mild
+1900-01-01 00:10:01.715986,1900-01-01 00:10:03.715986,Two jars of piss.,Two jars of piss.,disgust,disgust,moderate
+1900-01-01 00:10:04.715986,1900-01-01 00:10:06.715986,You can put the glasses on again if you want.,You can put the glasses on again if you want.,permission,neutral,neutral
+1900-01-01 00:10:06.715986,1900-01-01 00:10:08.715986,Son of a bitch.,Son of a bitch.,frustration,anger,moderate
+1900-01-01 00:10:08.715986,1900-01-01 00:10:10.715986,"OK, you can read the next part of the task now.","OK, you can read the next part of the task now.",readiness,neutral,neutral
+1900-01-01 00:10:10.715986,1900-01-01 00:10:12.715986,Are you taking a mick? How am I going to do that?,Are you taking a mick? How am I going to do that?,frustration,anger,moderate
+1900-01-01 00:10:15.715986,1900-01-01 00:10:17.715986,"Oh, I hate this.","Oh, I hate this.",aversion,anger,moderate
+1900-01-01 00:10:17.715986,1900-01-01 00:10:20.715986,Pour all the vinegar into the fish tank.,Pour all the vinegar into the fish tank.,command,neutral,neutral
+1900-01-01 00:10:20.715986,1900-01-01 00:10:22.715986,Fastest wins.,Fastest wins.,competition,neutral,neutral
+1900-01-01 00:10:22.715986,1900-01-01 00:10:24.715986,For every millimetre spilled.,For every millimetre spilled.,resentment,anger,mild
+1900-01-01 00:10:24.715986,1900-01-01 00:10:26.715986,One second will be added to your time.,One second will be added to your time.,annoyance,anger,mild
+1900-01-01 00:10:26.715986,1900-01-01 00:10:29.715986,Your time starts when you heard the whistle. OK.,Your time starts when you heard the whistle. OK.,instruction,neutral,neutral
+1900-01-01 00:10:29.715986,1900-01-01 00:10:31.715986,"Alex, where's the fish tank?","Alex, where's the fish tank?",curiosity,neutral,neutral
+1900-01-01 00:10:31.715986,1900-01-01 00:10:33.715986,"Let me guess, it's underneath me?","Let me guess, it's underneath me?",suspicion,surprise,mild
+1900-01-01 00:10:34.715986,1900-01-01 00:10:36.715986,Is that a fish tank?,Is that a fish tank?,curiosity,surprise,mild
+1900-01-01 00:10:36.715986,1900-01-01 00:10:38.715986,Is this a fish tank?,Is this a fish tank?,curiosity,neutral,neutral
+1900-01-01 00:10:38.715986,1900-01-01 00:10:40.715986,APPLAUSE,APPLAUSE,approval,happiness,moderate
+1900-01-01 00:10:43.715986,1900-01-01 00:10:45.715986,"Good. Fatia said,","Good. Fatia said,",approval,happiness,mild
+1900-01-01 00:10:45.715986,1900-01-01 00:10:47.715986,"Oi, don't make me look stupid, innit?","Oi, don't make me look stupid, innit?",defensiveness,anger,moderate
+1900-01-01 00:10:47.715986,1900-01-01 00:10:49.715986,"And all I've written is,","And all I've written is,",self-doubt,sadness,mild
+1900-01-01 00:10:49.715986,1900-01-01 00:10:51.715986,"You have come to the wrong show, my friend.","You have come to the wrong show, my friend.",dismissal,disgust,mild
+1900-01-01 00:10:54.715986,1900-01-01 00:10:57.715986,"She was furious from the moment we said, Shut your eyes.","She was furious from the moment we said, Shut your eyes.",resentment,anger,intense
+1900-01-01 00:10:57.715986,1900-01-01 00:10:59.715986,"Yeah, that's how I am, honestly.","Yeah, that's how I am, honestly.",acceptance,neutral,mild
+1900-01-01 00:10:59.715986,1900-01-01 00:11:02.715986,Once I went to the shop and they ran out of the chocolate I wanted,Once I went to the shop and they ran out of the chocolate I wanted,disappointment,sadness,mild
+1900-01-01 00:11:02.715986,1900-01-01 00:11:04.715986,and I called the police.,and I called the police.,alarm,fear,moderate
+1900-01-01 00:11:04.715986,1900-01-01 00:11:07.715986,You reported him because he hadn't kept up to speed,You reported him because he hadn't kept up to speed,resentment,anger,moderate
+1900-01-01 00:11:07.715986,1900-01-01 00:11:09.715986,with his chocolate supply? Yeah.,with his chocolate supply? Yeah.,curiosity,neutral,mild
+1900-01-01 00:11:09.715986,1900-01-01 00:11:11.715986,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:11:11.715986,1900-01-01 00:11:14.715986,"Well, we begin with Fatia and Jason.","Well, we begin with Fatia and Jason.",anticipation,neutral,neutral
+1900-01-01 00:11:14.715986,1900-01-01 00:11:16.715986,And Matt.,And Matt.,neutrality,neutral,neutral
+1900-01-01 00:11:16.715986,1900-01-01 00:11:18.715986,And Stevie.,And Stevie.,neutrality,neutral,neutral
+1900-01-01 00:11:18.715986,1900-01-01 00:11:20.715986,And that's it.,And that's it.,finality,neutral,neutral
+1900-01-01 00:11:20.715986,1900-01-01 00:11:22.715986,"Sorry, Rosie, here we go.","Sorry, Rosie, here we go.",apology,sadness,mild
+1900-01-01 00:11:25.715986,1900-01-01 00:11:27.715986,Laughing doesn't help.,Laughing doesn't help.,frustration,sadness,moderate
+1900-01-01 00:11:29.715986,1900-01-01 00:11:31.715986,"Oh, I can't...","Oh, I can't...",hesitation,fear,moderate
+1900-01-01 00:11:32.715986,1900-01-01 00:11:34.715986,What happens if it's smashed?,What happens if it's smashed?,curiosity,neutral,mild
+1900-01-01 00:11:38.715986,1900-01-01 00:11:40.715986,Ooh.,Ooh.,curiosity,surprise,mild
+1900-01-01 00:11:40.715986,1900-01-01 00:11:42.715986,It's going to take some time.,It's going to take some time.,resignation,sadness,mild
+1900-01-01 00:11:42.715986,1900-01-01 00:11:45.715986,And I haven't thought through what happens when I get to the edge.,And I haven't thought through what happens when I get to the edge.,uncertainty,fear,moderate
+1900-01-01 00:11:46.715986,1900-01-01 00:11:48.715986,Your fingers bend the wrong way.,Your fingers bend the wrong way.,unease,disgust,moderate
+1900-01-01 00:11:48.715986,1900-01-01 00:11:50.715986,Which way up are they?,Which way up are they?,confusion,surprise,mild
+1900-01-01 00:11:50.715986,1900-01-01 00:11:52.715986,That's amazing.,That's amazing.,admiration,happiness,moderate
+1900-01-01 00:11:52.715986,1900-01-01 00:11:54.715986,Don't start!,Don't start!,irritation,anger,moderate
+1900-01-01 00:11:54.715986,1900-01-01 00:11:56.715986,"Don't start, Matt.","Don't start, Matt.",irritation,anger,mild
+1900-01-01 00:11:56.715986,1900-01-01 00:11:58.715986,My assumption is I can... Whoa.,My assumption is I can... Whoa.,uncertainty,surprise,mild
+1900-01-01 00:11:58.715986,1900-01-01 00:12:00.715986,Now what?,Now what?,uncertainty,fear,mild
+1900-01-01 00:12:03.715986,1900-01-01 00:12:05.715986,"Come on, you.","Come on, you.",encouragement,happiness,mild
+1900-01-01 00:12:06.715986,1900-01-01 00:12:08.715986,"Why are you laughing, bro?","Why are you laughing, bro?",curiosity,neutral,mild
+1900-01-01 00:12:14.715986,1900-01-01 00:12:16.715986,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:12:20.715986,1900-01-01 00:12:22.715986,Right.,Right.,agreement,neutral,neutral
+1900-01-01 00:12:22.715986,1900-01-01 00:12:24.715986,Now we're cooking.,Now we're cooking.,enthusiasm,happiness,moderate
+1900-01-01 00:12:25.715986,1900-01-01 00:12:27.715986,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:12:27.715986,1900-01-01 00:12:29.715986,Perfect.,Perfect.,satisfaction,happiness,mild
+1900-01-01 00:12:29.715986,1900-01-01 00:12:31.715986,See you in a minute. We're going to follow you.,See you in a minute. We're going to follow you.,expectation,neutral,mild
+1900-01-01 00:12:31.715986,1900-01-01 00:12:33.715986,Of course you're going to follow me.,Of course you're going to follow me.,expectation,neutral,mild
+1900-01-01 00:12:35.715986,1900-01-01 00:12:37.715986,It's all science-y in here.,It's all science-y in here.,curiosity,neutral,mild
+1900-01-01 00:12:37.715986,1900-01-01 00:12:39.715986,"This season's theme, science.","This season's theme, science.",anticipation,neutral,neutral
+1900-01-01 00:12:39.715986,1900-01-01 00:12:41.715986,"Oh, God.","Oh, God.",dread,fear,moderate
+1900-01-01 00:12:45.715986,1900-01-01 00:12:47.715986,It's probably in the shed.,It's probably in the shed.,uncertainty,neutral,mild
+1900-01-01 00:12:47.715986,1900-01-01 00:12:49.715986,"Fish tank, fish tank, fish tank.","Fish tank, fish tank, fish tank.",neutrality,neutral,neutral
+1900-01-01 00:12:49.715986,1900-01-01 00:12:51.715986,Pour the vinegar in the fish tank.,Pour the vinegar in the fish tank.,command,neutral,neutral
+1900-01-01 00:12:51.715986,1900-01-01 00:12:53.715986,"If I don't find it soon, I'm going to drink it!","If I don't find it soon, I'm going to drink it!",impatience,anger,moderate
+1900-01-01 00:12:53.715986,1900-01-01 00:12:55.715986,I'm either going to hate you or I'm going to hate myself.,I'm either going to hate you or I'm going to hate myself.,resentment,anger,intense
+1900-01-01 00:12:55.715986,1900-01-01 00:12:57.715986,"OK, well, I hope it's you, in a way.","OK, well, I hope it's you, in a way.",hope,happiness,mild
+1900-01-01 00:12:57.715986,1900-01-01 00:12:59.715986,This is a tank.,This is a tank.,neutrality,neutral,neutral
+1900-01-01 00:12:59.715986,1900-01-01 00:13:01.715986,"No, it's not a tank.","No, it's not a tank.",denial,neutral,neutral
+1900-01-01 00:13:01.715986,1900-01-01 00:13:03.715986,It's a submarine.,It's a submarine.,neutrality,neutral,neutral
+1900-01-01 00:13:03.715986,1900-01-01 00:13:05.715986,All right.,All right.,acceptance,neutral,neutral
+1900-01-01 00:13:05.715986,1900-01-01 00:13:07.715986,Have I lost my mind?,Have I lost my mind?,confusion,fear,moderate
+1900-01-01 00:13:09.715986,1900-01-01 00:13:11.715986,"Oh, you're taking a piss, bruv.","Oh, you're taking a piss, bruv.",annoyance,anger,mild
+1900-01-01 00:13:11.715986,1900-01-01 00:13:13.715986,What's this?,What's this?,curiosity,surprise,mild
+1900-01-01 00:13:13.715986,1900-01-01 00:13:15.715986,What does it look like?,What does it look like?,curiosity,neutral,mild
+1900-01-01 00:13:15.715986,1900-01-01 00:13:17.715986,You fucking assholes.,You fucking assholes.,contempt,anger,intense
+1900-01-01 00:13:17.715986,1900-01-01 00:13:19.715986,Wait.,Wait.,impatience,neutral,mild
+1900-01-01 00:13:19.715986,1900-01-01 00:13:21.715986,Oh! Fish tank!,Oh! Fish tank!,excitement,surprise,moderate
+1900-01-01 00:13:23.715986,1900-01-01 00:13:25.715986,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:13:27.715986,1900-01-01 00:13:29.715986,"Oh, fuck.","Oh, fuck.",frustration,anger,moderate
+1900-01-01 00:13:29.715986,1900-01-01 00:13:31.715986,I just spilt some.,I just spilt some.,annoyance,anger,mild
+1900-01-01 00:13:31.715986,1900-01-01 00:13:33.715986,This is pouring everywhere.,This is pouring everywhere.,frustration,anger,moderate
+1900-01-01 00:13:35.715986,1900-01-01 00:13:37.715986,"Ooh, OK.","Ooh, OK.",acceptance,neutral,mild
+1900-01-01 00:13:37.715986,1900-01-01 00:13:39.715986,"OK, I don't like that.","OK, I don't like that.",displeasure,disgust,mild
+1900-01-01 00:13:39.715986,1900-01-01 00:13:41.715986,Son of a bitch.,Son of a bitch.,frustration,anger,moderate
+1900-01-01 00:13:43.715986,1900-01-01 00:13:45.715986,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:13:45.715986,1900-01-01 00:13:47.715986,"Oh, this is good.","Oh, this is good.",satisfaction,happiness,mild
+1900-01-01 00:13:47.715986,1900-01-01 00:13:49.715986,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:13:49.715986,1900-01-01 00:13:51.715986,All the vinegar's in the fish tank?,All the vinegar's in the fish tank?,confusion,surprise,moderate
+1900-01-01 00:13:51.715986,1900-01-01 00:13:53.715986,All the vinegar's in the fish tank?,All the vinegar's in the fish tank?,confusion,surprise,moderate
+1900-01-01 00:13:53.715986,1900-01-01 00:13:55.715986,"Yeah, it is.","Yeah, it is.",agreement,neutral,neutral
+1900-01-01 00:13:55.715986,1900-01-01 00:13:57.715986,Done.,Done.,completion,neutral,neutral
+1900-01-01 00:13:57.715986,1900-01-01 00:13:59.715986,That was exciting.,That was exciting.,excitement,happiness,moderate
+1900-01-01 00:13:59.715986,1900-01-01 00:14:01.715986,"Yeah, for you.","Yeah, for you.",resentment,anger,mild
+1900-01-01 00:14:01.715986,1900-01-01 00:14:03.715986,"You're not the one that smells like a chip shop now, innit?","You're not the one that smells like a chip shop now, innit?",teasing,happiness,mild
+1900-01-01 00:14:03.715986,1900-01-01 00:14:05.715986,Have I gone past it and just not seen it?,Have I gone past it and just not seen it?,uncertainty,fear,mild
+1900-01-01 00:14:05.715986,1900-01-01 00:14:07.715986,I genuinely don't know. I can't imagine so.,I genuinely don't know. I can't imagine so.,uncertainty,neutral,moderate
+1900-01-01 00:14:07.715986,1900-01-01 00:14:09.715986,You genuinely don't know?,You genuinely don't know?,incredulity,surprise,moderate
+1900-01-01 00:14:09.715986,1900-01-01 00:14:11.715986,Bullshit.,Bullshit.,contempt,anger,moderate
+1900-01-01 00:14:13.715986,1900-01-01 00:14:15.715986,He's doing laps now.,He's doing laps now.,observation,neutral,neutral
+1900-01-01 00:14:17.715986,1900-01-01 00:14:19.715986,I'm going back in here.,I'm going back in here.,determination,happiness,moderate
+1900-01-01 00:14:21.715986,1900-01-01 00:14:23.715986,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:14:23.715986,1900-01-01 00:14:25.715986,Fuck off!,Fuck off!,hostility,anger,intense
+1900-01-01 00:14:25.715986,1900-01-01 00:14:27.715986,"Hey, Matthew.","Hey, Matthew.",friendliness,happiness,mild
+1900-01-01 00:14:27.715986,1900-01-01 00:14:29.715986,Did you find the fish tank? Yeah.,Did you find the fish tank? Yeah.,curiosity,neutral,neutral
+1900-01-01 00:14:29.715986,1900-01-01 00:14:31.715986,Found the fish tank.,Found the fish tank.,satisfaction,happiness,mild
+1900-01-01 00:14:31.715986,1900-01-01 00:14:33.715986,Do you remember I said I'd either hate myself or you?,Do you remember I said I'd either hate myself or you?,resentment,anger,moderate
+1900-01-01 00:14:33.715986,1900-01-01 00:14:35.715986,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:14:35.715986,1900-01-01 00:14:37.715986,It's you.,It's you.,recognition,surprise,mild
+1900-01-01 00:14:37.715986,1900-01-01 00:14:39.715986,APPLAUSE,APPLAUSE,approval,happiness,moderate
+1900-01-01 00:14:43.715986,1900-01-01 00:14:47.715986,It seems that we have a very angry cohort already this year.,It seems that we have a very angry cohort already this year.,frustration,anger,moderate
+1900-01-01 00:14:47.715986,1900-01-01 00:14:49.715986,Matthew ran around a garden.,Matthew ran around a garden.,calm,neutral,neutral
+1900-01-01 00:14:49.715986,1900-01-01 00:14:53.715986,What were you thinking when you were just running around the garden?,What were you thinking when you were just running around the garden?,curiosity,neutral,mild
+1900-01-01 00:14:53.715986,1900-01-01 00:14:55.715986,Looking for a fish tank.,Looking for a fish tank.,curiosity,neutral,neutral
+1900-01-01 00:14:55.715986,1900-01-01 00:14:57.715986,"And then when you did find it, you were very angry.","And then when you did find it, you were very angry.",irritation,anger,intense
+1900-01-01 00:14:57.715986,1900-01-01 00:14:59.715986,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:14:59.715986,1900-01-01 00:15:01.715986,Were you angry at the pun?,Were you angry at the pun?,curiosity,neutral,mild
+1900-01-01 00:15:01.715986,1900-01-01 00:15:03.715986,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:15:03.715986,1900-01-01 00:15:05.715986,I think that's what we all got.,I think that's what we all got.,acceptance,neutral,neutral
+1900-01-01 00:15:05.715986,1900-01-01 00:15:07.715986,Fairly angry.,Fairly angry.,irritation,anger,moderate
+1900-01-01 00:15:07.715986,1900-01-01 00:15:09.715986,"No, I mean, it was irritating.","No, I mean, it was irritating.",annoyance,anger,moderate
+1900-01-01 00:15:09.715986,1900-01-01 00:15:11.715986,So irritating.,So irritating.,annoyance,anger,moderate
+1900-01-01 00:15:11.715986,1900-01-01 00:15:13.715986,"Stevie, I was quite fascinated by you suddenly shouting","Stevie, I was quite fascinated by you suddenly shouting",fascination,surprise,moderate
+1900-01-01 00:15:13.715986,1900-01-01 00:15:15.715986,"that if you didn't find the tank soon,","that if you didn't find the tank soon,",worry,fear,mild
+1900-01-01 00:15:15.715986,1900-01-01 00:15:17.715986,you were going to drink the liquid.,you were going to drink the liquid.,anticipation,surprise,mild
+1900-01-01 00:15:17.715986,1900-01-01 00:15:21.715986,"Especially as in the early part, you'd identified it as piss.","Especially as in the early part, you'd identified it as piss.",reproach,anger,mild
+1900-01-01 00:15:21.715986,1900-01-01 00:15:23.715986,"It was quite dehydrating, the process.","It was quite dehydrating, the process.",weariness,sadness,mild
+1900-01-01 00:15:23.715986,1900-01-01 00:15:25.715986,"And also, as well,","And also, as well,",neutrality,neutral,neutral
+1900-01-01 00:15:25.715986,1900-01-01 00:15:27.715986,I just completely ignored the two jar lids.,I just completely ignored the two jar lids.,indifference,neutral,neutral
+1900-01-01 00:15:27.715986,1900-01-01 00:15:29.715986,"It matters with your brain, doesn't it?","It matters with your brain, doesn't it?",curiosity,neutral,mild
+1900-01-01 00:15:29.715986,1900-01-01 00:15:31.715986,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:15:31.715986,1900-01-01 00:15:33.715986,And this is the stuff that he loves.,And this is the stuff that he loves.,fondness,happiness,mild
+1900-01-01 00:15:33.715986,1900-01-01 00:15:35.715986,He sits at home going...,He sits at home going...,boredom,sadness,mild
+1900-01-01 00:15:35.715986,1900-01-01 00:15:37.715986,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:15:37.715986,1900-01-01 00:15:39.715986,"I can tell you that, so far,","I can tell you that, so far,",uncertainty,neutral,neutral
+1900-01-01 00:15:39.715986,1900-01-01 00:15:41.715986,the person who's doing the best in the task is Stevie.,the person who's doing the best in the task is Stevie.,admiration,happiness,mild
+1900-01-01 00:15:41.715986,1900-01-01 00:15:43.715986,"You did seven minutes, 42, and you didn't spill anything.","You did seven minutes, 42, and you didn't spill anything.",pride,happiness,mild
+1900-01-01 00:15:43.715986,1900-01-01 00:15:45.715986,Matt didn't spill anything either.,Matt didn't spill anything either.,indifference,neutral,neutral
+1900-01-01 00:15:45.715986,1900-01-01 00:15:47.715986,"Took 12 minutes, three seconds.","Took 12 minutes, three seconds.",report,neutral,neutral
+1900-01-01 00:15:47.715986,1900-01-01 00:15:49.715986,"Looked worse than that, but because of the lack of spillage,","Looked worse than that, but because of the lack of spillage,",relief,happiness,mild
+1900-01-01 00:15:49.715986,1900-01-01 00:15:51.715986,you were fine.,you were fine.,reassurance,happiness,mild
+1900-01-01 00:15:51.715986,1900-01-01 00:15:53.715986,"Jason, you were much quicker, but your millilitres,","Jason, you were much quicker, but your millilitres,",critique,neutral,mild
+1900-01-01 00:15:53.715986,1900-01-01 00:15:55.715986,"or spillilitres, you could call them spillilitres...","or spillilitres, you could call them spillilitres...",playfulness,happiness,mild
+1900-01-01 00:15:55.715986,1900-01-01 00:15:57.715986,Let's not do that.,Let's not do that.,reluctance,fear,mild
+1900-01-01 00:15:57.715986,1900-01-01 00:15:59.715986,"..tipped you over to 17 minutes, 29.","..tipped you over to 17 minutes, 29.",resignation,neutral,neutral
+1900-01-01 00:15:59.715986,1900-01-01 00:16:01.715986,I'm so sorry.,I'm so sorry.,remorse,sadness,moderate
+1900-01-01 00:16:01.715986,1900-01-01 00:16:03.715986,Because I was penalised for spilling.,Because I was penalised for spilling.,resentment,anger,mild
+1900-01-01 00:16:03.715986,1900-01-01 00:16:05.715986,"Penalised and fattier, you were.","Penalised and fattier, you were.",judgment,disgust,moderate
+1900-01-01 00:16:05.715986,1900-01-01 00:16:07.715986,"Fattier, 10 minutes, 12.","Fattier, 10 minutes, 12.",indifference,neutral,neutral
+1900-01-01 00:16:07.715986,1900-01-01 00:16:09.715986,"OK, Rosie has watched all of her rival's attempts,","OK, Rosie has watched all of her rival's attempts,",curiosity,neutral,mild
+1900-01-01 00:16:09.715986,1900-01-01 00:16:11.715986,"and now she has to watch herself back,","and now she has to watch herself back,",apprehension,fear,mild
+1900-01-01 00:16:11.715986,1900-01-01 00:16:13.715986,knowing what's happened before her.,knowing what's happened before her.,curiosity,neutral,mild
+1900-01-01 00:16:13.715986,1900-01-01 00:16:15.715986,"So, good luck, Rosie.","So, good luck, Rosie.",encouragement,happiness,mild
+1900-01-01 00:16:21.715986,1900-01-01 00:16:23.715986,Mmm.,Mmm.,contemplation,neutral,neutral
+1900-01-01 00:16:23.715986,1900-01-01 00:16:25.715986,Well done.,Well done.,appreciation,happiness,mild
+1900-01-01 00:16:25.715986,1900-01-01 00:16:27.715986,Can I go in here? OK.,Can I go in here? OK.,uncertainty,fear,mild
+1900-01-01 00:16:27.715986,1900-01-01 00:16:29.715986,Fish tank.,Fish tank.,neutrality,neutral,neutral
+1900-01-01 00:16:31.715986,1900-01-01 00:16:33.715986,"How's it going, Rosie?","How's it going, Rosie?",curiosity,neutral,neutral
+1900-01-01 00:16:33.715986,1900-01-01 00:16:35.715986,"Erm, it's... No, I haven't found anything yet.","Erm, it's... No, I haven't found anything yet.",uncertainty,sadness,mild
+1900-01-01 00:16:35.715986,1900-01-01 00:16:37.715986,This is a bath.,This is a bath.,neutrality,neutral,neutral
+1900-01-01 00:16:39.715986,1900-01-01 00:16:41.715986,That's not a fish tank.,That's not a fish tank.,disbelief,surprise,mild
+1900-01-01 00:16:41.715986,1900-01-01 00:16:43.715986,I don't think... I've not seen a fish tank anywhere.,I don't think... I've not seen a fish tank anywhere.,uncertainty,neutral,mild
+1900-01-01 00:16:45.715986,1900-01-01 00:16:47.715986,No.,No.,rejection,anger,mild
+1900-01-01 00:16:47.715986,1900-01-01 00:16:49.715986,I'm just looking for a fish tank.,I'm just looking for a fish tank.,curiosity,neutral,neutral
+1900-01-01 00:16:49.715986,1900-01-01 00:16:51.715986,"Anything could be a fish tank, really, couldn't it?","Anything could be a fish tank, really, couldn't it?",curiosity,surprise,mild
+1900-01-01 00:16:51.715986,1900-01-01 00:16:53.715986,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:16:57.715986,1900-01-01 00:16:59.715986,Is that a fish tank or a jar?,Is that a fish tank or a jar?,curiosity,neutral,mild
+1900-01-01 00:17:01.715986,1900-01-01 00:17:03.715986,"It's a jar, isn't it?","It's a jar, isn't it?",curiosity,surprise,mild
+1900-01-01 00:17:07.715986,1900-01-01 00:17:09.715986,"Do you want me to stop the clock, Rosie?","Do you want me to stop the clock, Rosie?",concern,neutral,mild
+1900-01-01 00:17:09.715986,1900-01-01 00:17:11.715986,"OK, bye. OK, bye.","OK, bye. OK, bye.",resignation,neutral,neutral
+1900-01-01 00:17:11.715986,1900-01-01 00:17:13.715986,Watch them fish.,Watch them fish.,curiosity,neutral,neutral
+1900-01-01 00:17:15.715986,1900-01-01 00:17:17.715986,"I mean, should I disqualify you or not?","I mean, should I disqualify you or not?",doubt,surprise,moderate
+1900-01-01 00:17:17.715986,1900-01-01 00:17:19.715986,No.,No.,rejection,anger,mild
+1900-01-01 00:17:19.715986,1900-01-01 00:17:21.715986,What?!,What?!,confusion,surprise,intense
+1900-01-01 00:17:21.715986,1900-01-01 00:17:23.715986,It's not a fish tank.,It's not a fish tank.,dismissal,neutral,neutral
+1900-01-01 00:17:23.715986,1900-01-01 00:17:25.715986,Do you want me to tell you the definition of a fish tank?,Do you want me to tell you the definition of a fish tank?,curiosity,neutral,mild
+1900-01-01 00:17:25.715986,1900-01-01 00:17:27.715986,"I do want you to tell me. Well, it's a tank driven by a fish...","I do want you to tell me. Well, it's a tank driven by a fish...",curiosity,surprise,mild
+1900-01-01 00:17:29.715986,1900-01-01 00:17:31.715986,..or a transparent container of water,..or a transparent container of water,indifference,neutral,neutral
+1900-01-01 00:17:31.715986,1900-01-01 00:17:35.715986,in which live fish and other water creatures and plants are kept.,in which live fish and other water creatures and plants are kept.,neutrality,neutral,neutral
+1900-01-01 00:17:35.715986,1900-01-01 00:17:37.715986,I thought outside the box.,I thought outside the box.,creativity,happiness,mild
+1900-01-01 00:17:37.715986,1900-01-01 00:17:39.715986,She did think outside the box.,She did think outside the box.,admiration,happiness,mild
+1900-01-01 00:17:39.715986,1900-01-01 00:17:41.715986,Shall I tell you the times and you can decide what to do?,Shall I tell you the times and you can decide what to do?,suggestion,neutral,neutral
+1900-01-01 00:17:41.715986,1900-01-01 00:17:43.715986,"Stevie was the quickest with 7.42,","Stevie was the quickest with 7.42,",admiration,happiness,mild
+1900-01-01 00:17:43.715986,1900-01-01 00:17:45.715986,"then Fatia, ten minutes, Matt, 12 minutes,","then Fatia, ten minutes, Matt, 12 minutes,",anticipation,neutral,neutral
+1900-01-01 00:17:45.715986,1900-01-01 00:17:47.715986,Rosie was 15 and a half minutes.,Rosie was 15 and a half minutes.,neutrality,neutral,neutral
+1900-01-01 00:17:47.715986,1900-01-01 00:17:49.715986,OK. Didn't spill a drop.,OK. Didn't spill a drop.,satisfaction,happiness,mild
+1900-01-01 00:17:49.715986,1900-01-01 00:17:53.715986,"Jason, because of his spillage, was 17 minutes 29.","Jason, because of his spillage, was 17 minutes 29.",regret,sadness,mild
+1900-01-01 00:17:53.715986,1900-01-01 00:17:56.715986,"If it had been a normal fish tank, then I would be penalising Rosie,","If it had been a normal fish tank, then I would be penalising Rosie,",judgment,neutral,mild
+1900-01-01 00:17:56.715986,1900-01-01 00:17:58.715986,"but because it was a stupid play on words,","but because it was a stupid play on words,",annoyance,anger,mild
+1900-01-01 00:17:58.715986,1900-01-01 00:18:00.715986,I'm going to allow her fish tank.,I'm going to allow her fish tank.,acceptance,neutral,neutral
+1900-01-01 00:18:00.715986,1900-01-01 00:18:02.715986,CHEERING AND APPLAUSE,CHEERING AND APPLAUSE,excitement,happiness,intense
+1900-01-01 00:18:03.715986,1900-01-01 00:18:05.715986,Yes. OK.,Yes. OK.,acceptance,neutral,neutral
+1900-01-01 00:18:05.715986,1900-01-01 00:18:08.715986,"So, you're saying that Jason comes last, one point.","So, you're saying that Jason comes last, one point.",resignation,sadness,mild
+1900-01-01 00:18:08.715986,1900-01-01 00:18:10.715986,"Two points to Rosie, three to Matt, four to Fatia,","Two points to Rosie, three to Matt, four to Fatia,",impartiality,neutral,neutral
+1900-01-01 00:18:10.715986,1900-01-01 00:18:12.715986,but Stevie gets the full five points.,but Stevie gets the full five points.,satisfaction,happiness,mild
+1900-01-01 00:18:16.715986,1900-01-01 00:18:18.715986,"Let's have our first scoreboard, please.","Let's have our first scoreboard, please.",anticipation,happiness,mild
+1900-01-01 00:18:18.715986,1900-01-01 00:18:20.715986,Joint leaders with seven points are Matt and...,Joint leaders with seven points are Matt and...,anticipation,surprise,mild
+1900-01-01 00:18:21.431995,1900-01-01 00:18:23.431995,I'm Stevie. Lovely to see you.,I'm Stevie. Lovely to see you.,warmth,happiness,mild
+1900-01-01 00:18:23.431995,1900-01-01 00:18:25.431995,APPLAUSE,APPLAUSE,approval,happiness,moderate
+1900-01-01 00:18:26.431995,1900-01-01 00:18:29.431995,"What's next, my cylindrical little piglet?","What's next, my cylindrical little piglet?",curiosity,neutral,mild
+1900-01-01 00:18:29.431995,1900-01-01 00:18:31.431995,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:18:31.431995,1900-01-01 00:18:32.431995,Don't mind that.,Don't mind that.,dismissal,neutral,neutral
+1900-01-01 00:18:32.431995,1900-01-01 00:18:35.431995,"Backwards and forwards, Think Cool are doing involves task.","Backwards and forwards, Think Cool are doing involves task.",confusion,neutral,mild
+1900-01-01 00:18:35.431995,1900-01-01 00:18:37.431995,"Next, this, Greg. Well... Oh, God.","Next, this, Greg. Well... Oh, God.",dread,fear,moderate
+1900-01-01 00:18:37.431995,1900-01-01 00:18:39.431995,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:18:39.431995,1900-01-01 00:18:41.431995,MUSIC,MUSIC,neutrality,neutral,neutral
+1900-01-01 00:18:50.431995,1900-01-01 00:18:52.431995,You look very cool. I know.,You look very cool. I know.,confidence,happiness,mild
+1900-01-01 00:18:54.431995,1900-01-01 00:18:57.431995,You look nice. I look...,You look nice. I look...,insecurity,sadness,mild
+1900-01-01 00:18:57.431995,1900-01-01 00:18:59.431995,Cool?,Cool?,curiosity,neutral,mild
+1900-01-01 00:18:59.431995,1900-01-01 00:19:01.431995,Cool guy.,Cool guy.,admiration,happiness,mild
+1900-01-01 00:19:01.431995,1900-01-01 00:19:03.431995,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:19:03.431995,1900-01-01 00:19:06.431995,"If you could use one word to describe me, what would it be?","If you could use one word to describe me, what would it be?",curiosity,neutral,mild
+1900-01-01 00:19:06.431995,1900-01-01 00:19:08.431995,Ridiculous. Oh.,Ridiculous. Oh.,dismissiveness,disgust,mild
+1900-01-01 00:19:09.431995,1900-01-01 00:19:11.431995,Not what I was hoping for.,Not what I was hoping for.,disappointment,sadness,mild
+1900-01-01 00:19:11.431995,1900-01-01 00:19:13.431995,Do something really cool.,Do something really cool.,anticipation,happiness,mild
+1900-01-01 00:19:13.431995,1900-01-01 00:19:16.431995,You have a maximum of ten minutes.,You have a maximum of ten minutes.,pressure,fear,mild
+1900-01-01 00:19:16.431995,1900-01-01 00:19:18.431995,Your time starts now.,Your time starts now.,anticipation,surprise,mild
+1900-01-01 00:19:21.431995,1900-01-01 00:19:23.431995,Is there a bed?,Is there a bed?,curiosity,neutral,neutral
+1900-01-01 00:19:23.431995,1900-01-01 00:19:25.431995,Cool's sort of not caring.,Cool's sort of not caring.,indifference,neutral,mild
+1900-01-01 00:19:25.431995,1900-01-01 00:19:27.431995,"Yeah, I don't care.","Yeah, I don't care.",indifference,neutral,mild
+1900-01-01 00:19:27.431995,1900-01-01 00:19:30.431995,Or is it actually cool to be passionate?,Or is it actually cool to be passionate?,curiosity,neutral,mild
+1900-01-01 00:19:30.431995,1900-01-01 00:19:33.431995,"Now, super quick question. Can I get on the roof?","Now, super quick question. Can I get on the roof?",curiosity,neutral,mild
+1900-01-01 00:19:33.431995,1900-01-01 00:19:35.431995,I would say you definitely can't do that.,I would say you definitely can't do that.,doubt,sadness,moderate
+1900-01-01 00:19:36.431995,1900-01-01 00:19:39.431995,"Really, I can't go out into traffic.","Really, I can't go out into traffic.",anxiety,fear,moderate
+1900-01-01 00:19:39.431995,1900-01-01 00:19:40.431995,No.,No.,rejection,anger,mild
+1900-01-01 00:19:40.431995,1900-01-01 00:19:43.431995,"Can't get on the roof, can't go on the road.","Can't get on the roof, can't go on the road.",frustration,anger,moderate
+1900-01-01 00:19:43.431995,1900-01-01 00:19:47.431995,"You know what? Comedy thrives on yes and, not no but.","You know what? Comedy thrives on yes and, not no but.",assertion,neutral,neutral
+1900-01-01 00:19:47.431995,1900-01-01 00:19:50.431995,"It wasn't even no but, it was you definitely can't.","It wasn't even no but, it was you definitely can't.",rejection,sadness,moderate
+1900-01-01 00:19:50.431995,1900-01-01 00:19:52.431995,"Oh, that's anti-cool.","Oh, that's anti-cool.",disapproval,disgust,mild
+1900-01-01 00:19:52.431995,1900-01-01 00:19:54.431995,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:19:54.431995,1900-01-01 00:19:56.431995,What cool things can you do?,What cool things can you do?,curiosity,neutral,mild
+1900-01-01 00:19:56.431995,1900-01-01 00:19:59.431995,Let's think of cool things I can't do. Right.,Let's think of cool things I can't do. Right.,resignation,sadness,mild
+1900-01-01 00:19:59.431995,1900-01-01 00:20:02.431995,And then we try to find something that I can do.,And then we try to find something that I can do.,hope,happiness,mild
+1900-01-01 00:20:02.431995,1900-01-01 00:20:04.431995,What's cool? What is cool?,What's cool? What is cool?,curiosity,neutral,neutral
+1900-01-01 00:20:05.431995,1900-01-01 00:20:07.431995,Lemonade?,Lemonade?,curiosity,neutral,neutral
+1900-01-01 00:20:07.431995,1900-01-01 00:20:09.431995,"Yeah, lemonade is cool.","Yeah, lemonade is cool.",contentment,happiness,mild
+1900-01-01 00:20:09.431995,1900-01-01 00:20:11.431995,What do you do that's cool? Sometimes spit?,What do you do that's cool? Sometimes spit?,curiosity,neutral,mild
+1900-01-01 00:20:14.431995,1900-01-01 00:20:16.431995,What? Yuck.,What? Yuck.,revulsion,disgust,moderate
+1900-01-01 00:20:16.431995,1900-01-01 00:20:19.431995,I'm going to go and get a guitar.,I'm going to go and get a guitar.,anticipation,happiness,mild
+1900-01-01 00:20:19.431995,1900-01-01 00:20:21.431995,"It's time, Horne.","It's time, Horne.",anticipation,neutral,mild
+1900-01-01 00:20:25.431995,1900-01-01 00:20:27.431995,Yeah? Happy with that?,Yeah? Happy with that?,skepticism,neutral,mild
+1900-01-01 00:20:27.431995,1900-01-01 00:20:29.431995,"Yeah, see you later, mate. Move.","Yeah, see you later, mate. Move.",impatience,anger,mild
+1900-01-01 00:20:29.431995,1900-01-01 00:20:31.431995,"Oh, actually, we might take down. I'm so sorry.","Oh, actually, we might take down. I'm so sorry.",regret,sadness,mild
+1900-01-01 00:20:31.431995,1900-01-01 00:20:34.431995,That's actually rude rather than cool. I know.,That's actually rude rather than cool. I know.,disapproval,disgust,moderate
+1900-01-01 00:20:34.431995,1900-01-01 00:20:37.431995,"Sorry, sorry, sorry. There is one more...thing.","Sorry, sorry, sorry. There is one more...thing.",hesitation,fear,mild
+1900-01-01 00:20:39.431995,1900-01-01 00:20:40.431995,Great.,Great.,satisfaction,happiness,mild
+1900-01-01 00:20:40.431995,1900-01-01 00:20:42.431995,Do your cool thing backwards.,Do your cool thing backwards.,challenge,neutral,mild
+1900-01-01 00:20:42.431995,1900-01-01 00:20:45.431995,The cool thing backwards played backwards,The cool thing backwards played backwards,curiosity,neutral,neutral
+1900-01-01 00:20:45.431995,1900-01-01 00:20:50.431995,that looks most like the forwards cool thing played forwards wins.,that looks most like the forwards cool thing played forwards wins.,curiosity,neutral,mild
+1900-01-01 00:20:52.431995,1900-01-01 00:20:55.431995,You have 15 minutes. Your time starts now.,You have 15 minutes. Your time starts now.,urgency,fear,moderate
+1900-01-01 00:21:02.431995,1900-01-01 00:21:04.431995,"Well, I think I speak for all of us when I say","Well, I think I speak for all of us when I say",anticipation,neutral,mild
+1900-01-01 00:21:04.431995,1900-01-01 00:21:07.431995,I'm looking forward to Matthew playing a song backwards.,I'm looking forward to Matthew playing a song backwards.,anticipation,happiness,mild
+1900-01-01 00:21:09.431995,1900-01-01 00:21:11.431995,"We're going to start with Martin, Stevie,","We're going to start with Martin, Stevie,",anticipation,neutral,mild
+1900-01-01 00:21:11.431995,1900-01-01 00:21:14.431995,doing something cool backwards.,doing something cool backwards.,curiosity,neutral,mild
+1900-01-01 00:21:15.431995,1900-01-01 00:21:17.431995,"It's time, Horne.","It's time, Horne.",anticipation,surprise,moderate
+1900-01-01 00:21:23.431995,1900-01-01 00:21:25.431995,"Yes, I'm drawing.","Yes, I'm drawing.",contentment,happiness,mild
+1900-01-01 00:21:31.431995,1900-01-01 00:21:33.431995,APPLAUSE,APPLAUSE,approval,happiness,moderate
+1900-01-01 00:21:36.431995,1900-01-01 00:21:39.431995,"So that was the footage reversed, obviously.","So that was the footage reversed, obviously.",certainty,neutral,neutral
+1900-01-01 00:21:39.431995,1900-01-01 00:21:41.431995,"Oh, was it? Yes.","Oh, was it? Yes.",uncertainty,surprise,mild
+1900-01-01 00:21:41.431995,1900-01-01 00:21:43.431995,"Stevie, I'm not one for platitudes.","Stevie, I'm not one for platitudes.",reservation,neutral,neutral
+1900-01-01 00:21:43.431995,1900-01-01 00:21:46.431995,It might be the single coolest thing I've ever seen.,It might be the single coolest thing I've ever seen.,admiration,happiness,moderate
+1900-01-01 00:21:46.431995,1900-01-01 00:21:49.431995,I enjoyed the addition of the little man popping out of the bin.,I enjoyed the addition of the little man popping out of the bin.,delight,happiness,mild
+1900-01-01 00:21:51.431995,1900-01-01 00:21:53.431995,I've got no notes. Fine.,I've got no notes. Fine.,resignation,neutral,neutral
+1900-01-01 00:21:53.431995,1900-01-01 00:21:55.431995,"It will go downhill, right?","It will go downhill, right?",apprehension,fear,moderate
+1900-01-01 00:21:55.431995,1900-01-01 00:21:58.431995,"Well, there's Matt playing guitar next, so... Here we go.","Well, there's Matt playing guitar next, so... Here we go.",anticipation,happiness,mild
+1900-01-01 00:22:02.431995,1900-01-01 00:22:04.431995,And this is cool.,And this is cool.,appreciation,happiness,mild
+1900-01-01 00:22:07.431995,1900-01-01 00:22:10.431995,Don't let the bad kids get you down,Don't let the bad kids get you down,encouragement,happiness,mild
+1900-01-01 00:22:10.431995,1900-01-01 00:22:13.431995,Turn that big frown upside down,Turn that big frown upside down,encouragement,happiness,mild
+1900-01-01 00:22:13.431995,1900-01-01 00:22:16.431995,You'd be a fool,You'd be a fool,contempt,disgust,moderate
+1900-01-01 00:22:16.431995,1900-01-01 00:22:19.431995,If you thought that not caring was cool,If you thought that not caring was cool,detachment,neutral,mild
+1900-01-01 00:22:22.431995,1900-01-01 00:22:25.431995,"Yeah, Matthew Bainson.","Yeah, Matthew Bainson.",recognition,neutral,neutral
+1900-01-01 00:22:25.431995,1900-01-01 00:22:27.431995,And Tessie's...,And Tessie's...,anticipation,surprise,mild
+1900-01-01 00:22:27.431995,1900-01-01 00:22:29.431995,...will.,...will.,uncertainty,neutral,neutral
+1900-01-01 00:22:31.431995,1900-01-01 00:22:34.431995,Don't let the bad kids get you down,Don't let the bad kids get you down,encouragement,happiness,mild
+1900-01-01 00:22:38.431995,1900-01-01 00:22:41.431995,Turn that frown upside down,Turn that frown upside down,encouragement,happiness,mild
+1900-01-01 00:22:46.431995,1900-01-01 00:22:49.431995,You'd be a fool,You'd be a fool,contempt,disgust,moderate
+1900-01-01 00:22:51.431995,1900-01-01 00:22:54.431995,If you thought that not caring was cool,If you thought that not caring was cool,indifference,neutral,mild
+1900-01-01 00:23:02.431995,1900-01-01 00:23:04.431995,Billy Luke.,Billy Luke.,neutrality,neutral,neutral
+1900-01-01 00:23:04.431995,1900-01-01 00:23:06.431995,Billy Luke.,Billy Luke.,neutrality,neutral,neutral
+1900-01-01 00:23:09.431995,1900-01-01 00:23:12.431995,"I mean, I thought you were this generation's Morrissey","I mean, I thought you were this generation's Morrissey",disappointment,sadness,mild
+1900-01-01 00:23:12.431995,1900-01-01 00:23:15.431995,before I even saw it reversed.,before I even saw it reversed.,anticipation,surprise,mild
+1900-01-01 00:23:15.431995,1900-01-01 00:23:18.431995,"Quite Eurovision, isn't it? Sort of 70s Eurovision.","Quite Eurovision, isn't it? Sort of 70s Eurovision.",nostalgia,happiness,mild
+1900-01-01 00:23:18.431995,1900-01-01 00:23:21.431995,It straddles the genres. It does.,It straddles the genres. It does.,assertion,neutral,neutral
+1900-01-01 00:23:21.431995,1900-01-01 00:23:24.431995,"I mean, if this is the last thing you achieve in your life,","I mean, if this is the last thing you achieve in your life,",doubt,sadness,mild
+1900-01-01 00:23:24.431995,1900-01-01 00:23:26.431995,"you've done well, I think.","you've done well, I think.",appreciation,happiness,mild
+1900-01-01 00:23:26.431995,1900-01-01 00:23:28.431995,I think it's powerful. Thank you.,I think it's powerful. Thank you.,gratitude,happiness,mild
+1900-01-01 00:23:28.431995,1900-01-01 00:23:30.431995,Can I get a rewind?,Can I get a rewind?,hope,happiness,mild
+1900-01-01 00:23:30.431995,1900-01-01 00:23:33.431995,"You can, because it's time for Rosie Ramsey.","You can, because it's time for Rosie Ramsey.",anticipation,happiness,mild
+1900-01-01 00:23:33.431995,1900-01-01 00:23:35.431995,"Can you give me a sick, sick beat?","Can you give me a sick, sick beat?",excitement,happiness,moderate
+1900-01-01 00:23:35.431995,1900-01-01 00:23:37.431995,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:23:37.431995,1900-01-01 00:23:39.431995,HE BEATBOXES,HE BEATBOXES,playfulness,happiness,mild
+1900-01-01 00:23:58.431995,1900-01-01 00:24:00.431995,HE BEATBOXES,HE BEATBOXES,enthusiasm,happiness,moderate
+1900-01-01 00:24:00.431995,1900-01-01 00:24:02.431995,HE BEATBOXES,HE BEATBOXES,playfulness,happiness,mild
+1900-01-01 00:24:26.431995,1900-01-01 00:24:28.431995,I've got kids.,I've got kids.,pride,happiness,mild
+1900-01-01 00:24:28.431995,1900-01-01 00:24:32.431995,I felt like we were watching CCTV for the most secure unit.,I felt like we were watching CCTV for the most secure unit.,unease,fear,mild
+1900-01-01 00:24:35.431995,1900-01-01 00:24:37.431995,Really bad.,Really bad.,disappointment,sadness,moderate
+1900-01-01 00:24:40.431995,1900-01-01 00:24:43.431995,"Next up, and good luck guessing what's happening here, Greg,","Next up, and good luck guessing what's happening here, Greg,",teasing,happiness,mild
+1900-01-01 00:24:43.431995,1900-01-01 00:24:45.431995,it's Fatia's attempt.,it's Fatia's attempt.,expectation,neutral,neutral
+1900-01-01 00:24:59.431995,1900-01-01 00:25:01.431995,CHOIR SINGS,CHOIR SINGS,serenity,happiness,mild
+1900-01-01 00:25:24.431995,1900-01-01 00:25:26.431995,What the fuck's going on?,What the fuck's going on?,confusion,surprise,intense
+1900-01-01 00:25:27.431995,1900-01-01 00:25:29.431995,Do you want to see it going forward?,Do you want to see it going forward?,curiosity,neutral,mild
+1900-01-01 00:25:29.431995,1900-01-01 00:25:32.431995,"Well, I need to, cos at the moment I just feel angry.","Well, I need to, cos at the moment I just feel angry.",frustration,anger,moderate
+1900-01-01 00:25:34.431995,1900-01-01 00:25:36.431995,"OK, well, this is a cool thing she did forwards,","OK, well, this is a cool thing she did forwards,",admiration,happiness,mild
+1900-01-01 00:25:36.431995,1900-01-01 00:25:39.431995,then let's see if you understand it after that.,then let's see if you understand it after that.,challenge,anger,mild
+1900-01-01 00:25:39.431995,1900-01-01 00:25:42.431995,"If we get some sweets and then you eat one,","If we get some sweets and then you eat one,",anticipation,neutral,mild
+1900-01-01 00:25:42.431995,1900-01-01 00:25:45.431995,"and I can tell which one it is by the way you're chewing,","and I can tell which one it is by the way you're chewing,",certainty,neutral,mild
+1900-01-01 00:25:45.431995,1900-01-01 00:25:48.431995,"for real, man, for real, I'm not even playing with you.","for real, man, for real, I'm not even playing with you.",insistence,anger,moderate
+1900-01-01 00:25:48.431995,1900-01-01 00:25:51.431995,"Well, that's quite cool. I'm so good at that game.","Well, that's quite cool. I'm so good at that game.",pride,happiness,mild
+1900-01-01 00:25:51.431995,1900-01-01 00:25:53.431995,"Yeah, let go.","Yeah, let go.",readiness,happiness,mild
+1900-01-01 00:25:57.431995,1900-01-01 00:25:59.431995,It's in.,It's in.,satisfaction,happiness,mild
+1900-01-01 00:25:59.431995,1900-01-01 00:26:01.431995,"Right, start chewing it.","Right, start chewing it.",impatience,anger,mild
+1900-01-01 00:26:06.431995,1900-01-01 00:26:08.431995,Is it this?,Is it this?,uncertainty,surprise,mild
+1900-01-01 00:26:10.431995,1900-01-01 00:26:12.431995,Is it this?,Is it this?,uncertainty,surprise,mild
+1900-01-01 00:26:14.431995,1900-01-01 00:26:16.431995,Is it this?,Is it this?,uncertainty,surprise,mild
+1900-01-01 00:26:16.431995,1900-01-01 00:26:18.431995,It's not getting to plan.,It's not getting to plan.,frustration,sadness,moderate
+1900-01-01 00:26:19.431995,1900-01-01 00:26:21.431995,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:26:24.431995,1900-01-01 00:26:26.431995,Yeah!,Yeah!,enthusiasm,happiness,moderate
+1900-01-01 00:26:26.431995,1900-01-01 00:26:29.431995,I only had seven goes and I got it on the eighth.,I only had seven goes and I got it on the eighth.,relief,happiness,mild
+1900-01-01 00:26:29.431995,1900-01-01 00:26:31.431995,Wow. Pleased? Yeah.,Wow. Pleased? Yeah.,satisfaction,happiness,mild
+1900-01-01 00:26:31.431995,1900-01-01 00:26:34.431995,"If we were holding hands, I would have got it on the first one.","If we were holding hands, I would have got it on the first one.",regret,sadness,mild
+1900-01-01 00:26:34.431995,1900-01-01 00:26:36.431995,APPLAUSE,APPLAUSE,approval,happiness,moderate
+1900-01-01 00:26:40.431995,1900-01-01 00:26:42.431995,"OK, Fatia, what's going on here?","OK, Fatia, what's going on here?",curiosity,surprise,mild
+1900-01-01 00:26:42.431995,1900-01-01 00:26:44.431995,Because that's not a known game.,Because that's not a known game.,dismissal,neutral,neutral
+1900-01-01 00:26:44.431995,1900-01-01 00:26:47.431995,It is. Me and my friend play it all the time and I always win.,It is. Me and my friend play it all the time and I always win.,pride,happiness,mild
+1900-01-01 00:26:47.431995,1900-01-01 00:26:50.431995,"Oh, play? Yeah. What? Present tense.","Oh, play? Yeah. What? Present tense.",confusion,surprise,mild
+1900-01-01 00:26:50.431995,1900-01-01 00:26:53.431995,"Only with him, because you have to have a connection.","Only with him, because you have to have a connection.",affection,happiness,mild
+1900-01-01 00:26:53.431995,1900-01-01 00:26:55.431995,Do you know why it didn't work?,Do you know why it didn't work?,confusion,sadness,mild
+1900-01-01 00:26:55.431995,1900-01-01 00:26:57.431995,Because Muppet features over there had glasses on.,Because Muppet features over there had glasses on.,confusion,neutral,neutral
+1900-01-01 00:26:57.431995,1900-01-01 00:27:00.431995,"Oh, so it was Alex's fault. It was.","Oh, so it was Alex's fault. It was.",blame,anger,mild
+1900-01-01 00:27:00.431995,1900-01-01 00:27:02.431995,Why didn't you tell me to take the glasses off?,Why didn't you tell me to take the glasses off?,frustration,anger,moderate
+1900-01-01 00:27:02.431995,1900-01-01 00:27:04.431995,Because I thought...,Because I thought...,hesitation,neutral,mild
+1900-01-01 00:27:04.431995,1900-01-01 00:27:06.431995,Shut up!,Shut up!,irritation,anger,intense
+1900-01-01 00:27:11.431995,1900-01-01 00:27:13.431995,Who buys the sweets? Any of us.,Who buys the sweets? Any of us.,indifference,neutral,neutral
+1900-01-01 00:27:13.431995,1900-01-01 00:27:16.431995,"If he doesn't bring them, do you call the police on him?","If he doesn't bring them, do you call the police on him?",apprehension,fear,moderate
+1900-01-01 00:27:17.431995,1900-01-01 00:27:19.431995,LAUGHTER AND APPLAUSE,LAUGHTER AND APPLAUSE,amusement,happiness,intense
+1900-01-01 00:27:23.431995,1900-01-01 00:27:25.431995,"OK, one left to see, Greg. Yeah.","OK, one left to see, Greg. Yeah.",expectation,neutral,mild
+1900-01-01 00:27:25.431995,1900-01-01 00:27:27.431995,It's Jason Manduka.,It's Jason Manduka.,neutrality,neutral,neutral
+1900-01-01 00:27:32.147982,1900-01-01 00:27:42.467982,Locked door.,Locked door.,frustration,anger,mild
+1900-01-01 00:27:42.467982,1900-01-01 00:27:45.467982,Lockpick set.,Lockpick set.,anticipation,surprise,mild
+1900-01-01 00:27:45.467982,1900-01-01 00:27:51.467982,30 seconds.,30 seconds.,anticipation,surprise,mild
+1900-01-01 00:27:51.467982,1900-01-01 00:27:57.467982,Lockpick set.,Lockpick set.,anticipation,surprise,mild
+1900-01-01 00:27:58.467982,1900-01-01 00:28:03.467982,Lockpick set.,Lockpick set.,anticipation,happiness,mild
+1900-01-01 00:28:21.467982,1900-01-01 00:28:26.467982,Call Luke!,Call Luke!,urgency,surprise,moderate
+1900-01-01 00:28:28.467982,1900-01-01 00:28:32.467982,APPLAUSE,APPLAUSE,approval,happiness,moderate
+1900-01-01 00:28:32.467982,1900-01-01 00:28:34.467982,"Huh? Pretty cool, right?","Huh? Pretty cool, right?",curiosity,surprise,mild
+1900-01-01 00:28:34.467982,1900-01-01 00:28:36.467982,It was pretty cool. Yeah!,It was pretty cool. Yeah!,enthusiasm,happiness,moderate
+1900-01-01 00:28:36.467982,1900-01-01 00:28:38.467982,"I mean, what am I, Magnum PI?","I mean, what am I, Magnum PI?",confusion,surprise,mild
+1900-01-01 00:28:38.467982,1900-01-01 00:28:40.467982,Where's that come from?,Where's that come from?,curiosity,surprise,mild
+1900-01-01 00:28:40.467982,1900-01-01 00:28:46.467982,My bag.,My bag.,concern,neutral,neutral
+1900-01-01 00:28:46.467982,1900-01-01 00:28:48.467982,Undeniably impressive.,Undeniably impressive.,admiration,happiness,mild
+1900-01-01 00:28:48.467982,1900-01-01 00:28:51.467982,"I've been sidetracked, though, by when you were asked","I've been sidetracked, though, by when you were asked",distraction,neutral,mild
+1900-01-01 00:28:51.467982,1900-01-01 00:28:53.467982,where you got the lockpicking set... Yes.,where you got the lockpicking set... Yes.,suspicion,surprise,mild
+1900-01-01 00:28:53.467982,1900-01-01 00:28:55.467982,"..you replied, from my bag.","..you replied, from my bag.",confusion,neutral,mild
+1900-01-01 00:28:55.467982,1900-01-01 00:28:57.467982,Correct. OK.,Correct. OK.,acceptance,neutral,neutral
+1900-01-01 00:28:57.467982,1900-01-01 00:28:59.467982,Who are you?,Who are you?,curiosity,neutral,neutral
+1900-01-01 00:28:59.467982,1900-01-01 00:29:02.467982,"Well, you might have also heard me say, who am I, Magnum PI?","Well, you might have also heard me say, who am I, Magnum PI?",humor,happiness,mild
+1900-01-01 00:29:02.467982,1900-01-01 00:29:05.467982,Because that is where I learned those skills.,Because that is where I learned those skills.,reminiscence,neutral,neutral
+1900-01-01 00:29:05.467982,1900-01-01 00:29:07.467982,"And I became obsessed with picking locks,","And I became obsessed with picking locks,",obsession,happiness,moderate
+1900-01-01 00:29:07.467982,1900-01-01 00:29:09.467982,so I bought a lockpick set. OK.,so I bought a lockpick set. OK.,curiosity,neutral,neutral
+1900-01-01 00:29:09.467982,1900-01-01 00:29:11.467982,And you can also buy practice locks. OK.,And you can also buy practice locks. OK.,informing,neutral,neutral
+1900-01-01 00:29:11.467982,1900-01-01 00:29:15.467982,"Don't use this tone, I'm the fool, here.","Don't use this tone, I'm the fool, here.",self-deprecation,sadness,moderate
+1900-01-01 00:29:15.467982,1900-01-01 00:29:17.467982,"Listen up, dummy!","Listen up, dummy!",insult,anger,moderate
+1900-01-01 00:29:17.467982,1900-01-01 00:29:19.467982,"Yes, and if you're wondering, the lockpick set","Yes, and if you're wondering, the lockpick set",teasing,neutral,mild
+1900-01-01 00:29:19.467982,1900-01-01 00:29:21.467982,is in my dressing room right now.,is in my dressing room right now.,unease,fear,mild
+1900-01-01 00:29:21.467982,1900-01-01 00:29:24.467982,"Who do you let on this show, bruv?","Who do you let on this show, bruv?",skepticism,disgust,mild
+1900-01-01 00:29:24.467982,1900-01-01 00:29:26.467982,Says fucking Guess The Sweets.,Says fucking Guess The Sweets.,annoyance,anger,moderate
+1900-01-01 00:29:30.467982,1900-01-01 00:29:32.467982,"Well, who's only going to get one point, then?","Well, who's only going to get one point, then?",curiosity,neutral,mild
+1900-01-01 00:29:32.467982,1900-01-01 00:29:34.467982,"Well, Fatia. Correct.","Well, Fatia. Correct.",approval,happiness,mild
+1900-01-01 00:29:38.467982,1900-01-01 00:29:40.467982,"I feel like I've dissed Rosie really badly,","I feel like I've dissed Rosie really badly,",guilt,sadness,moderate
+1900-01-01 00:29:40.467982,1900-01-01 00:29:42.467982,but it's probably the least accurate. Two points for Rosie.,but it's probably the least accurate. Two points for Rosie.,resignation,sadness,mild
+1900-01-01 00:29:42.467982,1900-01-01 00:29:44.467982,"Oh, God, everybody else was pretty good.","Oh, God, everybody else was pretty good.",resignation,sadness,mild
+1900-01-01 00:29:44.467982,1900-01-01 00:29:46.467982,Maybe Jason gets three.,Maybe Jason gets three.,uncertainty,neutral,mild
+1900-01-01 00:29:46.467982,1900-01-01 00:29:48.467982,"I'm going to make a rogue decision and say that,","I'm going to make a rogue decision and say that,",defiance,anger,mild
+1900-01-01 00:29:48.467982,1900-01-01 00:29:50.467982,because I think that he moved the hearts of the nation,because I think that he moved the hearts of the nation,admiration,happiness,moderate
+1900-01-01 00:29:50.467982,1900-01-01 00:29:52.467982,"with his beautiful song,","with his beautiful song,",admiration,happiness,mild
+1900-01-01 00:29:52.467982,1900-01-01 00:29:54.467982,"Matthew, the five points.","Matthew, the five points.",curiosity,neutral,neutral
+1900-01-01 00:29:55.467982,1900-01-01 00:29:57.467982,Four to three with five for Matthew.,Four to three with five for Matthew.,anticipation,happiness,mild
+1900-01-01 00:29:57.467982,1900-01-01 00:29:59.467982,Incredible. Caring is cool.,Incredible. Caring is cool.,admiration,happiness,moderate
+1900-01-01 00:30:01.467982,1900-01-01 00:30:03.467982,"I'd like another task, please. Little Alex's hand.","I'd like another task, please. Little Alex's hand.",request,neutral,neutral
+1900-01-01 00:30:03.467982,1900-01-01 00:30:06.467982,"OK, yes, and roll up, roll up.","OK, yes, and roll up, roll up.",encouragement,happiness,mild
+1900-01-01 00:30:06.467982,1900-01-01 00:30:08.467982,"No, I don't mean reefers, Greg.","No, I don't mean reefers, Greg.",clarification,neutral,neutral
+1900-01-01 00:30:08.467982,1900-01-01 00:30:10.467982,I mean it's time...,I mean it's time...,anticipation,surprise,mild
+1900-01-01 00:30:10.467982,1900-01-01 00:30:13.467982,..for the greatest sporting event of all time.,..for the greatest sporting event of all time.,anticipation,happiness,moderate
+1900-01-01 00:30:23.467982,1900-01-01 00:30:25.467982,BELL RINGS,BELL RINGS,neutrality,neutral,neutral
+1900-01-01 00:30:32.467982,1900-01-01 00:30:34.467982,Well...,Well...,hesitation,neutral,mild
+1900-01-01 00:30:34.467982,1900-01-01 00:30:35.467982,What have you been?,What have you been?,curiosity,neutral,neutral
+1900-01-01 00:30:35.467982,1900-01-01 00:30:38.467982,"Just been for a little hike round the forest, clearly.","Just been for a little hike round the forest, clearly.",contentment,happiness,mild
+1900-01-01 00:30:39.467982,1900-01-01 00:30:41.467982,Shall we do it?,Shall we do it?,curiosity,neutral,mild
+1900-01-01 00:30:41.467982,1900-01-01 00:30:44.467982,"By we, I mean me, and you just...","By we, I mean me, and you just...",resentment,anger,mild
+1900-01-01 00:30:45.467982,1900-01-01 00:30:47.467982,..stand around.,..stand around.,boredom,neutral,mild
+1900-01-01 00:30:48.467982,1900-01-01 00:30:50.467982,Win the Peelympics.,Win the Peelympics.,determination,happiness,moderate
+1900-01-01 00:30:50.467982,1900-01-01 00:30:52.467982,Win the Peelympics.,Win the Peelympics.,determination,happiness,moderate
+1900-01-01 00:30:53.467982,1900-01-01 00:30:55.467982,Peelympics.,Peelympics.,curiosity,surprise,mild
+1900-01-01 00:30:55.467982,1900-01-01 00:30:58.467982,"Well, P-E-A-L-Y, Peely.","Well, P-E-A-L-Y, Peely.",playfulness,happiness,mild
+1900-01-01 00:30:59.467982,1900-01-01 00:31:01.467982,"M-P-I-C-S, Olympics.","M-P-I-C-S, Olympics.",anticipation,happiness,mild
+1900-01-01 00:31:01.467982,1900-01-01 00:31:03.467982,Peelyimpics. Peelyimpics.,Peelyimpics. Peelyimpics.,excitement,happiness,mild
+1900-01-01 00:31:03.467982,1900-01-01 00:31:05.467982,There are five events.,There are five events.,neutrality,neutral,neutral
+1900-01-01 00:31:05.467982,1900-01-01 00:31:08.467982,The top two performers in each event get a medal.,The top two performers in each event get a medal.,expectation,neutral,neutral
+1900-01-01 00:31:08.467982,1900-01-01 00:31:11.467982,Most medals wins.,Most medals wins.,competition,neutral,neutral
+1900-01-01 00:31:11.467982,1900-01-01 00:31:13.467982,"Mm-hm. So it doesn't matter if you come first or second,","Mm-hm. So it doesn't matter if you come first or second,",acceptance,neutral,mild
+1900-01-01 00:31:13.467982,1900-01-01 00:31:15.467982,as long as you come first or second.,as long as you come first or second.,expectation,neutral,mild
+1900-01-01 00:31:15.467982,1900-01-01 00:31:18.467982,All right. Yeah? Yeah. Ready for the Peelympics?,All right. Yeah? Yeah. Ready for the Peelympics?,anticipation,happiness,mild
+1900-01-01 00:31:18.467982,1900-01-01 00:31:20.467982,Do I have a choice?,Do I have a choice?,resignation,sadness,moderate
+1900-01-01 00:31:21.467982,1900-01-01 00:31:22.467982,"Yeah, exactly.","Yeah, exactly.",agreement,neutral,neutral
+1900-01-01 00:31:27.467982,1900-01-01 00:31:29.467982,OK. Straight in. Straight in.,OK. Straight in. Straight in.,determination,neutral,mild
+1900-01-01 00:31:29.467982,1900-01-01 00:31:33.467982,"Well, first up, it is Fatia and Mattia.","Well, first up, it is Fatia and Mattia.",anticipation,neutral,mild
+1900-01-01 00:31:34.467982,1900-01-01 00:31:36.467982,Five events. This is event number one.,Five events. This is event number one.,anticipation,neutral,neutral
+1900-01-01 00:31:37.467982,1900-01-01 00:31:40.467982,Work out which pillow the P is under...,Work out which pillow the P is under...,curiosity,surprise,mild
+1900-01-01 00:31:40.467982,1900-01-01 00:31:42.467982,In the fewest guesses.,In the fewest guesses.,determination,neutral,neutral
+1900-01-01 00:31:42.467982,1900-01-01 00:31:44.467982,You have three minutes.,You have three minutes.,urgency,fear,moderate
+1900-01-01 00:31:44.467982,1900-01-01 00:31:47.467982,"Well, it could be any of them, couldn't it? Could be.","Well, it could be any of them, couldn't it? Could be.",uncertainty,neutral,mild
+1900-01-01 00:31:47.467982,1900-01-01 00:31:49.467982,I think it's that yellow one. Right.,I think it's that yellow one. Right.,certainty,neutral,mild
+1900-01-01 00:31:49.467982,1900-01-01 00:31:51.467982,"Chop, chop. It's not under there.","Chop, chop. It's not under there.",impatience,anger,mild
+1900-01-01 00:31:51.467982,1900-01-01 00:31:53.467982,"The green one next to it, please. Right.","The green one next to it, please. Right.",preference,neutral,neutral
+1900-01-01 00:31:53.467982,1900-01-01 00:31:54.467982,No.,No.,rejection,anger,mild
+1900-01-01 00:31:54.467982,1900-01-01 00:31:56.467982,The order of colours changes around here.,The order of colours changes around here.,curiosity,surprise,mild
+1900-01-01 00:31:56.467982,1900-01-01 00:31:58.467982,"Oh, that's interesting.","Oh, that's interesting.",curiosity,surprise,mild
+1900-01-01 00:31:58.467982,1900-01-01 00:32:00.467982,It's that arbitrary. Either is or isn't.,It's that arbitrary. Either is or isn't.,resignation,neutral,mild
+1900-01-01 00:32:03.467982,1900-01-01 00:32:05.467982,How many are there? 26.,How many are there? 26.,curiosity,neutral,neutral
+1900-01-01 00:32:05.467982,1900-01-01 00:32:06.467982,It's a nice number.,It's a nice number.,appreciation,happiness,mild
+1900-01-01 00:32:06.467982,1900-01-01 00:32:09.467982,Whatever. I don't feel like it makes a difference.,Whatever. I don't feel like it makes a difference.,apathy,sadness,moderate
+1900-01-01 00:32:09.467982,1900-01-01 00:32:11.467982,20 seconds to find the P.,20 seconds to find the P.,urgency,fear,moderate
+1900-01-01 00:32:13.467982,1900-01-01 00:32:15.467982,That green one over there.,That green one over there.,indifference,neutral,neutral
+1900-01-01 00:32:15.467982,1900-01-01 00:32:16.467982,Two seconds.,Two seconds.,impatience,anger,mild
+1900-01-01 00:32:19.467982,1900-01-01 00:32:20.467982,"Nice one, the P.","Nice one, the P.",appreciation,happiness,mild
+1900-01-01 00:32:20.467982,1900-01-01 00:32:22.467982,"Well, that was a waste of time.","Well, that was a waste of time.",frustration,anger,moderate
+1900-01-01 00:32:22.467982,1900-01-01 00:32:24.467982,"Yep, I agree. Ready for the second event?","Yep, I agree. Ready for the second event?",agreement,neutral,neutral
+1900-01-01 00:32:24.467982,1900-01-01 00:32:25.467982,Wow!,Wow!,amazement,surprise,moderate
+1900-01-01 00:32:25.467982,1900-01-01 00:32:27.467982,Pretty much going back to your spot.,Pretty much going back to your spot.,resignation,neutral,mild
+1900-01-01 00:32:27.467982,1900-01-01 00:32:29.467982,"If you don't mind, I'd like to just dwell on the regret.","If you don't mind, I'd like to just dwell on the regret.",remorse,sadness,moderate
+1900-01-01 00:32:29.467982,1900-01-01 00:32:31.467982,"Yeah, no, that's fine.","Yeah, no, that's fine.",resignation,neutral,mild
+1900-01-01 00:32:31.467982,1900-01-01 00:32:34.467982,Balance your P on the highest tower of carrots.,Balance your P on the highest tower of carrots.,challenge,neutral,mild
+1900-01-01 00:32:34.467982,1900-01-01 00:32:36.467982,You have three minutes.,You have three minutes.,urgency,fear,moderate
+1900-01-01 00:32:36.467982,1900-01-01 00:32:38.467982,I don't have the P. Can we get you the P?,I don't have the P. Can we get you the P?,concern,fear,mild
+1900-01-01 00:32:38.467982,1900-01-01 00:32:39.467982,Here we go.,Here we go.,anticipation,happiness,mild
+1900-01-01 00:32:39.467982,1900-01-01 00:32:41.467982,"Oh, you're out of order.","Oh, you're out of order.",irritation,anger,mild
+1900-01-01 00:32:41.467982,1900-01-01 00:32:44.467982,"I'm taking my mind off you. I think it counts, doesn't it?","I'm taking my mind off you. I think it counts, doesn't it?",detachment,neutral,mild
+1900-01-01 00:32:45.467982,1900-01-01 00:32:46.467982,12 seconds left.,12 seconds left.,anticipation,surprise,moderate
+1900-01-01 00:32:51.467982,1900-01-01 00:32:53.467982,"Not long now. Two seconds, really.","Not long now. Two seconds, really.",anticipation,happiness,mild
+1900-01-01 00:32:54.467982,1900-01-01 00:32:56.467982,Fuck off! No!,Fuck off! No!,rejection,anger,intense
+1900-01-01 00:32:57.467982,1900-01-01 00:32:59.467982,Event number two is over.,Event number two is over.,closure,neutral,neutral
+1900-01-01 00:33:01.467982,1900-01-01 00:33:03.467982,That's a lovely tower.,That's a lovely tower.,admiration,happiness,mild
+1900-01-01 00:33:03.467982,1900-01-01 00:33:05.467982,No P.,No P.,indifference,neutral,neutral
+1900-01-01 00:33:05.467982,1900-01-01 00:33:07.467982,"Right, event number three.","Right, event number three.",anticipation,neutral,neutral
+1900-01-01 00:33:07.467982,1900-01-01 00:33:10.467982,Catch a P fired from the P catapult.,Catch a P fired from the P catapult.,playfulness,neutral,mild
+1900-01-01 00:33:10.467982,1900-01-01 00:33:12.467982,"If you catch a P in one hand,","If you catch a P in one hand,",curiosity,neutral,mild
+1900-01-01 00:33:12.467982,1900-01-01 00:33:14.467982,your time is divided by two.,your time is divided by two.,resignation,sadness,mild
+1900-01-01 00:33:14.467982,1900-01-01 00:33:18.467982,"If you catch a P in your mouth, your time is divided by five.","If you catch a P in your mouth, your time is divided by five.",anticipation,neutral,mild
+1900-01-01 00:33:18.467982,1900-01-01 00:33:20.467982,"Good luck, Matthew.","Good luck, Matthew.",encouragement,happiness,mild
+1900-01-01 00:33:20.467982,1900-01-01 00:33:22.467982,Here they come.,Here they come.,anticipation,surprise,moderate
+1900-01-01 00:33:23.467982,1900-01-01 00:33:25.467982,Literally can't see it.,Literally can't see it.,frustration,anger,moderate
+1900-01-01 00:33:25.467982,1900-01-01 00:33:26.467982,Couldn't see it.,Couldn't see it.,frustration,sadness,mild
+1900-01-01 00:33:26.467982,1900-01-01 00:33:28.467982,Quick. I can't even see it.,Quick. I can't even see it.,frustration,anger,moderate
+1900-01-01 00:33:30.467982,1900-01-01 00:33:32.467982,I can't see it.,I can't see it.,frustration,sadness,mild
+1900-01-01 00:33:34.467982,1900-01-01 00:33:36.467982,Can you do more than one? Yeah.,Can you do more than one? Yeah.,agreement,neutral,neutral
+1900-01-01 00:33:39.467982,1900-01-01 00:33:40.467982,Do it again.,Do it again.,insistence,anger,mild
+1900-01-01 00:33:43.467982,1900-01-01 00:33:45.467982,MUSIC PLAYS,MUSIC PLAYS,neutrality,neutral,neutral
+1900-01-01 00:33:56.467982,1900-01-01 00:33:58.467982,"Why couldn't we get, like, the big Bs?","Why couldn't we get, like, the big Bs?",disappointment,sadness,mild
+1900-01-01 00:33:58.467982,1900-01-01 00:34:00.467982,Haricot or whatever they're called.,Haricot or whatever they're called.,indifference,neutral,neutral
+1900-01-01 00:34:00.467982,1900-01-01 00:34:02.467982,Why you get these? Who's catching these?,Why you get these? Who's catching these?,confusion,surprise,moderate
+1900-01-01 00:34:02.467982,1900-01-01 00:34:04.467982,I'm not a bird.,I'm not a bird.,assertion,neutral,neutral
+1900-01-01 00:34:04.467982,1900-01-01 00:34:06.467982,"If it gets in my hijab, does that count?","If it gets in my hijab, does that count?",uncertainty,neutral,mild
+1900-01-01 00:34:06.467982,1900-01-01 00:34:08.467982,"Yeah, that counts. I've got loads.","Yeah, that counts. I've got loads.",confidence,happiness,mild
+1900-01-01 00:34:08.467982,1900-01-01 00:34:10.467982,Oh. Congratulations.,Oh. Congratulations.,politeness,neutral,mild
+1900-01-01 00:34:10.467982,1900-01-01 00:34:12.467982,This is the last one. Please.,This is the last one. Please.,pleading,sadness,moderate
+1900-01-01 00:34:16.467982,1900-01-01 00:34:18.467982,Is there a P in your hand?,Is there a P in your hand?,curiosity,neutral,neutral
+1900-01-01 00:34:20.467982,1900-01-01 00:34:21.467982,No.,No.,rejection,anger,mild
+1900-01-01 00:34:21.467982,1900-01-01 00:34:23.467982,That's the end of event number three.,That's the end of event number three.,closure,neutral,neutral
+1900-01-01 00:34:24.467982,1900-01-01 00:34:26.467982,Throw a P the furthest.,Throw a P the furthest.,challenge,neutral,neutral
+1900-01-01 00:34:26.467982,1900-01-01 00:34:28.467982,"Towards the river, please.","Towards the river, please.",politeness,neutral,neutral
+1900-01-01 00:34:28.467982,1900-01-01 00:34:30.467982,"So, into the wind? Yeah.","So, into the wind? Yeah.",uncertainty,neutral,mild
+1900-01-01 00:34:32.467982,1900-01-01 00:34:34.467982,Try a P that way.,Try a P that way.,curiosity,neutral,mild
+1900-01-01 00:34:34.467982,1900-01-01 00:34:36.467982,"Yeah, it must be in that direction, yeah.","Yeah, it must be in that direction, yeah.",certainty,neutral,mild
+1900-01-01 00:34:36.467982,1900-01-01 00:34:38.467982,"I know you're deranged, right?","I know you're deranged, right?",contempt,disgust,moderate
+1900-01-01 00:34:38.467982,1900-01-01 00:34:39.467982,"So, I know I'm going to throw this,","So, I know I'm going to throw this,",resignation,sadness,mild
+1900-01-01 00:34:39.467982,1900-01-01 00:34:41.467982,and then you're going to make me go and get it.,and then you're going to make me go and get it.,resentment,anger,mild
+1900-01-01 00:34:43.467982,1900-01-01 00:34:45.467982,That's not going up.,That's not going up.,disappointment,sadness,mild
+1900-01-01 00:34:45.467982,1900-01-01 00:34:47.467982,A few practices.,A few practices.,neutrality,neutral,neutral
+1900-01-01 00:34:49.467982,1900-01-01 00:34:51.467982,Are you going to actually throw the...?,Are you going to actually throw the...?,apprehension,fear,mild
+1900-01-01 00:34:51.467982,1900-01-01 00:34:53.467982,"Yeah, I'm going to throw the real one now. Ten seconds.","Yeah, I'm going to throw the real one now. Ten seconds.",anticipation,surprise,moderate
+1900-01-01 00:34:57.467982,1900-01-01 00:34:58.467982,Stay.,Stay.,plea,sadness,mild
+1900-01-01 00:35:02.467982,1900-01-01 00:35:05.467982,Find your thrown P the fastest.,Find your thrown P the fastest.,urgency,fear,moderate
+1900-01-01 00:35:05.467982,1900-01-01 00:35:07.467982,You have a maximum of three minutes.,You have a maximum of three minutes.,pressure,fear,mild
+1900-01-01 00:35:07.467982,1900-01-01 00:35:09.467982,Time's starting when you open the top.,Time's starting when you open the top.,anticipation,surprise,mild
+1900-01-01 00:35:09.467982,1900-01-01 00:35:10.467982,Be careful.,Be careful.,concern,fear,mild
+1900-01-01 00:35:10.467982,1900-01-01 00:35:12.467982,Why did I do practices?!,Why did I do practices?!,regret,sadness,moderate
+1900-01-01 00:35:12.467982,1900-01-01 00:35:14.467982,Where's my P? Can you see it? That was my one.,Where's my P? Can you see it? That was my one.,frustration,anger,moderate
+1900-01-01 00:35:14.467982,1900-01-01 00:35:16.467982,"You found your P. Yeah, I did.","You found your P. Yeah, I did.",satisfaction,happiness,mild
+1900-01-01 00:35:16.467982,1900-01-01 00:35:18.467982,"Is that it? Yeah, that's it.","Is that it? Yeah, that's it.",resignation,sadness,mild
+1900-01-01 00:35:18.467982,1900-01-01 00:35:20.467982,"You've got two minutes, ten.","You've got two minutes, ten.",urgency,fear,moderate
+1900-01-01 00:35:23.467982,1900-01-01 00:35:25.467982,"You're meant to be finding P's, not carrots.","You're meant to be finding P's, not carrots.",annoyance,anger,mild
+1900-01-01 00:35:30.467982,1900-01-01 00:35:32.467982,I've got the top. Yes!,I've got the top. Yes!,triumph,happiness,intense
+1900-01-01 00:35:38.467982,1900-01-01 00:35:41.467982,"Mackie, we've only even one full episode into this series,","Mackie, we've only even one full episode into this series,",uncertainty,neutral,mild
+1900-01-01 00:35:41.467982,1900-01-01 00:35:43.467982,and I think you might be close to the edge.,and I think you might be close to the edge.,concern,fear,moderate
+1900-01-01 00:35:45.467982,1900-01-01 00:35:47.467982,That is not even close to my lowest ebb.,That is not even close to my lowest ebb.,resilience,neutral,mild
+1900-01-01 00:35:47.467982,1900-01-01 00:35:49.467982,"I remember that fondly, if anything.","I remember that fondly, if anything.",nostalgia,happiness,mild
+1900-01-01 00:35:51.467982,1900-01-01 00:35:52.467982,Fabulous.,Fabulous.,admiration,happiness,mild
+1900-01-01 00:35:52.467982,1900-01-01 00:35:55.467982,"Fatia, I'm sure you find this show an inconvenience.","Fatia, I'm sure you find this show an inconvenience.",annoyance,disgust,mild
+1900-01-01 00:35:56.467982,1900-01-01 00:35:58.467982,How dare you? How dare...?,How dare you? How dare...?,indignation,anger,intense
+1900-01-01 00:35:58.467982,1900-01-01 00:36:00.467982,"I call fucking five P's, bruv. Are you mad?","I call fucking five P's, bruv. Are you mad?",provocation,anger,moderate
+1900-01-01 00:36:02.467982,1900-01-01 00:36:03.467982,"Yes, bruv.","Yes, bruv.",agreement,neutral,neutral
+1900-01-01 00:36:04.467982,1900-01-01 00:36:08.467982,"Last up to the mark, it's Rosie, Stevie and Jason.","Last up to the mark, it's Rosie, Stevie and Jason.",anticipation,surprise,mild
+1900-01-01 00:36:08.467982,1900-01-01 00:36:10.467982,Work out which pillow the P is under.,Work out which pillow the P is under.,curiosity,neutral,neutral
+1900-01-01 00:36:10.467982,1900-01-01 00:36:13.467982,You may not tamper with a pillow before guessing.,You may not tamper with a pillow before guessing.,caution,fear,mild
+1900-01-01 00:36:13.467982,1900-01-01 00:36:15.467982,So it's just guess? Maybe.,So it's just guess? Maybe.,uncertainty,surprise,mild
+1900-01-01 00:36:15.467982,1900-01-01 00:36:17.467982,I'm going to guess this one.,I'm going to guess this one.,anticipation,surprise,mild
+1900-01-01 00:36:17.467982,1900-01-01 00:36:19.467982,No. No.,No. No.,rejection,anger,mild
+1900-01-01 00:36:19.467982,1900-01-01 00:36:20.467982,No. No.,No. No.,rejection,anger,mild
+1900-01-01 00:36:20.467982,1900-01-01 00:36:22.467982,Do you know where the P is?,Do you know where the P is?,curiosity,neutral,neutral
+1900-01-01 00:36:22.467982,1900-01-01 00:36:23.467982,No. No.,No. No.,rejection,anger,mild
+1900-01-01 00:36:23.467982,1900-01-01 00:36:25.467982,The P's don't talk.,The P's don't talk.,resignation,sadness,mild
+1900-01-01 00:36:25.467982,1900-01-01 00:36:27.467982,I don't think P's can talk. Trust my mind.,I don't think P's can talk. Trust my mind.,doubt,neutral,mild
+1900-01-01 00:36:27.467982,1900-01-01 00:36:28.467982,"No, they're vegetables.","No, they're vegetables.",correction,neutral,neutral
+1900-01-01 00:36:28.467982,1900-01-01 00:36:30.467982,I'm just going to guess this guy and this guy.,I'm just going to guess this guy and this guy.,uncertainty,neutral,mild
+1900-01-01 00:36:30.467982,1900-01-01 00:36:32.467982,I'm going to guess this guy.,I'm going to guess this guy.,curiosity,neutral,mild
+1900-01-01 00:36:32.467982,1900-01-01 00:36:34.467982,There's no way it has to be guessed.,There's no way it has to be guessed.,frustration,anger,moderate
+1900-01-01 00:36:34.467982,1900-01-01 00:36:35.467982,"Oh, really?","Oh, really?",skepticism,surprise,mild
+1900-01-01 00:36:35.467982,1900-01-01 00:36:37.467982,I'm just going to do them all.,I'm just going to do them all.,determination,neutral,mild
+1900-01-01 00:36:37.467982,1900-01-01 00:36:39.467982,"Oh, there, look.","Oh, there, look.",alertness,surprise,mild
+1900-01-01 00:36:39.467982,1900-01-01 00:36:41.467982,"This guy, this guy. There it is.","This guy, this guy. There it is.",recognition,surprise,mild
+1900-01-01 00:36:41.467982,1900-01-01 00:36:42.467982,I like your system.,I like your system.,appreciation,happiness,mild
+1900-01-01 00:36:42.863991,1900-01-01 00:36:46.303991,"Yeah, I just chose different guys to, uh, to flip over.","Yeah, I just chose different guys to, uh, to flip over.",nonchalance,neutral,neutral
+1900-01-01 00:36:46.343991,1900-01-01 00:36:47.343991,Mm.,Mm.,contemplation,neutral,neutral
+1900-01-01 00:36:50.543991,1900-01-01 00:36:52.143991,That one.,That one.,indifference,neutral,neutral
+1900-01-01 00:36:52.183991,1900-01-01 00:36:53.743991,Ah!,Ah!,surprise,surprise,mild
+1900-01-01 00:36:53.783991,1900-01-01 00:36:55.583991,There's two peas under there.,There's two peas under there.,curiosity,neutral,neutral
+1900-01-01 00:36:55.623991,1900-01-01 00:36:57.943991,"Weirdly, you put a pea under the right pillow.","Weirdly, you put a pea under the right pillow.",bewilderment,surprise,mild
+1900-01-01 00:36:57.983991,1900-01-01 00:36:59.143991,"Oh, no.","Oh, no.",dread,fear,mild
+1900-01-01 00:36:59.183991,1900-01-01 00:37:00.383991,"It was clever, but unnecessary.","It was clever, but unnecessary.",disapproval,disgust,mild
+1900-01-01 00:37:00.422991,1900-01-01 00:37:02.023991,"Yeah, and I was a tamper with it, so I've lost.","Yeah, and I was a tamper with it, so I've lost.",regret,sadness,mild
+1900-01-01 00:37:02.063991,1900-01-01 00:37:03.543991,"OK, cool.","OK, cool.",acceptance,neutral,mild
+1900-01-01 00:37:03.582991,1900-01-01 00:37:05.863991,Jesus Christ.,Jesus Christ.,exasperation,anger,mild
+1900-01-01 00:37:05.903991,1900-01-01 00:37:06.903991,Good luck.,Good luck.,encouragement,happiness,mild
+1900-01-01 00:37:06.943991,1900-01-01 00:37:10.143991,Balance your pea on the highest tower of carrots.,Balance your pea on the highest tower of carrots.,playfulness,happiness,mild
+1900-01-01 00:37:10.183991,1900-01-01 00:37:11.943991,"I'm not good at building stuff, you know.","I'm not good at building stuff, you know.",insecurity,sadness,mild
+1900-01-01 00:37:11.943991,1900-01-01 00:37:12.943991,Right.,Right.,agreement,neutral,neutral
+1900-01-01 00:37:12.983991,1900-01-01 00:37:15.223991,"I wouldn't have said that a carrot was a roly-veg,","I wouldn't have said that a carrot was a roly-veg,",confusion,surprise,mild
+1900-01-01 00:37:15.263991,1900-01-01 00:37:16.543991,"but, yeah, all right.","but, yeah, all right.",resignation,neutral,mild
+1900-01-01 00:37:21.903991,1900-01-01 00:37:22.903991,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:37:22.943991,1900-01-01 00:37:23.943991,Oh!,Oh!,surprise,surprise,mild
+1900-01-01 00:37:26.103991,1900-01-01 00:37:27.662991,Have you washed these carrots?,Have you washed these carrots?,curiosity,neutral,neutral
+1900-01-01 00:37:27.703991,1900-01-01 00:37:28.703991,We will.,We will.,determination,happiness,mild
+1900-01-01 00:37:35.583991,1900-01-01 00:37:36.583991,SHE LAUGHS,SHE LAUGHS,amusement,happiness,moderate
+1900-01-01 00:37:36.622991,1900-01-01 00:37:38.622991,I'm so proud of myself.,I'm so proud of myself.,pride,happiness,intense
+1900-01-01 00:37:39.903991,1900-01-01 00:37:40.903991,12 seconds.,12 seconds.,anticipation,neutral,neutral
+1900-01-01 00:37:42.943991,1900-01-01 00:37:44.943991,"That's as good as I'm going to get, I think.","That's as good as I'm going to get, I think.",resignation,sadness,mild
+1900-01-01 00:37:46.343991,1900-01-01 00:37:47.343991,10 seconds.,10 seconds.,anticipation,surprise,mild
+1900-01-01 00:37:47.382991,1900-01-01 00:37:48.382991,Where's the pea?!,Where's the pea?!,confusion,surprise,moderate
+1900-01-01 00:37:52.343991,1900-01-01 00:37:53.623991,"This is the pea, this is the pea.","This is the pea, this is the pea.",neutrality,neutral,neutral
+1900-01-01 00:37:53.663991,1900-01-01 00:37:54.663991,Two seconds.,Two seconds.,anticipation,neutral,neutral
+1900-01-01 00:37:54.702991,1900-01-01 00:37:55.702991,No!,No!,rejection,anger,intense
+1900-01-01 00:37:55.742991,1900-01-01 00:37:56.742991,WHISTLE BLOWS,WHISTLE BLOWS,anticipation,surprise,mild
+1900-01-01 00:37:56.782991,1900-01-01 00:37:57.782991,AUDIENCE GROANS,AUDIENCE GROANS,disappointment,sadness,moderate
+1900-01-01 00:37:59.822991,1900-01-01 00:38:01.062991,"I mean, this is irrelevant.","I mean, this is irrelevant.",dismissiveness,disgust,mild
+1900-01-01 00:38:03.102991,1900-01-01 00:38:04.702991,That's a lovely tower.,That's a lovely tower.,admiration,happiness,mild
+1900-01-01 00:38:04.742991,1900-01-01 00:38:06.742991,Will you do any better in event number three?,Will you do any better in event number three?,doubt,surprise,mild
+1900-01-01 00:38:08.782991,1900-01-01 00:38:11.583991,Catch a pea fired from the pea catapult.,Catch a pea fired from the pea catapult.,playfulness,happiness,mild
+1900-01-01 00:38:11.983991,1900-01-01 00:38:14.583991,"If you catch a pea in your mouth, your time is divided by five.","If you catch a pea in your mouth, your time is divided by five.",anticipation,surprise,mild
+1900-01-01 00:38:14.623991,1900-01-01 00:38:16.422991,"Good luck. OK, go.","Good luck. OK, go.",encouragement,happiness,mild
+1900-01-01 00:38:16.462991,1900-01-01 00:38:17.462991,SHE SCREAMS,SHE SCREAMS,panic,fear,intense
+1900-01-01 00:38:18.382991,1900-01-01 00:38:20.263991,What? How?!,What? How?!,confusion,surprise,intense
+1900-01-01 00:38:20.303991,1900-01-01 00:38:21.663991,"Can you do one test, please?","Can you do one test, please?",request,neutral,neutral
+1900-01-01 00:38:25.223991,1900-01-01 00:38:26.223991,Ooh.,Ooh.,curiosity,surprise,mild
+1900-01-01 00:38:34.422991,1900-01-01 00:38:35.422991,Got it.,Got it.,understanding,neutral,neutral
+1900-01-01 00:38:35.462991,1900-01-01 00:38:36.462991,Let's see.,Let's see.,curiosity,neutral,mild
+1900-01-01 00:38:38.822991,1900-01-01 00:38:41.223991,OK. What about if you fire it...,OK. What about if you fire it...,curiosity,neutral,mild
+1900-01-01 00:38:41.263991,1900-01-01 00:38:43.263991,..right into my face?,..right into my face?,offense,anger,moderate
+1900-01-01 00:38:43.303991,1900-01-01 00:38:44.303991,55 seconds.,55 seconds.,anticipation,surprise,mild
+1900-01-01 00:38:46.102991,1900-01-01 00:38:47.102991,Did you catch one? No!,Did you catch one? No!,disappointment,sadness,moderate
+1900-01-01 00:38:50.263991,1900-01-01 00:38:51.262991,Yes!,Yes!,enthusiasm,happiness,intense
+1900-01-01 00:38:51.303991,1900-01-01 00:38:52.303991,You got a pea?,You got a pea?,curiosity,neutral,mild
+1900-01-01 00:38:52.342991,1900-01-01 00:38:53.342991,Here we go.,Here we go.,anticipation,happiness,mild
+1900-01-01 00:38:55.103991,1900-01-01 00:38:56.103991,Let's see.,Let's see.,curiosity,neutral,mild
+1900-01-01 00:38:56.142991,1900-01-01 00:38:57.142991,Congratulations.,Congratulations.,pride,happiness,mild
+1900-01-01 00:39:01.062991,1900-01-01 00:39:03.262991,Draw a pea the furthest.,Draw a pea the furthest.,challenge,neutral,neutral
+1900-01-01 00:39:03.303991,1900-01-01 00:39:05.902991,"Now, I'll be honest, I'm going to chuck this in there,","Now, I'll be honest, I'm going to chuck this in there,",openness,neutral,mild
+1900-01-01 00:39:05.943991,1900-01-01 00:39:07.422991,nobody's ever going to find it.,nobody's ever going to find it.,hopelessness,sadness,moderate
+1900-01-01 00:39:11.823991,1900-01-01 00:39:12.823991,Pea is inside.,Pea is inside.,calm,neutral,neutral
+1900-01-01 00:39:15.502991,1900-01-01 00:39:16.823991,The pea has been thrown.,The pea has been thrown.,anticipation,surprise,mild
+1900-01-01 00:39:24.023991,1900-01-01 00:39:26.223991,I think it got down to here.,I think it got down to here.,uncertainty,neutral,mild
+1900-01-01 00:39:26.262991,1900-01-01 00:39:27.262991,Did it?,Did it?,curiosity,neutral,mild
+1900-01-01 00:39:29.463991,1900-01-01 00:39:30.463991,Oh!,Oh!,surprise,surprise,mild
+1900-01-01 00:39:30.502991,1900-01-01 00:39:32.183991,Have you found the pea yet? No!,Have you found the pea yet? No!,impatience,anger,moderate
+1900-01-01 00:39:32.223991,1900-01-01 00:39:33.223991,Oh!,Oh!,surprise,surprise,mild
+1900-01-01 00:39:35.982991,1900-01-01 00:39:37.823991,Got it. I've stopped the clock.,Got it. I've stopped the clock.,composure,neutral,neutral
+1900-01-01 00:39:37.863991,1900-01-01 00:39:39.463991,I will need to check the peas in it.,I will need to check the peas in it.,focus,neutral,neutral
+1900-01-01 00:39:40.463991,1900-01-01 00:39:41.463991,Any sign of the pea?,Any sign of the pea?,curiosity,neutral,mild
+1900-01-01 00:39:44.062991,1900-01-01 00:39:46.062991,"20 seconds, we're torning up.","20 seconds, we're torning up.",anticipation,surprise,moderate
+1900-01-01 00:39:46.103991,1900-01-01 00:39:48.103991,"OK, I'll try another bit.","OK, I'll try another bit.",willingness,neutral,mild
+1900-01-01 00:39:49.422991,1900-01-01 00:39:51.422991,You found the pea? I found the pea.,You found the pea? I found the pea.,satisfaction,happiness,mild
+1900-01-01 00:39:52.463991,1900-01-01 00:39:53.463991,Come on.,Come on.,impatience,anger,mild
+1900-01-01 00:39:54.583991,1900-01-01 00:39:56.583991,If I'd have got that carrot tower...,If I'd have got that carrot tower...,regret,sadness,mild
+1900-01-01 00:39:57.863991,1900-01-01 00:39:59.863991,..it all rested on that carrot tower.,..it all rested on that carrot tower.,anticipation,fear,moderate
+1900-01-01 00:40:02.383991,1900-01-01 00:40:03.383991,Ah!,Ah!,surprise,surprise,mild
+1900-01-01 00:40:03.422991,1900-01-01 00:40:04.422991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:40:04.422991,1900-01-01 00:40:05.422991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:40:08.702991,1900-01-01 00:40:09.702991,I've stopped the clock.,I've stopped the clock.,resolution,neutral,neutral
+1900-01-01 00:40:16.103991,1900-01-01 00:40:18.103991,"Well, that's the most joyous moment so far.","Well, that's the most joyous moment so far.",elation,happiness,moderate
+1900-01-01 00:40:19.463991,1900-01-01 00:40:23.863991,"Unbelievably, she found a pea in a field quicker than these two","Unbelievably, she found a pea in a field quicker than these two",astonishment,surprise,moderate
+1900-01-01 00:40:23.902991,1900-01-01 00:40:25.103991,found carrots in a field.,found carrots in a field.,curiosity,surprise,mild
+1900-01-01 00:40:27.023991,1900-01-01 00:40:28.902991,"Well, you found loads of other carrots before your one.","Well, you found loads of other carrots before your one.",resentment,anger,mild
+1900-01-01 00:40:28.943991,1900-01-01 00:40:31.782991,"You took over two minutes, she found hers in a minute and a half.","You took over two minutes, she found hers in a minute and a half.",comparison,neutral,mild
+1900-01-01 00:40:31.782991,1900-01-01 00:40:35.103991,"Now, on to the tragic story of this particular Pealympics.","Now, on to the tragic story of this particular Pealympics.",melancholy,sadness,mild
+1900-01-01 00:40:36.702991,1900-01-01 00:40:38.702991,"But there was a victory within your attempt, wasn't there?","But there was a victory within your attempt, wasn't there?",hope,happiness,mild
+1900-01-01 00:40:38.743991,1900-01-01 00:40:41.103991,"I mean, no-one's made a better carrot tower than that ever.","I mean, no-one's made a better carrot tower than that ever.",pride,happiness,mild
+1900-01-01 00:40:41.142991,1900-01-01 00:40:42.142991,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:40:42.183991,1900-01-01 00:40:44.103991,But I then lost because the pea rolled off.,But I then lost because the pea rolled off.,disappointment,sadness,mild
+1900-01-01 00:40:44.142991,1900-01-01 00:40:46.542991,"Yes. No, I mean, it's all for nothing.","Yes. No, I mean, it's all for nothing.",hopelessness,sadness,moderate
+1900-01-01 00:40:46.583991,1900-01-01 00:40:47.583991,"Sorry, yeah.","Sorry, yeah.",regret,sadness,mild
+1900-01-01 00:40:48.663991,1900-01-01 00:40:50.663991,"Well, the medal ceremony will happen on the screen behind me","Well, the medal ceremony will happen on the screen behind me",expectation,neutral,neutral
+1900-01-01 00:40:50.702991,1900-01-01 00:40:52.342991,"and I can tell you that, Stevie, as you can see,","and I can tell you that, Stevie, as you can see,",assurance,neutral,mild
+1900-01-01 00:40:52.383991,1900-01-01 00:40:54.062991,you did get one medal for your catch in your mouth.,you did get one medal for your catch in your mouth.,pride,happiness,mild
+1900-01-01 00:40:54.103991,1900-01-01 00:40:56.943991,"Matt, you also got one medal, so you come joint fourth.","Matt, you also got one medal, so you come joint fourth.",acknowledgment,neutral,neutral
+1900-01-01 00:40:56.982991,1900-01-01 00:41:00.222991,"You get two points. Fatia, you got two goals in your tower","You get two points. Fatia, you got two goals in your tower",acknowledgment,neutral,neutral
+1900-01-01 00:41:00.262991,1900-01-01 00:41:01.822991,and you find you are third.,and you find you are third.,disappointment,sadness,mild
+1900-01-01 00:41:01.863991,1900-01-01 00:41:02.942991,Two people in first place.,Two people in first place.,confusion,surprise,mild
+1900-01-01 00:41:02.982991,1900-01-01 00:41:05.142991,Jason with your two golds and your silver.,Jason with your two golds and your silver.,pride,happiness,mild
+1900-01-01 00:41:05.183991,1900-01-01 00:41:06.702991,"Rosie, you got one gold and two silvers,","Rosie, you got one gold and two silvers,",pride,happiness,mild
+1900-01-01 00:41:06.743991,1900-01-01 00:41:08.783991,so you both get five points each.,so you both get five points each.,fairness,neutral,neutral
+1900-01-01 00:41:08.822991,1900-01-01 00:41:09.822991,Well done.,Well done.,appreciation,happiness,mild
+1900-01-01 00:41:12.222991,1900-01-01 00:41:13.743991,Shall we have a quick look at the scores?,Shall we have a quick look at the scores?,curiosity,neutral,mild
+1900-01-01 00:41:13.783991,1900-01-01 00:41:18.583991,"Yes. Fatia, you are in last place with nine points.","Yes. Fatia, you are in last place with nine points.",disappointment,sadness,mild
+1900-01-01 00:41:18.623991,1900-01-01 00:41:21.063991,Jason and Matt in the lead on 14.,Jason and Matt in the lead on 14.,pride,happiness,mild
+1900-01-01 00:41:24.822991,1900-01-01 00:41:28.063991,Please make your way to the stage for the final task of the show!,Please make your way to the stage for the final task of the show!,anticipation,happiness,moderate
+1900-01-01 00:41:31.023991,1900-01-01 00:41:32.023991,APPLAUSE,APPLAUSE,approval,happiness,moderate
+1900-01-01 00:41:35.702991,1900-01-01 00:41:37.503991,"Hello there, sweet cheeks.","Hello there, sweet cheeks.",affection,happiness,mild
+1900-01-01 00:41:37.542991,1900-01-01 00:41:39.863991,"Hi, Greg. Who will be reading the tasks?","Hi, Greg. Who will be reading the tasks?",curiosity,neutral,mild
+1900-01-01 00:41:39.903991,1900-01-01 00:41:42.142991,"I would like Rosie Ramsey to read it, please.","I would like Rosie Ramsey to read it, please.",preference,neutral,mild
+1900-01-01 00:41:42.183991,1900-01-01 00:41:43.503991,Rosie. Pleasure.,Rosie. Pleasure.,contentment,happiness,mild
+1900-01-01 00:41:45.222991,1900-01-01 00:41:48.382991,Get the most raisins in your wine glass.,Get the most raisins in your wine glass.,playfulness,happiness,mild
+1900-01-01 00:41:48.422991,1900-01-01 00:41:51.982991,You may only touch raisins with your mouth.,You may only touch raisins with your mouth.,instruction,neutral,neutral
+1900-01-01 00:41:52.023991,1900-01-01 00:41:53.942991,You must not bend at the waist,You must not bend at the waist,instruction,neutral,neutral
+1900-01-01 00:41:53.982991,1900-01-01 00:41:57.982991,and your hands must be behind your back at all times.,and your hands must be behind your back at all times.,command,neutral,neutral
+1900-01-01 00:41:57.982991,1900-01-01 00:42:01.343991,"Also, every time you drop a raisin into your wine glass,","Also, every time you drop a raisin into your wine glass,",curiosity,neutral,neutral
+1900-01-01 00:42:01.382991,1900-01-01 00:42:04.382991,you must shout the name of one of your competitors.,you must shout the name of one of your competitors.,challenge,anger,moderate
+1900-01-01 00:42:04.422991,1900-01-01 00:42:08.183991,"That competitor must immediately shout their name, too.","That competitor must immediately shout their name, too.",instruction,neutral,neutral
+1900-01-01 00:42:08.222991,1900-01-01 00:42:12.262991,"If they don't, Alex will empty their wine glass.","If they don't, Alex will empty their wine glass.",threat,anger,mild
+1900-01-01 00:42:12.303991,1900-01-01 00:42:14.303991,You have 100 seconds.,You have 100 seconds.,urgency,fear,mild
+1900-01-01 00:42:14.343991,1900-01-01 00:42:17.982991,"Wow. So, Greg is going to be watching the waist work.","Wow. So, Greg is going to be watching the waist work.",amusement,happiness,mild
+1900-01-01 00:42:18.023991,1900-01-01 00:42:20.102991,"Greg, if you think someone's bending, I'll come over...","Greg, if you think someone's bending, I'll come over...",concern,fear,mild
+1900-01-01 00:42:20.142991,1900-01-01 00:42:21.822991,"Oh, my God, I'll be on them like a puma.","Oh, my God, I'll be on them like a puma.",determination,anger,intense
+1900-01-01 00:42:21.863991,1900-01-01 00:42:23.662991,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:42:23.702991,1900-01-01 00:42:25.422991,"But also, I will empty their wine glass.","But also, I will empty their wine glass.",mischief,happiness,mild
+1900-01-01 00:42:25.422991,1900-01-01 00:42:27.702991,"OK, good luck, everyone. Your time starts on the whistle.","OK, good luck, everyone. Your time starts on the whistle.",encouragement,happiness,mild
+1900-01-01 00:42:29.382991,1900-01-01 00:42:31.102991,WHISTLE BLOWS Don't bend that waist.,WHISTLE BLOWS Don't bend that waist.,command,neutral,neutral
+1900-01-01 00:42:31.142991,1900-01-01 00:42:32.463991,WHISTLE BLOWS,WHISTLE BLOWS,alertness,surprise,moderate
+1900-01-01 00:42:32.503991,1900-01-01 00:42:34.422991,AUDIENCE GASPS,AUDIENCE GASPS,shock,surprise,intense
+1900-01-01 00:42:34.463991,1900-01-01 00:42:36.262991,Ha-ha!,Ha-ha!,amusement,happiness,mild
+1900-01-01 00:42:36.303991,1900-01-01 00:42:37.942991,"Oh, ha-ha!","Oh, ha-ha!",amusement,happiness,mild
+1900-01-01 00:42:37.982991,1900-01-01 00:42:39.542991,You must shout someone's name if you...,You must shout someone's name if you...,anticipation,surprise,mild
+1900-01-01 00:42:39.583991,1900-01-01 00:42:41.743991,Jason!,Jason!,alertness,surprise,moderate
+1900-01-01 00:42:41.783991,1900-01-01 00:42:43.063991,Jason!,Jason!,alertness,surprise,moderate
+1900-01-01 00:42:43.102991,1900-01-01 00:42:45.102991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:42:51.583991,1900-01-01 00:42:52.583991,"Rosie, shout.","Rosie, shout.",command,neutral,neutral
+1900-01-01 00:42:52.623991,1900-01-01 00:42:55.142991,Stevie! Rosie!,Stevie! Rosie!,calling,neutral,neutral
+1900-01-01 00:42:55.142991,1900-01-01 00:42:57.142991,"No, no.","No, no.",rejection,anger,mild
+1900-01-01 00:42:57.183991,1900-01-01 00:42:58.183991,Matthew!,Matthew!,alertness,surprise,mild
+1900-01-01 00:42:58.222991,1900-01-01 00:42:59.503991,You must shout your own name.,You must shout your own name.,command,neutral,neutral
+1900-01-01 00:42:59.542991,1900-01-01 00:43:00.542991,"Oh, fuck!","Oh, fuck!",frustration,anger,intense
+1900-01-01 00:43:00.583991,1900-01-01 00:43:01.583991,Stevie!,Stevie!,attention,neutral,neutral
+1900-01-01 00:43:01.623991,1900-01-01 00:43:02.783991,Josie!,Josie!,calling,neutral,neutral
+1900-01-01 00:43:02.822991,1900-01-01 00:43:03.822991,Stevie!,Stevie!,attention,neutral,neutral
+1900-01-01 00:43:03.863991,1900-01-01 00:43:06.863991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:43:06.903991,1900-01-01 00:43:07.903991,Rosie!,Rosie!,calling,neutral,neutral
+1900-01-01 00:43:07.942991,1900-01-01 00:43:08.942991,Rose!,Rose!,calling,neutral,neutral
+1900-01-01 00:43:08.982991,1900-01-01 00:43:12.262991,"Rosie, you've got to shout your own name.","Rosie, you've got to shout your own name.",encouragement,happiness,mild
+1900-01-01 00:43:12.303991,1900-01-01 00:43:13.503991,She did shout her own name.,She did shout her own name.,assertion,neutral,neutral
+1900-01-01 00:43:13.542991,1900-01-01 00:43:14.542991,Jason!,Jason!,alertness,surprise,moderate
+1900-01-01 00:43:14.583991,1900-01-01 00:43:15.583991,Matthew!,Matthew!,alertness,surprise,mild
+1900-01-01 00:43:15.623991,1900-01-01 00:43:16.623991,Fatia!,Fatia!,alertness,surprise,mild
+1900-01-01 00:43:16.662991,1900-01-01 00:43:17.662991,Rosie!,Rosie!,calling,neutral,neutral
+1900-01-01 00:43:17.702991,1900-01-01 00:43:18.702991,Fatia!,Fatia!,neutrality,neutral,neutral
+1900-01-01 00:43:18.743991,1900-01-01 00:43:19.942991,"No, you've got to shout your own name.","No, you've got to shout your own name.",insistence,anger,mild
+1900-01-01 00:43:19.982991,1900-01-01 00:43:22.102991,"Fatia. Well, I would empty it, but there's nothing in there.","Fatia. Well, I would empty it, but there's nothing in there.",resignation,neutral,neutral
+1900-01-01 00:43:22.142991,1900-01-01 00:43:23.142991,Rosie!,Rosie!,calling,neutral,neutral
+1900-01-01 00:43:23.183991,1900-01-01 00:43:24.183991,Rose!,Rose!,calling,neutral,neutral
+1900-01-01 00:43:24.183991,1900-01-01 00:43:26.183991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:43:26.222991,1900-01-01 00:43:27.222991,Matthew!,Matthew!,alertness,surprise,mild
+1900-01-01 00:43:27.262991,1900-01-01 00:43:29.262991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:43:29.303991,1900-01-01 00:43:30.303991,30 seconds left.,30 seconds left.,urgency,fear,moderate
+1900-01-01 00:43:30.343991,1900-01-01 00:43:31.343991,Stevie!,Stevie!,attention,neutral,neutral
+1900-01-01 00:43:31.382991,1900-01-01 00:43:32.382991,Stevie!,Stevie!,alertness,surprise,mild
+1900-01-01 00:43:32.422991,1900-01-01 00:43:33.422991,Rosie!,Rosie!,calling,neutral,neutral
+1900-01-01 00:43:33.463991,1900-01-01 00:43:34.463991,Rosie!,Rosie!,calling,neutral,neutral
+1900-01-01 00:43:34.503991,1900-01-01 00:43:35.503991,Jason!,Jason!,alertness,surprise,moderate
+1900-01-01 00:43:35.542991,1900-01-01 00:43:36.542991,Jason!,Jason!,alertness,surprise,moderate
+1900-01-01 00:43:36.583991,1900-01-01 00:43:38.142991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:43:38.183991,1900-01-01 00:43:39.183991,Matthew!,Matthew!,alertness,surprise,mild
+1900-01-01 00:43:39.222991,1900-01-01 00:43:40.222991,Matthew!,Matthew!,alertness,surprise,mild
+1900-01-01 00:43:40.262991,1900-01-01 00:43:41.262991,Jason!,Jason!,alertness,surprise,moderate
+1900-01-01 00:43:41.303991,1900-01-01 00:43:42.303991,Fatia!,Fatia!,neutrality,neutral,neutral
+1900-01-01 00:43:42.343991,1900-01-01 00:43:43.343991,10 seconds left.,10 seconds left.,anticipation,fear,moderate
+1900-01-01 00:43:43.382991,1900-01-01 00:43:44.382991,Fatia!,Fatia!,surprise,surprise,moderate
+1900-01-01 00:43:44.422991,1900-01-01 00:43:45.422991,Rosie!,Rosie!,calling,neutral,neutral
+1900-01-01 00:43:45.463991,1900-01-01 00:43:46.463991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:43:46.503991,1900-01-01 00:43:47.503991,Ah!,Ah!,surprise,surprise,mild
+1900-01-01 00:43:47.542991,1900-01-01 00:43:48.542991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:43:48.583991,1900-01-01 00:43:49.583991,Matthew!,Matthew!,alertness,surprise,mild
+1900-01-01 00:43:49.623991,1900-01-01 00:43:50.623991,Rosie!,Rosie!,calling,neutral,neutral
+1900-01-01 00:43:50.662991,1900-01-01 00:43:51.662991,Rosie!,Rosie!,calling,neutral,neutral
+1900-01-01 00:43:51.702991,1900-01-01 00:43:52.702991,WHISTLE BLOWS,WHISTLE BLOWS,anticipation,surprise,mild
+1900-01-01 00:43:53.262991,1900-01-01 00:43:56.262991,APPLAUSE,APPLAUSE,approval,happiness,moderate
+1900-01-01 00:43:59.303991,1900-01-01 00:44:02.262991,"Fabulous. Listen, we'll work the scores out.","Fabulous. Listen, we'll work the scores out.",reassurance,happiness,mild
+1900-01-01 00:44:02.303991,1900-01-01 00:44:03.702991,We'll add them to your final scores.,We'll add them to your final scores.,assurance,neutral,neutral
+1900-01-01 00:44:03.743991,1900-01-01 00:44:05.262991,Please come down and join me!,Please come down and join me!,invitation,happiness,mild
+1900-01-01 00:44:05.303991,1900-01-01 00:44:06.303991,APPLAUSE,APPLAUSE,approval,happiness,moderate
+1900-01-01 00:44:12.942991,1900-01-01 00:44:14.183991,"Well, well, well.","Well, well, well.",curiosity,surprise,mild
+1900-01-01 00:44:14.222991,1900-01-01 00:44:16.222991,That was insane.,That was insane.,astonishment,surprise,intense
+1900-01-01 00:44:16.262991,1900-01-01 00:44:17.262991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:44:17.303991,1900-01-01 00:44:18.583991,I guess we start with Fatia.,I guess we start with Fatia.,expectation,neutral,neutral
+1900-01-01 00:44:18.623991,1900-01-01 00:44:20.623991,You didn't get any raisins in your glass in the end.,You didn't get any raisins in your glass in the end.,disappointment,sadness,mild
+1900-01-01 00:44:20.662991,1900-01-01 00:44:22.662991,"And there's a very good reason for that, isn't there, Fatia?","And there's a very good reason for that, isn't there, Fatia?",curiosity,neutral,mild
+1900-01-01 00:44:22.702991,1900-01-01 00:44:25.102991,"My shoe's in you, I'm not getting on the floor, right?","My shoe's in you, I'm not getting on the floor, right?",reluctance,disgust,mild
+1900-01-01 00:44:25.142991,1900-01-01 00:44:28.142991,LAUGHTER,LAUGHTER,amusement,happiness,moderate
+1900-01-01 00:44:28.183991,1900-01-01 00:44:29.422991,"She gets one point, really,","She gets one point, really,",resignation,neutral,mild
+1900-01-01 00:44:29.463991,1900-01-01 00:44:32.343991,which is more than the amount of raisins she got in the glass.,which is more than the amount of raisins she got in the glass.,comparison,neutral,neutral
+1900-01-01 00:44:32.382991,1900-01-01 00:44:33.382991,So it's one to Fatia.,So it's one to Fatia.,acknowledgment,neutral,neutral
+1900-01-01 00:44:33.422991,1900-01-01 00:44:35.822991,Jason ended up with just three raisins in his glass.,Jason ended up with just three raisins in his glass.,disappointment,sadness,mild
+1900-01-01 00:44:35.863991,1900-01-01 00:44:37.183991,Two points to Jason.,Two points to Jason.,acknowledgment,neutral,neutral
+1900-01-01 00:44:37.222991,1900-01-01 00:44:40.863991,"Incredibly, Stevie and Rosie both got 70 raisins in their glass.","Incredibly, Stevie and Rosie both got 70 raisins in their glass.",amazement,surprise,moderate
+1900-01-01 00:44:40.903991,1900-01-01 00:44:42.102991,"Oh, my God!","Oh, my God!",shock,surprise,intense
+1900-01-01 00:44:42.142991,1900-01-01 00:44:44.063991,"So they share second place and four points each,","So they share second place and four points each,",acceptance,neutral,neutral
+1900-01-01 00:44:44.102991,1900-01-01 00:44:46.743991,"but Matthew, with 315 raisins, gets five points!","but Matthew, with 315 raisins, gets five points!",excitement,happiness,moderate
+1900-01-01 00:44:46.783991,1900-01-01 00:44:49.783991,APPLAUSE,APPLAUSE,approval,happiness,moderate
+1900-01-01 00:44:49.783991,1900-01-01 00:44:50.783991,Incredible.,Incredible.,admiration,happiness,mild
+1900-01-01 00:44:50.822991,1900-01-01 00:44:51.822991,Incredible.,Incredible.,admiration,happiness,mild
+1900-01-01 00:44:51.863991,1900-01-01 00:44:53.623991,"So, I'll put you up to those scores.","So, I'll put you up to those scores.",determination,neutral,mild
+1900-01-01 00:44:53.662991,1900-01-01 00:44:55.662991,"In first place, it's Matt, with 19 points!","In first place, it's Matt, with 19 points!",excitement,happiness,moderate
+1900-01-01 00:44:55.702991,1900-01-01 00:44:58.702991,CHEERING AND APPLAUSE,CHEERING AND APPLAUSE,excitement,happiness,intense
+1900-01-01 00:44:58.743991,1900-01-01 00:45:02.142991,"Matthew Wills, please sail up to the stage","Matthew Wills, please sail up to the stage",anticipation,neutral,neutral
+1900-01-01 00:45:02.183991,1900-01-01 00:45:04.662991,and snap up your school day star!,and snap up your school day star!,excitement,happiness,moderate
+1900-01-01 00:45:04.702991,1900-01-01 00:45:07.702991,CHEERING AND APPLAUSE,CHEERING AND APPLAUSE,excitement,happiness,intense
+1900-01-01 00:45:19.782991,1900-01-01 00:45:22.782991,CHEERING AND APPLAUSE,CHEERING AND APPLAUSE,excitement,happiness,intense
+1900-01-01 00:45:49.782991,1900-01-01 00:45:52.782991,CHEERING AND APPLAUSE,CHEERING AND APPLAUSE,excitement,happiness,intense

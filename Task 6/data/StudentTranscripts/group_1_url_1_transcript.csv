@@ -1,0 +1,822 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+1900-01-01 00:00:00,1900-01-01 00:00:05,Gisteren heel lang leef je de liefde. Isabelle is eigenlijk op zoek naar een man met ervaring.,"Yesterday, you live love for a very long time. Isabelle is actually looking for a man with experience.",longing,happiness,mild
+1900-01-01 00:00:05,1900-01-01 00:00:06,Je hebt nog nooit een relatie gehad?,You've never had a relationship?,curiosity,neutral,mild
+1900-01-01 00:00:06,1900-01-01 00:00:10,"Ik heb wel dates gehad, maar het heeft zich nooit ontwikkeld.","I have had dates, but it never developed.",disappointment,sadness,mild
+1900-01-01 00:00:10,1900-01-01 00:00:12,Tot echt een relatie?,To a real relationship?,curiosity,surprise,mild
+1900-01-01 00:00:12,1900-01-01 00:00:13,"Tot echt een relatie, weet je wel.","To a real relationship, you know.",hope,happiness,mild
+1900-01-01 00:00:13,1900-01-01 00:00:14,Kun je?,Can you?,curiosity,neutral,neutral
+1900-01-01 00:00:14,1900-01-01 00:00:15,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:00:15,1900-01-01 00:00:19,Demi wordt met open armen ontvangen door haar potentiële schoonmoeder.,Demi is received with open arms by her potential mother-in-law.,welcome,happiness,mild
+1900-01-01 00:00:19,1900-01-01 00:00:21,Dat ik jou wel een leuke meid vind.,That I do think you're a nice girl.,affection,happiness,mild
+1900-01-01 00:00:21,1900-01-01 00:00:25,"Dat ze me wel aanspreekt. Een mooie meid ook, zijn moeder, geloof ik.","That she does appeal to me. A beautiful girl too, his mother, I believe.",attraction,happiness,mild
+1900-01-01 00:00:25,1900-01-01 00:00:27,"Ja, dat is waar.","Yes, that is true.",agreement,neutral,neutral
+1900-01-01 00:00:28,1900-01-01 00:00:31,Zo'n tweede date dag is bedoeld om elkaar nog beter te leren kennen.,Such a second date day is meant to get to know each other even better.,curiosity,neutral,mild
+1900-01-01 00:00:31,1900-01-01 00:00:34,Maar dat betekent niet altijd dat het er ook beter op wordt.,But that doesn't always mean that it gets better.,doubt,sadness,mild
+1900-01-01 00:00:34,1900-01-01 00:00:37,Ik zag je net je mes likken.,I just saw you licking your knife.,curiosity,surprise,mild
+1900-01-01 00:00:37,1900-01-01 00:00:42,"En ja, als een visiteur en jij likt al aan je mes.","And yes, as a visitor and you're already licking your knife.",awkwardness,disgust,mild
+1900-01-01 00:00:42,1900-01-01 00:00:44,Dat zou ik wel heel vervelend vinden.,I would find that very annoying.,annoyance,disgust,moderate
+1900-01-01 00:00:44,1900-01-01 00:00:45,"Ja, ja.","Yes, yes.",dismissiveness,neutral,mild
+1900-01-01 00:00:45,1900-01-01 00:00:48,Dit is lang leven de liefde.,This is long live love.,affection,happiness,mild
+1900-01-01 00:00:56,1900-01-01 00:00:58,Dan schrijft hij de lied.,Then he writes the song.,anticipation,happiness,mild
+1900-01-01 00:00:58,1900-01-01 00:01:00,De mooiste verhalen.,The most beautiful stories.,appreciation,happiness,mild
+1900-01-01 00:01:00,1900-01-01 00:01:02,Lang leven de liefde.,Long live love.,affection,happiness,moderate
+1900-01-01 00:01:02,1900-01-01 00:01:05,De liefde is vrij.,Love is free.,acceptance,happiness,mild
+1900-01-01 00:01:06,1900-01-01 00:01:09,"Hier zitten we dan, tweede dag alweer.","Here we are, second day already.",resignation,neutral,neutral
+1900-01-01 00:01:09,1900-01-01 00:01:10,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:01:13,1900-01-01 00:01:15,Het loopt heel erg na te denken.,He is thinking very hard.,contemplation,neutral,moderate
+1900-01-01 00:01:15,1900-01-01 00:01:16,Over?,Over?,confusion,surprise,mild
+1900-01-01 00:01:16,1900-01-01 00:01:20,Ik heb er wel moeite mee om bij mijn gevoel te blijven.,I do have trouble staying in touch with my feelings.,struggle,sadness,moderate
+1900-01-01 00:01:20,1900-01-01 00:01:23,Wat vind ik diep van binnen.,What do I feel deep inside.,introspection,neutral,neutral
+1900-01-01 00:01:24,1900-01-01 00:01:31,Heb je nog steeds wel het idee dat je voldoende potentie en aanknopingspunten ziet?,Do you still feel that you see enough potential and points of connection?,uncertainty,fear,mild
+1900-01-01 00:01:31,1900-01-01 00:01:33,"Ja, dat wel.","Yes, that is true.",acceptance,neutral,mild
+1900-01-01 00:01:33,1900-01-01 00:01:36,Je zou het wel verder willen onderzoeken.,You would like to investigate it further.,curiosity,happiness,mild
+1900-01-01 00:01:36,1900-01-01 00:01:38,"Ja, tot nu toe wel.","Yes, so far yes.",acceptance,neutral,neutral
+1900-01-01 00:01:38,1900-01-01 00:01:41,Maar ik weet niet wat er morgen gaat gebeuren.,But I don't know what will happen tomorrow.,uncertainty,fear,moderate
+1900-01-01 00:01:45,1900-01-01 00:01:48,Mijn gevoelens gaan nu aan alle kanten op.,My feelings are all over the place right now.,confusion,surprise,moderate
+1900-01-01 00:01:48,1900-01-01 00:01:49,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:01:49,1900-01-01 00:01:51,Ben je dat niet?,Aren't you?,doubt,surprise,mild
+1900-01-01 00:01:51,1900-01-01 00:01:54,"Nou, niet heel erg of zo.","Well, not very much or anything.",indifference,neutral,mild
+1900-01-01 00:01:54,1900-01-01 00:01:57,Ik ben wel blij met hoe het tot nu toe gaat.,I am quite happy with how things are going so far.,contentment,happiness,mild
+1900-01-01 00:01:57,1900-01-01 00:01:59,Ik merk ook wel dat ik heel graag bij je ben.,I also notice that I really like being with you.,affection,happiness,moderate
+1900-01-01 00:01:59,1900-01-01 00:02:03,"Dat merk ik aan mezelf wel, dat ik het steeds fijner vind om bij je te zijn.","I do notice that about myself, that I enjoy being with you more and more.",affection,happiness,moderate
+1900-01-01 00:02:03,1900-01-01 00:02:04,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:02:06,1900-01-01 00:02:09,Ik denk dat ik maar eens langzamer richting bedje ga.,I think I'll slowly head towards bed.,resignation,neutral,mild
+1900-01-01 00:02:09,1900-01-01 00:02:11,Vind je het erg als ik nog even blijf zitten?,Do you mind if I stay seated for a little while longer?,hesitation,fear,mild
+1900-01-01 00:02:11,1900-01-01 00:02:12,"Nee, nee hoor.","No, no really.",dismissal,neutral,neutral
+1900-01-01 00:02:12,1900-01-01 00:02:14,Blijf lekker zitten.,Just stay seated.,reassurance,happiness,mild
+1900-01-01 00:02:14,1900-01-01 00:02:15,Dan zie ik je zo wel.,Then I'll see you soon.,expectation,neutral,neutral
+1900-01-01 00:02:15,1900-01-01 00:02:16,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:02:17,1900-01-01 00:02:19,"Oké, zie ik je zo, ja?","Okay, see you in a bit, right?",expectation,neutral,mild
+1900-01-01 00:02:19,1900-01-01 00:02:20,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:02:21,1900-01-01 00:02:22,Oké.,Oké.,acceptance,neutral,neutral
+1900-01-01 00:02:36,1900-01-01 00:02:39,Is intimiteit voor jou belangrijk?,Is intimacy important to you?,curiosity,neutral,neutral
+1900-01-01 00:02:39,1900-01-01 00:02:40,Zeker.,Certainly.,assurance,happiness,mild
+1900-01-01 00:02:40,1900-01-01 00:02:42,Wat vind jij zelf leuk?,What do you yourself like?,curiosity,neutral,mild
+1900-01-01 00:02:42,1900-01-01 00:02:45,Hoe vaak moet het gebeuren?,How often does it have to happen?,frustration,anger,moderate
+1900-01-01 00:02:45,1900-01-01 00:02:47,"Dat ik tevreden ben, bedoel je?","That I am satisfied, you mean?",contentment,happiness,mild
+1900-01-01 00:02:47,1900-01-01 00:02:48,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:02:48,1900-01-01 00:02:50,Ik heb daar dus niet echt een nummertje aan.,I don't really have a number for that.,uncertainty,neutral,neutral
+1900-01-01 00:02:51,1900-01-01 00:02:53,Maar ben je seksueel wel actief?,But are you sexually active?,curiosity,neutral,mild
+1900-01-01 00:02:53,1900-01-01 00:02:55,Ik vind dat heel belangrijk.,I find that very important.,conviction,neutral,moderate
+1900-01-01 00:02:55,1900-01-01 00:02:56,Ben je heel erg actief?,Are you very active?,curiosity,neutral,mild
+1900-01-01 00:02:56,1900-01-01 00:02:58,"In een relatie vind ik dat heel belangrijk, ja.","In a relationship, I find that very important, yes.",conviction,neutral,mild
+1900-01-01 00:02:58,1900-01-01 00:03:02,Maar hoe actief ben jij dan als je in een relatie bent?,But how active are you when you're in a relationship?,curiosity,neutral,mild
+1900-01-01 00:03:02,1900-01-01 00:03:05,Een paar keer per dag of een paar keer per week?,A few times a day or a few times a week?,curiosity,neutral,neutral
+1900-01-01 00:03:05,1900-01-01 00:03:07,Of een paar keer per maand?,Or a few times a month?,curiosity,neutral,mild
+1900-01-01 00:03:07,1900-01-01 00:03:09,Wat is dit aantal voor jou belangrijk?,Is this number important to you?,curiosity,neutral,mild
+1900-01-01 00:03:09,1900-01-01 00:03:11,"Dit is ook een liefdebedrijf, hè?","This is also a company of love, right?",affection,happiness,mild
+1900-01-01 00:03:11,1900-01-01 00:03:13,Dit is ook liefde.,This is also love.,affection,happiness,mild
+1900-01-01 00:03:13,1900-01-01 00:03:15,En voor liefde kan je altijd tijd maken.,And you can always make time for love.,affection,happiness,mild
+1900-01-01 00:03:15,1900-01-01 00:03:17,"Ja, maar is dat in nummers uit te drukken?","Yes, but can that be expressed in numbers?",curiosity,neutral,mild
+1900-01-01 00:03:17,1900-01-01 00:03:21,Ik vraag jou gewoon voor een indicatie.,I'm just asking you for an indication.,expectation,neutral,mild
+1900-01-01 00:03:21,1900-01-01 00:03:23,"Gewoon normaal gesproken, als je in een relatie bent.","Just normally, when you are in a relationship.",expectation,neutral,neutral
+1900-01-01 00:03:23,1900-01-01 00:03:24,Hoe gaat dat?,How does that go?,curiosity,neutral,neutral
+1900-01-01 00:03:24,1900-01-01 00:03:28,Is dat elke dag of is dat een paar keer per...,Is that every day or is that a few times per...,curiosity,neutral,mild
+1900-01-01 00:03:28,1900-01-01 00:03:30,"Ja, maar dat hangt weer van de relatie af.","Yes, but that depends on the relationship again.",uncertainty,neutral,neutral
+1900-01-01 00:03:30,1900-01-01 00:03:31,Wacht even.,Wait a moment.,patience,neutral,neutral
+1900-01-01 00:03:31,1900-01-01 00:03:32,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:03:32,1900-01-01 00:03:34,"Ja, wat heeft dat met de relatie te maken?","Yes, what does that have to do with the relationship?",confusion,surprise,mild
+1900-01-01 00:03:34,1900-01-01 00:03:37,"Als je in een relatie bent, dan hou je van diegene, toch?","If you are in a relationship, then you love that person, right?",curiosity,neutral,mild
+1900-01-01 00:03:37,1900-01-01 00:03:40,"Ja, maar dat heeft bij mij wel te maken met wie je bent.","Yes, but for me that does have to do with who you are.",consideration,neutral,mild
+1900-01-01 00:03:40,1900-01-01 00:03:43,Maar je wil gewoon niet zeggen...,But you just don't want to say...,frustration,anger,moderate
+1900-01-01 00:03:43,1900-01-01 00:03:45,"Nee, ik kan wel een getal gaan noemen.","No, I can mention a number if you want.",reluctance,neutral,mild
+1900-01-01 00:03:45,1900-01-01 00:03:48,Maar dat maakt het voor mij niet echt...,But that doesn't make it real for me...,doubt,sadness,mild
+1900-01-01 00:03:48,1900-01-01 00:03:50,Het heeft geen meerwaarde.,It has no added value.,disappointment,sadness,mild
+1900-01-01 00:03:50,1900-01-01 00:03:51,Oké.,Oké.,acceptance,neutral,neutral
+1900-01-01 00:03:52,1900-01-01 00:03:54,"O, je slaapt nog niet.","Oh, you're not asleep yet.",curiosity,surprise,mild
+1900-01-01 00:03:54,1900-01-01 00:03:56,"Nee, nee, nee.","No, no, no.",rejection,anger,moderate
+1900-01-01 00:03:56,1900-01-01 00:03:57,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:03:57,1900-01-01 00:03:58,"Goed, hè?","Good, isn't it?",pride,happiness,mild
+1900-01-01 00:03:58,1900-01-01 00:03:59,Super.,Super.,satisfaction,happiness,mild
+1900-01-01 00:03:59,1900-01-01 00:04:00,Kijk.,Look.,alertness,surprise,mild
+1900-01-01 00:04:00,1900-01-01 00:04:01,"Lekker, hè?","Tasty, isn't it?",pleasure,happiness,mild
+1900-01-01 00:04:01,1900-01-01 00:04:02,"Wat een plezier, hè?","What a pleasure, huh?",enjoyment,happiness,mild
+1900-01-01 00:04:02,1900-01-01 00:04:03,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:04:04,1900-01-01 00:04:05,Gaan we lekker gangen.,Are we going to have a good time?,anticipation,happiness,mild
+1900-01-01 00:04:05,1900-01-01 00:04:06,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:04:16,1900-01-01 00:04:17,"Hey, slaap lekker.","Hey, sleep well.",warmth,happiness,mild
+1900-01-01 00:04:17,1900-01-01 00:04:18,"Tot de rest, hè?","Until the rest, right?",uncertainty,neutral,mild
+1900-01-01 00:04:18,1900-01-01 00:04:19,Doeg.,Doeg.,neutrality,neutral,neutral
+1900-01-01 00:04:46,1900-01-01 00:04:48,Hey.,Hey.,greeting,neutral,neutral
+1900-01-01 00:04:48,1900-01-01 00:04:50,Wat heb je allemaal gedaan?,What have you done?,curiosity,neutral,mild
+1900-01-01 00:04:50,1900-01-01 00:04:53,De croissantjes zat vast in de oven.,The croissants were stuck in the oven.,frustration,anger,mild
+1900-01-01 00:04:53,1900-01-01 00:04:55,En de eitjes aan het koken.,And the eggs are cooking.,contentment,neutral,neutral
+1900-01-01 00:04:55,1900-01-01 00:04:56,"Oh, lekker.","Oh, nice.",pleasure,happiness,mild
+1900-01-01 00:05:01,1900-01-01 00:05:02,Smakelijk.,Enjoy your meal.,politeness,neutral,neutral
+1900-01-01 00:05:08,1900-01-01 00:05:09,Hey.,Hey.,greeting,neutral,neutral
+1900-01-01 00:05:09,1900-01-01 00:05:10,"Nee, nee, nee, nee.","No, no, no, no.",refusal,anger,moderate
+1900-01-01 00:05:10,1900-01-01 00:05:12,"Ho, ho, ho, ho.","Ho, ho, ho, ho.",amusement,happiness,mild
+1900-01-01 00:05:12,1900-01-01 00:05:14,Trek je neus ook aan.,Wrinkle your nose too.,instruction,neutral,neutral
+1900-01-01 00:05:14,1900-01-01 00:05:15,"Nee, nee, nee, nee.","No, no, no, no.",rejection,anger,moderate
+1900-01-01 00:05:15,1900-01-01 00:05:16,Oké.,Oké.,acceptance,neutral,neutral
+1900-01-01 00:05:20,1900-01-01 00:05:21,We zitten.,We are sitting.,calm,neutral,neutral
+1900-01-01 00:05:22,1900-01-01 00:05:23,We zitten.,We are sitting.,calm,neutral,neutral
+1900-01-01 00:05:23,1900-01-01 00:05:24,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:05:27,1900-01-01 00:05:28,Kom.,Come.,command,neutral,neutral
+1900-01-01 00:05:29,1900-01-01 00:05:30,Kom.,Come.,command,neutral,neutral
+1900-01-01 00:05:31,1900-01-01 00:05:32,Kom.,Come.,command,neutral,neutral
+1900-01-01 00:05:33,1900-01-01 00:05:34,Kom.,Come.,command,neutral,neutral
+1900-01-01 00:05:34,1900-01-01 00:05:35,Kom.,Come.,command,neutral,neutral
+1900-01-01 00:05:35,1900-01-01 00:05:36,Kom.,Come.,command,neutral,neutral
+1900-01-01 00:05:36,1900-01-01 00:05:37,Kom.,Come.,command,neutral,neutral
+1900-01-01 00:05:37,1900-01-01 00:05:38,Kom.,Come.,command,neutral,neutral
+1900-01-01 00:05:39,1900-01-01 00:05:40,Kom.,Come.,command,neutral,neutral
+1900-01-01 00:05:40,1900-01-01 00:05:41,Kom.,Come.,command,neutral,neutral
+1900-01-01 00:05:45,1900-01-01 00:05:49,"Je staat me nog steeds voor open toch om me de kans te geven, toch?","You are still open to giving me a chance, right?",hope,happiness,mild
+1900-01-01 00:05:51,1900-01-01 00:05:53,Dat is het belangrijkste.,That is the most important thing.,certainty,neutral,neutral
+1900-01-01 00:05:53,1900-01-01 00:05:54,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:05:54,1900-01-01 00:05:57,Als je van beide kanten een kans wil geven.,If you want to give both sides a chance.,consideration,neutral,mild
+1900-01-01 00:05:57,1900-01-01 00:05:58,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:05:58,1900-01-01 00:05:59,Je bent het.,You are it.,recognition,neutral,neutral
+1900-01-01 00:05:59,1900-01-01 00:06:09,Isabel vindt het altijd wel lekker om na het ontbijt even te bewegen.,Isabel always enjoys moving a bit after breakfast.,contentment,happiness,mild
+1900-01-01 00:06:09,1900-01-01 00:06:12,Even de energie opwekken en de boel op gang brengen.,Just generating some energy and getting things going.,motivation,happiness,mild
+1900-01-01 00:06:12,1900-01-01 00:06:15,Maar is Stijn ook zo los in zijn houding en zijn heupen?,But is Stijn also so loose in his posture and his hips?,curiosity,neutral,mild
+1900-01-01 00:06:15,1900-01-01 00:06:17,Stijn kan leter dansen hè.,"Stijn can dance later, right.",expectation,neutral,mild
+1900-01-01 00:06:17,1900-01-01 00:06:19,Jij moet wel meedoen.,You have to participate.,insistence,anger,moderate
+1900-01-01 00:06:19,1900-01-01 00:06:21,Ik heb die moves helemaal niet.,I don't have those moves at all.,insecurity,sadness,moderate
+1900-01-01 00:06:21,1900-01-01 00:06:23,"Ja, hij kan sowieso beter dansen.","Yes, he can definitely dance better.",confidence,happiness,mild
+1900-01-01 00:06:26,1900-01-01 00:06:28,Ik moet het nog overdoen.,I still have to do it over again.,resignation,sadness,mild
+1900-01-01 00:06:28,1900-01-01 00:06:30,Die basic steps ken je wel toch?,"You know those basic steps, right?",curiosity,neutral,mild
+1900-01-01 00:06:31,1900-01-01 00:06:33,"Eén, twee.","One, two.",neutrality,neutral,neutral
+1900-01-01 00:06:33,1900-01-01 00:06:35,"Eén, twee.","One, two.",neutrality,neutral,neutral
+1900-01-01 00:06:36,1900-01-01 00:06:38,"Eén, twee.","One, two.",neutrality,neutral,neutral
+1900-01-01 00:06:40,1900-01-01 00:06:44,Ik kan wel zien dat je niet echt dat gevoel hebt.,I can see that you don't really have that feeling.,doubt,sadness,mild
+1900-01-01 00:06:44,1900-01-01 00:06:45,Nee.,No.,rejection,anger,mild
+1900-01-01 00:06:45,1900-01-01 00:06:49,Sommige mensen hebben dat gevoel gewoon zo sinds hun geboorte.,Some people just have that feeling since birth.,acceptance,neutral,neutral
+1900-01-01 00:06:49,1900-01-01 00:06:50,Klopt.,Correct.,agreement,neutral,neutral
+1900-01-01 00:06:50,1900-01-01 00:06:52,Ik ben ermee geboren.,I was born with it.,acceptance,neutral,neutral
+1900-01-01 00:06:54,1900-01-01 00:06:57,Robbie lijkt nog altijd te geloven in deze kans op de liefde.,Robbie still seems to believe in this chance at love.,hope,happiness,mild
+1900-01-01 00:06:57,1900-01-01 00:07:01,Maar sinds het bezoek van zijn moeder is de twijfel toegeslagen bij Demi.,"But since the visit from his mother, doubt has struck Demi.",doubt,fear,moderate
+1900-01-01 00:07:01,1900-01-01 00:07:05,Gelukkig kan ze op dat soort momenten altijd terecht bij haar vriendin Danielle.,"Fortunately, she can always turn to her friend Danielle at times like that.",reassurance,happiness,mild
+1900-01-01 00:07:05,1900-01-01 00:07:06,Hoi met Demi.,"Hi, this is Demi.",greeting,neutral,neutral
+1900-01-01 00:07:06,1900-01-01 00:07:07,Hoi.,Hi.,greeting,neutral,neutral
+1900-01-01 00:07:07,1900-01-01 00:07:10,Ik heb nu best wel mijn twijfels.,I have quite a few doubts now.,doubt,fear,moderate
+1900-01-01 00:07:10,1900-01-01 00:07:13,Gisteren dan een babyfonkje.,Yesterday then a baby monitor.,reminiscence,neutral,neutral
+1900-01-01 00:07:13,1900-01-01 00:07:16,En nu is dat babyfonkje helemaal gedoofd.,And now that little spark of a baby is completely extinguished.,loss,sadness,moderate
+1900-01-01 00:07:16,1900-01-01 00:07:19,Dus ik heb heel even advies nodig.,So I need some advice for a moment.,uncertainty,neutral,mild
+1900-01-01 00:07:19,1900-01-01 00:07:22,Maar wat is dan waardoor je het fonkje niet meer voelt?,But then what is it that makes you not feel the spark anymore?,confusion,sadness,moderate
+1900-01-01 00:07:22,1900-01-01 00:07:25,"Ja, toch wel storende punten.","Yes, still some disturbing points.",annoyance,anger,mild
+1900-01-01 00:07:25,1900-01-01 00:07:26,"Ja, ja.","Yes, yes.",dismissiveness,neutral,mild
+1900-01-01 00:07:26,1900-01-01 00:07:29,Waar jij denkt van dat zal niet kunnen.,Where you think that will not be possible.,doubt,sadness,mild
+1900-01-01 00:07:29,1900-01-01 00:07:32,Stel dat je even daarover in gesprek met elkaar gaat.,Suppose you have a conversation with each other about that for a moment.,curiosity,neutral,neutral
+1900-01-01 00:07:32,1900-01-01 00:07:34,"Dat dat dan kan veranderen, zeg maar.","That that can then change, so to speak.",uncertainty,neutral,mild
+1900-01-01 00:07:34,1900-01-01 00:07:37,"Nou ja, we kunnen wel goed praten met elkaar.","Well, we can talk well with each other.",acceptance,happiness,mild
+1900-01-01 00:07:37,1900-01-01 00:07:42,Maar vanochtend omhelstde hij mij in bed en voelde het heel erg benauwend.,But this morning he hugged me in bed and it felt very suffocating.,oppression,fear,intense
+1900-01-01 00:07:42,1900-01-01 00:07:43,"Ja, ja.","Yes, yes.",dismissiveness,neutral,mild
+1900-01-01 00:07:44,1900-01-01 00:07:46,Gaf je dat toen wel aan dan ook of niet?,Did you indicate that at the time or not?,doubt,neutral,mild
+1900-01-01 00:07:46,1900-01-01 00:07:50,"Nee, ik wilde zo snel mogelijk uit bed eigenlijk.","No, I actually wanted to get out of bed as quickly as possible.",impatience,disgust,mild
+1900-01-01 00:07:50,1900-01-01 00:07:54,Misschien had hij wel het juist opgevat als van de klik is er.,Maybe he had interpreted it correctly as 'the click is there'.,uncertainty,neutral,mild
+1900-01-01 00:07:54,1900-01-01 00:07:57,"Ja, in bed heb ik dan ook een traantje gelaten.","Yes, I also shed a tear in bed.",melancholy,sadness,mild
+1900-01-01 00:07:57,1900-01-01 00:07:58,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:07:58,1900-01-01 00:08:00,En heeft hij dat gemerkt of niet?,And did he notice that or not?,curiosity,neutral,mild
+1900-01-01 00:08:00,1900-01-01 00:08:01,"Nee, hij heeft dat niet gemerkt.","No, he did not notice that.",indifference,neutral,neutral
+1900-01-01 00:08:01,1900-01-01 00:08:02,Oh.,Oh.,disappointment,sadness,mild
+1900-01-01 00:08:02,1900-01-01 00:08:03,"Nee, gelukkig niet.","No, fortunately not.",relief,happiness,mild
+1900-01-01 00:08:03,1900-01-01 00:08:04,"Hé man, met Robbie.","Hey man, it's Robbie.",greeting,neutral,neutral
+1900-01-01 00:08:04,1900-01-01 00:08:05,Hallo.,Hello.,greeting,neutral,neutral
+1900-01-01 00:08:05,1900-01-01 00:08:06,Hoi.,Hi.,greeting,neutral,neutral
+1900-01-01 00:08:06,1900-01-01 00:08:07,Hoi.,Hi.,greeting,neutral,neutral
+1900-01-01 00:08:07,1900-01-01 00:08:12,"Ja, nou, het is wel spannend hier.","Yes, well, it is quite exciting here.",anticipation,fear,moderate
+1900-01-01 00:08:12,1900-01-01 00:08:13,"Ja, natuurlijk.","Yes, of course.",agreement,neutral,neutral
+1900-01-01 00:08:13,1900-01-01 00:08:16,"Het gaat op zich wel goed, denk ik, tussen ons.","It's going pretty well, I think, between us.",uncertainty,neutral,mild
+1900-01-01 00:08:16,1900-01-01 00:08:17,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:08:17,1900-01-01 00:08:20,Maar ze hadden gisteren wel op een gegeven moment een dingetje.,But they did have a little thing yesterday at some point.,tension,neutral,mild
+1900-01-01 00:08:21,1900-01-01 00:08:25,Dat ze het een beetje lastig vindt om het vertrouwen bij haar toe te laten.,That she finds it a bit difficult to allow trust in herself.,insecurity,fear,mild
+1900-01-01 00:08:25,1900-01-01 00:08:26,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:08:26,1900-01-01 00:08:30,Ik merk aan mezelf dat ik wel een beetje onzeker ervan word.,I notice that I do get a little insecure because of it.,insecurity,fear,mild
+1900-01-01 00:08:30,1900-01-01 00:08:31,"Ja, ja.","Yes, yes.",dismissiveness,neutral,mild
+1900-01-01 00:08:31,1900-01-01 00:08:33,"Nou ja, gewoon uitspreken wat je voelt, hè.","Well, just say what you feel, right.",encouragement,neutral,mild
+1900-01-01 00:08:33,1900-01-01 00:08:34,"Ja, dat ook.","Yes, that too.",agreement,neutral,neutral
+1900-01-01 00:08:34,1900-01-01 00:08:37,En dat de meeste kant dat de ander je goed begrijpt.,And that most of the time the other person understands you well.,reassurance,happiness,mild
+1900-01-01 00:08:37,1900-01-01 00:08:38,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:08:38,1900-01-01 00:08:42,En verder gewoon kijken wat het wordt.,And just see what it becomes.,acceptance,neutral,neutral
+1900-01-01 00:08:42,1900-01-01 00:08:44,"Ja, hij is ook zo.","Yes, he is like that too.",acceptance,neutral,neutral
+1900-01-01 00:08:44,1900-01-01 00:08:47,Het is wel echt een knuffelbeertje.,It really is a cuddly little bear.,affection,happiness,mild
+1900-01-01 00:08:47,1900-01-01 00:08:50,Hij heeft echt wel zijn hart op de juiste plek.,He really does have his heart in the right place.,admiration,happiness,mild
+1900-01-01 00:08:50,1900-01-01 00:08:51,"Ja, weet je.","Yes, you know.",resignation,neutral,neutral
+1900-01-01 00:08:51,1900-01-01 00:08:52,"Foute mannen, ja.","Wrong men, yes.",disapproval,disgust,mild
+1900-01-01 00:08:52,1900-01-01 00:08:53,Heb je daar goede ervaringen mee?,Do you have good experiences with that?,curiosity,neutral,neutral
+1900-01-01 00:08:53,1900-01-01 00:08:55,Of is het juist dat je misschien een keer ergens...,Or is it actually that maybe at some point you...,uncertainty,neutral,mild
+1900-01-01 00:08:55,1900-01-01 00:08:56,Nee.,No.,rejection,anger,mild
+1900-01-01 00:08:56,1900-01-01 00:09:00,"Nee, maar misschien moet je juist een keer dan toch uit je comfortzone en denken van,","No, but maybe you should actually step out of your comfort zone for once and think,",encouragement,happiness,mild
+1900-01-01 00:09:00,1900-01-01 00:09:03,"nou ja, misschien moet ik eigenlijk wel op zoek naar een hele andere man.","well, maybe I should actually look for a completely different man.",resignation,sadness,mild
+1900-01-01 00:09:03,1900-01-01 00:09:04,En is hij dat?,And is he that?,curiosity,neutral,mild
+1900-01-01 00:09:04,1900-01-01 00:09:06,"Nou ja, ik hoop dat je de juiste keuze maakt.","Well, I hope you make the right choice.",hope,happiness,mild
+1900-01-01 00:09:06,1900-01-01 00:09:08,"Blijf gewoon dicht bij jezelf, bij je gevoel.","Just stay close to yourself, to your feelings.",encouragement,happiness,mild
+1900-01-01 00:09:08,1900-01-01 00:09:10,En dan komt het vast wel helemaal goed.,And then everything will surely be alright.,hope,happiness,mild
+1900-01-01 00:09:10,1900-01-01 00:09:11,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:09:10.574989,1900-01-01 00:09:14.654989,"Ja, dat is goed. Oké. Doei, doei.","Yes, that's good. Okay. Bye, bye.",acceptance,happiness,mild
+1900-01-01 00:09:14.774989,1900-01-01 00:09:19.054989,"Ik zeg ik duim voor jou en we zien het vanzelf. Ik hoor het graag, hè?","I say I'm keeping my fingers crossed for you and we'll see what happens. I'd love to hear about it, okay?",support,happiness,mild
+1900-01-01 00:09:19.174989,1900-01-01 00:09:21.854989,Is goed. Dat doe ik. Dan ga ik zo met haar praten.,Alright. I'll do that. Then I'll go talk to her soon.,acceptance,neutral,mild
+1900-01-01 00:09:21.974989,1900-01-01 00:09:24.854989,Dan laat ik nog wel even weten hoe het is gegaan.,Then I'll let you know how it went.,anticipation,neutral,mild
+1900-01-01 00:09:24.974989,1900-01-01 00:09:26.974989,"Oké. Succes, hè. Tot gauw.","Okay. Good luck, huh. See you soon.",encouragement,happiness,mild
+1900-01-01 00:09:27.094989,1900-01-01 00:09:28.814989,Dank je wel. Doeg.,Thank you. Bye.,gratitude,happiness,mild
+1900-01-01 00:09:28.934989,1900-01-01 00:09:29.934989,Hoi.,Hi.,greeting,neutral,neutral
+1900-01-01 00:09:30.934989,1900-01-01 00:09:34.814989,24 uur is afgelopen en het is het moment van de waarheid.,24 hours are over and it is the moment of truth.,anticipation,surprise,moderate
+1900-01-01 00:09:34.934989,1900-01-01 00:09:36.414989,"Zal ik beginnen? Ja, doe maar.","Shall I start? Yes, go ahead.",readiness,neutral,neutral
+1900-01-01 00:09:36.533989,1900-01-01 00:09:39.934989,Ik heb deze 24 uur echt wel leuk beleefd.,I really did enjoy these 24 hours.,contentment,happiness,mild
+1900-01-01 00:09:40.054989,1900-01-01 00:09:42.934989,"Alleen, ja, is het echt een match?","Only, yes, is it really a match?",doubt,fear,mild
+1900-01-01 00:09:43.054989,1900-01-01 00:09:46.934989,Ik zie niet op liefdesgebied een match tussen ons.,I don't see a match between us in terms of love.,rejection,sadness,moderate
+1900-01-01 00:09:47.054989,1900-01-01 00:09:49.774989,Ik heb echt wel nodig dat de man even laat zien van...,I really do need the man to show for a moment that...,neediness,sadness,moderate
+1900-01-01 00:09:49.894989,1900-01-01 00:09:52.614989,"hier sta ik, dit vind ik belangrijk, dit gaan we doen.","Here I stand, I find this important, this is what we're going to do.",determination,happiness,moderate
+1900-01-01 00:09:52.734989,1900-01-01 00:09:56.454989,"En ja, ik merk toch wel dat het niet zo'n goede man is.","And yes, I do notice that he's not such a good man after all.",disappointment,sadness,mild
+1900-01-01 00:09:56.454989,1900-01-01 00:10:01.094989,Dat ik zie dat je toch nog wel aan het begin staat van relaties.,That I see that you are still at the beginning of relationships.,observation,neutral,neutral
+1900-01-01 00:10:01.213989,1900-01-01 00:10:04.054989,Klopt. En ik ben daarin al iets verder.,That's right. And I am already a bit further along in that.,confidence,happiness,mild
+1900-01-01 00:10:04.173989,1900-01-01 00:10:05.774989,"Ja, dat is waar.","Yes, that is true.",acceptance,neutral,neutral
+1900-01-01 00:10:05.894989,1900-01-01 00:10:08.094989,"Dus daarin merk ik wel, zeg maar...","So in that I do notice, you know...",hesitation,neutral,mild
+1900-01-01 00:10:08.213989,1900-01-01 00:10:09.574989,Verschil. Verschil.,Difference. Difference.,confusion,neutral,neutral
+1900-01-01 00:10:09.693989,1900-01-01 00:10:12.894989,Maar dat is wel de reden waarom ik heb gekozen om niet te verlengen.,But that is the reason why I chose not to extend.,resignation,sadness,mild
+1900-01-01 00:10:13.013989,1900-01-01 00:10:14.493989,Ja. Nou.,Yes. Well.,resignation,neutral,mild
+1900-01-01 00:10:15.813989,1900-01-01 00:10:19.254989,Ik vind jou echt een aardig vrouw.,I really think you are a nice woman.,admiration,happiness,mild
+1900-01-01 00:10:19.374989,1900-01-01 00:10:21.374989,"Ja, en een ervaringse vrouw.","Yes, and an experienced woman.",confidence,neutral,neutral
+1900-01-01 00:10:21.493989,1900-01-01 00:10:22.734989,Lekker.,Tasty.,satisfaction,happiness,mild
+1900-01-01 00:10:22.853989,1900-01-01 00:10:25.054989,"Ja, en dan vind ik het ook heel leuk.","Yes, and then I also really like it.",enjoyment,happiness,moderate
+1900-01-01 00:10:25.254989,1900-01-01 00:10:27.614989,Aardig vrouw. En dat straal je ook uit.,Nice woman. And you radiate that too.,appreciation,happiness,mild
+1900-01-01 00:10:27.734989,1900-01-01 00:10:32.133989,"Dus aardig, vrolijk, lief ook.","So kind, cheerful, sweet too.",affection,happiness,mild
+1900-01-01 00:10:32.254989,1900-01-01 00:10:35.413989,"Maar niet het gezicht waar ik gelijk op zou afstappen, snap je?","But not the face I would immediately approach, you know?",hesitation,neutral,mild
+1900-01-01 00:10:35.533989,1900-01-01 00:10:37.453989,Nee.,No.,rejection,anger,mild
+1900-01-01 00:10:37.574989,1900-01-01 00:10:39.334989,"Nee, we voelen die aantrekking niet.","No, we do not feel that attraction.",indifference,neutral,neutral
+1900-01-01 00:10:39.453989,1900-01-01 00:10:40.453989,Nee.,No.,rejection,anger,mild
+1900-01-01 00:10:40.574989,1900-01-01 00:10:42.093989,Zitten we daarin op één lijn in ieder geval.,At least we are on the same page about that.,agreement,neutral,neutral
+1900-01-01 00:10:42.213989,1900-01-01 00:10:43.413989,"Nee, precies.","No, exactly.",agreement,neutral,neutral
+1900-01-01 00:10:43.533989,1900-01-01 00:10:46.334989,Dus we hebben allebei geen romantische klik.,So we both don't have a romantic connection.,disappointment,sadness,mild
+1900-01-01 00:10:46.453989,1900-01-01 00:10:48.173989,Nee. Het is er niet.,No. It is not there.,disappointment,sadness,mild
+1900-01-01 00:10:48.294989,1900-01-01 00:10:50.453989,Dus we gaan allebei niet verlengen.,So we are both not going to renew.,resignation,sadness,mild
+1900-01-01 00:10:50.574989,1900-01-01 00:10:51.974989,Dan gaan we allebei niet verlengen.,Then we are both not going to extend.,resignation,sadness,mild
+1900-01-01 00:10:52.093989,1900-01-01 00:10:53.773989,Dan gaan we lekker onze spulletjes pakken.,Then we're going to nicely pack our things.,contentment,happiness,mild
+1900-01-01 00:10:53.894989,1900-01-01 00:10:54.894989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:10:56.054989,1900-01-01 00:10:57.334989,"Nou, dank je wel, Isabel.","Well, thank you, Isabel.",gratitude,happiness,mild
+1900-01-01 00:10:57.453989,1900-01-01 00:10:58.654989,"Ja, jij ook bedankt.","Yes, thank you too.",gratitude,happiness,mild
+1900-01-01 00:10:58.773989,1900-01-01 00:11:04.054989,En heel veel geluk met je zoektocht naar de waarde.,And lots of luck with your search for the value.,well-wishing,happiness,mild
+1900-01-01 00:11:04.173989,1900-01-01 00:11:06.694989,En jij ook. Ik hoop dat je haar vindt.,And you too. I hope you find her.,hope,happiness,mild
+1900-01-01 00:11:06.813989,1900-01-01 00:11:08.413989,Ja? Ga maar.,Yes? Go ahead.,permission,neutral,neutral
+1900-01-01 00:11:08.533989,1900-01-01 00:11:09.894989,Dank je wel.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:11:10.014989,1900-01-01 00:11:11.574989,"Nou, doei-doei.","Well, bye-bye.",farewell,neutral,neutral
+1900-01-01 00:11:11.694989,1900-01-01 00:11:13.813989,Isabel stapt toch positief de deur uit.,Isabel still steps out the door positively.,optimism,happiness,mild
+1900-01-01 00:11:13.934989,1900-01-01 00:11:16.574989,Zij heeft het gevoel dat er nu zomaar eens iemand zou kunnen kijken...,She has the feeling that someone could be watching right now...,unease,fear,moderate
+1900-01-01 00:11:16.694989,1900-01-01 00:11:18.093989,die helemaal bij haar past.,that suits her completely.,appreciation,happiness,mild
+1900-01-01 00:11:18.213989,1900-01-01 00:11:19.693989,"Denk jij nu, hé, daar ben ik?","Do you now think, hey, there I am?",curiosity,surprise,mild
+1900-01-01 00:11:19.814989,1900-01-01 00:11:21.613989,Geef je dan snel op voor een date.,Then sign up quickly for a date.,encouragement,happiness,mild
+1900-01-01 00:11:21.654989,1900-01-01 00:11:23.654989,Time heeft geen relatieervaring nodig...,Time doesn't need relationship experience...,dismissiveness,neutral,mild
+1900-01-01 00:11:23.773989,1900-01-01 00:11:26.574989,om te weten dat hij de waarde voor altijd lief zal hebben.,to know that he will always cherish the value.,affection,happiness,mild
+1900-01-01 00:11:26.693989,1900-01-01 00:11:29.493989,Dus als jij positieve kriebels krijgt van deze vrije gezel...,So if you get positive tingles from this free spirit...,curiosity,happiness,mild
+1900-01-01 00:11:29.613989,1900-01-01 00:11:31.894989,zou ik me vooral direct aanmelden.,I would especially sign up right away.,eagerness,happiness,moderate
+1900-01-01 00:11:32.853989,1900-01-01 00:11:37.493989,Ik wilde nog op een dingetje terugkomen van gisteravond.,I wanted to come back to a little thing from last night.,reflection,neutral,mild
+1900-01-01 00:11:37.613989,1900-01-01 00:11:42.693989,Daar had je het natuurlijk over het feit dat jij het lastig vindt...,"Of course, you were talking about the fact that you find it difficult...",insecurity,sadness,mild
+1900-01-01 00:11:42.814989,1900-01-01 00:11:45.213989,qua vertrouwen om mensen toe te laten.,in terms of trust to allow people in.,hesitation,fear,mild
+1900-01-01 00:11:45.333989,1900-01-01 00:11:47.693989,Ik was daar wel een beetje op te wachten.,I was kind of waiting for that.,expectation,neutral,mild
+1900-01-01 00:11:47.693989,1900-01-01 00:11:50.014989,Vertrouwen om mensen toe te laten.,Trust to let people in.,openness,happiness,mild
+1900-01-01 00:11:50.133989,1900-01-01 00:11:53.934989,"Ik was daar wel een beetje onzeker van geworden, eigenlijk, vanochtend.","I did become a bit insecure because of that, actually, this morning.",insecurity,fear,mild
+1900-01-01 00:11:54.053989,1900-01-01 00:11:56.613989,"Dat ik dacht van... Nee, dat ik dacht van het ligt aan mij of zo.","That I thought like... No, that I thought like it's my fault or something.",self-blame,sadness,moderate
+1900-01-01 00:11:56.734989,1900-01-01 00:11:58.654989,"Nee, nee, dat ligt totaal niet aan jou.","No, no, that's not your fault at all.",reassurance,neutral,mild
+1900-01-01 00:11:58.773989,1900-01-01 00:11:59.773989,"Nee, oké, ja.","No, okay, yes.",acceptance,neutral,neutral
+1900-01-01 00:11:59.894989,1900-01-01 00:12:01.973989,Of je totaal niet onzeker over te zijn.,Or not to be insecure about it at all.,reassurance,happiness,mild
+1900-01-01 00:12:02.094989,1900-01-01 00:12:05.053989,"Wat je ook mag beslissen, dan zal het sowieso niet aan mij liggen...","Whatever you may decide, it certainly won't be because of me...",resignation,sadness,mild
+1900-01-01 00:12:05.174989,1900-01-01 00:12:06.654989,"zou je zeggen. Nee, nee.","You would say. No, no.",rejection,disgust,mild
+1900-01-01 00:12:06.773989,1900-01-01 00:12:09.773989,Heb je al wel een beetje in je hoofd zitten wat je wil gaan doen...,Do you already have a bit of an idea in your head about what you want to do...,curiosity,neutral,mild
+1900-01-01 00:12:09.894989,1900-01-01 00:12:12.454989,"of ben je nog aan het twijfelen? Ja, ik twijfel heel erg.","or are you still doubting? Yes, I am doubting a lot.",uncertainty,fear,moderate
+1900-01-01 00:12:12.574989,1900-01-01 00:12:13.773989,Oké. Ja.,Oké. Ja.,acceptance,neutral,neutral
+1900-01-01 00:12:13.894989,1900-01-01 00:12:14.894989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:12:15.574989,1900-01-01 00:12:16.574989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:12:18.693989,1900-01-01 00:12:19.934989,En jouw gevoel?,And your feeling?,curiosity,neutral,mild
+1900-01-01 00:12:20.053989,1900-01-01 00:12:24.294989,"Ik merk aan mezelf dat ik je graag zie, dat ik graag bij je ben.","I notice in myself that I like you, that I like being with you.",affection,happiness,moderate
+1900-01-01 00:12:24.413989,1900-01-01 00:12:28.094989,Ja. Maar denk je... Want we hebben allebei een rugzakje.,Yes. But do you think... Because we both have some baggage.,apprehension,fear,mild
+1900-01-01 00:12:28.213989,1900-01-01 00:12:29.213989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:12:29.333989,1900-01-01 00:12:32.213989,"Denk jij dan ook, zeg maar...","Do you also think, so to speak...",uncertainty,neutral,mild
+1900-01-01 00:12:32.333989,1900-01-01 00:12:37.213989,"Ja, dat je later ook irritatiepunten naar mij kan hebben...","Yes, that you may also have points of irritation towards me later...",apprehension,fear,mild
+1900-01-01 00:12:37.333989,1900-01-01 00:12:39.133989,wat betreft mijn beperking?,regarding my disability?,uncertainty,neutral,mild
+1900-01-01 00:12:39.253989,1900-01-01 00:12:41.174989,Er is zoveel meer dan dat.,There is so much more than that.,yearning,sadness,mild
+1900-01-01 00:12:41.294989,1900-01-01 00:12:46.894989,"Ja, als ik jou zie, je uitstraling, je openheid...","Yes, when I see you, your radiance, your openness...",admiration,happiness,mild
+1900-01-01 00:12:47.773989,1900-01-01 00:12:50.053989,hoe je kan praten en communiceren met mensen...,how you can talk and communicate with people...,curiosity,neutral,neutral
+1900-01-01 00:12:50.174989,1900-01-01 00:12:52.853989,dan denk ik dat je gewoon een heel mooi mens bent.,then I think you are simply a very beautiful person.,admiration,happiness,mild
+1900-01-01 00:12:52.973989,1900-01-01 00:12:54.613989,Dat denk ik echt.,I really think so.,conviction,neutral,mild
+1900-01-01 00:12:54.734989,1900-01-01 00:12:56.133989,"Ja, dat denk ik echt.","Yes, I really think so.",conviction,neutral,moderate
+1900-01-01 00:12:56.253989,1900-01-01 00:12:58.053989,Dan denk ik van...,Then I think of...,contemplation,neutral,neutral
+1900-01-01 00:12:58.174989,1900-01-01 00:13:01.654989,"Ja, we hebben allemaal wel iets, denk ik.","Yes, we all have something, I think.",acceptance,neutral,mild
+1900-01-01 00:13:01.773989,1900-01-01 00:13:04.174989,Dat hebben we al eens gezegd. We hebben allemaal wel...,We have already said that once. We all have...,resignation,neutral,mild
+1900-01-01 00:13:04.294989,1900-01-01 00:13:06.574989,een rugzakje of onze tekortkomingen.,a little backpack or our shortcomings.,self-reflection,neutral,neutral
+1900-01-01 00:13:06.693989,1900-01-01 00:13:07.693989,Nou ja.,Well then.,resignation,neutral,mild
+1900-01-01 00:13:08.374989,1900-01-01 00:13:11.973989,Daarom is het heel belangrijk om elkaar te nemen voor wie je bent.,That is why it is very important to accept each other for who you are.,acceptance,happiness,mild
+1900-01-01 00:13:12.853989,1900-01-01 00:13:14.333989,GESTEUN,GROAN,discomfort,sadness,moderate
+1900-01-01 00:13:15.734989,1900-01-01 00:13:16.734989,Gaat ze huilen?,Is she going to cry?,concern,fear,mild
+1900-01-01 00:13:16.853989,1900-01-01 00:13:18.773989,"Nou ja, het doet me wel wat, ja.","Well, it does affect me, yes.",vulnerability,sadness,mild
+1900-01-01 00:13:20.294989,1900-01-01 00:13:22.053989,Het doet me wel wat.,It does affect me.,tenderness,sadness,mild
+1900-01-01 00:13:22.174989,1900-01-01 00:13:23.174989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:13:25.654989,1900-01-01 00:13:27.054989,Maar het boeit het.,But it cares.,indifference,neutral,neutral
+1900-01-01 00:13:27.174989,1900-01-01 00:13:28.653989,Het boeit toch niets?,It doesn't matter anyway?,apathy,sadness,moderate
+1900-01-01 00:13:28.774989,1900-01-01 00:13:30.214989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:13:30.334989,1900-01-01 00:13:31.813989,Dat zou het uitmaken.,That would make the difference.,hope,happiness,mild
+1900-01-01 00:13:31.933989,1900-01-01 00:13:33.174989,Ik moet nou ook huilen?,Do I have to cry now too?,vulnerability,sadness,mild
+1900-01-01 00:13:33.294989,1900-01-01 00:13:34.294989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:13:37.093989,1900-01-01 00:13:38.454989,Oké.,Oké.,acceptance,neutral,neutral
+1900-01-01 00:13:38.574989,1900-01-01 00:13:41.294989,"Gewoon weglachen, wat ik altijd doe?","Just laugh it off, like I always do?",resignation,sadness,mild
+1900-01-01 00:13:41.454989,1900-01-01 00:13:42.454989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:13:48.214989,1900-01-01 00:13:52.373989,"Nou, zo zou ik erop reageren.","Well, that's how I would react to it.",assertiveness,neutral,neutral
+1900-01-01 00:13:52.494989,1900-01-01 00:13:53.494989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:13:53.973989,1900-01-01 00:13:54.973989,Nou.,No.,rejection,anger,mild
+1900-01-01 00:13:57.334989,1900-01-01 00:14:00.253989,De 38-jarige Samuel uit Breda is vrijgezel...,The 38-year-old Samuel from Breda is single...,loneliness,sadness,mild
+1900-01-01 00:14:00.373989,1900-01-01 00:14:02.574989,en vriendt zijn brood als beroepskunstenaar.,and earns his bread as a professional artist.,pride,happiness,mild
+1900-01-01 00:14:02.693989,1900-01-01 00:14:05.334989,Wat is dat? Hoort hij dan meteen iedereen denken.,What is that? Does he then immediately hear everyone thinking.,curiosity,surprise,mild
+1900-01-01 00:14:05.454989,1900-01-01 00:14:07.494989,Dus legt hij het zelf even uit.,So he explains it himself for a moment.,expectation,neutral,neutral
+1900-01-01 00:14:07.614989,1900-01-01 00:14:09.413989,Een beroepskunstenaar moet je eigenlijk denken aan iemand...,"A professional artist, you should actually think of someone...",contemplation,neutral,neutral
+1900-01-01 00:14:09.413989,1900-01-01 00:14:11.894989,die beroepsmatig creatief bezig is.,who is professionally engaged in creative work.,curiosity,neutral,neutral
+1900-01-01 00:14:12.014989,1900-01-01 00:14:16.693989,Dus ik grijp in feite alles aan om creativiteit eigenlijk op los te laten.,So I actually seize everything to unleash creativity on it.,enthusiasm,happiness,moderate
+1900-01-01 00:14:16.813989,1900-01-01 00:14:19.653989,Ik ben eigenlijk pas een aantal jaren van gedachten veranderd...,I have actually only changed my mind in the past few years...,reflection,neutral,mild
+1900-01-01 00:14:19.774989,1900-01-01 00:14:21.054989,wat betreft een relatie.,regarding a relationship.,contemplation,neutral,neutral
+1900-01-01 00:14:21.174989,1900-01-01 00:14:23.454989,Ik heb eigenlijk altijd alleen willen blijven.,I have actually always wanted to stay alone.,resignation,sadness,moderate
+1900-01-01 00:14:23.574989,1900-01-01 00:14:24.813989,En nu steek ik er wel wat moeite in.,And now I am putting some effort into it.,determination,neutral,mild
+1900-01-01 00:14:24.933989,1900-01-01 00:14:28.214989,"Ik bedoel, ik heb verschillende dingen gedaan om aan een relatie te komen.","I mean, I have done different things to get into a relationship.",yearning,sadness,mild
+1900-01-01 00:14:28.334989,1900-01-01 00:14:29.973989,Daar zat het juiste nog niet tussen.,The right one wasn't among them yet.,disappointment,sadness,mild
+1900-01-01 00:14:30.093989,1900-01-01 00:14:32.973989,Ik zoek naar iemand waar je naar omkijkt op straat.,I'm looking for someone you turn your head for in the street.,longing,happiness,mild
+1900-01-01 00:14:33.093989,1900-01-01 00:14:35.614989,Iemand die een bepaald natuurlijk charisma heeft.,Someone who has a certain natural charisma.,admiration,happiness,mild
+1900-01-01 00:14:35.734989,1900-01-01 00:14:39.334989,"Iemand die durft te leven, die avonturen aangaat...","Someone who dares to live, who embarks on adventures...",admiration,happiness,mild
+1900-01-01 00:14:39.454989,1900-01-01 00:14:41.334989,die mij ook mee op avontuur neemt.,who also takes me on an adventure.,yearning,happiness,mild
+1900-01-01 00:14:41.454989,1900-01-01 00:14:44.853989,En iemand die zijn eigen waarde en z'n zelfrespect...,And someone who has their own worth and self-respect...,reflection,neutral,neutral
+1900-01-01 00:14:44.973989,1900-01-01 00:14:47.693989,eigenlijk niet laat afhangen van de mening van anderen.,actually not let it depend on the opinion of others.,independence,neutral,neutral
+1900-01-01 00:14:47.813989,1900-01-01 00:14:51.614989,"Het maakt mij niet heel veel uit of iemand groot, klein...","It doesn't really matter to me whether someone is tall, short...",indifference,neutral,mild
+1900-01-01 00:14:51.734989,1900-01-01 00:14:53.133989,daar zit het hem voor mij niet in.,That's not where it is for me.,disinterest,neutral,neutral
+1900-01-01 00:14:53.253989,1900-01-01 00:14:56.334989,"Het moet iemand zijn met een spectaculair voorkomen, iemand die er staat.","It has to be someone with a spectacular appearance, someone who makes an impression.",expectation,neutral,mild
+1900-01-01 00:14:56.454989,1900-01-01 00:14:58.174989,Mensen vergeten vaak dat uiterlijk eigenlijk...,People often forget that appearance actually...,reflection,neutral,mild
+1900-01-01 00:14:58.294989,1900-01-01 00:15:00.014989,maar een verschijningsvorm is van dat moment.,but a manifestation is of that moment.,reflection,neutral,neutral
+1900-01-01 00:15:00.133989,1900-01-01 00:15:01.693989,En je zou kunnen zeggen...,And you could say...,hesitation,neutral,mild
+1900-01-01 00:15:01.813989,1900-01-01 00:15:03.813989,je kunt als mens ook een soort van levend kunstwerk zijn.,You can also be a kind of living artwork as a human being.,contemplation,neutral,neutral
+1900-01-01 00:15:03.933989,1900-01-01 00:15:05.133989,Dat vind ik ook heel interessant.,I also find that very interesting.,interest,happiness,mild
+1900-01-01 00:15:06.014989,1900-01-01 00:15:09.614989,"Oké, nou hebben we Anna niet uit een museum of galerie getrokken...","Okay, well, we didn't pull Anna out of a museum or gallery...",defensiveness,neutral,mild
+1900-01-01 00:15:09.734989,1900-01-01 00:15:11.454989,maar we hebben haar gewoon uit Den Bosch gehaald.,but we just got her from Den Bosch.,matter-of-factness,neutral,neutral
+1900-01-01 00:15:11.574989,1900-01-01 00:15:14.734989,De woonplaats van deze 39-jarige moeder van twee kinderen...,The place of residence of this 39-year-old mother of two children...,curiosity,neutral,mild
+1900-01-01 00:15:14.853989,1900-01-01 00:15:17.373989,maar haar roots liggen ergens anders.,but her roots lie elsewhere.,nostalgia,sadness,mild
+1900-01-01 00:15:17.494989,1900-01-01 00:15:20.494989,"Ik kom uit Rusland, maar ik woon hier al 16 jaar.","I am from Russia, but I have lived here for 16 years.",belonging,neutral,neutral
+1900-01-01 00:15:20.614989,1900-01-01 00:15:24.093989,Dus ik ben ook goed geïntegreerd.,So I am also well integrated.,pride,happiness,mild
+1900-01-01 00:15:24.214989,1900-01-01 00:15:26.734989,"Ik kan wel snel verliefd worden, denk ik.","I can fall in love quickly, I think.",infatuation,happiness,mild
+1900-01-01 00:15:26.853989,1900-01-01 00:15:30.894989,"Catching feelings. Ja, dat denk ik wel.","Catching feelings. Yes, I think so.",infatuation,happiness,mild
+1900-01-01 00:15:31.014989,1900-01-01 00:15:34.813989,Persoonlijk vind ik een man met een sterke karakter...,"Personally, I like a man with a strong character...",preference,neutral,mild
+1900-01-01 00:15:34.933989,1900-01-01 00:15:41.054989,"goede manieren, goed opgeleid, intellectueel, met passies.","good manners, well-educated, intellectual, with passions.",admiration,happiness,mild
+1900-01-01 00:15:41.174989,1900-01-01 00:15:43.933989,Geen watje zijn.,Don't be a wimp.,challenge,anger,mild
+1900-01-01 00:15:44.054989,1900-01-01 00:15:47.454989,Ook wil ik een man hebben van wie ik iets kan leren.,I also want to have a man from whom I can learn something.,aspiration,happiness,mild
+1900-01-01 00:15:47.574989,1900-01-01 00:15:50.533989,Nieuwtje of nieuwe informatie.,News or new information.,curiosity,surprise,mild
+1900-01-01 00:15:50.653989,1900-01-01 00:15:53.054989,Dat word ik meteen...,I become that immediately...,anticipation,surprise,mild
+1900-01-01 00:15:53.174989,1900-01-01 00:15:54.653989,Wauw.,Wow.,amazement,surprise,mild
+1900-01-01 00:15:55.454989,1900-01-01 00:15:56.454989,Hoi.,Hi.,greeting,neutral,neutral
+1900-01-01 00:15:56.574989,1900-01-01 00:15:57.574989,Hoi.,Hi.,greeting,neutral,neutral
+1900-01-01 00:15:57.693989,1900-01-01 00:15:58.693989,Ik ben Anna.,I am Anna.,neutrality,neutral,neutral
+1900-01-01 00:15:58.813989,1900-01-01 00:15:59.813989,Samuel.,Samuel.,neutrality,neutral,neutral
+1900-01-01 00:15:59.933989,1900-01-01 00:16:00.933989,Aangenaam.,Pleasure to meet you.,politeness,neutral,neutral
+1900-01-01 00:16:01.054989,1900-01-01 00:16:02.054989,Hoi.,Hi.,greeting,neutral,neutral
+1900-01-01 00:16:02.174989,1900-01-01 00:16:03.853989,Ik heb een cadeautje voor jou gegeven.,I gave you a present.,generosity,happiness,mild
+1900-01-01 00:16:03.973989,1900-01-01 00:16:05.973989,"Nou, leuk.","Well, nice.",sarcasm,disgust,mild
+1900-01-01 00:16:06.093989,1900-01-01 00:16:07.813989,Vertel maar wat het is.,Just tell me what it is.,curiosity,neutral,mild
+1900-01-01 00:16:07.933989,1900-01-01 00:16:09.933989,Ik kan het uitpakken.,I can unpack it.,confidence,happiness,mild
+1900-01-01 00:16:10.054989,1900-01-01 00:16:11.054989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:16:24.973989,1900-01-01 00:16:28.693989,"Ik dacht, 2024 komt eraan.","I thought, 2024 is coming.",anticipation,surprise,mild
+1900-01-01 00:16:28.813989,1900-01-01 00:16:31.253989,En dan kan je mooie herinneringen maken.,And then you can make beautiful memories.,hope,happiness,mild
+1900-01-01 00:16:31.373989,1900-01-01 00:16:37.214989,En in Agenda heb je ook een speciale plek voor mooie gedachtes...,And in Agenda you also have a special place for beautiful thoughts...,appreciation,happiness,mild
+1900-01-01 00:16:37.334989,1900-01-01 00:16:38.334989,om op te schrijven.,to write down.,indifference,neutral,neutral
+1900-01-01 00:16:38.454989,1900-01-01 00:16:39.454989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:16:40.973989,1900-01-01 00:16:44.253989,"Nou, dat is eigenlijk wel leuk, want ik werk zelf nog wel met een agenda.","Well, that's actually quite nice, because I still work with a planner myself.",appreciation,happiness,mild
+1900-01-01 00:16:44.373989,1900-01-01 00:16:46.454989,Terwijl de meeste mensen doen dat met de smartphone en zo.,While most people do that with the smartphone and such.,observation,neutral,neutral
+1900-01-01 00:16:46.574989,1900-01-01 00:16:48.413989,"Heb ik ook, alleen ik laat hem vaak in de la liggen.","I have that too, only I often leave it in the drawer.",resignation,sadness,mild
+1900-01-01 00:16:48.533989,1900-01-01 00:16:49.533989,Ik heb hem ook niet bij me nu.,I don't have it with me now either.,resignation,sadness,mild
+1900-01-01 00:16:49.653989,1900-01-01 00:16:50.653989,Oké.,Oké.,acceptance,neutral,neutral
+1900-01-01 00:16:50.933989,1900-01-01 00:16:55.813989,Ik vind dat dat heel erg afleidt van waar persoonlijk contact om gaat.,I think that really distracts from what personal contact is about.,frustration,anger,moderate
+1900-01-01 00:16:55.933989,1900-01-01 00:16:59.853989,Dus ik beperk me vaak gewoon tot het moment zelf.,So I often just limit myself to the moment itself.,restraint,neutral,mild
+1900-01-01 00:16:59.973989,1900-01-01 00:17:05.133989,En de digitale communicatie laat ik dan meer voor momenten die ik daarvoor inruim.,And I reserve digital communication more for moments that I set aside for it.,reservation,neutral,neutral
+1900-01-01 00:17:05.253989,1900-01-01 00:17:08.734989,Hoe zit jij eigenlijk met digitale hulpmiddelen?,How are you actually with digital tools?,curiosity,neutral,mild
+1900-01-01 00:17:08.853989,1900-01-01 00:17:12.614989,"Ik bedoel, gebruik jij die veel of beperk jij je ook wel tot...","I mean, do you use those a lot or do you also limit yourself to...",curiosity,neutral,mild
+1900-01-01 00:17:12.734989,1900-01-01 00:17:16.973989,"Ik moet eerlijk zeggen, ik heb veel afleidingen aan de telefoon.","I have to be honest, I have a lot of distractions on the phone.",confession,neutral,mild
+1900-01-01 00:17:17.093989,1900-01-01 00:17:18.093989,Dat is waar.,That is true.,acceptance,neutral,neutral
+1900-01-01 00:17:18.133989,1900-01-01 00:17:22.734989,"Ik heb wel veel Instagram en ook Snapchat, wegens mijn kinderen.","I do have a lot of Instagram and also Snapchat, because of my children.",obligation,neutral,mild
+1900-01-01 00:17:22.853989,1900-01-01 00:17:23.853989,En hoeveel kinderen heb je?,And how many children do you have?,curiosity,neutral,neutral
+1900-01-01 00:17:23.973989,1900-01-01 00:17:24.973989,Twee.,Twee.,neutrality,neutral,neutral
+1900-01-01 00:17:26.253989,1900-01-01 00:17:27.253989,Hoe oud zijn ze?,How old are they?,curiosity,neutral,neutral
+1900-01-01 00:17:27.373989,1900-01-01 00:17:30.373989,Mijn oudste is zeventien en mijn jongste is tien.,My oldest is seventeen and my youngest is ten.,statement,neutral,neutral
+1900-01-01 00:17:32.494989,1900-01-01 00:17:33.494989,Heb jij zelf kinderen?,Do you have children yourself?,curiosity,neutral,neutral
+1900-01-01 00:17:33.614989,1900-01-01 00:17:34.614989,"Ik heb geen kinderen, nee.","I don't have children, no.",resignation,neutral,neutral
+1900-01-01 00:17:34.734989,1900-01-01 00:17:38.454989,Ik heb geen kinderen en ik heb ook geen kinderwens.,I have no children and I also have no desire for children.,contentment,neutral,neutral
+1900-01-01 00:17:38.574989,1900-01-01 00:17:41.533989,"Ja, ik ben best wel iemand die heel erg zijn vrijheid pakt, zeg maar.","Yes, I am quite someone who really takes his freedom, so to speak.",independence,happiness,mild
+1900-01-01 00:17:41.653989,1900-01-01 00:17:45.654989,"En dat combineren met kinderen, dat kan op zich wel.","And combining that with children, that's actually possible.",acceptance,neutral,mild
+1900-01-01 00:17:45.774989,1900-01-01 00:17:46.774989,Alleen ik ben wel een perfectionist.,Only I am a perfectionist.,self-awareness,neutral,mild
+1900-01-01 00:17:46.854989,1900-01-01 00:17:49.214989,"Als ik zou gaan opvoeden, dan wil ik dat ook perfect doen.","If I were to start raising children, I would want to do it perfectly.",perfectionism,fear,moderate
+1900-01-01 00:17:49.334989,1900-01-01 00:17:53.613989,"En dat gaat met het leven zoals ik dat nu leid, is dat niet verstandig.","And that, with the life I am living now, is not wise.",regret,sadness,mild
+1900-01-01 00:17:53.733989,1900-01-01 00:17:58.053989,"Nou, perfect bestaat niet, maar wat voor soort lifestyle heb jij dan?","Well, perfect doesn't exist, but what kind of lifestyle do you have then?",curiosity,neutral,mild
+1900-01-01 00:17:58.173989,1900-01-01 00:17:59.373989,"Ja, wat voor een lifestyle heb ik?","Yes, what kind of lifestyle do I have?",curiosity,neutral,mild
+1900-01-01 00:17:59.493989,1900-01-01 00:18:02.293989,Het komt er eigenlijk op neer dat ik... Ik volg mijn gevoel.,It basically comes down to... I follow my feelings.,intuition,neutral,mild
+1900-01-01 00:18:02.414989,1900-01-01 00:18:06.574989,En ik doe alles eigenlijk met maximale intensiteit.,And I actually do everything with maximum intensity.,determination,happiness,intense
+1900-01-01 00:18:06.693989,1900-01-01 00:18:10.574989,"Dus, kijk, ik ben van beroep, ben ik kunstenaar.","So, look, I am by profession, I am an artist.",pride,happiness,mild
+1900-01-01 00:18:10.693989,1900-01-01 00:18:16.574989,"En creatief bezig zijn, in de breedste zin van het woord, is eigenlijk wat mij drijft.","And being creative, in the broadest sense of the word, is actually what drives me.",motivation,happiness,moderate
+1900-01-01 00:18:16.574989,1900-01-01 00:18:18.293989,Wat voor kunst is het? Vertel maar.,What kind of art is it? Just tell me.,curiosity,neutral,mild
+1900-01-01 00:18:18.414989,1900-01-01 00:18:20.974989,"Ja, wat voor kunst is het? Creativiteit kun je natuurlijk zo breed...","Yes, what kind of art is it? Creativity can of course be so broad...",curiosity,neutral,mild
+1900-01-01 00:18:21.150000,1900-01-01 00:18:24.830000,Als je zelf wil. Je moet proberen creativiteit in alles toe te passen.,If you want to. You should try to apply creativity in everything.,encouragement,happiness,mild
+1900-01-01 00:18:24.950000,1900-01-01 00:18:29.030000,Creativiteit is de basis van waaruit mooie dingen ontstaan.,Creativity is the basis from which beautiful things arise.,inspiration,happiness,mild
+1900-01-01 00:18:29.150000,1900-01-01 00:18:33.310000,Ik zie je altijd kijken. Wat heeft hij nou voor een cadeautje voor mij?,I always see you looking. What kind of present does he have for me?,curiosity,surprise,mild
+1900-01-01 00:18:33.430000,1900-01-01 00:18:37.830000,Ik doe het een beetje anders vandaag. Je moet proberen een gift te personaliseren.,I'm doing it a little differently today. You have to try to personalize a gift.,thoughtfulness,neutral,mild
+1900-01-01 00:18:37.949000,1900-01-01 00:18:41.630000,Dus ik heb heel veel verschillende dingen meegenomen.,So I brought a lot of different things.,openness,neutral,neutral
+1900-01-01 00:18:41.750000,1900-01-01 00:18:46.550000,"En ik laat het afhangen van wat ik zie, wat bij jou past, en dan kom ik ermee.","And I let it depend on what I see, what suits you, and then I'll come up with it.",consideration,neutral,mild
+1900-01-01 00:18:46.670000,1900-01-01 00:18:48.230000,Ik ga misschien wel meerdere dingen geven.,I might give several things.,uncertainty,neutral,mild
+1900-01-01 00:18:48.230000,1900-01-01 00:18:52.270000,"Het kan ook zijn, zeg maar, dat ik één ding geef.","It could also be, you know, that I give one thing.",uncertainty,neutral,mild
+1900-01-01 00:18:52.390000,1900-01-01 00:18:54.069000,Het had ook nog gekund dat ik niks had gegeven.,It could also have happened that I gave nothing.,regret,sadness,mild
+1900-01-01 00:18:54.190000,1900-01-01 00:18:56.789000,Maar dan had ik meteen al iets moeten hebben van dat ik jou niet mag buisbreken.,But then I should have immediately felt that I shouldn't interrupt you.,regret,sadness,mild
+1900-01-01 00:18:56.909000,1900-01-01 00:18:59.429000,"Als ik iemand niet mag, geef ik niks.","If I don't like someone, I give nothing.",disdain,disgust,mild
+1900-01-01 00:18:59.550000,1900-01-01 00:19:02.109000,Maar daar is geen sprake van. Ik vind jou wel leuk genoeg om iets te gaan geven.,But that's not the case. I do like you enough to give something.,affection,happiness,mild
+1900-01-01 00:19:02.230000,1900-01-01 00:19:05.150000,Dus daar zijn we al doorheen.,So we've already been through that.,resignation,sadness,mild
+1900-01-01 00:19:05.269000,1900-01-01 00:19:07.670000,"Oké, nou, fijn.","Okay, well, fine.",resignation,neutral,mild
+1900-01-01 00:19:08.710000,1900-01-01 00:19:12.670000,Demi en Robby voelden na de eerste 24 uur zeker een klein vonkje.,Demi and Robby definitely felt a small spark after the first 24 hours.,attraction,happiness,mild
+1900-01-01 00:19:12.789000,1900-01-01 00:19:16.589000,Maar een dag later is er niet echt sprake van pure oplaaiende passie.,"But a day later, there is not really any sign of pure flaring passion.",disappointment,sadness,mild
+1900-01-01 00:19:16.670000,1900-01-01 00:19:19.190000,Voor Robby lijkt dat geen reden om het hierbij te laten.,"For Robby, that doesn't seem to be a reason to leave it at that.",determination,neutral,mild
+1900-01-01 00:19:19.310000,1900-01-01 00:19:23.789000,Maar Demi is eigenlijk zowel fysiek als mentaal steeds meer afstand aan het nemen.,But Demi is actually increasingly distancing herself both physically and mentally.,withdrawal,sadness,moderate
+1900-01-01 00:19:23.909000,1900-01-01 00:19:27.470000,"We zijn nu 48 uur verder, hè?","We are now 48 hours further, right?",uncertainty,neutral,mild
+1900-01-01 00:19:27.590000,1900-01-01 00:19:29.389000,Ik heb het eigenlijk hartstikke leuk met je gehad.,I actually had a really great time with you.,fondness,happiness,moderate
+1900-01-01 00:19:29.510000,1900-01-01 00:19:31.910000,En ik heb het eigenlijk nog steeds heel erg leuk met je.,And I actually still really enjoy being with you.,fondness,happiness,intense
+1900-01-01 00:19:32.029000,1900-01-01 00:19:38.910000,En ik heb echt wel het idee dat er wel meer voor ons in de toekomst in zou kunnen zitten.,And I really do have the idea that there could be more in store for us in the future.,hope,happiness,mild
+1900-01-01 00:19:39.029000,1900-01-01 00:19:41.310000,Je ziet er leuk uit.,You look nice.,appreciation,happiness,mild
+1900-01-01 00:19:41.429000,1900-01-01 00:19:45.510000,"Ja, ik ben eigenlijk gewoon heel erg blij met hoe het nu gaat.","Yes, I am actually just very happy with how things are going now.",contentment,happiness,intense
+1900-01-01 00:19:45.550000,1900-01-01 00:19:51.349000,Ik denk dat we hier buiten elkaar ook nog echt wel het een en ander te bieden kunnen hebben.,"I think that besides each other, we really do have quite a bit to offer here.",hope,happiness,mild
+1900-01-01 00:19:51.470000,1900-01-01 00:19:55.910000,"Dus ja, vanuit mijn kant zou ik graag willen verlengen.","So yes, from my side I would like to extend.",hope,happiness,mild
+1900-01-01 00:19:56.029000,1900-01-01 00:19:59.630000,Oké. Gisteren had ik dan een babyfonkje.,Okay. Yesterday I had a baby monitor then.,recollection,neutral,neutral
+1900-01-01 00:19:59.749000,1900-01-01 00:20:04.510000,"Ja, gisteravondlaat is dat babyfonkje een soort van gedoofd.","Yes, late last night that little spark of a baby kind of died out.",resignation,sadness,mild
+1900-01-01 00:20:04.630000,1900-01-01 00:20:12.230000,"En ja, ik wil jou niet kwetsen, want op papier zijn wij gewoon de ideale match.","And yes, I don't want to hurt you, because on paper we are just the ideal match.",consideration,sadness,mild
+1900-01-01 00:20:12.389000,1900-01-01 00:20:18.950000,Maar ik weet ook van mezelf dat het fonkje niet in 48 uur kan branden.,But I also know about myself that the spark can't burn in 48 hours.,resignation,sadness,mild
+1900-01-01 00:20:19.069000,1900-01-01 00:20:21.109000,Nee. Dat kan bij niemand.,No. That's not possible for anyone.,resignation,sadness,mild
+1900-01-01 00:20:21.230000,1900-01-01 00:20:25.669000,Maar vanochtend voelde het heel erg benauwend toen je mij omhelstte.,But this morning it felt very suffocating when you hugged me.,oppression,fear,intense
+1900-01-01 00:20:25.789000,1900-01-01 00:20:30.069000,"En ja, het was heel erg dom om het niet te zeggen.","And yes, it was really stupid not to say it.",regret,sadness,moderate
+1900-01-01 00:20:30.189000,1900-01-01 00:20:34.110000,Ja. Ja. Dus dat.,Yes. Yes. So that.,resignation,neutral,mild
+1900-01-01 00:20:34.230000,1900-01-01 00:20:35.989000,Dus het gevoel is wel veranderd dan?,So the feeling has changed then?,curiosity,neutral,mild
+1900-01-01 00:20:36.110000,1900-01-01 00:20:38.870000,"Ja, mijn gevoel is wel veranderd.","Yes, my feeling has changed.",uncertainty,neutral,mild
+1900-01-01 00:20:38.989000,1900-01-01 00:20:41.110000,"Ja, ik ga niet verlengen.","Yes, I am not going to extend.",resignation,sadness,mild
+1900-01-01 00:20:43.230000,1900-01-01 00:20:44.429000,"Ja, dus dat.","Yes, so that.",resignation,neutral,neutral
+1900-01-01 00:20:44.549000,1900-01-01 00:20:48.590000,"Ja. Oké. Dan is het helder, denk ik.","Yes. Okay. Then it's clear, I think.",acceptance,neutral,mild
+1900-01-01 00:20:48.709000,1900-01-01 00:20:52.030000,"Maar ik wil je absoluut niet kwetsen, want je hebt een lieve moeder.","But I absolutely don't want to hurt you, because you have a sweet mother.",consideration,neutral,mild
+1900-01-01 00:20:52.150000,1900-01-01 00:20:55.230000,"Ja. Ja. Ja, ja, ja. Nee, maar...","Yes. Yes. Yes, yes, yes. No, but...",hesitation,neutral,mild
+1900-01-01 00:20:55.349000,1900-01-01 00:20:58.069000,"Oké. Nou ja, helder.","Okay. Well, clear.",acceptance,neutral,mild
+1900-01-01 00:20:58.189000,1900-01-01 00:20:59.429000,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:20:59.549000,1900-01-01 00:21:03.789000,"Ja, dan rest ons, denk ik, niks anders dan dat we onze koffers gaan pakken, hè?","Yes, then I think there's nothing left for us to do but pack our suitcases, right?",resignation,sadness,mild
+1900-01-01 00:21:03.909000,1900-01-01 00:21:05.709000,Dan gaan we naar huis.,Then we go home.,resignation,neutral,neutral
+1900-01-01 00:21:07.269000,1900-01-01 00:21:09.310000,"Dan nemen we zo wel even verder afscheid, toch?","Then we'll say goodbye a bit more later, right?",reluctance,sadness,mild
+1900-01-01 00:21:09.310000,1900-01-01 00:21:12.870000,"Oké. Nou, dat was het dan. Het allerbeste, Demi.","Okay. Well, that was it then. All the best, Demi.",farewell,sadness,mild
+1900-01-01 00:21:12.989000,1900-01-01 00:21:14.590000,Ja. Houd je goed.,Yes. Take care of yourself.,concern,sadness,mild
+1900-01-01 00:21:14.709000,1900-01-01 00:21:16.709000,Ik wens je ook alle geluk toe.,I also wish you all the happiness.,well-wishing,happiness,mild
+1900-01-01 00:21:16.829000,1900-01-01 00:21:20.189000,"Ja, wees vooral jezelf, want dan ben je mooi genoeg.","Yes, just be yourself, because then you are beautiful enough.",reassurance,happiness,mild
+1900-01-01 00:21:20.310000,1900-01-01 00:21:22.789000,Wees jij ook jezelf. Ontzelfde.,You be yourself too. De-identify.,encouragement,happiness,mild
+1900-01-01 00:21:22.909000,1900-01-01 00:21:25.470000,Ja. Het beste dan verder.,"Yes. All the best then, moving on.",resignation,sadness,mild
+1900-01-01 00:21:25.590000,1900-01-01 00:21:26.989000,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:21:27.110000,1900-01-01 00:21:28.510000,Tot de volgende keer.,Until next time.,farewell,neutral,neutral
+1900-01-01 00:21:28.629000,1900-01-01 00:21:30.030000,Tot de volgende keer.,Until next time.,farewell,neutral,neutral
+1900-01-01 00:21:30.150000,1900-01-01 00:21:31.549000,Tot de volgende keer.,Until next time.,farewell,neutral,neutral
+1900-01-01 00:21:31.670000,1900-01-01 00:21:33.030000,Tot de volgende keer.,Until next time.,farewell,neutral,neutral
+1900-01-01 00:21:33.150000,1900-01-01 00:21:34.510000,Tot de volgende keer.,Until next time.,farewell,neutral,neutral
+1900-01-01 00:21:34.629000,1900-01-01 00:21:35.989000,Tot de volgende keer.,Until next time.,farewell,neutral,neutral
+1900-01-01 00:21:36.110000,1900-01-01 00:21:37.510000,Tot de volgende keer.,Until next time.,farewell,neutral,neutral
+1900-01-01 00:21:37.510000,1900-01-01 00:21:39.150000,Het beste dan verder.,All the best then further.,resignation,sadness,mild
+1900-01-01 00:21:39.269000,1900-01-01 00:21:41.470000,Ja. Al het goeds. En de liefde.,Yes. All the best. And love.,warmth,happiness,mild
+1900-01-01 00:21:41.590000,1900-01-01 00:21:42.829000,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:21:43.789000,1900-01-01 00:21:45.670000,"Voor jou ook. Ja, dank je.","For you too. Yes, thank you.",gratitude,happiness,mild
+1900-01-01 00:21:49.870000,1900-01-01 00:21:53.510000,"Voor Demi was dit geen makkelijke keuze, maar ze moet haar gevoel volgen...","For Demi, this was not an easy choice, but she has to follow her feelings...",conflict,sadness,moderate
+1900-01-01 00:21:53.629000,1900-01-01 00:21:57.829000,en dat gevoel zegt ook dat haar pad naar de liefde niet via ons loopt.,and that feeling also says that her path to love does not go through us.,resignation,sadness,moderate
+1900-01-01 00:21:58.950000,1900-01-01 00:22:01.030000,Robbie heeft gemerkt dat hij het heel fijn vindt...,Robbie has noticed that he really likes it...,contentment,happiness,mild
+1900-01-01 00:22:01.150000,1900-01-01 00:22:03.349000,om een dame in alle rust te leren kennen.,to get to know a lady in all tranquility.,hopefulness,happiness,mild
+1900-01-01 00:22:03.470000,1900-01-01 00:22:06.310000,Dus als jij deze lieve vrijgezel graag wil ontmoeten...,So if you would like to meet this sweet single...,hope,happiness,mild
+1900-01-01 00:22:06.349000,1900-01-01 00:22:08.709000,komt hij graag nog een keer terug.,Would he like to come back again.,hope,happiness,mild
+1900-01-01 00:22:08.829000,1900-01-01 00:22:11.549000,"Nou, we gaan dat hier opschrijven.","Well, we're going to write that down here.",determination,neutral,mild
+1900-01-01 00:22:11.670000,1900-01-01 00:22:12.750000,Wat lust jij?,What do you like?,curiosity,neutral,neutral
+1900-01-01 00:22:12.870000,1900-01-01 00:22:15.670000,Ik laat het even aan jou over. Ik ben benieuwd waar je mee komt.,I'll leave it up to you for now. I'm curious to see what you come up with.,curiosity,surprise,mild
+1900-01-01 00:22:17.629000,1900-01-01 00:22:19.950000,Ik had gehoopt dat jij zou koken.,I had hoped that you would cook.,disappointment,sadness,mild
+1900-01-01 00:22:20.069000,1900-01-01 00:22:21.709000,"Nou, ik zal het niet zeggen. Ik kook eigenlijk nooit.","Well, I won't say it. I actually never cook.",reluctance,neutral,mild
+1900-01-01 00:22:21.829000,1900-01-01 00:22:23.989000,Ik koop alles kant-en-klaar en...,I buy everything ready-made and...,resignation,neutral,neutral
+1900-01-01 00:22:24.110000,1900-01-01 00:22:26.310000,Really? Sushi bestellen?,Really? Order sushi?,skepticism,surprise,mild
+1900-01-01 00:22:27.429000,1900-01-01 00:22:31.870000,"Een beetje gezond misschien. Wat ik ook wel lekker vind, is gewoon...","A little healthy maybe. What I also like, is just...",contemplation,neutral,mild
+1900-01-01 00:22:31.989000,1900-01-01 00:22:33.950000,"Ja, ik eet ook wel gewoon veel fruit en zo.","Yes, I also just eat a lot of fruit and such.",contentment,happiness,mild
+1900-01-01 00:22:33.989000,1900-01-01 00:22:36.629000,"Ik zou ook wel... Bananen mogen er van mij ook wel komen, eigenlijk.","I would also like... Bananas can come for me too, actually.",desire,happiness,mild
+1900-01-01 00:22:36.750000,1900-01-01 00:22:38.229000,Die mag je wel opschrijven.,You can write that down.,permission,neutral,neutral
+1900-01-01 00:22:39.590000,1900-01-01 00:22:41.709000,Ik vind bosbessen eigenlijk ook wel lekker. Die mogen er ook wel bij.,I actually also like blueberries. They can be added as well.,preference,happiness,mild
+1900-01-01 00:22:41.829000,1900-01-01 00:22:44.030000,Gewoon een lekkere bakje walnoten. Doe maar twee bakjes walnoten.,Just a nice little bowl of walnuts. Make it two bowls of walnuts.,desire,happiness,mild
+1900-01-01 00:22:44.150000,1900-01-01 00:22:46.549000,Lekker dat we vanavond wat te eten hebben.,Nice that we have something to eat tonight.,gratitude,happiness,mild
+1900-01-01 00:22:46.669000,1900-01-01 00:22:48.269000,Walnoten zijn ook altijd wel lekker.,Walnuts are always quite tasty too.,appreciation,happiness,mild
+1900-01-01 00:22:48.389000,1900-01-01 00:22:50.109000,"Nou, nu moet jij er iets opzetten.","Well, now you have to put something on it.",expectation,neutral,mild
+1900-01-01 00:22:51.269000,1900-01-01 00:22:53.109000,"Bananen vind ik ook lekker, hoor.","I also like bananas, you know.",fondness,happiness,mild
+1900-01-01 00:22:54.870000,1900-01-01 00:22:56.669000,"Jawel, het is kant-en-klaar.","Yes, it is ready-made.",assurance,neutral,mild
+1900-01-01 00:22:56.790000,1900-01-01 00:22:58.910000,"Nou, niet per se. Als we maar niet te veel werk hebben.","Well, not necessarily. As long as we don't have too much work.",reluctance,neutral,mild
+1900-01-01 00:22:59.030000,1900-01-01 00:23:00.229000,"Ik vind dat zonde van de tijd, eigenlijk.","I think that's a waste of time, actually.",disappointment,sadness,mild
+1900-01-01 00:23:00.350000,1900-01-01 00:23:02.630000,Het is wel leuker om gewoon met elkaar bezig te zijn en dingen te doen.,It is more fun to just be together and do things.,enjoyment,happiness,mild
+1900-01-01 00:23:02.750000,1900-01-01 00:23:04.949000,Koken is ook wel een bezigheid.,Cooking is also an activity.,acceptance,neutral,neutral
+1900-01-01 00:23:05.070000,1900-01-01 00:23:06.470000,"Gezamenlijk, hè? Samen snijden.","Together, right? Cutting together.",cooperation,happiness,mild
+1900-01-01 00:23:06.590000,1900-01-01 00:23:08.190000,"Kan, kan. Ja, dat kunnen we samen doen.","Can, can. Yes, we can do that together.",agreement,happiness,mild
+1900-01-01 00:23:08.310000,1900-01-01 00:23:09.709000,"Doe lekker pasta, dan.","Just make some nice pasta, then.",resignation,sadness,mild
+1900-01-01 00:23:11.350000,1900-01-01 00:23:13.829000,De 25-jarige Daniel werkt in de bouw...,The 25-year-old Daniel works in construction...,neutrality,neutral,neutral
+1900-01-01 00:23:13.949000,1900-01-01 00:23:16.630000,maar wil het liefst kunnen leven van zijn Pokémon-handel.,but would most like to be able to make a living from his Pokémon trade.,aspiration,happiness,mild
+1900-01-01 00:23:16.750000,1900-01-01 00:23:19.389000,"Zo ver is het alleen nog niet, maar wie weet lukt dat wel...","It's not that far yet, but who knows, maybe it will work out...",hope,happiness,mild
+1900-01-01 00:23:19.509000,1900-01-01 00:23:21.509000,met de hulp van een inspirerende dame.,with the help of an inspiring lady.,admiration,happiness,mild
+1900-01-01 00:23:21.630000,1900-01-01 00:23:22.949000,Ik ben best wel een gevoelig type.,I am quite a sensitive type.,sensitivity,neutral,mild
+1900-01-01 00:23:23.070000,1900-01-01 00:23:25.389000,"En ik denk, als iemand eenmaal mijn hart verovert...","And I think, if someone ever conquers my heart...",hope,happiness,mild
+1900-01-01 00:23:25.509000,1900-01-01 00:23:27.310000,dat ik er ook echt gewoon al in ga.,that I am really just going in already.,resignation,neutral,mild
+1900-01-01 00:23:29.590000,1900-01-01 00:23:31.549000,Ik denk dat ik best wel heel zorgzaam ben.,I think I am actually quite caring.,self-reflection,neutral,mild
+1900-01-01 00:23:31.590000,1900-01-01 00:23:33.790000,"Ik kan koken, strijken, ik kan eigenlijk alles.","I can cook, iron, I can actually do everything.",confidence,happiness,mild
+1900-01-01 00:23:33.910000,1900-01-01 00:23:35.709000,"Dus ja, ze zit echt wel goed bij mij.","So yes, she's really comfortable with me.",contentment,happiness,mild
+1900-01-01 00:23:36.870000,1900-01-01 00:23:39.229000,"Wat ik heel erg belangrijk vind, is plezier maken.",What I find very important is having fun.,enthusiasm,happiness,moderate
+1900-01-01 00:23:39.350000,1900-01-01 00:23:41.310000,"Gewoon lekker lol maken, die kleine dingetjes.","Just having fun, those little things.",playfulness,happiness,mild
+1900-01-01 00:23:41.429000,1900-01-01 00:23:43.870000,Ik denk dat dat de relatie jong houdt.,I think that keeps the relationship young.,optimism,happiness,mild
+1900-01-01 00:23:43.989000,1900-01-01 00:23:46.630000,Ik was straks aan het rijden in de auto en toen dacht ik heel erg van...,I was driving in the car earlier and then I really thought like...,reflection,neutral,mild
+1900-01-01 00:23:46.750000,1900-01-01 00:23:48.109000,zulke dingen moet je eigenlijk gewoon met z'n tweeën doen.,You should really just do things like that together.,longing,sadness,mild
+1900-01-01 00:23:48.229000,1900-01-01 00:23:49.750000,Samen genieten en samen lol maken.,Enjoying together and having fun together.,joy,happiness,moderate
+1900-01-01 00:23:49.870000,1900-01-01 00:23:51.949000,"En ja, ik doe eigenlijk altijd alles alleen in mijn leven...","And yes, I actually always do everything alone in my life...",loneliness,sadness,moderate
+1900-01-01 00:23:52.070000,1900-01-01 00:23:54.590000,en ik wil eigenlijk dat deelwelk gaan delen met iemand.,and I actually want to share that part with someone.,yearning,happiness,mild
+1900-01-01 00:23:55.790000,1900-01-01 00:23:58.269000,"Op uiterlijkgebied, ik heb niet echt een vaste uiterlijk.","In terms of appearance, I don't really have a fixed appearance.",indifference,neutral,neutral
+1900-01-01 00:23:58.389000,1900-01-01 00:24:01.109000,"Ik vind blond, bruin, ik vind het allemaal wel mooi.","I think blond, brown, I think it's all quite beautiful.",appreciation,happiness,mild
+1900-01-01 00:24:01.269000,1900-01-01 00:24:03.829000,"Wat ik wel belangrijk vind, is dat ze niet heel erg nep is...","What I do find important, is that she isn't very fake...",sincerity,neutral,mild
+1900-01-01 00:24:03.949000,1900-01-01 00:24:05.590000,en dat ze wel een beetje sportief is.,and that she is a bit sporty.,admiration,happiness,mild
+1900-01-01 00:24:07.070000,1900-01-01 00:24:08.910000,Ikzelf zit nu echt wel op het zettelen.,I myself am really settling down now.,acceptance,neutral,mild
+1900-01-01 00:24:09.030000,1900-01-01 00:24:12.109000,"Ja, gewoon thuisje, boompje, beestje, dat zie ik wel zitten, ja.","Yes, just a little house, a tree, a pet, I can see myself doing that, yes.",contentment,happiness,mild
+1900-01-01 00:24:12.870000,1900-01-01 00:24:15.070000,Nu is dat bekende plaatje ook het ideaalbeeld...,Now that famous picture is also the ideal image...,skepticism,neutral,mild
+1900-01-01 00:24:15.190000,1900-01-01 00:24:18.070000,van de 26-jarige Romana uit Haarlem.,from the 26-year-old Romana from Haarlem.,neutrality,neutral,neutral
+1900-01-01 00:24:18.190000,1900-01-01 00:24:20.310000,Dus wie weet heeft Daniel wel alles...,"So who knows, maybe Daniel has everything...",suspicion,surprise,mild
+1900-01-01 00:24:20.429000,1900-01-01 00:24:22.829000,waar deze pedagogisch medewerker al zo lang naar zoekt...,what this pedagogical worker has been searching for so long...,yearning,sadness,moderate
+1900-01-01 00:24:22.949000,1900-01-01 00:24:24.590000,maar zelf nog niet heeft kunnen ontdekken.,but has not yet been able to discover it himself.,curiosity,neutral,mild
+1900-01-01 00:24:24.709000,1900-01-01 00:24:28.509000,Ik zit hier mede omdat mijn vriendinnen er wel een soort van hebben gepost...,I'm here partly because my friends kind of posted about it...,reluctance,neutral,mild
+1900-01-01 00:24:28.630000,1900-01-01 00:24:30.190000,om het te gaan doen.,to go and do it.,determination,neutral,mild
+1900-01-01 00:24:30.269000,1900-01-01 00:24:32.949000,Mijn leven is oprecht heel leuk als vrijgezel...,My life is honestly very nice as a single...,contentment,happiness,mild
+1900-01-01 00:24:33.070000,1900-01-01 00:24:35.429000,maar ik sta er voor open om de liefde te vinden.,but I am open to finding love.,openness,happiness,mild
+1900-01-01 00:24:36.229000,1900-01-01 00:24:38.509000,Ik hou dus echt van Brabanters. Ik weet niet waarom.,I really love Brabanders. I don't know why.,fondness,happiness,moderate
+1900-01-01 00:24:38.630000,1900-01-01 00:24:42.470000,"Ik vind de Brabantse mentaliteit enig, ik vind het accent heerlijk.","I find the Brabant mentality delightful, I find the accent lovely.",fondness,happiness,moderate
+1900-01-01 00:24:42.590000,1900-01-01 00:24:44.870000,"Dus ik dacht, als ik dan invul, ja, ik kan twee uur rijden...","So I thought, if I then fill in, yes, I can drive for two hours...",uncertainty,neutral,mild
+1900-01-01 00:24:44.989000,1900-01-01 00:24:48.070000,"maar je stuurt me dan twee uur naar Groningen. Dat wil ik niet, zeg maar.","but then you send me to Groningen for two hours. I don't want that, you know.",reluctance,disgust,moderate
+1900-01-01 00:24:48.190000,1900-01-01 00:24:51.549000,Dus voor Brabanters zou ik het over hebben om langer in de auto te zitten.,"So for people from Brabant, I would be willing to spend more time in the car.",willingness,neutral,mild
+1900-01-01 00:24:51.669000,1900-01-01 00:24:53.190000,Ik vind Brabanters gewoon echt leuk.,I just really like Brabanders.,fondness,happiness,moderate
+1900-01-01 00:24:53.310000,1900-01-01 00:24:56.750000,"Ik zeg altijd gewoon, mijn type is echt een beetje van Jan Smit uit Chrisbraun.","I always just say, my type is really a bit like Jan Smit from Chrisbraun.",preference,neutral,neutral
+1900-01-01 00:24:56.870000,1900-01-01 00:24:59.829000,Het is echt heel divers.,It is really very diverse.,appreciation,happiness,mild
+1900-01-01 00:24:59.870000,1900-01-01 00:25:02.190000,"Het is een beetje daar de mix van hun, denk ik.","It's a bit of a mix of theirs, I think.",uncertainty,neutral,mild
+1900-01-01 00:25:02.310000,1900-01-01 00:25:04.030000,Want het bestaat vast wel.,Because it surely exists.,certainty,neutral,mild
+1900-01-01 00:25:07.190000,1900-01-01 00:25:08.590000,Hallo.,Hello.,greeting,neutral,neutral
+1900-01-01 00:25:14.150000,1900-01-01 00:25:17.190000,Ik zal het even voorstellen. Ik moet Daniel even die kus geven.,I will just introduce it. I have to give Daniel that kiss.,anticipation,happiness,mild
+1900-01-01 00:25:18.229000,1900-01-01 00:25:19.549000,Hoe heet je? Daniel.,What is your name? Daniel.,curiosity,neutral,neutral
+1900-01-01 00:25:19.669000,1900-01-01 00:25:21.790000,"Daniel? Oh, grappig.","Daniel? Oh, funny.",amusement,happiness,mild
+1900-01-01 00:25:21.910000,1900-01-01 00:25:23.350000,Ik heb er zin in. Ga zitten.,I'm looking forward to it. Sit down.,anticipation,happiness,mild
+1900-01-01 00:25:23.470000,1900-01-01 00:25:25.030000,"Je komt wel uit Brabant, denk ik. Hoe vind je dat?","You do come from Brabant, I think. How do you feel about that?",curiosity,neutral,mild
+1900-01-01 00:25:25.150000,1900-01-01 00:25:28.429000,"Ja, Moskwegen. Ken je dat? Efteling ken je wel, toch?","Yes, Moskwegen. Do you know that? You know Efteling, right?",curiosity,neutral,mild
+1900-01-01 00:25:28.590000,1900-01-01 00:25:30.310000,"Ja, daar hoor ik dus in de buurt.","Yes, so I belong in the neighborhood there.",belonging,happiness,mild
+1900-01-01 00:25:30.429000,1900-01-01 00:25:32.229000,En jij? Haarlem.,And you? Haarlem.,curiosity,neutral,mild
+1900-01-01 00:25:32.350000,1900-01-01 00:25:33.870000,"Dat is ook Brabant, of niet?","That is also Brabant, isn't it?",curiosity,neutral,mild
+1900-01-01 00:25:33.989000,1900-01-01 00:25:37.389000,"Nee, Haarlem is vlakbij Amsterdam. Noord-Holland.","No, Haarlem is close to Amsterdam. North Holland.",certainty,neutral,neutral
+1900-01-01 00:25:37.509000,1900-01-01 00:25:40.269000,"Nou, ik heb er zin in. Laat ik iets leuks van maken.","Well, I'm looking forward to it. Let me make something fun out of it.",enthusiasm,happiness,moderate
+1900-01-01 00:25:40.389000,1900-01-01 00:25:41.669000,Zeker.,Certainly.,assurance,neutral,mild
+1900-01-01 00:25:41.790000,1900-01-01 00:25:43.350000,Wat heb je voor mij gehaald?,What did you get for me?,curiosity,neutral,mild
+1900-01-01 00:25:43.470000,1900-01-01 00:25:46.269000,Het is een beetje een pakketje wat iets over mij zegt.,It's a bit of a package that says something about me.,self-reflection,neutral,mild
+1900-01-01 00:25:46.389000,1900-01-01 00:25:48.109000,Het zijn sokken uit Haarlem.,They are socks from Haarlem.,neutrality,neutral,neutral
+1900-01-01 00:25:48.229000,1900-01-01 00:25:51.630000,"En het is een drankspelletje, want dat vind ik altijd leuk om te doen met z'n vrienden.","And it's a drinking game, because I always enjoy doing that with friends.",enjoyment,happiness,mild
+1900-01-01 00:25:51.750000,1900-01-01 00:25:55.269000,En het is kraskaartjes voor date-ideeën.,And it's scratch cards for date ideas.,curiosity,surprise,mild
+1900-01-01 00:25:55.389000,1900-01-01 00:25:58.030000,Ik heb zelf ook een leuk cadeautje.,I also have a nice little present myself.,pleasure,happiness,mild
+1900-01-01 00:25:58.150000,1900-01-01 00:25:59.590000,Ik wist eigenlijk m'n god niet wat ik moest halen.,I honestly had no idea what I was supposed to get.,confusion,sadness,moderate
+1900-01-01 00:25:59.709000,1900-01-01 00:26:01.109000,"Nee, ik ook niet, hoor.","No, me neither, you know.",agreement,neutral,neutral
+1900-01-01 00:26:01.229000,1900-01-01 00:26:03.350000,"Ik dacht, ja, allerlei leuke dingetjes voor in de winter.","I thought, yes, all kinds of nice little things for the winter.",contentment,happiness,mild
+1900-01-01 00:26:03.470000,1900-01-01 00:26:05.269000,Dat is altijd goed. Dank je wel.,That is always good. Thank you.,gratitude,happiness,mild
+1900-01-01 00:26:05.389000,1900-01-01 00:26:06.949000,Zeker. Hoe oud ben je?,Sure. How old are you?,curiosity,neutral,neutral
+1900-01-01 00:26:07.070000,1900-01-01 00:26:08.190000,Vijfentwintig. Jij?,Twenty-five. You?,curiosity,neutral,neutral
+1900-01-01 00:26:08.310000,1900-01-01 00:26:09.310000,Zestwintig.,Twenty-six.,neutrality,neutral,neutral
+1900-01-01 00:26:09.429000,1900-01-01 00:26:10.949000,"Ze komt wel in de buurt. Valt mee, ja.","She comes pretty close. It's not that bad, yes.",acceptance,neutral,mild
+1900-01-01 00:26:11.070000,1900-01-01 00:26:13.109000,Normaal date ik altijd wel met jongere vrouwen...,Normally I always date younger women...,preference,neutral,neutral
+1900-01-01 00:26:13.229000,1900-01-01 00:26:16.750000,maar ik vind oud ook niet heel erg als het maar niet té oud is.,but I don't mind old either as long as it's not too old.,acceptance,neutral,mild
+1900-01-01 00:26:16.870000,1900-01-01 00:26:18.190000,"Nee, oké. Snap je?","No, okay. Do you understand?",uncertainty,neutral,mild
+1900-01-01 00:26:18.310000,1900-01-01 00:26:21.709000,"Ja, ik zeg juist altijd dat ik niet wil daten met jongere jongens...","Yes, I always say that I don't want to date younger guys...",reluctance,disgust,mild
+1900-01-01 00:26:21.829000,1900-01-01 00:26:24.910000,maar toch eindig ik altijd met jongere jongens.,but still I always end up with younger guys.,resignation,sadness,mild
+1900-01-01 00:26:25.030000,1900-01-01 00:26:27.269000,Maar je kan ook al snel jong verlast worden.,But you can also quickly become burdened at a young age.,burden,sadness,moderate
+1900-01-01 00:26:27.350000,1900-01-01 00:26:28.989000,Eén stuk zo'n leeftijd zegt ook niks.,One piece at that age doesn't say anything either.,indifference,neutral,neutral
+1900-01-01 00:26:29.109000,1900-01-01 00:26:32.030000,"Je kan ook heel jong zijn, maar je ouder gedragen natuurlijk.","You can also be very young, but of course behave older.",reflection,neutral,neutral
+1900-01-01 00:26:32.150000,1900-01-01 00:26:35.989000,Waarom ben je in het geschreven voor deze show?,Why were you written into this show?,curiosity,neutral,mild
+1900-01-01 00:26:36.109000,1900-01-01 00:26:37.910000,Waarom?,Why?,confusion,surprise,mild
+1900-01-01 00:26:38.030000,1900-01-01 00:26:40.269000,"Nou ja, ik denk, ik ga gewoon eens een keer iets heel anders proberen...","Well, I think, I'm just going to try something completely different for once...",curiosity,surprise,mild
+1900-01-01 00:26:40.389000,1900-01-01 00:26:42.590000,want ik ben meer van de directe ontmoetingen.,because I am more about direct encounters.,preference,neutral,neutral
+1900-01-01 00:26:42.709000,1900-01-01 00:26:44.989000,Dat daten is eigenlijk niks voor mij.,That dating is actually nothing for me.,disinterest,disgust,mild
+1900-01-01 00:26:45.109000,1900-01-01 00:26:47.790000,Maar ik heb het wel gedaan. Ik heb met daten ook allerlei gekkigheid uitgehaald.,But I did do it. I also did all kinds of crazy things while dating.,confession,neutral,mild
+1900-01-01 00:26:47.910000,1900-01-01 00:26:50.509000,Want ik heb ook eens een keer een date...,Because I also have a date for once...,hope,happiness,mild
+1900-01-01 00:26:50.630000,1900-01-01 00:26:53.030000,Toen had ik drie vrouwen waar ik mee aan het communiceren was...,"At that time, I was communicating with three women...",reminiscence,neutral,neutral
+1900-01-01 00:26:53.150000,1900-01-01 00:26:54.670000,"en toen dacht ik bij mezelf, wat zou er gebeuren...","and then I thought to myself, what would happen...",curiosity,surprise,mild
+1900-01-01 00:26:54.709000,1900-01-01 00:26:58.189000,als ik ze gewoon alle drie op hetzelfde moment laat komen?,What if I just let all three of them come at the same time?,curiosity,neutral,mild
+1900-01-01 00:26:58.309000,1900-01-01 00:27:00.430000,Dus die kwamen daar alle drie tegelijk.,So they all three arrived there at the same time.,recollection,neutral,neutral
+1900-01-01 00:27:00.550000,1900-01-01 00:27:04.430000,En één is toen kwaad weggegaan en die andere twee...,And one left angrily and the other two...,resentment,anger,moderate
+1900-01-01 00:27:04.550000,1900-01-01 00:27:06.869000,dat was eigenlijk hartstikke leuk. We hebben een hele leuke avond gehad.,that was actually really fun. We had a really nice evening.,contentment,happiness,moderate
+1900-01-01 00:27:06.990000,1900-01-01 00:27:08.749000,Maar het heeft wel op een bepaalde manier gewerkt.,But it did work in a certain way.,acceptance,neutral,mild
+1900-01-01 00:27:08.869000,1900-01-01 00:27:11.389000,Dat is even met avontuurlijk zeggen.,That's just saying it with adventurous.,curiosity,neutral,mild
+1900-01-01 00:27:11.509000,1900-01-01 00:27:15.069000,"Ja, maar dat soort dingen doe ik altijd. Ik probeer altijd andere dingen.","Yes, but I always do those kinds of things. I always try other things.",openness,neutral,mild
+1900-01-01 00:27:15.189000,1900-01-01 00:27:18.110000,Het is beter dan speeddating te zien.,It is better than watching speed dating.,preference,neutral,mild
+1900-01-01 00:27:18.230000,1900-01-01 00:27:21.189000,"Ja. Nou ja, ik vond dit wel heel leuk om te doen.","Yes. Well, I really enjoyed doing this.",enjoyment,happiness,moderate
+1900-01-01 00:27:22.189000,1900-01-01 00:27:23.790000,Doe je een beetje sporten? Nee.,Do you do a bit of sports? No.,disinterest,neutral,neutral
+1900-01-01 00:27:23.910000,1900-01-01 00:27:26.749000,"Helemaal niet? Nee. Jawel, ik deed het wel, hoor.","Not at all? No. Yes, I did do it, you know.",defensiveness,anger,moderate
+1900-01-01 00:27:26.869000,1900-01-01 00:27:29.150000,"Klein een beetje. Nee, ik sport wel.","A little bit. No, I do exercise.",assurance,neutral,mild
+1900-01-01 00:27:29.269000,1900-01-01 00:27:31.590000,"Deed je het trouwens vaker? Nee, niet vaker.","Did you do it more often, by the way? No, not more often.",defensiveness,neutral,mild
+1900-01-01 00:27:31.724989,1900-01-01 00:27:35.284989,"Ik vind het wel leuk om te daten, hoor, maar ik doe het niet echt heel veel of zo.","I do enjoy dating, you know, but I don't really do it that much or anything.",casualness,neutral,mild
+1900-01-01 00:27:35.324989,1900-01-01 00:27:40.564989,"Ja, ik heb wel eens wat gedatet, maar ik moet wel zeggen dat ik vroeger wat meer van lust was.","Yes, I have dated a bit, but I must say that I used to be more about lust.",reminiscence,neutral,mild
+1900-01-01 00:27:40.604989,1900-01-01 00:27:42.404989,Dus ik kan gewoon wat dingen uitproberen.,So I can just try some things out.,curiosity,neutral,mild
+1900-01-01 00:27:42.444989,1900-01-01 00:27:43.844989,"Smullen, matten, schaddels.","Feasting, fighting, skulls.",excitement,happiness,moderate
+1900-01-01 00:27:43.884989,1900-01-01 00:27:50.443989,"Ja, ik was zelf ook mentaal echt niet klaar voor een relatie, dus ja, dan moet ik wel wat doen.","Yes, I myself was also really not mentally ready for a relationship, so yes, then I have to do something.",resignation,sadness,moderate
+1900-01-01 00:27:50.484989,1900-01-01 00:27:54.804989,"Dus ja, ik heb nu eigenlijk niet echt heel veel gedatet, maar ja.","So yeah, I actually haven't really dated that much, but yeah.",uncertainty,neutral,mild
+1900-01-01 00:27:54.844989,1900-01-01 00:27:56.004989,Heb je al relaties gehad?,Have you had relationships before?,curiosity,neutral,mild
+1900-01-01 00:27:56.044989,1900-01-01 00:27:59.804989,"Nee, twee weken heb ik een keer een relatie gehad en dat was het.","No, I once had a relationship for two weeks and that was it.",resignation,sadness,mild
+1900-01-01 00:27:59.844989,1900-01-01 00:28:01.324989,"Ja, dat is niet heel lang, hè?","Yes, that's not very long, is it?",doubt,neutral,mild
+1900-01-01 00:28:01.443989,1900-01-01 00:28:03.924989,Dat is nog een beetje ongelukje in de liefde.,That is still a bit of bad luck in love.,disappointment,sadness,mild
+1900-01-01 00:28:03.964989,1900-01-01 00:28:05.964989,"Nou, zolang je gelukkig bent in het leven, is het prima, toch?","Well, as long as you're happy in life, it's fine, right?",acceptance,happiness,mild
+1900-01-01 00:28:06.003989,1900-01-01 00:28:07.843989,"Ja, zeker, zeker.","Yes, sure, sure.",assurance,neutral,mild
+1900-01-01 00:28:07.884989,1900-01-01 00:28:10.284989,"En sommige dingen komen ook wel op z'n tijd, toch?","And some things also come in their own time, right?",acceptance,neutral,mild
+1900-01-01 00:28:10.323989,1900-01-01 00:28:11.523989,"Ja, tuurlijk.","Yes, of course.",agreement,neutral,neutral
+1900-01-01 00:28:11.564989,1900-01-01 00:28:17.444989,"Dus ik heb altijd wel geloofd van als er een keer een meisje is, dan weet ik dat het gelijk degene is en dat het erover gaat.","So I have always believed that if there is ever a girl, then I will know immediately that she is the one and that it's about her.",hope,happiness,mild
+1900-01-01 00:28:17.483989,1900-01-01 00:28:19.003989,"Ik ben daar wel een beetje romantisch in, denk ik.","I am a bit romantic about that, I think.",romanticism,happiness,mild
+1900-01-01 00:28:19.044989,1900-01-01 00:28:21.483989,Ja? In wat hoeverre ben je romantisch dan?,Yes? To what extent are you romantic then?,curiosity,neutral,mild
+1900-01-01 00:28:22.804989,1900-01-01 00:28:27.483989,"Ja, ik hou niet van roze blaadjes uitleggen en zo, dat niet, maar ik denk gewoon...","Yes, I don't like explaining pink petals and such, not that, but I just think...",reluctance,disgust,mild
+1900-01-01 00:28:27.564989,1900-01-01 00:28:34.084989,"Bijvoorbeeld als je in de ochtend een ontbijt samen klaar gaat zetten, dat zijn allemaal van die romantische momenten waar ik denk van, ja, daar zit wel het geluk in, denk ik.","For example, when you prepare breakfast together in the morning, those are all those romantic moments where I think, yes, that's where happiness lies, I think.",contentment,happiness,mild
+1900-01-01 00:28:34.124989,1900-01-01 00:28:34.724989,Ja?,Yes?,curiosity,neutral,neutral
+1900-01-01 00:28:34.764989,1900-01-01 00:28:36.124989,Dat vind ik zelf wel heel mooi.,I myself find that very beautiful.,admiration,happiness,moderate
+1900-01-01 00:28:37.683989,1900-01-01 00:28:43.283989,"Nou, noem één ding dat wij gemeen hebben en één ding waarin wij totaal verschillen.","Well, name one thing we have in common and one thing in which we are totally different.",curiosity,neutral,mild
+1900-01-01 00:28:44.603989,1900-01-01 00:28:51.003989,Ik denk dat wij wel als overeenkomst hebben dat we wel behoorlijk open-minded zijn.,I think that what we have in common is that we are quite open-minded.,acceptance,happiness,mild
+1900-01-01 00:28:51.084989,1900-01-01 00:28:58.724989,"En misschien als tegenstelling dat ik wel heel extrovert ben en jij iets meer introvert en iets meer naar binnen, denk ik?","And maybe as a contrast that I am very extroverted and you are a bit more introverted and a bit more inward, I think?",reflection,neutral,mild
+1900-01-01 00:28:58.764989,1900-01-01 00:29:02.124989,"Nee, dat is ook niet zo.","No, that's not the case either.",denial,neutral,neutral
+1900-01-01 00:29:02.164989,1900-01-01 00:29:02.764989,Nee?,No?,confusion,surprise,mild
+1900-01-01 00:29:02.804989,1900-01-01 00:29:06.603989,"Toen je binnenkwam had ik wel meteen iets van, wie zou dat zijn, snap je?","When you came in, I immediately thought, who could that be, you know?",curiosity,surprise,mild
+1900-01-01 00:29:06.643989,1900-01-01 00:29:13.804989,"Dus ik bedoel, je hebt wel iets waarbij je niet meteen hoogte van jou krijgt.","So I mean, you have something where you can't immediately figure you out.",uncertainty,neutral,mild
+1900-01-01 00:29:13.844989,1900-01-01 00:29:16.404989,Er zit iets in jou waar het moeilijk te lezen is.,There is something in you that is hard to read.,uncertainty,neutral,mild
+1900-01-01 00:29:16.444989,1900-01-01 00:29:20.484989,"Dat hebben trouwens Oost-Europeanen toch wel, maar laat ik zeggen van, ja.","By the way, Eastern Europeans do have that, but let me say, yes.",hesitation,neutral,mild
+1900-01-01 00:29:20.484989,1900-01-01 00:29:27.643989,"En ik vind het wel leuk als iemand wat moeilijker te lezen is, want dan moet je meer moeite doen om natuurlijk ook erachter te komen wat daar zit.","And I do like it when someone is a bit harder to read, because then you have to put in more effort to naturally find out what's there.",curiosity,happiness,mild
+1900-01-01 00:29:27.683989,1900-01-01 00:29:28.844989,Jazeker.,Certainly.,assurance,happiness,mild
+1900-01-01 00:29:28.884989,1900-01-01 00:29:30.084989,"Als jij uitgaat, hè?","When you go out, right?",curiosity,neutral,mild
+1900-01-01 00:29:30.124989,1900-01-01 00:29:30.844989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:29:30.884989,1900-01-01 00:29:33.204989,Ben jij dan iemand die ook echt danst?,Are you then someone who really dances?,curiosity,neutral,mild
+1900-01-01 00:29:33.243989,1900-01-01 00:29:33.844989,"Oh, dat ging niet goed.","Oh, that didn't go well.",disappointment,sadness,mild
+1900-01-01 00:29:33.884989,1900-01-01 00:29:34.484989,Tuurlijk.,Of course.,acceptance,neutral,neutral
+1900-01-01 00:29:34.524989,1900-01-01 00:29:37.323989,Of ga je zeg maar zo in het hoekje stilstaan met je drankje?,Or are you just going to stand in the corner with your drink?,awkwardness,fear,mild
+1900-01-01 00:29:37.363989,1900-01-01 00:29:40.164989,"Lekker naar binnen schudden, dat zal je hier ook wel merken.","Just shake it in, you'll notice that here too.",expectation,neutral,mild
+1900-01-01 00:29:40.203989,1900-01-01 00:29:41.483989,"Ik sta nooit vaak stil, dus.","I never stand still often, so.",restlessness,neutral,mild
+1900-01-01 00:29:41.524989,1900-01-01 00:29:43.044989,"Nee, dat is nu al door.","No, that's already over now.",resignation,sadness,mild
+1900-01-01 00:29:43.084989,1900-01-01 00:29:44.363989,En jij?,And you?,curiosity,neutral,neutral
+1900-01-01 00:29:44.403989,1900-01-01 00:29:45.563989,Ik hou wel van uitgaan.,I do like going out.,fondness,happiness,mild
+1900-01-01 00:29:45.604989,1900-01-01 00:29:46.403989,Ik vind uitgaan wel leuk.,I do like going out.,enjoyment,happiness,mild
+1900-01-01 00:29:46.444989,1900-01-01 00:29:46.964989,Ja?,Yes?,curiosity,neutral,neutral
+1900-01-01 00:29:47.003989,1900-01-01 00:29:47.363989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:29:47.403989,1900-01-01 00:29:49.123989,En ben jij een vrouw die op jongens afstapt?,And are you a woman who approaches boys?,curiosity,neutral,mild
+1900-01-01 00:29:49.164989,1900-01-01 00:29:49.724989,Ik weet het niet.,I don't know.,uncertainty,neutral,mild
+1900-01-01 00:29:49.763989,1900-01-01 00:29:52.084989,Ik heb ook heel veel jongensvrienden.,I also have a lot of guy friends.,openness,neutral,neutral
+1900-01-01 00:29:52.123989,1900-01-01 00:29:52.804989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:29:52.843989,1900-01-01 00:29:55.203989,"Dus ja, ik band sowieso wel veel met jongens, zeg maar.","So yeah, I do bond a lot with guys, you know.",connection,happiness,mild
+1900-01-01 00:29:55.244989,1900-01-01 00:30:00.203989,"Dus als wij bijvoorbeeld dan naar de kroeg gaan of uitgaan, zijn er vaak ook jongens bij.","So if, for example, we go to the pub or go out, there are often also boys there.",matter-of-factness,neutral,neutral
+1900-01-01 00:30:00.244989,1900-01-01 00:30:01.964989,Maar ik ben dan altijd gewoon bezig met mijn vrienden.,But then I'm always just busy with my friends.,contentment,happiness,mild
+1900-01-01 00:30:02.003989,1900-01-01 00:30:02.604989,Ik heb nooit echt dat ik...,I never really that I...,uncertainty,neutral,mild
+1900-01-01 00:30:02.643989,1900-01-01 00:30:03.724989,"Ja, dat is grappig.","Yes, that's funny.",amusement,happiness,mild
+1900-01-01 00:30:03.763989,1900-01-01 00:30:04.524989,Gaat je...,Are you going...,uncertainty,neutral,mild
+1900-01-01 00:30:04.563989,1900-01-01 00:30:06.003989,"Dat je denkt van, oh, een kaplannenjagd.","That you think, oh, a kaplannenjagd.",curiosity,surprise,mild
+1900-01-01 00:30:06.044989,1900-01-01 00:30:07.244989,"Nee, helemaal niet.","No, not at all.",dismissal,neutral,neutral
+1900-01-01 00:30:11.203989,1900-01-01 00:30:11.964989,"Het is best lastig, ook.","It is quite difficult, too.",frustration,sadness,mild
+1900-01-01 00:30:12.003989,1900-01-01 00:30:14.363989,Maar wat voor iemand had jij opgegeven?,But what kind of person did you sign up for?,curiosity,neutral,mild
+1900-01-01 00:30:14.403989,1900-01-01 00:30:17.923989,"Sportief, dat vind ik heel belangrijk.","Sporty, I find that very important.",valuing,neutral,mild
+1900-01-01 00:30:18.244989,1900-01-01 00:30:20.003989,Ik doe zelf best wel veel gym en zo.,I do quite a lot of gym myself and such.,pride,happiness,mild
+1900-01-01 00:30:20.044989,1900-01-01 00:30:21.684989,Dus ik doe ook heel veel alleen.,So I also do a lot alone.,solitude,sadness,mild
+1900-01-01 00:30:21.724989,1900-01-01 00:30:23.724989,Maar het lijkt me ook gewoon leuk om dat met een partner te doen.,But it just seems fun to me to do that with a partner.,desire,happiness,mild
+1900-01-01 00:30:23.763989,1900-01-01 00:30:24.483989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:30:24.524989,1900-01-01 00:30:25.283989,Dus ja.,So yes.,acceptance,neutral,neutral
+1900-01-01 00:30:27.684989,1900-01-01 00:30:29.843989,In stilte kunnen er soms ook dingen gebeuren.,"In silence, things can sometimes happen too.",contemplation,neutral,neutral
+1900-01-01 00:30:29.884989,1900-01-01 00:30:32.524989,Je leert iemand soms ook kennen door juist te zwijgen.,You sometimes get to know someone by remaining silent.,reflection,neutral,neutral
+1900-01-01 00:30:32.563989,1900-01-01 00:30:36.003989,Je hoeft niet altijd heel erg veel te zeggen om toch dingen aan iemand te merken.,You don't always have to say a lot to still notice things about someone.,perceptiveness,neutral,neutral
+1900-01-01 00:30:36.044989,1900-01-01 00:30:36.524989,Dus...,So...,hesitation,neutral,mild
+1900-01-01 00:30:37.524989,1900-01-01 00:30:39.923989,"Nou, dan tijd voor de muziek.","Well, then time for the music.",expectation,neutral,neutral
+1900-01-01 00:30:39.964989,1900-01-01 00:30:41.203989,Laat maar wel horen wat jij mooi vindt.,But do let me know what you like.,curiosity,neutral,mild
+1900-01-01 00:30:41.244989,1900-01-01 00:30:42.804989,Dan ga ik eens even in stilte luisteren.,Then I will listen in silence for a moment.,contemplation,neutral,mild
+1900-01-01 00:30:42.843989,1900-01-01 00:30:43.684989,Dat vind ik wel leuk.,I do like that.,pleasure,happiness,mild
+1900-01-01 00:30:43.724989,1900-01-01 00:30:45.164989,"Ja, dat wil ik ook graag.","Yes, I would like that too.",desire,happiness,mild
+1900-01-01 00:30:47.923989,1900-01-01 00:30:55.123989,MUZIEK,MUSIC,neutrality,neutral,neutral
+1900-01-01 00:31:16.363989,1900-01-01 00:31:17.123989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:31:17.923989,1900-01-01 00:31:23.684989,MUZIEK,MUSIC,neutrality,neutral,neutral
+1900-01-01 00:31:23.724989,1900-01-01 00:31:25.604989,"Nou, dat is wel lekkere muziek voor op de achtergrond.","Well, that's some nice music for the background.",appreciation,happiness,mild
+1900-01-01 00:31:30.003989,1900-01-01 00:31:30.684989,Nou.,No.,rejection,anger,mild
+1900-01-01 00:31:31.604989,1900-01-01 00:31:33.563989,"Inductie koken, we gaan het leren.","Induction cooking, we are going to learn it.",anticipation,happiness,mild
+1900-01-01 00:31:37.964989,1900-01-01 00:31:39.164989,Zo leren we het leven.,This is how we learn about life.,acceptance,neutral,neutral
+1900-01-01 00:31:39.203989,1900-01-01 00:31:39.884989,Het is waar.,It is true.,acceptance,neutral,neutral
+1900-01-01 00:31:43.084989,1900-01-01 00:31:44.003989,"En dit is het vetste, man.","And this is the coolest, man.",excitement,happiness,moderate
+1900-01-01 00:31:44.044989,1900-01-01 00:31:45.804989,"Hop, kipje mee.","Hop, little chicken, come along.",encouragement,happiness,mild
+1900-01-01 00:31:46.923989,1900-01-01 00:31:47.803989,Wat een talent.,What a talent.,admiration,happiness,mild
+1900-01-01 00:31:47.924989,1900-01-01 00:31:50.123989,MUZIEK,MUSIC,neutrality,neutral,neutral
+1900-01-01 00:31:50.164989,1900-01-01 00:31:53.884989,"Als we morgen zouden gaan koken, dan gaat het wel beter gaan.","If we were to cook tomorrow, then things will go better.",hope,happiness,mild
+1900-01-01 00:31:53.924989,1900-01-01 00:31:55.283989,Hoezo? Het ging toch niet mis?,"Why? It didn't go wrong, did it?",confusion,surprise,mild
+1900-01-01 00:31:55.324989,1900-01-01 00:31:57.843989,"Nee, maar ik bedoel met de platen en zo.","No, but I mean with the records and such.",clarification,neutral,neutral
+1900-01-01 00:31:57.884989,1900-01-01 00:31:59.924989,Je kan morgenochtend eitjes bakken.,You can fry eggs tomorrow morning.,anticipation,neutral,neutral
+1900-01-01 00:31:59.963989,1900-01-01 00:32:00.843989,Dat kan ik wel.,I can do that.,confidence,happiness,mild
+1900-01-01 00:32:00.884989,1900-01-01 00:32:01.523989,Ja?,Yes?,curiosity,neutral,neutral
+1900-01-01 00:32:01.563989,1900-01-01 00:32:02.083989,Dat kan ik.,I can do that.,confidence,happiness,mild
+1900-01-01 00:32:02.123989,1900-01-01 00:32:10.123989,MUZIEK,MUSIC,neutrality,neutral,neutral
+1900-01-01 00:32:18.764989,1900-01-01 00:32:20.243989,"Nee, niet snijden.","No, don't cut.",alarm,fear,moderate
+1900-01-01 00:32:20.283989,1900-01-01 00:32:25.444989,"Ik doe dat stiekem wel, want ik wil er een beetje handig aan mee kunnen eten.","I do that secretly, because I want to be able to join in eating a bit conveniently.",coyness,happiness,mild
+1900-01-01 00:32:28.484989,1900-01-01 00:32:31.044989,"Ik weet wel dat ik dit lekker ga vinden, dat kan ik al wel zien.","I already know that I'm going to like this, I can already tell.",anticipation,happiness,mild
+1900-01-01 00:32:35.083989,1900-01-01 00:32:35.884989,Smakelijk.,Enjoy your meal.,politeness,neutral,neutral
+1900-01-01 00:32:35.924989,1900-01-01 00:32:36.683989,"Ja, jij ook.","Yes, you too.",acknowledgment,neutral,neutral
+1900-01-01 00:32:43.044989,1900-01-01 00:32:43.924989,"Ja, smaakt er eetje.","Yes, it tastes good.",satisfaction,happiness,mild
+1900-01-01 00:32:43.963989,1900-01-01 00:32:44.724989,Smakelijk.,Enjoy your meal.,courtesy,neutral,neutral
+1900-01-01 00:32:45.123989,1900-01-01 00:32:46.123989,Ben jij jaloers?,Are you jealous?,suspicion,surprise,mild
+1900-01-01 00:32:46.164989,1900-01-01 00:32:47.164989,Nee.,No.,rejection,anger,mild
+1900-01-01 00:32:47.204989,1900-01-01 00:32:49.644989,"En als er nou wel vrienden bij mij zijn, blijven ze slapen?","And if there are friends at my place, will they stay over?",curiosity,neutral,mild
+1900-01-01 00:32:51.324989,1900-01-01 00:32:52.324989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:32:52.364989,1900-01-01 00:32:53.364989,Error.,Error.,frustration,anger,mild
+1900-01-01 00:32:53.403989,1900-01-01 00:32:54.843989,"Ja, dat zou ik echt niet chill vinden.","Yes, I really wouldn't like that.",discomfort,disgust,moderate
+1900-01-01 00:32:54.884989,1900-01-01 00:32:55.403989,Nee?,No?,confusion,surprise,mild
+1900-01-01 00:32:55.444989,1900-01-01 00:32:56.444989,Natuurlijk niet.,Of course not.,dismissal,neutral,neutral
+1900-01-01 00:32:56.484989,1900-01-01 00:32:57.403989,Als je op de bank ligt?,When you are lying on the couch?,curiosity,neutral,neutral
+1900-01-01 00:32:57.444989,1900-01-01 00:32:57.963989,Nee.,No.,rejection,anger,mild
+1900-01-01 00:32:58.003989,1900-01-01 00:32:59.003989,Nee?,No?,confusion,surprise,mild
+1900-01-01 00:33:01.403989,1900-01-01 00:33:02.403989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:33:02.444989,1900-01-01 00:33:04.403989,Mensen kunnen echt wel afgebakst worden.,People can really be mean.,resentment,anger,moderate
+1900-01-01 00:33:04.444989,1900-01-01 00:33:07.403989,"Vrienden hebben bij mij geslapen, maar daar heb ik nog niks mee gedaan.","Friends slept at my place, but I haven't done anything with that yet.",indifference,neutral,neutral
+1900-01-01 00:33:07.444989,1900-01-01 00:33:10.164989,"Die liggen gewoon op de bank, en soms liggen ze wel naast mij in de bank.","They just lie on the couch, and sometimes they even lie next to me on the couch.",contentment,happiness,mild
+1900-01-01 00:33:10.204989,1900-01-01 00:33:11.204989,"Ja, dat is waar.","Yes, that is true.",agreement,neutral,neutral
+1900-01-01 00:33:11.364989,1900-01-01 00:33:12.604989,Maar daar heb ik nog niks mee gedaan.,But I haven't done anything with that yet.,indifference,neutral,neutral
+1900-01-01 00:33:12.644989,1900-01-01 00:33:15.644989,"Die liggen gewoon op de bank, en soms liggen ze wel naast mij in bed.","They just lie on the couch, and sometimes they even lie next to me in bed.",contentment,neutral,mild
+1900-01-01 00:33:15.683989,1900-01-01 00:33:16.724989,"Nee, dat zou ik ook niet oké vinden.","No, I wouldn't be okay with that either.",disapproval,disgust,mild
+1900-01-01 00:33:16.764989,1900-01-01 00:33:17.243989,Nee?,No?,confusion,surprise,mild
+1900-01-01 00:33:17.283989,1900-01-01 00:33:19.003989,"Nee, niet bij jou in bed, dat zou ik niet oké vinden.","No, not in your bed, I wouldn't be okay with that.",discomfort,disgust,moderate
+1900-01-01 00:33:19.044989,1900-01-01 00:33:20.644989,"Dan denk ik altijd, ja, dan kun je op de bank gaan liggen.","Then I always think, yes, then you can go lie down on the couch.",resignation,neutral,mild
+1900-01-01 00:33:20.683989,1900-01-01 00:33:22.283989,"Maar we zijn volwassen, weet je?","But we are adults, you know?",acceptance,neutral,neutral
+1900-01-01 00:33:22.324989,1900-01-01 00:33:24.444989,"We zijn gewoon vrienden, je kan prima naast mij in bed liggen.","We are just friends, you can easily lie next to me in bed.",reassurance,neutral,mild
+1900-01-01 00:33:24.484989,1900-01-01 00:33:25.484989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:33:26.324989,1900-01-01 00:33:28.324989,Ik heb toch wel vaker wel verhalen meegemaakt.,I have experienced stories more often.,reminiscence,neutral,mild
+1900-01-01 00:33:28.364989,1900-01-01 00:33:30.724989,"Je denkt dat het wel prima kan, maar...","You think it will be fine, but...",doubt,fear,mild
+1900-01-01 00:33:30.764989,1900-01-01 00:33:34.403989,"Ja, dat mensen toch vreemd gaan en dat wil ik echt niet chill vinden.","Yes, that people still cheat and I really don't want to find that cool.",disapproval,disgust,moderate
+1900-01-01 00:33:34.444989,1900-01-01 00:33:35.444989,Oké.,Oké.,acceptance,neutral,neutral
+1900-01-01 00:33:36.003989,1900-01-01 00:33:37.563989,Ik ben benieuwd hoe we gaan slapen.,I am curious how we are going to sleep.,curiosity,surprise,mild
+1900-01-01 00:33:37.604989,1900-01-01 00:33:38.884989,Ik heb geen moeite met slapen.,I have no trouble sleeping.,contentment,neutral,neutral
+1900-01-01 00:33:38.924989,1900-01-01 00:33:41.364989,"Ik bedoel, ik slaap overal en altijd.","I mean, I sleep everywhere and always.",resignation,neutral,neutral
+1900-01-01 00:33:41.403989,1900-01-01 00:33:44.044989,"Moet je dan op de bank gaan slapen, overal?","Do you then have to sleep on the couch, everywhere?",confusion,surprise,moderate
+1900-01-01 00:33:44.083989,1900-01-01 00:33:46.164989,Ik vind een bank niet zo prettig slapen.,I don't find a couch very comfortable to sleep on.,discomfort,disgust,mild
+1900-01-01 00:33:46.204989,1900-01-01 00:33:47.724989,Hm? Moet ik dan op de bank?,Hm? Do I have to sleep on the couch then?,uncertainty,fear,mild
+1900-01-01 00:33:47.764989,1900-01-01 00:33:52.204989,Het fijnste zou ik vinden natuurlijk dat beide partijen...,"The nicest thing for me, of course, would be if both parties...",wishfulness,happiness,mild
+1900-01-01 00:33:52.243989,1900-01-01 00:33:56.444989,natuurlijk in een situatie komen dat ze zich comfortabel voelen.,naturally get into a situation where they feel comfortable.,comfort,happiness,mild
+1900-01-01 00:33:56.484989,1900-01-01 00:33:58.563989,Heb jij moeite met samenslapen?,Do you have trouble sleeping together?,curiosity,neutral,neutral
+1900-01-01 00:33:58.604989,1900-01-01 00:33:59.403989,Eigenlijk wel.,"Actually, yes.",acceptance,neutral,mild
+1900-01-01 00:33:59.444989,1900-01-01 00:34:01.803989,"Ja, ja, ja, ja.","Yes, yes, yes, yes.",amusement,happiness,mild
+1900-01-01 00:34:01.843989,1900-01-01 00:34:03.924989,"Ja, hoe wil jij dit dan gaan doen?","Yes, how do you want to do this then?",skepticism,surprise,mild
+1900-01-01 00:34:09.884989,1900-01-01 00:34:12.364989,"Steen, schaar, papier, weet ik veel.","Rock, scissors, paper, I don't know.",indifference,neutral,mild
+1900-01-01 00:34:12.403989,1900-01-01 00:34:14.764989,"Ja, ja, ja, ja, ja, ja, ja.","Yes, yes, yes, yes, yes, yes, yes.",amusement,happiness,moderate
+1900-01-01 00:34:14.803989,1900-01-01 00:34:16.843989,"Ja, ja, ja.","Yes, yes, yes.",amusement,happiness,mild
+1900-01-01 00:34:16.884989,1900-01-01 00:34:20.843989,"Dan moet je een muntstuk gaan opgooien of zo, inderdaad.","Then you have to flip a coin or something, indeed.",resignation,neutral,mild
+1900-01-01 00:34:20.884989,1900-01-01 00:34:21.884989,Ja?,Yes?,curiosity,neutral,neutral
+1900-01-01 00:34:21.924989,1900-01-01 00:34:23.563989,Gooi hem maar op... Wat kies je?,Just throw it out there... What do you choose?,curiosity,neutral,mild
+1900-01-01 00:34:23.604989,1900-01-01 00:34:24.604989,Eh...,Eh...,uncertainty,neutral,mild
+1900-01-01 00:34:25.604989,1900-01-01 00:34:26.604989,De kus.,The kiss.,affection,happiness,mild
+1900-01-01 00:34:26.644989,1900-01-01 00:34:27.644989,"De kus, kom.","The kiss, come.",longing,happiness,mild
+1900-01-01 00:34:27.683989,1900-01-01 00:34:29.924989,"Dus als hij op vijftig valt, lig je in bed.","So if it lands on fifty, you're in bed.",expectation,neutral,neutral
+1900-01-01 00:34:29.963989,1900-01-01 00:34:33.003989,"Als hij op iets anders valt, dan lig je op de bank.","If he falls for someone else, then you'll be sleeping on the couch.",apprehension,fear,moderate
+1900-01-01 00:34:35.764989,1900-01-01 00:34:36.764989,Ja!,Yes!,enthusiasm,happiness,intense
+1900-01-01 00:34:36.803989,1900-01-01 00:34:37.803989,Je ligt in bed.,You are lying in bed.,calm,neutral,neutral
+1900-01-01 00:34:37.803989,1900-01-01 00:34:38.803989,Je ligt in bed.,You are lying in bed.,calm,neutral,neutral
+1900-01-01 00:34:38.843989,1900-01-01 00:34:39.843989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:34:39.884989,1900-01-01 00:34:40.884989,Je hebt het goed gedaan.,You did well.,appreciation,happiness,mild
+1900-01-01 00:34:40.924989,1900-01-01 00:34:41.924989,Hoe hoog is jouw libido?,How high is your libido?,curiosity,neutral,neutral
+1900-01-01 00:34:41.963989,1900-01-01 00:34:44.283989,Wat doe jij als jouw partner nu anders in staat dan jij?,What do you do if your partner is now in a different position than you?,uncertainty,fear,mild
+1900-01-01 00:34:44.324989,1900-01-01 00:34:45.324989,"Zo, libido?","So, libido?",curiosity,neutral,neutral
+1900-01-01 00:34:45.364989,1900-01-01 00:34:46.364989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:34:46.403989,1900-01-01 00:34:49.444989,"Ja, ik denk wel hoog, want ja, ik heb altijd zin.","Yes, I think it's quite high, because yes, I'm always in the mood.",eagerness,happiness,moderate
+1900-01-01 00:34:49.484989,1900-01-01 00:34:50.484989,Haha.,Haha.,amusement,happiness,mild
+1900-01-01 00:34:50.523989,1900-01-01 00:34:54.123989,"Dus ja, maar ik denk wel op het ene moment zou je er wat meer zin in hebben...","So yes, but I do think at one moment you would feel more like it...",reluctance,neutral,mild
+1900-01-01 00:34:54.164989,1900-01-01 00:34:55.164989,maar je gewoon...,but you just...,hesitation,neutral,mild
+1900-01-01 00:34:55.204989,1900-01-01 00:34:56.204989,"Ja, gelden.","Yes, apply.",acceptance,neutral,neutral
+1900-01-01 00:34:56.243989,1900-01-01 00:34:59.243989,"Op het andere moment zou je denken, ik ben bezig met andere dingen.","At another moment you might think, I'm busy with other things.",distraction,neutral,mild
+1900-01-01 00:34:59.283989,1900-01-01 00:35:00.764989,Dus daar een beetje mee gaat.,So you go along with that a little bit.,resignation,neutral,mild
+1900-01-01 00:35:00.803989,1900-01-01 00:35:03.803989,Maar stel nou dat jouw partner genoegen neemt met één keer in de week.,But suppose your partner is satisfied with once a week.,contemplation,neutral,mild
+1900-01-01 00:35:03.843989,1900-01-01 00:35:05.963989,"Nou, als de kwaliteit van die één keer in de week goed is...","Well, if the quality of that once a week is good...",hope,happiness,mild
+1900-01-01 00:35:06.003989,1900-01-01 00:35:07.003989,Dan neem jij genoeg met één keer.,Then you are satisfied with just once.,contentment,happiness,mild
+1900-01-01 00:35:07.044989,1900-01-01 00:35:09.044989,"Het gaat toch om kwaliteit, niet om kwantiteit?","It's about quality, not quantity, isn't it?",assertion,neutral,mild
+1900-01-01 00:35:09.083989,1900-01-01 00:35:10.083989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:35:10.123989,1900-01-01 00:35:13.123989,Want je kan elke keer tien keer seks hebben in drie seconden...,Because you can have sex ten times in three seconds every time...,amusement,happiness,mild
+1900-01-01 00:35:13.164989,1900-01-01 00:35:16.164989,"of je kan één keer goed doen met alles erop en erna, free package.","or you can do it right once with everything included and afterwards, free package.",suggestion,neutral,neutral
+1900-01-01 00:35:16.204989,1900-01-01 00:35:17.204989,Je kan het ook tien keer goed doen.,You can also do it right ten times.,encouragement,happiness,mild
+1900-01-01 00:35:17.243989,1900-01-01 00:35:18.243989,Ja.,Yes.,agreement,neutral,neutral
+1900-01-01 00:35:18.283989,1900-01-01 00:35:20.563989,Vooral met een hoge bodykant vind ik wel een afklapper.,"Especially with a high body side, I find it a bit of a letdown.",disappointment,sadness,mild
+1900-01-01 00:35:20.604989,1900-01-01 00:35:21.604989,"Ja, dat kan.","Yes, that's possible.",acceptance,neutral,neutral
+1900-01-01 00:35:21.644989,1900-01-01 00:35:22.644989,Weet je waarom?,Do you know why?,curiosity,neutral,mild
+1900-01-01 00:35:22.683989,1900-01-01 00:35:24.164989,Ik vind het een afklapper als iemand dat denkt.,I think it's a letdown if someone thinks that.,disappointment,sadness,moderate
+1900-01-01 00:35:24.204989,1900-01-01 00:35:26.003989,Want kijk hoe makkelijk...,Because look how easy...,confidence,happiness,mild
+1900-01-01 00:35:26.044989,1900-01-01 00:35:28.243989,"Jij bijvoorbeeld, als je iets zou willen doen en je gaat naar de kroeg...","You, for example, if you wanted to do something and you go to the pub...",contemplation,neutral,neutral
+1900-01-01 00:35:28.283989,1900-01-01 00:35:30.083989,kijk hoe makkelijk dat zou gaan.,look how easy that would go.,expectation,happiness,mild
+1900-01-01 00:35:30.123989,1900-01-01 00:35:31.123989,Dat valt er gewoon mee.,That's actually not so bad.,relief,happiness,mild
+1900-01-01 00:35:31.164989,1900-01-01 00:35:32.164989,"Ja, veel makkelijker dan soms.","Yes, much easier than sometimes.",relief,happiness,mild
+1900-01-01 00:35:32.204989,1900-01-01 00:35:33.204989,Maar waarom?,But why?,confusion,surprise,mild
+1900-01-01 00:35:33.243989,1900-01-01 00:35:36.243989,"Omdat er al heel veel jongens zijn, dus alleen maar hyëna's in die kroeg.","Because there are already a lot of guys, so only hyenas in that bar.",disdain,disgust,moderate
+1900-01-01 00:35:37.003989,1900-01-01 00:35:38.523989,"Dus, ja echt wel.","So, yes really.",affirmation,neutral,mild
+1900-01-01 00:35:38.563989,1900-01-01 00:35:39.724989,Ik vind dat hij...,I think that he...,hesitation,neutral,neutral
+1900-01-01 00:35:39.764989,1900-01-01 00:35:41.764989,Dat bijvoorbeeld als een jongen zou zeggen...,"That, for example, if a boy would say...",anticipation,neutral,mild
+1900-01-01 00:35:41.803989,1900-01-01 00:35:44.123989,"Ah, zij is echt makkelijk.","Ah, she is really easy.",judgment,disgust,mild
+1900-01-01 00:35:44.164989,1900-01-01 00:35:45.164989,Dat is echt een slet.,That is really a slut.,contempt,disgust,intense
+1900-01-01 00:35:45.204989,1900-01-01 00:35:47.724989,"En dan denk ik, je hebt haar waarschijnlijk zelf geneukt.","And then I think, you probably fucked her yourself.",suspicion,anger,moderate
+1900-01-01 00:35:47.764989,1900-01-01 00:35:49.083989,Dus wat ben je dan zelf?,So what are you yourself then?,curiosity,neutral,mild
+1900-01-01 00:35:49.123989,1900-01-01 00:35:52.324989,En jullie bodykant is waarschijnlijk altijd hoger.,And your body side is probably always higher.,observation,neutral,neutral
+1900-01-01 00:35:52.364989,1900-01-01 00:35:55.604989,Dus hoezo is zij dan een slet en krijg jij een high five als je dat doet?,So why is she called a slut and you get a high five when you do that?,indignation,anger,moderate
+1900-01-01 00:35:55.644989,1900-01-01 00:35:57.003989,Ik snap dat niet hoor.,"I don't understand that, you know.",confusion,sadness,mild
+1900-01-01 00:35:57.044989,1900-01-01 00:35:58.044989,Ik vind dat gewoon raar.,I just find that weird.,confusion,surprise,mild
+1900-01-01 00:35:58.083989,1900-01-01 00:35:59.083989,Was je bodykant?,Did you wash your body side?,curiosity,neutral,neutral
+1900-01-01 00:35:59.123989,1900-01-01 00:36:00.123989,Dat ga ik niet zeggen.,I'm not going to say that.,defiance,anger,mild
+1900-01-01 00:36:00.164989,1900-01-01 00:36:01.164989,Nee?,No?,skepticism,surprise,mild
+1900-01-01 00:36:01.204989,1900-01-01 00:36:02.204989,"Nee, nee.","No, no.",rejection,anger,mild
+1900-01-01 00:36:02.243989,1900-01-01 00:36:04.083989,Ik vind dat niet belangrijk of zo.,I don't think that's important or anything.,indifference,neutral,neutral
+1900-01-01 00:36:04.124989,1900-01-01 00:36:08.843989,"Ik zou zelf, denk ik, dus ook niet per se een relatie willen met een jongen die er heel weinig in heeft.","I myself, I think, also wouldn't necessarily want a relationship with a boy who has very little in him.",reluctance,disgust,mild
+1900-01-01 00:36:08.883989,1900-01-01 00:36:12.044989,"Ik heb wel liever iemand die gewoon wat meer ervaring heeft, zeg maar.","I do prefer someone who just has a bit more experience, you know.",preference,neutral,mild
+1900-01-01 00:36:12.083989,1900-01-01 00:36:13.643989,"Ik heb geen zin meer dingen te moeten leren, weet je.","I don't feel like having to learn things anymore, you know.",weariness,sadness,moderate
+1900-01-01 00:36:13.684989,1900-01-01 00:36:15.283989,Ervaring kan je leren.,You can learn experience.,reflection,neutral,neutral
+1900-01-01 00:36:15.323989,1900-01-01 00:36:16.523989,"Ja, maar ja.","Yes, but yes.",resignation,neutral,mild
+1900-01-01 00:36:16.564989,1900-01-01 00:36:17.843989,Ik ben geen rijschool.,I am not a driving school.,assertion,neutral,neutral
+1900-01-01 00:36:17.883989,1900-01-01 00:36:18.883989,Zo.,Zo.,neutrality,neutral,neutral
+1900-01-01 00:36:20.604989,1900-01-01 00:36:25.283989,Morgen begint de ochtend van Dario met een koude douche.,"Tomorrow, Dario's morning will start with a cold shower.",anticipation,neutral,mild
+1900-01-01 00:36:25.323989,1900-01-01 00:36:26.484989,Moet je zo nog iets doen?,Do you still have to do something soon?,curiosity,neutral,mild
+1900-01-01 00:36:26.523989,1900-01-01 00:36:27.364989,IJsbad.,Ice bath.,apprehension,fear,mild
+1900-01-01 00:36:27.403989,1900-01-01 00:36:29.164989,Een workout lijkt me ook leuk.,A workout also seems fun to me.,interest,happiness,mild
+1900-01-01 00:36:29.203989,1900-01-01 00:36:31.083989,"Ja, ik zou dat wel doen.","Yes, I would do that.",willingness,neutral,mild
+1900-01-01 00:36:31.124989,1900-01-01 00:36:32.124989,Ieder zijn ding.,To each their own.,acceptance,neutral,neutral
+1900-01-01 00:36:34.083989,1900-01-01 00:36:36.083989,Tot morgen.,See you tomorrow.,expectation,happiness,mild

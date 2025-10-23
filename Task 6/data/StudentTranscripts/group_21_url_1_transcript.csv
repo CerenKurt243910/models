@@ -1,0 +1,1096 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+00:00:00,00:00:01,"Hey, guys. We good?","Hey, guys. We good?",inquiry,neutral,neutral
+00:00:01,00:00:02,"Yes, Chef.","Yes, Chef.",respect,neutral,neutral
+00:00:02,00:00:03,Nice to see you again.,Nice to see you again.,warmth,happiness,mild
+00:00:03,00:00:04,Here we go.,Here we go.,readiness,neutral,neutral
+00:00:04,00:00:05,Welcome backstage.,Welcome backstage.,hospitality,happiness,mild
+00:00:05,00:00:06,"Now, this is where the MasterChef magic happens.","Now, this is where the MasterChef magic happens.",excitement,happiness,moderate
+00:00:06,00:00:07,Right here.,Right here.,emphasis,neutral,neutral
+00:00:07,00:00:08,"Brady, let's take the one on the left.","Brady, let's take the one on the left.",instruction,neutral,neutral
+00:00:08,00:00:09,Make sure there's no creases in there.,Make sure there's no creases in there.,attention,neutral,neutral
+00:00:09,00:00:10,Please.,Please.,politeness,neutral,neutral
+00:00:10,00:00:11,"Yes, Chef.","Yes, Chef.",respect,neutral,neutral
+00:00:11,00:00:12,"This MasterChef kitchen is legendary,","This MasterChef kitchen is legendary,",admiration,happiness,mild
+00:00:12,00:00:13,"because for over a decade, we've crowned 11 amazing home cooks.","because for over a decade, we've crowned 11 amazing home cooks.",pride,happiness,mild
+00:00:13,00:00:14,The winner of America's first ever MasterChef,The winner of America's first ever MasterChef,anticipation,happiness,moderate
+00:00:14,00:00:15,is Brady.,is Brady.,announcement,happiness,moderate
+00:00:15,00:00:16,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:16,00:00:17,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:17,00:00:18,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:18,00:00:19,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:19,00:00:20,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:20,00:00:21,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:21,00:00:22,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:22,00:00:23,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:23,00:00:24,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:24,00:00:25,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:25,00:00:26,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:26,00:00:27,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:27,00:00:28,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:28,00:00:29,Thank you.,Thank you.,gratitude,happiness,mild
+00:00:29,00:00:30,You deserve the title of the world's first ever MasterChef.,You deserve the title of the world's first ever MasterChef.,admiration,happiness,moderate
+00:00:30,00:00:31,Whitney.,Whitney.,neutrality,neutral,neutral
+00:00:31,00:00:34,They've gone on to leave their mark on the culinary world.,They've gone on to leave their mark on the culinary world.,pride,happiness,mild
+00:00:34,00:00:35,You're on.,You're on.,determination,happiness,moderate
+00:00:35,00:00:36,Claudia.,Claudia.,neutrality,neutral,neutral
+00:00:36,00:00:42,"But for every time someone left a winner,","But for every time someone left a winner,",nostalgia,sadness,mild
+00:00:42,00:00:47,hundreds were left craving another chance to become a MasterChef.,hundreds were left craving another chance to become a MasterChef.,longing,sadness,moderate
+00:00:47,00:00:49,Your time is done in MasterChef.,Your time is done in MasterChef.,finality,sadness,moderate
+00:00:49,00:00:50,We're sorry to see you go.,We're sorry to see you go.,regret,sadness,mild
+00:00:50,00:00:51,This has been amazing.,This has been amazing.,gratitude,happiness,moderate
+00:00:51,00:00:54,But I believe in second chances.,But I believe in second chances.,hope,happiness,mild
+00:00:54,00:00:55,I will carry on.,I will carry on.,determination,happiness,moderate
+00:00:55,00:00:56,This is not my end.,This is not my end.,determination,happiness,moderate
+00:00:56,00:00:57,This is actually my beginning.,This is actually my beginning.,hope,happiness,mild
+00:00:57,00:00:59,"So, get ready.","So, get ready.",anticipation,surprise,mild
+00:00:59,00:01:02,This is MasterChef Back to Win.,This is MasterChef Back to Win.,anticipation,happiness,mild
+00:01:02,00:01:03,This year on MasterChef...,This year on MasterChef...,anticipation,surprise,mild
+00:01:03,00:01:05,"Oh, my God!","Oh, my God!",shock,surprise,intense
+00:01:05,00:01:06,...is a season of redemption.,...is a season of redemption.,hope,happiness,mild
+00:01:06,00:01:07,Can you believe we're back here?,Can you believe we're back here?,amazement,surprise,mild
+00:01:07,00:01:11,We're reopening the doors to some of the most memorable and talented cooks,We're reopening the doors to some of the most memorable and talented cooks,anticipation,happiness,mild
+00:01:11,00:01:12,in the competition's history.,in the competition's history.,neutrality,neutral,neutral
+00:01:12,00:01:15,"These all-stars will get a second chance to prove that they, too,","These all-stars will get a second chance to prove that they, too,",hope,happiness,mild
+00:01:15,00:01:18,deserve the title of MasterChef.,deserve the title of MasterChef.,pride,happiness,moderate
+00:01:18,00:01:19,"Back to Win, let's go.","Back to Win, let's go.",motivation,happiness,moderate
+00:01:19,00:01:20,These people are amazing.,These people are amazing.,admiration,happiness,moderate
+00:01:20,00:01:21,It's the best of the best.,It's the best of the best.,admiration,happiness,moderate
+00:01:21,00:01:22,Is that what it takes?,Is that what it takes?,doubt,surprise,mild
+00:01:22,00:01:23,"Yes, I do.","Yes, I do.",affirmation,neutral,neutral
+00:01:23,00:01:25,"But this time, there is no horsing around.","But this time, there is no horsing around.",determination,neutral,mild
+00:01:25,00:01:26,Step up a little bit or go home.,Step up a little bit or go home.,challenge,anger,moderate
+00:01:26,00:01:27,That was personal.,That was personal.,offense,anger,moderate
+00:01:27,00:01:29,We're holding these budding culinary professionals,We're holding these budding culinary professionals,pride,happiness,mild
+00:01:29,00:01:32,to the highest standard in MasterChef history.,to the highest standard in MasterChef history.,pride,happiness,moderate
+00:01:32,00:01:34,Allow me to demonstrate.,Allow me to demonstrate.,confidence,neutral,mild
+00:01:34,00:01:36,"Hold left to right, right to left, half-moon shape.","Hold left to right, right to left, half-moon shape.",instruction,neutral,neutral
+00:01:36,00:01:37,"Oh, God.","Oh, God.",dread,fear,moderate
+00:01:37,00:01:39,And there's even more on the line than before.,And there's even more on the line than before.,pressure,fear,moderate
+00:01:39,00:01:42,Because everybody has something to prove.,Because everybody has something to prove.,insecurity,fear,mild
+00:01:43,00:01:44,Welcome back.,Welcome back.,warmth,happiness,mild
+00:01:44,00:01:48,You're going to put the reputation of Spago on the line.,You're going to put the reputation of Spago on the line.,apprehension,fear,moderate
+00:01:48,00:01:49,It's freezing!,It's freezing!,discomfort,disgust,moderate
+00:01:49,00:01:51,"What are you trying to do, close down Spago?","What are you trying to do, close down Spago?",suspicion,anger,moderate
+00:01:51,00:01:54,"So, if they want to make it to the finale...","So, if they want to make it to the finale...",anticipation,surprise,mild
+00:01:55,00:01:56,Medic!,Medic!,urgency,fear,intense
+00:01:56,00:01:58,"This time, there's zero room for error.","This time, there's zero room for error.",pressure,fear,moderate
+00:01:58,00:02:00,"Hey, it's raw.","Hey, it's raw.",disappointment,sadness,mild
+00:02:00,00:02:01,How?,How?,confusion,surprise,mild
+00:02:03,00:02:05,It's not back-to-win material.,It's not back-to-win material.,disappointment,sadness,mild
+00:02:05,00:02:06,This is terrible.,This is terrible.,dismay,sadness,intense
+00:02:06,00:02:09,This is your worst performance in the competition so far.,This is your worst performance in the competition so far.,disappointment,sadness,moderate
+00:02:09,00:02:11,I just don't want to see you go home.,I just don't want to see you go home.,concern,sadness,moderate
+00:02:11,00:02:12,Me neither.,Me neither.,agreement,neutral,neutral
+00:02:12,00:02:16,"But if they survive the toughest competition yet,","But if they survive the toughest competition yet,",anticipation,fear,moderate
+00:02:16,00:02:18,the taste of success will be all the sweeter.,the taste of success will be all the sweeter.,anticipation,happiness,mild
+00:02:18,00:02:21,I've never tasted anything quite like that before.,I've never tasted anything quite like that before.,curiosity,surprise,mild
+00:02:21,00:02:23,You played with such beautiful finesse.,You played with such beautiful finesse.,admiration,happiness,moderate
+00:02:23,00:02:24,That was award-winning stuff.,That was award-winning stuff.,admiration,happiness,mild
+00:02:24,00:02:26,"You've come a long way, my friend.","You've come a long way, my friend.",pride,happiness,mild
+00:02:26,00:02:29,This is MasterChef Back to Win.,This is MasterChef Back to Win.,anticipation,happiness,mild
+00:02:43,00:02:45,"Oh, my gosh!","Oh, my gosh!",astonishment,surprise,moderate
+00:02:45,00:02:48,I am super-proud to be back in the MasterChef kitchen.,I am super-proud to be back in the MasterChef kitchen.,pride,happiness,intense
+00:02:48,00:02:50,I am super-proud to be back in the MasterChef kitchen.,I am super-proud to be back in the MasterChef kitchen.,pride,happiness,intense
+00:02:50,00:02:52,"You know, most people don't get a second chance.","You know, most people don't get a second chance.",regret,sadness,mild
+00:02:52,00:02:53,"Oh, my gosh!","Oh, my gosh!",astonishment,surprise,moderate
+00:02:53,00:02:55,Can you all believe we're back here?,Can you all believe we're back here?,amazement,surprise,mild
+00:02:55,00:02:58,"I was the season 7 runner-up, and I didn't win.","I was the season 7 runner-up, and I didn't win.",disappointment,sadness,moderate
+00:02:58,00:02:59,I was so close.,I was so close.,frustration,sadness,moderate
+00:02:59,00:03:02,But MasterChef changed my life in every single aspect.,But MasterChef changed my life in every single aspect.,gratitude,happiness,moderate
+00:03:02,00:03:04,"Guys, let's put our books away for a minute.","Guys, let's put our books away for a minute.",anticipation,neutral,neutral
+00:03:04,00:03:07,"Prior to season 7, I was an elementary school teacher,","Prior to season 7, I was an elementary school teacher,",reminiscence,neutral,neutral
+00:03:07,00:03:10,but now I own my own private chef and catering company.,but now I own my own private chef and catering company.,pride,happiness,moderate
+00:03:10,00:03:12,"Oh, my goodness!","Oh, my goodness!",astonishment,surprise,moderate
+00:03:12,00:03:14,There's someone from every season here.,There's someone from every season here.,curiosity,surprise,mild
+00:03:14,00:03:16,"You've got Newton, you've got Sarah,","You've got Newton, you've got Sarah,",expectation,neutral,neutral
+00:03:16,00:03:18,people from seasons 1 and 2 and 5 and 6.,people from seasons 1 and 2 and 5 and 6.,curiosity,neutral,neutral
+00:03:18,00:03:21,There's a lot of talent standing behind me.,There's a lot of talent standing behind me.,pride,happiness,mild
+00:03:21,00:03:23,"Hey, you better watch out for us.","Hey, you better watch out for us.",warning,fear,moderate
+00:03:23,00:03:25,"Last time I was in this kitchen, I was 12 years old,","Last time I was in this kitchen, I was 12 years old,",nostalgia,sadness,mild
+00:03:25,00:03:27,and now I'm 20 years old.,and now I'm 20 years old.,reflection,neutral,neutral
+00:03:27,00:03:29,I'm going to put that dish tonight in my restaurant.,I'm going to put that dish tonight in my restaurant.,anticipation,happiness,mild
+00:03:29,00:03:30,Great job.,Great job.,appreciation,happiness,mild
+00:03:30,00:03:31,Thank you.,Thank you.,gratitude,happiness,mild
+00:03:31,00:03:32,It's really exciting.,It's really exciting.,excitement,happiness,intense
+00:03:32,00:03:35,All I want to know right now is where it's going.,All I want to know right now is where it's going.,curiosity,neutral,mild
+00:03:35,00:03:36,Uh-oh.,Uh-oh.,apprehension,fear,mild
+00:03:36,00:03:38,"Oh, my goodness.","Oh, my goodness.",astonishment,surprise,mild
+00:03:38,00:03:40,Here we go.,Here we go.,anticipation,surprise,mild
+00:03:41,00:03:43,Oh!,Oh!,surprise,surprise,mild
+00:03:43,00:03:45,Oh!,Oh!,surprise,surprise,mild
+00:03:45,00:03:47,Oh!,Oh!,surprise,surprise,mild
+00:03:47,00:03:49,Oh!,Oh!,astonishment,surprise,mild
+00:03:52,00:03:55,This is absolutely insanity to be standing here,This is absolutely insanity to be standing here,awe,surprise,intense
+00:03:55,00:03:58,in front of Gordon Ramsay again.,in front of Gordon Ramsay again.,excitement,happiness,moderate
+00:03:58,00:03:59,"It's the greatest honor of my life,","It's the greatest honor of my life,",gratitude,happiness,intense
+00:03:59,00:04:01,and I'm not going to waste it.,and I'm not going to waste it.,determination,happiness,moderate
+00:04:01,00:04:05,"Welcome back to the MasterChef kitchen, everybody.","Welcome back to the MasterChef kitchen, everybody.",warmth,happiness,mild
+00:04:05,00:04:08,This is MasterChef Back to Win.,This is MasterChef Back to Win.,anticipation,happiness,mild
+00:04:08,00:04:12,"Over ten years' worth of past competitors right here,","Over ten years' worth of past competitors right here,",nostalgia,neutral,mild
+00:04:12,00:04:15,including Junior.,including Junior.,acknowledgment,neutral,neutral
+00:04:17,00:04:19,"Shane, you were only 13 when you graced the floor","Shane, you were only 13 when you graced the floor",reminiscence,happiness,mild
+00:04:19,00:04:21,in the MasterChef kitchen last time.,in the MasterChef kitchen last time.,reflection,neutral,neutral
+00:04:21,00:04:23,I'm a grown man now.,I'm a grown man now.,pride,happiness,moderate
+00:04:23,00:04:25,"We're all so glad to have you back,","We're all so glad to have you back,",joy,happiness,moderate
+00:04:25,00:04:28,"not as home cooks anymore, but as professionals.","not as home cooks anymore, but as professionals.",accomplishment,happiness,moderate
+00:04:28,00:04:30,"Now, last time you were here,","Now, last time you were here,",recollection,neutral,neutral
+00:04:30,00:04:33,clearly you all proved you had incredible natural talent.,clearly you all proved you had incredible natural talent.,admiration,happiness,moderate
+00:04:33,00:04:37,"In fact, one of the only things you didn't get out of your time here","In fact, one of the only things you didn't get out of your time here",regret,sadness,mild
+00:04:37,00:04:39,was the title of MasterChef.,was the title of MasterChef.,longing,sadness,mild
+00:04:39,00:04:42,"Just like these 11 previous champions,","Just like these 11 previous champions,",comparison,neutral,neutral
+00:04:42,00:04:47,only one of you will go home as America's next MasterChef.,only one of you will go home as America's next MasterChef.,anticipation,surprise,moderate
+00:04:47,00:04:51,And our incredible prize will give you the leg up you need,And our incredible prize will give you the leg up you need,encouragement,happiness,moderate
+00:04:51,00:04:54,to fully realize your culinary dreams.,to fully realize your culinary dreams.,aspiration,happiness,mild
+00:04:54,00:04:57,"A quarter of a million dollars,","A quarter of a million dollars,",anticipation,surprise,mild
+00:04:57,00:05:01,"a complete brand-new state-of-the-art kitchen from Viking,","a complete brand-new state-of-the-art kitchen from Viking,",anticipation,happiness,moderate
+00:05:01,00:05:03,"the trophy,","the trophy,",anticipation,happiness,mild
+00:05:03,00:05:06,"and most importantly, the title of MasterChef.","and most importantly, the title of MasterChef.",aspiration,happiness,moderate
+00:05:08,00:05:10,It takes some serious cojones,It takes some serious cojones,admiration,happiness,moderate
+00:05:10,00:05:12,"to cook right here in the MasterChef kitchen,","to cook right here in the MasterChef kitchen,",anticipation,happiness,mild
+00:05:12,00:05:15,but it takes even more to come back and win.,but it takes even more to come back and win.,determination,happiness,moderate
+00:05:15,00:05:18,"Now, if you want to wear one of these again,","Now, if you want to wear one of these again,",expectation,neutral,neutral
+00:05:18,00:05:21,you're going to have to battle each other for it.,you're going to have to battle each other for it.,challenge,anger,moderate
+00:05:21,00:05:24,"In these auditions, you'll be cooking in head-to-head battles","In these auditions, you'll be cooking in head-to-head battles",anticipation,surprise,moderate
+00:05:24,00:05:28,against some of the best cooks this kitchen has ever seen.,against some of the best cooks this kitchen has ever seen.,admiration,happiness,mild
+00:05:28,00:05:32,"Since you are all capable of way more than you were last time,","Since you are all capable of way more than you were last time,",expectation,happiness,mild
+00:05:32,00:05:34,we've upped our standards as well.,we've upped our standards as well.,pride,happiness,mild
+00:05:34,00:05:38,"We only have 20 aprons this year,","We only have 20 aprons this year,",concern,sadness,mild
+00:05:38,00:05:42,so that means half of you already have one foot out the door.,so that means half of you already have one foot out the door.,resignation,sadness,moderate
+00:05:42,00:05:44,"Oh, my gosh.","Oh, my gosh.",astonishment,surprise,moderate
+00:05:44,00:05:48,You all need to cook us the best comeback dish ever.,You all need to cook us the best comeback dish ever.,challenge,anger,moderate
+00:05:48,00:05:51,"Now, to cheer you on, your friends and family.","Now, to cheer you on, your friends and family.",encouragement,happiness,mild
+00:05:51,00:05:53,CHEERING,CHEERING,excitement,happiness,intense
+00:05:53,00:05:55,"Welcome, everybody.","Welcome, everybody.",warmth,happiness,mild
+00:05:59,00:06:01,Thank you.,Thank you.,gratitude,happiness,mild
+00:06:01,00:06:03,"Everyone, please take your seats.","Everyone, please take your seats.",composure,neutral,neutral
+00:06:03,00:06:06,Let's kick this off with our first battle of the night.,Let's kick this off with our first battle of the night.,anticipation,happiness,moderate
+00:06:06,00:06:08,"Adrian, season two.","Adrian, season two.",anticipation,neutral,neutral
+00:06:09,00:06:12,"Mr Derek Fox, season six.","Mr Derek Fox, season six.",neutrality,neutral,neutral
+00:06:12,00:06:15,"Randy, season seven.","Randy, season seven.",neutrality,neutral,neutral
+00:06:15,00:06:18,"And finally, Natasha, season four.","And finally, Natasha, season four.",anticipation,happiness,mild
+00:06:19,00:06:21,Let's go.,Let's go.,readiness,happiness,mild
+00:06:24,00:06:28,"Now, all four of you have something unique in common.","Now, all four of you have something unique in common.",curiosity,neutral,mild
+00:06:28,00:06:32,All four of you made it to the finals of your seasons.,All four of you made it to the finals of your seasons.,pride,happiness,mild
+00:06:32,00:06:34,You were all runners-up.,You were all runners-up.,disappointment,sadness,mild
+00:06:34,00:06:36,"Derek, what do you think about the competition","Derek, what do you think about the competition",curiosity,neutral,neutral
+00:06:36,00:06:38,on the left and right of you?,on the left and right of you?,curiosity,neutral,mild
+00:06:38,00:06:41,"I know how hard it is to get to the finale,","I know how hard it is to get to the finale,",empathy,sadness,mild
+00:06:41,00:06:44,"and for the confetti to fall for someone else,","and for the confetti to fall for someone else,",resignation,sadness,mild
+00:06:44,00:06:46,we all have that in common.,we all have that in common.,camaraderie,happiness,mild
+00:06:46,00:06:49,America's next great MasterChef is...,America's next great MasterChef is...,anticipation,surprise,intense
+00:06:49,00:06:51,Claudia!,Claudia!,alertness,surprise,mild
+00:06:51,00:06:54,To lose in the finale is very hard.,To lose in the finale is very hard.,disappointment,sadness,moderate
+00:06:54,00:06:57,"I was so close, and I've never been so close","I was so close, and I've never been so close",frustration,sadness,intense
+00:06:57,00:07:00,"to something so life-changing,","to something so life-changing,",anticipation,surprise,moderate
+00:07:00,00:07:04,"and then it just, like, falls through your fingertips.","and then it just, like, falls through your fingertips.",loss,sadness,moderate
+00:07:04,00:07:06,It's been a heavy weight on my shoulders.,It's been a heavy weight on my shoulders.,burden,sadness,moderate
+00:07:06,00:07:10,"Even though I didn't win, MasterChef changed my life,","Even though I didn't win, MasterChef changed my life,",gratitude,happiness,moderate
+00:07:10,00:07:13,and I remind myself of that every day.,and I remind myself of that every day.,reassurance,neutral,mild
+00:07:13,00:07:16,"Before MasterChef, I was a struggling drummer,","Before MasterChef, I was a struggling drummer,",reminiscence,sadness,mild
+00:07:16,00:07:18,living gig to gig.,living gig to gig.,uncertainty,fear,moderate
+00:07:18,00:07:20,Now I've been running a private chef business.,Now I've been running a private chef business.,pride,happiness,mild
+00:07:20,00:07:23,I've been doing pop-ups around the country.,I've been doing pop-ups around the country.,pride,happiness,mild
+00:07:23,00:07:25,I'm back to show America,I'm back to show America,determination,happiness,moderate
+00:07:25,00:07:28,"that this is my one culinary dream,","that this is my one culinary dream,",aspiration,happiness,moderate
+00:07:28,00:07:30,to be the next MasterChef.,to be the next MasterChef.,aspiration,happiness,mild
+00:07:30,00:07:33,"Brandi, what does it mean to be back to win?","Brandi, what does it mean to be back to win?",curiosity,neutral,neutral
+00:07:33,00:07:36,"Gosh, you're gonna get me emotional before I even start.","Gosh, you're gonna get me emotional before I even start.",sentimentality,happiness,mild
+00:07:36,00:07:38,"You know, it means so much to me.","You know, it means so much to me.",gratitude,happiness,moderate
+00:07:38,00:07:39,It means everything to me.,It means everything to me.,devotion,happiness,intense
+00:07:39,00:07:41,"You know, I was so close last time,","You know, I was so close last time,",frustration,sadness,moderate
+00:07:41,00:07:43,"but if you're not first, you're last.","but if you're not first, you're last.",pressure,fear,moderate
+00:07:43,00:07:44,What's second place?,What's second place?,curiosity,neutral,neutral
+00:07:44,00:07:46,"Right, all four of you, the very best of luck.","Right, all four of you, the very best of luck.",encouragement,happiness,mild
+00:07:46,00:07:49,You have 45 minutes to get your hands on,You have 45 minutes to get your hands on,urgency,fear,moderate
+00:07:49,00:07:51,that back-to-win apron.,that back-to-win apron.,anticipation,happiness,mild
+00:07:51,00:07:53,Your time starts now.,Your time starts now.,anticipation,surprise,mild
+00:07:53,00:07:54,Let's go.,Let's go.,readiness,neutral,neutral
+00:07:58,00:07:59,"Come on, Garrett!","Come on, Garrett!",encouragement,happiness,moderate
+00:07:59,00:08:00,"Come on, you got it.","Come on, you got it.",encouragement,happiness,mild
+00:08:00,00:08:01,Yes!,Yes!,enthusiasm,happiness,intense
+00:08:02,00:08:03,Keep the noise up.,Keep the noise up.,encouragement,happiness,mild
+00:08:03.105986,00:08:08.105986,"Nice. Joe and Aaron, season 12, back to win.","Nice. Joe and Aaron, season 12, back to win.",anticipation,happiness,mild
+00:08:08.105986,00:08:10.105986,"How excited are you, Aaron?","How excited are you, Aaron?",curiosity,neutral,mild
+00:08:10.105986,00:08:12.105986,"For me, I mean, there's nothing better than having redemption,","For me, I mean, there's nothing better than having redemption,",hope,happiness,moderate
+00:08:12.105986,00:08:14.105986,the shot of righting a wrong.,the shot of righting a wrong.,hope,happiness,mild
+00:08:14.105986,00:08:16.105986,And one more round to kick it off.,And one more round to kick it off.,anticipation,happiness,mild
+00:08:16.105986,00:08:20.105986,"Four runners up, but only two will come out with an apron.","Four runners up, but only two will come out with an apron.",anticipation,fear,moderate
+00:08:20.105986,00:08:21.105986,"More lemons, actually.","More lemons, actually.",preference,neutral,neutral
+00:08:21.105986,00:08:24.105986,"At this point, we have to judge them at a more professional level","At this point, we have to judge them at a more professional level",evaluation,neutral,neutral
+00:08:24.105986,00:08:26.105986,because the level is going to be sky-high.,because the level is going to be sky-high.,anticipation,surprise,moderate
+00:08:26.105986,00:08:27.105986,Yeah.,Yeah.,agreement,neutral,neutral
+00:08:27.105986,00:08:29.105986,"You've got this, Adrian.","You've got this, Adrian.",encouragement,happiness,moderate
+00:08:29.105986,00:08:30.105986,"Thank you, thank you.","Thank you, thank you.",gratitude,happiness,mild
+00:08:30.105986,00:08:32.105986,"Guys, 15 minutes gone, 30 minutes to go.","Guys, 15 minutes gone, 30 minutes to go.",anticipation,neutral,mild
+00:08:33.105986,00:08:35.105986,"Right, young man, how are you feeling?","Right, young man, how are you feeling?",curiosity,neutral,neutral
+00:08:35.105986,00:08:37.105986,"I got my heart in my throat. Other than that, I'm good.","I got my heart in my throat. Other than that, I'm good.",nervousness,fear,moderate
+00:08:37.105986,00:08:39.105986,"Season two, nearly a decade ago.","Season two, nearly a decade ago.",nostalgia,sadness,mild
+00:08:39.105986,00:08:40.105986,Yeah.,Yeah.,agreement,neutral,neutral
+00:08:40.105986,00:08:41.105986,How do you feel to be back?,How do you feel to be back?,curiosity,neutral,mild
+00:08:41.105986,00:08:42.105986,"You know, it was hard to lose,","You know, it was hard to lose,",regret,sadness,moderate
+00:08:42.105986,00:08:44.105986,but it was a great opportunity being here to learn from you.,but it was a great opportunity being here to learn from you.,gratitude,happiness,mild
+00:08:44.105986,00:08:47.105986,"I'm Adrian, and on season two of MasterChef, I was a runner-up.","I'm Adrian, and on season two of MasterChef, I was a runner-up.",pride,happiness,mild
+00:08:47.105986,00:08:50.105986,The winner is...,The winner is...,anticipation,surprise,moderate
+00:08:50.105986,00:08:52.105986,Jennifer!,Jennifer!,alertness,surprise,mild
+00:08:52.105986,00:08:54.105986,"Even though I didn't win,","Even though I didn't win,",resignation,sadness,mild
+00:08:54.105986,00:08:56.105986,MasterChef significantly changed my life.,MasterChef significantly changed my life.,gratitude,happiness,moderate
+00:08:56.105986,00:08:59.105986,"I've been around the country, working my way up to executive chef","I've been around the country, working my way up to executive chef",pride,happiness,mild
+00:08:59.105986,00:09:00.105986,and then opening up restaurants.,and then opening up restaurants.,anticipation,happiness,mild
+00:09:00.105986,00:09:03.105986,"My love for food definitely comes from my Mexican heritage,","My love for food definitely comes from my Mexican heritage,",pride,happiness,mild
+00:09:03.105986,00:09:07.105986,and I want to showcase how much I've grown in these ten years.,and I want to showcase how much I've grown in these ten years.,pride,happiness,moderate
+00:09:07.105986,00:09:08.105986,"I want to win, and I'm here to win.","I want to win, and I'm here to win.",determination,happiness,intense
+00:09:08.105986,00:09:10.105986,Tell me about the dish. What are you doing?,Tell me about the dish. What are you doing?,curiosity,neutral,mild
+00:09:10.105986,00:09:11.105986,It's a homage to Texas.,It's a homage to Texas.,respect,neutral,mild
+00:09:11.105986,00:09:14.105986,"I'm making a New York strip and a little bit of cactus,","I'm making a New York strip and a little bit of cactus,",anticipation,happiness,mild
+00:09:14.105986,00:09:16.105986,"mushroom, herb emulsion, salsa macho with bone marrow.","mushroom, herb emulsion, salsa macho with bone marrow.",anticipation,happiness,mild
+00:09:16.105986,00:09:17.105986,"Wow, so you're going all out.","Wow, so you're going all out.",admiration,surprise,mild
+00:09:17.105986,00:09:20.105986,Try to do a bunch of different things in a short amount of time.,Try to do a bunch of different things in a short amount of time.,pressure,fear,moderate
+00:09:20.105986,00:09:21.105986,Dish sounds amazing. Appreciate it.,Dish sounds amazing. Appreciate it.,gratitude,happiness,mild
+00:09:21.105986,00:09:23.105986,Good luck. Just under 30 minutes to go.,Good luck. Just under 30 minutes to go.,encouragement,happiness,mild
+00:09:23.105986,00:09:24.105986,"Heard, chef.","Heard, chef.",respect,neutral,neutral
+00:09:24.105986,00:09:26.105986,"Let's go, Brandi, you've got this.","Let's go, Brandi, you've got this.",encouragement,happiness,moderate
+00:09:26.105986,00:09:27.105986,"Ooh, that's hot.","Ooh, that's hot.",excitement,surprise,moderate
+00:09:27.105986,00:09:28.105986,Brandi.,Brandi.,neutrality,neutral,neutral
+00:09:28.105986,00:09:29.105986,"Hello, Chef Aaron.","Hello, Chef Aaron.",greeting,neutral,neutral
+00:09:29.105986,00:09:31.105986,Talk to me a little bit about what you're making.,Talk to me a little bit about what you're making.,curiosity,neutral,mild
+00:09:31.105986,00:09:34.105986,I am cooking a cast iron seared venison loin.,I am cooking a cast iron seared venison loin.,focus,neutral,neutral
+00:09:34.105986,00:09:37.105986,It's going to be served over an acorn squash puree,It's going to be served over an acorn squash puree,anticipation,neutral,neutral
+00:09:37.105986,00:09:38.105986,with a blackberry demi-glace.,with a blackberry demi-glace.,anticipation,neutral,neutral
+00:09:38.105986,00:09:40.105986,What do you think the venison should be?,What do you think the venison should be?,curiosity,neutral,mild
+00:09:40.105986,00:09:41.105986,What temperature?,What temperature?,curiosity,neutral,neutral
+00:09:41.105986,00:09:42.105986,Between rare and medium rare.,Between rare and medium rare.,preference,neutral,neutral
+00:09:42.105986,00:09:43.105986,Beautiful.,Beautiful.,admiration,happiness,mild
+00:09:43.105986,00:09:46.105986,Let your meat rest for the amount of time that you've cooked it.,Let your meat rest for the amount of time that you've cooked it.,instruction,neutral,neutral
+00:09:46.105986,00:09:48.105986,That is why I got my meat in so early.,That is why I got my meat in so early.,practicality,neutral,neutral
+00:09:48.105986,00:09:49.105986,"Well, stay composed.","Well, stay composed.",reassurance,neutral,mild
+00:09:49.105986,00:09:51.105986,"Yes. Thank you, chef.","Yes. Thank you, chef.",gratitude,happiness,mild
+00:09:51.105986,00:09:53.105986,"Derek, you got this.","Derek, you got this.",encouragement,happiness,mild
+00:09:53.105986,00:09:55.105986,"So, young man, the dish, what are you doing?","So, young man, the dish, what are you doing?",curiosity,neutral,mild
+00:09:55.105986,00:09:58.105986,I'm doing a crab and ricotta stuffed squid ink agnolotti,I'm doing a crab and ricotta stuffed squid ink agnolotti,pride,happiness,mild
+00:09:58.105986,00:10:00.105986,with a lobster cream sauce.,with a lobster cream sauce.,anticipation,happiness,mild
+00:10:00.105986,00:10:01.105986,Look at the pasta.,Look at the pasta.,curiosity,neutral,neutral
+00:10:01.105986,00:10:02.105986,That's a touch dry there.,That's a touch dry there.,critique,neutral,mild
+00:10:02.105986,00:10:03.105986,I know.,I know.,certainty,neutral,neutral
+00:10:03.105986,00:10:04.105986,"So just be smart, and we can only judge you","So just be smart, and we can only judge you",judgment,disgust,moderate
+00:10:04.105986,00:10:05.105986,on what you put on that plate.,on what you put on that plate.,curiosity,neutral,neutral
+00:10:05.105986,00:10:06.105986,"Yes, chef.","Yes, chef.",respect,neutral,neutral
+00:10:06.105986,00:10:07.105986,Thank you.,Thank you.,gratitude,happiness,mild
+00:10:07.105986,00:10:08.105986,Stay calm. Stay calm.,Stay calm. Stay calm.,reassurance,fear,moderate
+00:10:08.105986,00:10:10.105986,A little bit more.,A little bit more.,desire,happiness,mild
+00:10:10.105986,00:10:13.105986,"You guys may remember me, Natasha, from season 4.","You guys may remember me, Natasha, from season 4.",nostalgia,happiness,mild
+00:10:13.105986,00:10:15.105986,"Congratulations, Luca!","Congratulations, Luca!",pride,happiness,moderate
+00:10:15.105986,00:10:18.105986,"I put my heart into my season,","I put my heart into my season,",dedication,happiness,moderate
+00:10:18.105986,00:10:20.105986,"and to make it so close and not win,","and to make it so close and not win,",frustration,sadness,moderate
+00:10:20.105986,00:10:22.105986,there's not a day that goes by that I don't think about it.,there's not a day that goes by that I don't think about it.,longing,sadness,moderate
+00:10:22.105986,00:10:24.105986,"Last time I was in the MasterChef kitchen,","Last time I was in the MasterChef kitchen,",reminiscence,neutral,neutral
+00:10:24.105986,00:10:26.105986,I was 26 years old.,I was 26 years old.,reminiscence,neutral,neutral
+00:10:26.105986,00:10:27.105986,A lot's changed since then.,A lot's changed since then.,nostalgia,sadness,mild
+00:10:27.105986,00:10:29.105986,I was able to start my own catering business.,I was able to start my own catering business.,pride,happiness,moderate
+00:10:29.105986,00:10:31.105986,I've been traveling around the world.,I've been traveling around the world.,adventure,happiness,mild
+00:10:31.105986,00:10:33.105986,"I've learned so much in the last 8 years,","I've learned so much in the last 8 years,",reflection,happiness,mild
+00:10:33.105986,00:10:35.105986,and I'm ready to show that I've grown as a person.,and I'm ready to show that I've grown as a person.,confidence,happiness,moderate
+00:10:35.105986,00:10:38.105986,"I'm just back here to have, like, my redemption.","I'm just back here to have, like, my redemption.",hope,happiness,moderate
+00:10:38.105986,00:10:39.105986,"Now, how are you feeling?","Now, how are you feeling?",curiosity,neutral,mild
+00:10:39.105986,00:10:40.105986,I'm feeling good.,I'm feeling good.,contentment,happiness,mild
+00:10:40.105986,00:10:42.105986,So tell me about the dish. What are you doing?,So tell me about the dish. What are you doing?,curiosity,neutral,mild
+00:10:42.105986,00:10:44.105986,So I am going with a deconstructed cheesecake.,So I am going with a deconstructed cheesecake.,decision,neutral,neutral
+00:10:44.105986,00:10:45.105986,"Wow. To make one, generally,","Wow. To make one, generally,",curiosity,surprise,mild
+00:10:45.105986,00:10:47.105986,"you're talking about 90 minutes, 2 hours.","you're talking about 90 minutes, 2 hours.",bafflement,surprise,mild
+00:10:47.105986,00:10:48.105986,How do you deconstruct one in 45 minutes?,How do you deconstruct one in 45 minutes?,curiosity,neutral,neutral
+00:10:48.105986,00:10:50.105986,I just thought I could use the components.,I just thought I could use the components.,hope,happiness,mild
+00:10:50.105986,00:10:52.105986,I'm just really going to hone in on the taste of it.,I'm just really going to hone in on the taste of it.,focus,neutral,mild
+00:10:52.105986,00:10:54.105986,I can't wait to taste it. Good luck.,I can't wait to taste it. Good luck.,anticipation,happiness,moderate
+00:10:55.105986,00:10:56.105986,Whoo!,Whoo!,excitement,happiness,intense
+00:10:56.105986,00:10:58.105986,20 minutes to go.,20 minutes to go.,anticipation,happiness,mild
+00:10:58.105986,00:10:59.105986,Whoo!,Whoo!,excitement,happiness,intense
+00:11:03.105986,00:11:06.105986,"So, Derek, looks like he's really struggling.","So, Derek, looks like he's really struggling.",concern,sadness,moderate
+00:11:06.105986,00:11:07.105986,He's stressed out.,He's stressed out.,anxiety,fear,moderate
+00:11:07.105986,00:11:09.105986,He's a mess.,He's a mess.,concern,sadness,moderate
+00:11:11.105986,00:11:14.105986,So I'm having trouble with the pasta dough right now.,So I'm having trouble with the pasta dough right now.,frustration,sadness,mild
+00:11:14.105986,00:11:16.105986,I've spent too much time on this dough.,I've spent too much time on this dough.,frustration,anger,moderate
+00:11:16.105986,00:11:19.105986,"But it's dry, and I'm in full panic mode.","But it's dry, and I'm in full panic mode.",panic,fear,intense
+00:11:19.105986,00:11:21.105986,But this is the most important component on my plate.,But this is the most important component on my plate.,priority,neutral,moderate
+00:11:21.105986,00:11:24.105986,I didn't come here to not get an apron.,I didn't come here to not get an apron.,determination,anger,moderate
+00:11:24.105986,00:11:26.105986,"So we've got 16 minutes to go,","So we've got 16 minutes to go,",anticipation,surprise,mild
+00:11:26.105986,00:11:27.105986,and he's still working on the dough.,and he's still working on the dough.,patience,neutral,neutral
+00:11:27.105986,00:11:29.105986,He's going to be cutting it right to the wire.,He's going to be cutting it right to the wire.,anxiety,fear,moderate
+00:11:29.105986,00:11:30.105986,He might be in a bit of trouble.,He might be in a bit of trouble.,concern,fear,mild
+00:11:30.105986,00:11:32.105986,"Take a deep breath. You got this, babe.","Take a deep breath. You got this, babe.",encouragement,happiness,mild
+00:11:32.105986,00:11:34.105986,"Oh, my God.","Oh, my God.",astonishment,surprise,moderate
+00:11:43.105986,00:11:45.105986,"So we've got 16 minutes to go,","So we've got 16 minutes to go,",anticipation,surprise,mild
+00:11:45.105986,00:11:47.105986,and Derek is still working on the dough.,and Derek is still working on the dough.,patience,neutral,neutral
+00:11:47.105986,00:11:49.105986,He might be in a bit of trouble.,He might be in a bit of trouble.,concern,fear,mild
+00:11:49.105986,00:11:51.105986,So I'm having trouble with the pasta dough right now.,So I'm having trouble with the pasta dough right now.,frustration,sadness,moderate
+00:11:51.105986,00:11:53.105986,But this is the most important component on my plate.,But this is the most important component on my plate.,determination,neutral,mild
+00:11:53.105986,00:11:55.105986,I didn't come here to not get an apron.,I didn't come here to not get an apron.,resolve,happiness,moderate
+00:11:55.105986,00:11:58.105986,"I got to just push, and I can do it.","I got to just push, and I can do it.",motivation,happiness,moderate
+00:11:58.105986,00:11:59.105986,It's just adapt and overcome.,It's just adapt and overcome.,resilience,happiness,mild
+00:11:59.105986,00:12:00.105986,"Right, we're back in control.","Right, we're back in control.",relief,happiness,mild
+00:12:00.105986,00:12:01.105986,"Back in, Kevin.","Back in, Kevin.",encouragement,happiness,mild
+00:12:01.105986,00:12:04.105986,"Look at the pasta, and if it needs a light dusting,","Look at the pasta, and if it needs a light dusting,",consideration,neutral,neutral
+00:12:04.105986,00:12:06.105986,dust it and stop it from cracking.,dust it and stop it from cracking.,instruction,neutral,neutral
+00:12:06.105986,00:12:08.105986,"Beautiful, beautiful.","Beautiful, beautiful.",admiration,happiness,mild
+00:12:08.105986,00:12:10.105986,We're down to the last 10 minutes.,We're down to the last 10 minutes.,urgency,fear,moderate
+00:12:10.105986,00:12:11.105986,"Oh, there it is!","Oh, there it is!",relief,happiness,moderate
+00:12:11.105986,00:12:13.105986,"Oh, there it is! Whoo!","Oh, there it is! Whoo!",excitement,happiness,intense
+00:12:13.105986,00:12:14.105986,That smells good!,That smells good!,pleasure,happiness,mild
+00:12:14.105986,00:12:16.105986,"Thank you, thank you.","Thank you, thank you.",gratitude,happiness,mild
+00:12:16.105986,00:12:18.105986,"Come on, Derek, you got this, baby.","Come on, Derek, you got this, baby.",encouragement,happiness,moderate
+00:12:19.105986,00:12:21.105986,Finish strong.,Finish strong.,motivation,happiness,moderate
+00:12:21.105986,00:12:23.105986,My hands are shaking so bad.,My hands are shaking so bad.,nervousness,fear,intense
+00:12:23.105986,00:12:26.105986,"Coming down to the last 60 seconds, guys.","Coming down to the last 60 seconds, guys.",pressure,fear,intense
+00:12:26.105986,00:12:28.105986,Come on.,Come on.,impatience,anger,mild
+00:12:28.105986,00:12:30.105986,"Oh, the finishing touches.","Oh, the finishing touches.",anticipation,happiness,mild
+00:12:32.105986,00:12:37.105986,"10, 9, 8, 7, 6,","10, 9, 8, 7, 6,",anticipation,surprise,moderate
+00:12:37.105986,00:12:41.105986,"5, 4, 3, 2, 1.","5, 4, 3, 2, 1.",anticipation,surprise,moderate
+00:12:41.105986,00:12:43.105986,And stop. Well done.,And stop. Well done.,approval,happiness,mild
+00:12:45.105986,00:12:47.105986,What an amazing performance.,What an amazing performance.,admiration,happiness,moderate
+00:12:47.105986,00:12:49.105986,Please join us in the restrooms.,Please join us in the restrooms.,invitation,neutral,neutral
+00:12:49.105986,00:12:51.105986,Let's go.,Let's go.,motivation,happiness,mild
+00:13:00.105986,00:13:02.105986,"Okay, Adrian, can you please bring your plate?","Okay, Adrian, can you please bring your plate?",request,neutral,neutral
+00:13:02.105986,00:13:04.105986,Yes.,Yes.,agreement,neutral,neutral
+00:13:06.105986,00:13:07.105986,Thank you.,Thank you.,gratitude,happiness,mild
+00:13:07.105986,00:13:09.105986,"We have New York strip, potato crumble,","We have New York strip, potato crumble,",anticipation,happiness,mild
+00:13:09.105986,00:13:12.105986,cactus pico with a bone marrow salsa macho over the top.,cactus pico with a bone marrow salsa macho over the top.,interest,neutral,neutral
+00:13:12.105986,00:13:14.105986,What temperature were you going for on the steak?,What temperature were you going for on the steak?,curiosity,neutral,neutral
+00:13:14.105986,00:13:16.105986,"At home, I eat my steaks rare, and I thought,","At home, I eat my steaks rare, and I thought,",contemplation,neutral,neutral
+00:13:16.105986,00:13:19.105986,"you know what, my flavours are good, it's seasoned right,","you know what, my flavours are good, it's seasoned right,",pride,happiness,mild
+00:13:19.105986,00:13:20.105986,rare's good for me.,rare's good for me.,preference,neutral,neutral
+00:13:20.105986,00:13:22.105986,It's a big risk.,It's a big risk.,apprehension,fear,moderate
+00:13:24.105986,00:13:26.105986,"The cactus pico, delicious.","The cactus pico, delicious.",satisfaction,happiness,mild
+00:13:26.105986,00:13:28.105986,"That little sort of crunch, the textural,","That little sort of crunch, the textural,",appreciation,happiness,mild
+00:13:28.105986,00:13:30.105986,the heat coming through at the end.,the heat coming through at the end.,anticipation,surprise,mild
+00:13:30.105986,00:13:32.105986,The steak does need another three or four minutes.,The steak does need another three or four minutes.,patience,neutral,neutral
+00:13:32.105986,00:13:34.105986,Once you've got those white marbles of fat,Once you've got those white marbles of fat,anticipation,neutral,mild
+00:13:34.105986,00:13:35.105986,"still running through there,","still running through there,",perseverance,neutral,neutral
+00:13:35.105986,00:13:37.105986,it just confirms insufficient cooking time.,it just confirms insufficient cooking time.,resignation,neutral,neutral
+00:13:37.105986,00:13:39.105986,But it feels refined.,But it feels refined.,appreciation,happiness,mild
+00:13:39.105986,00:13:40.105986,"Thank you, Chef.","Thank you, Chef.",gratitude,happiness,mild
+00:13:40.105986,00:13:43.105986,"I think you've captured the Mexican palate in this dish,","I think you've captured the Mexican palate in this dish,",appreciation,happiness,mild
+00:13:43.105986,00:13:45.105986,which I really appreciate.,which I really appreciate.,gratitude,happiness,mild
+00:13:45.105986,00:13:48.105986,"At the end of the day, this dish shows a lot of potential.","At the end of the day, this dish shows a lot of potential.",hope,happiness,mild
+00:13:48.105986,00:13:49.105986,Good job.,Good job.,appreciation,happiness,mild
+00:13:49.105986,00:13:50.105986,Thank you.,Thank you.,gratitude,happiness,mild
+00:13:50.105986,00:13:51.105986,"Thanks, Adrian.","Thanks, Adrian.",gratitude,happiness,mild
+00:13:51.105986,00:13:52.105986,"Good job, Adrian.","Good job, Adrian.",appreciation,happiness,mild
+00:13:52.105986,00:13:54.105986,"Brandy, please.","Brandy, please.",request,neutral,neutral
+00:13:55.105986,00:13:58.105986,I've made for you all a cast-iron seared venison loin,I've made for you all a cast-iron seared venison loin,pride,happiness,mild
+00:13:58.105986,00:14:00.105986,"with acorn squash puree,","with acorn squash puree,",neutrality,neutral,neutral
+00:14:00.105986,00:14:03.105986,"a blackberry demi-glace, and the pickled blackberries.","a blackberry demi-glace, and the pickled blackberries.",interest,neutral,neutral
+00:14:03.105986,00:14:04.105986,How did you season it?,How did you season it?,curiosity,neutral,neutral
+00:14:04.105986,00:14:06.105986,I seasoned it with just salt and pepper.,I seasoned it with just salt and pepper.,matter-of-factness,neutral,neutral
+00:14:06.105986,00:14:08.105986,I really wanted the venison to shine on its own.,I really wanted the venison to shine on its own.,hope,happiness,mild
+00:14:09.105986,00:14:12.105986,"Well, five years has made quite a difference in your cuisine,","Well, five years has made quite a difference in your cuisine,",nostalgia,happiness,mild
+00:14:12.105986,00:14:15.105986,because this is a very well-executed dish.,because this is a very well-executed dish.,appreciation,happiness,mild
+00:14:15.105986,00:14:17.105986,The acorn squash is heavenly.,The acorn squash is heavenly.,admiration,happiness,mild
+00:14:17.105986,00:14:18.105986,It's nutty.,It's nutty.,amusement,happiness,mild
+00:14:18.105986,00:14:20.105986,It has all those beautiful silky-smooth characteristics.,It has all those beautiful silky-smooth characteristics.,admiration,happiness,mild
+00:14:20.105986,00:14:23.105986,It's a beautiful break from the richness of the venison.,It's a beautiful break from the richness of the venison.,appreciation,happiness,mild
+00:14:23.105986,00:14:25.105986,"Hey, Brandy, you've nailed the venison.","Hey, Brandy, you've nailed the venison.",admiration,happiness,moderate
+00:14:25.105986,00:14:27.105986,It's got that nice gamey flavor to it.,It's got that nice gamey flavor to it.,appreciation,happiness,mild
+00:14:27.105986,00:14:28.105986,It's cooked beautifully.,It's cooked beautifully.,appreciation,happiness,mild
+00:14:28.105986,00:14:30.105986,But I disagree with the judges.,But I disagree with the judges.,dissent,anger,mild
+00:14:30.105986,00:14:32.105986,"The puree's too creamy, so it doesn't taste of acorn.","The puree's too creamy, so it doesn't taste of acorn.",disappointment,sadness,mild
+00:14:32.105986,00:14:33.105986,Thank you.,Thank you.,gratitude,happiness,mild
+00:14:33.105986,00:14:34.105986,Thank you.,Thank you.,gratitude,happiness,mild
+00:14:34.105986,00:14:36.105986,"Derek, can you please bring up your dish?","Derek, can you please bring up your dish?",request,neutral,neutral
+00:14:37.105986,00:14:40.105986,We have a crab and ricotta stuffed squid ink agnolotti,We have a crab and ricotta stuffed squid ink agnolotti,anticipation,happiness,mild
+00:14:40.105986,00:14:43.105986,with a tarragon butter poached lobster with uni on top,with a tarragon butter poached lobster with uni on top,desire,happiness,mild
+00:14:43.105986,00:14:45.105986,and a lobster cream sauce.,and a lobster cream sauce.,anticipation,happiness,mild
+00:14:45.105986,00:14:46.105986,"Visually, it looks beautiful.","Visually, it looks beautiful.",admiration,happiness,mild
+00:14:46.105986,00:14:49.105986,"One thing that we grew to admire with you was the finesse,","One thing that we grew to admire with you was the finesse,",admiration,happiness,mild
+00:14:49.105986,00:14:51.105986,but there's a lot going on there.,but there's a lot going on there.,concern,fear,mild
+00:14:51.105986,00:14:53.105986,"You've got crab, lobster.","You've got crab, lobster.",expectation,neutral,neutral
+00:14:53.105986,00:14:54.105986,Do you need uni on there?,Do you need uni on there?,curiosity,neutral,mild
+00:14:54.105986,00:14:55.105986,I believe so.,I believe so.,certainty,neutral,mild
+00:14:55.105986,00:14:57.105986,I think it really elevates the dish another notch.,I think it really elevates the dish another notch.,appreciation,happiness,mild
+00:14:57.105986,00:14:59.105986,I'll let you know once I've tasted it.,I'll let you know once I've tasted it.,expectation,neutral,neutral
+00:14:59.105986,00:15:00.105986,Thank you.,Thank you.,gratitude,happiness,mild
+00:15:01.105986,00:15:03.105986,"The lobster's soft, it's seasoned.","The lobster's soft, it's seasoned.",satisfaction,happiness,mild
+00:15:03.105986,00:15:05.105986,The pasta itself is good.,The pasta itself is good.,satisfaction,happiness,mild
+00:15:05.105986,00:15:07.105986,"Even the uni, I thought it would be over the top.","Even the uni, I thought it would be over the top.",doubt,surprise,mild
+00:15:07.105986,00:15:08.105986,It kind of actually works for me.,It kind of actually works for me.,satisfaction,happiness,mild
+00:15:08.105986,00:15:09.105986,I liked it.,I liked it.,satisfaction,happiness,mild
+00:15:09.105986,00:15:11.105986,"Yeah, the beauty in this is the sauce for me.","Yeah, the beauty in this is the sauce for me.",appreciation,happiness,mild
+00:15:11.105986,00:15:12.105986,I think it has so much flavor.,I think it has so much flavor.,appreciation,happiness,mild
+00:15:12.105986,00:15:13.105986,It gets creamy.,It gets creamy.,anticipation,happiness,mild
+00:15:13.105986,00:15:16.105986,It totally enrobes the lobster in a beautiful way.,It totally enrobes the lobster in a beautiful way.,admiration,happiness,mild
+00:15:16.105986,00:15:18.105986,I think the only problem I've got with you is editing,I think the only problem I've got with you is editing,frustration,anger,mild
+00:15:18.105986,00:15:21.105986,"in terms of lobster, super sweet.","in terms of lobster, super sweet.",appreciation,happiness,mild
+00:15:21.105986,00:15:22.105986,"Uni, super sweet.","Uni, super sweet.",affection,happiness,mild
+00:15:22.105986,00:15:24.105986,I think it's a little over the top.,I think it's a little over the top.,disapproval,disgust,mild
+00:15:24.105986,00:15:26.105986,I think it's a little over the top.,I think it's a little over the top.,disapproval,disgust,mild
+00:15:26.105986,00:15:27.105986,I think it's a little over the top.,I think it's a little over the top.,disapproval,disgust,mild
+00:15:27.105986,00:15:29.105986,I think it's a little over the top.,I think it's a little over the top.,disapproval,disgust,mild
+00:15:29.105986,00:15:30.105986,"The uni, super sweet.","The uni, super sweet.",delight,happiness,mild
+00:15:30.105986,00:15:32.105986,And there's insufficient balance.,And there's insufficient balance.,frustration,sadness,mild
+00:15:32.105986,00:15:34.105986,But this dish is good.,But this dish is good.,satisfaction,happiness,mild
+00:15:34.105986,00:15:37.105986,I'm just concerned about the competition behind you.,I'm just concerned about the competition behind you.,worry,fear,mild
+00:15:37.105986,00:15:39.105986,Thank you.,Thank you.,gratitude,happiness,mild
+00:15:39.105986,00:15:40.105986,That lobster's cooked beautifully.,That lobster's cooked beautifully.,appreciation,happiness,mild
+00:15:40.105986,00:15:41.105986,"Oh, my Lord.","Oh, my Lord.",astonishment,surprise,moderate
+00:15:41.105986,00:15:42.105986,Good job.,Good job.,appreciation,happiness,mild
+00:15:42.105986,00:15:43.105986,Natasha.,Natasha.,neutrality,neutral,neutral
+00:15:45.105986,00:15:47.105986,I have a deconstructed cheesecake,I have a deconstructed cheesecake,contentment,happiness,mild
+00:15:47.105986,00:15:51.105986,with a brown buttered crumb and a lemon and raspberry filling.,with a brown buttered crumb and a lemon and raspberry filling.,desire,happiness,mild
+00:15:51.105986,00:15:53.105986,"When you have deconstructed anything,","When you have deconstructed anything,",contemplation,neutral,neutral
+00:15:53.105986,00:15:56.105986,the danger is that every single element has nowhere to hide.,the danger is that every single element has nowhere to hide.,apprehension,fear,moderate
+00:16:00.105986,00:16:03.105986,Here's the thing. It tastes good.,Here's the thing. It tastes good.,satisfaction,happiness,mild
+00:16:03.105986,00:16:05.105986,The lemon component of this dessert is beautiful.,The lemon component of this dessert is beautiful.,admiration,happiness,mild
+00:16:05.105986,00:16:06.105986,I think it's beautiful.,I think it's beautiful.,admiration,happiness,mild
+00:16:06.211995,00:16:07.051995,"It's light, it's airy,","It's light, it's airy,",appreciation,happiness,mild
+00:16:07.051995,00:16:09.411995,but I'm not a fan of that dried raspberry powder.,but I'm not a fan of that dried raspberry powder.,dislike,disgust,mild
+00:16:09.411995,00:16:11.531995,That's an opportunity to use the fresh version of it.,That's an opportunity to use the fresh version of it.,optimism,happiness,mild
+00:16:11.531995,00:16:12.371995,I understand.,I understand.,acceptance,neutral,neutral
+00:16:12.371995,00:16:13.211995,"The technique is really good, and look,","The technique is really good, and look,",admiration,happiness,mild
+00:16:13.211995,00:16:15.311995,it takes a lot of confidence to come here,it takes a lot of confidence to come here,confidence,happiness,moderate
+00:16:15.311995,00:16:18.011995,and do something like a cheesecake and then deconstruct it.,and do something like a cheesecake and then deconstruct it.,creativity,neutral,mild
+00:16:18.011995,00:16:19.531995,And I think this is a reflection,And I think this is a reflection,contemplation,neutral,mild
+00:16:19.531995,00:16:21.051995,of your evolution as a person.,of your evolution as a person.,reflection,neutral,neutral
+00:16:21.051995,00:16:21.871995,I appreciate that.,I appreciate that.,gratitude,happiness,mild
+00:16:21.871995,00:16:22.711995,"Thank you, Joe.","Thank you, Joe.",gratitude,happiness,mild
+00:16:22.711995,00:16:23.531995,Thank you.,Thank you.,gratitude,happiness,mild
+00:16:23.531995,00:16:24.491995,"Thanks, Tasha.","Thanks, Tasha.",gratitude,happiness,mild
+00:16:24.491995,00:16:27.411995,"Please, all four of you, give us a moment.","Please, all four of you, give us a moment.",request,neutral,neutral
+00:16:27.411995,00:16:30.571995,I think it's difficult when you think about the trajectory,I think it's difficult when you think about the trajectory,apprehension,fear,mild
+00:16:30.571995,00:16:31.751995,"and how much they want it,","and how much they want it,",desire,happiness,mild
+00:16:31.751995,00:16:34.491995,but you can see why they were all second place.,but you can see why they were all second place.,judgment,disgust,mild
+00:16:34.491995,00:16:35.311995,For sure.,For sure.,assurance,neutral,mild
+00:16:35.311995,00:16:36.151995,It's a tough one.,It's a tough one.,resignation,sadness,mild
+00:16:36.971995,00:16:41.970995,"I think it's safe to say that this is a very tough decision,","I think it's safe to say that this is a very tough decision,",uncertainty,fear,moderate
+00:16:43.810995,00:16:45.850995,but the reality is that there's only two white aprons,but the reality is that there's only two white aprons,resignation,sadness,mild
+00:16:45.850995,00:16:49.211995,"to give, and the first apron goes to a cook","to give, and the first apron goes to a cook",anticipation,happiness,mild
+00:16:49.211995,00:16:52.531995,who is not afraid of taking a very difficult ingredient,who is not afraid of taking a very difficult ingredient,confidence,happiness,mild
+00:16:52.531995,00:16:54.931995,and making it sing on the plate.,and making it sing on the plate.,enthusiasm,happiness,moderate
+00:16:54.931995,00:16:55.850995,The apron goes to,The apron goes to,anticipation,surprise,mild
+00:16:58.931995,00:17:00.291995,Brandi.,Brandi.,neutrality,neutral,neutral
+00:17:00.291995,00:17:01.291995,Here's your apron.,Here's your apron.,helpfulness,neutral,neutral
+00:17:01.291995,00:17:02.231995,Congratulations.,Congratulations.,pride,happiness,mild
+00:17:03.850995,00:17:04.691995,Outstanding.,Outstanding.,admiration,happiness,mild
+00:17:04.691995,00:17:05.510995,Thank you so much.,Thank you so much.,gratitude,happiness,mild
+00:17:05.731995,00:17:06.571995,Perfect.,Perfect.,satisfaction,happiness,mild
+00:17:09.571995,00:17:11.730995,"This has been a very tough decision,","This has been a very tough decision,",conflict,sadness,moderate
+00:17:11.730995,00:17:14.211995,but it came down to the tiniest of margins.,but it came down to the tiniest of margins.,tension,fear,moderate
+00:17:15.410995,00:17:17.651995,This apron is going to...,This apron is going to...,anticipation,surprise,mild
+00:17:29.971995,00:17:32.130995,This apron is going to...,This apron is going to...,anticipation,surprise,mild
+00:17:35.511995,00:17:37.670995,This apron is going to...,This apron is going to...,anticipation,surprise,mild
+00:17:46.211995,00:17:49.170995,I know how hard this journey is going to be.,I know how hard this journey is going to be.,apprehension,fear,moderate
+00:17:49.170995,00:17:50.931995,"I've gone all the way to the finale before,","I've gone all the way to the finale before,",reminiscence,neutral,neutral
+00:17:50.931995,00:17:52.810995,so I'm just trying to get back there.,so I'm just trying to get back there.,longing,sadness,mild
+00:17:57.810995,00:18:00.450995,"Losing 10 years ago, second place,","Losing 10 years ago, second place,",regret,sadness,moderate
+00:18:00.450995,00:18:03.170995,and then coming in and not even getting more opportunity,and then coming in and not even getting more opportunity,frustration,sadness,moderate
+00:18:03.170995,00:18:05.011995,"to show what I've learned in the last 10 years,","to show what I've learned in the last 10 years,",reflection,neutral,mild
+00:18:05.011995,00:18:06.590995,it's a little bit of a disappointment.,it's a little bit of a disappointment.,disappointment,sadness,mild
+00:18:09.791995,00:18:11.670995,I'm coming into this competition a different person,I'm coming into this competition a different person,determination,happiness,moderate
+00:18:11.670995,00:18:12.871995,than I was before.,than I was before.,comparison,neutral,neutral
+00:18:12.871995,00:18:14.910995,I am just so proud of myself right now.,I am just so proud of myself right now.,pride,happiness,intense
+00:18:16.830995,00:18:19.231995,"Right, next up, Lindsey.","Right, next up, Lindsey.",anticipation,surprise,mild
+00:18:20.791995,00:18:21.630995,Julia.,Julia.,neutrality,neutral,neutral
+00:18:23.270995,00:18:24.110995,Emily.,Emily.,neutrality,neutral,neutral
+00:18:26.231995,00:18:27.071995,Seneca.,Seneca.,neutrality,neutral,neutral
+00:18:29.110995,00:18:32.350995,It's time for the season nine showdown.,It's time for the season nine showdown.,anticipation,surprise,moderate
+00:18:32.350995,00:18:34.311995,"Come on, MasterChef guys,","Come on, MasterChef guys,",encouragement,happiness,mild
+00:18:34.330995,00:18:35.651995,why are you doing this to me?,why are you doing this to me?,betrayal,sadness,intense
+00:18:35.651995,00:18:38.330995,Everyone knows Emily and I have history.,Everyone knows Emily and I have history.,awkwardness,neutral,mild
+00:18:38.330995,00:18:40.850995,"The last time we saw each other, I sent her home.","The last time we saw each other, I sent her home.",remorse,sadness,mild
+00:18:40.850995,00:18:43.531995,So you know she's not coming to play.,So you know she's not coming to play.,determination,neutral,moderate
+00:18:43.531995,00:18:46.130995,"You've all got 45 minutes,","You've all got 45 minutes,",urgency,neutral,mild
+00:18:46.130995,00:18:48.931995,and your time starts now.,and your time starts now.,anticipation,surprise,mild
+00:18:48.931995,00:18:49.770995,Let's go.,Let's go.,readiness,happiness,mild
+00:19:00.610995,00:19:02.811995,"When you think how competitive season nine was,","When you think how competitive season nine was,",nostalgia,neutral,mild
+00:19:02.811995,00:19:04.350995,"we know they're super fierce,","we know they're super fierce,",admiration,happiness,mild
+00:19:04.350995,00:19:07.190995,but only two of them will be graced with a eight tonight.,but only two of them will be graced with a eight tonight.,anticipation,surprise,mild
+00:19:09.110995,00:19:10.231995,"Julia, what do you got going on?","Julia, what do you got going on?",curiosity,neutral,mild
+00:19:10.231995,00:19:11.071995,Talk to me.,Talk to me.,longing,sadness,mild
+00:19:11.071995,00:19:13.671995,I've got a nice Italian almond cake,I've got a nice Italian almond cake,contentment,happiness,mild
+00:19:13.671995,00:19:15.750995,"with some amaretto cherries,","with some amaretto cherries,",anticipation,happiness,mild
+00:19:15.750995,00:19:17.791995,"espresso marscapone mousse,","espresso marscapone mousse,",desire,happiness,mild
+00:19:17.791995,00:19:19.270995,and a little chocolate ganache.,and a little chocolate ganache.,desire,happiness,mild
+00:19:19.270995,00:19:20.231995,"Guys, remember me?","Guys, remember me?",uncertainty,surprise,mild
+00:19:20.231995,00:19:21.711995,"It's Julia from season nine,","It's Julia from season nine,",recognition,neutral,neutral
+00:19:21.711995,00:19:23.830995,your favorite Italian from Chicago.,your favorite Italian from Chicago.,pride,happiness,mild
+00:19:23.830995,00:19:25.270995,I need fries now!,I need fries now!,craving,happiness,intense
+00:19:25.270995,00:19:26.711995,"Hey, hey, hey, let's bring it down.","Hey, hey, hey, let's bring it down.",calm,neutral,mild
+00:19:26.711995,00:19:27.791995,Oh my God.,Oh my God.,astonishment,surprise,moderate
+00:19:27.791995,00:19:29.531995,"Last time I was here on season nine,","Last time I was here on season nine,",reminiscence,neutral,neutral
+00:19:29.531995,00:19:32.671995,"I had the heart, the determination, the drive,","I had the heart, the determination, the drive,",resolve,happiness,moderate
+00:19:33.531995,00:19:34.850995,but I didn't quite make it to the top.,but I didn't quite make it to the top.,disappointment,sadness,mild
+00:19:34.850995,00:19:36.970995,"I'm gonna do the same thing that I did the first time,","I'm gonna do the same thing that I did the first time,",determination,neutral,mild
+00:19:36.970995,00:19:38.031995,"but I'm gonna do it even better,","but I'm gonna do it even better,",determination,happiness,moderate
+00:19:38.031995,00:19:39.690995,because now I'm gonna go to the end.,because now I'm gonna go to the end.,determination,happiness,moderate
+00:19:39.690995,00:19:41.371995,Do you feel like you can nail this?,Do you feel like you can nail this?,curiosity,neutral,mild
+00:19:41.371995,00:19:42.211995,Absolutely.,Absolutely.,agreement,neutral,neutral
+00:19:42.211995,00:19:43.031995,"You know what, growing up,","You know what, growing up,",nostalgia,neutral,mild
+00:19:43.031995,00:19:44.890995,"we always had amaretto di serrano in our house,","we always had amaretto di serrano in our house,",nostalgia,happiness,mild
+00:19:44.890995,00:19:46.371995,"and they're amaretti cookies,","and they're amaretti cookies,",contentment,happiness,mild
+00:19:46.371995,00:19:48.250995,and that was my inspiration to make this.,and that was my inspiration to make this.,inspiration,happiness,mild
+00:19:48.250995,00:19:49.091995,I love that.,I love that.,affection,happiness,mild
+00:19:49.091995,00:19:49.910995,Good luck.,Good luck.,encouragement,happiness,mild
+00:19:49.910995,00:19:50.750995,Thank you.,Thank you.,gratitude,happiness,mild
+00:19:52.931995,00:19:54.931995,"Right, welcome back, girl.","Right, welcome back, girl.",warmth,happiness,mild
+00:19:54.931995,00:19:56.130995,Absolute pleasure to see you.,Absolute pleasure to see you.,delight,happiness,intense
+00:19:56.130995,00:19:57.211995,Pleasure to be here.,Pleasure to be here.,gratitude,happiness,mild
+00:19:57.211995,00:19:58.770995,"I'm Lindsay, I'm 44 years old,","I'm Lindsay, I'm 44 years old,",self-disclosure,neutral,neutral
+00:19:58.770995,00:20:00.571995,and I am back to win.,and I am back to win.,determination,happiness,moderate
+00:20:00.571995,00:20:01.410995,"On season nine,","On season nine,",anticipation,neutral,neutral
+00:20:01.431995,00:20:03.270995,I don't think that anybody got to see,I don't think that anybody got to see,regret,sadness,mild
+00:20:03.270995,00:20:05.550995,what kind of cook I could become in the kitchen.,what kind of cook I could become in the kitchen.,curiosity,neutral,mild
+00:20:05.550995,00:20:08.110995,You have such a fighting spirit and resilient.,You have such a fighting spirit and resilient.,admiration,happiness,moderate
+00:20:08.110995,00:20:09.110995,Tonight wasn't your night.,Tonight wasn't your night.,disappointment,sadness,mild
+00:20:09.110995,00:20:10.951995,But MasterChef was a springboard,But MasterChef was a springboard,hope,happiness,mild
+00:20:10.951995,00:20:13.750995,to catapult me into a culinary world full-time.,to catapult me into a culinary world full-time.,ambition,happiness,moderate
+00:20:13.750995,00:20:15.990995,"Before MasterChef, I was an attorney.","Before MasterChef, I was an attorney.",reminiscence,neutral,neutral
+00:20:15.990995,00:20:19.311995,"After MasterChef, I own and operate a bakery and cafe.","After MasterChef, I own and operate a bakery and cafe.",pride,happiness,mild
+00:20:19.311995,00:20:21.110995,How's this dish tonight gonna separate itself,How's this dish tonight gonna separate itself,curiosity,neutral,mild
+00:20:21.110995,00:20:21.951995,from the competition?,from the competition?,curiosity,neutral,neutral
+00:20:21.951995,00:20:23.631995,"So I'm making a chicken and dumplings,","So I'm making a chicken and dumplings,",anticipation,happiness,mild
+00:20:23.631995,00:20:24.471995,so we're elevating it.,so we're elevating it.,anticipation,happiness,mild
+00:20:24.471995,00:20:26.351995,We're doing some Parisian-style gnocchi.,We're doing some Parisian-style gnocchi.,anticipation,happiness,mild
+00:20:26.351995,00:20:27.191995,Love that.,Love that.,appreciation,happiness,mild
+00:20:27.191995,00:20:28.230995,With a chicken roulade,With a chicken roulade,anticipation,neutral,neutral
+00:20:28.230995,00:20:30.631995,stuffed with kale and shiitake mushrooms.,stuffed with kale and shiitake mushrooms.,interest,neutral,neutral
+00:20:30.651995,00:20:31.971995,"We'll still have some gravy on there,","We'll still have some gravy on there,",reassurance,happiness,mild
+00:20:31.971995,00:20:33.050995,but it won't be so smothered,but it won't be so smothered,relief,happiness,mild
+00:20:33.050995,00:20:35.251995,that you can't get that nice crisp out of the gnocchi.,that you can't get that nice crisp out of the gnocchi.,frustration,sadness,mild
+00:20:35.251995,00:20:37.610995,There was very little that ever fazed you,There was very little that ever fazed you,admiration,happiness,mild
+00:20:37.610995,00:20:38.610995,back in season nine.,back in season nine.,nostalgia,sadness,mild
+00:20:38.610995,00:20:40.531995,"Nothing's gonna faze me this time either, Chef.","Nothing's gonna faze me this time either, Chef.",confidence,happiness,moderate
+00:20:40.531995,00:20:41.450995,It's so good to see you back.,It's so good to see you back.,relief,happiness,moderate
+00:20:41.450995,00:20:42.290995,Good luck.,Good luck.,encouragement,happiness,mild
+00:20:42.290995,00:20:43.110995,All right.,All right.,acceptance,neutral,neutral
+00:20:43.110995,00:20:44.651995,Just 34 minutes remaining.,Just 34 minutes remaining.,anticipation,surprise,mild
+00:20:44.651995,00:20:45.971995,"Come on, let's keep it going.","Come on, let's keep it going.",encouragement,happiness,mild
+00:20:45.971995,00:20:46.811995,Woo!,Woo!,excitement,happiness,moderate
+00:20:47.851995,00:20:49.931995,"How's it taste, Deb?","How's it taste, Deb?",curiosity,neutral,mild
+00:20:49.931995,00:20:51.131995,Really good.,Really good.,satisfaction,happiness,mild
+00:20:51.131995,00:20:51.971995,"Right, how you feeling?","Right, how you feeling?",curiosity,neutral,neutral
+00:20:51.971995,00:20:52.811995,Good.,Good.,satisfaction,happiness,mild
+00:20:52.811995,00:20:55.531995,Doing a blue crab and mascarpone stuffed tortelloni.,Doing a blue crab and mascarpone stuffed tortelloni.,enthusiasm,happiness,mild
+00:20:55.531995,00:20:57.450995,It's got a lemon beurre blanc sauce.,It's got a lemon beurre blanc sauce.,interest,neutral,neutral
+00:20:57.450995,00:20:58.290995,This sounds amazing.,This sounds amazing.,enthusiasm,happiness,moderate
+00:20:58.290995,00:20:59.691995,Super complicated to pull off tonight,Super complicated to pull off tonight,frustration,sadness,moderate
+00:20:59.711995,00:21:00.830995,in less than 45 minutes.,in less than 45 minutes.,anticipation,neutral,neutral
+00:21:00.830995,00:21:02.351995,We were mortified when you left.,We were mortified when you left.,shame,sadness,intense
+00:21:02.351995,00:21:03.311995,That was a shock.,That was a shock.,astonishment,surprise,moderate
+00:21:03.311995,00:21:05.191995,"Last time I was here on season nine,","Last time I was here on season nine,",reminiscence,neutral,neutral
+00:21:05.191995,00:21:06.950995,I made a mistake that sent me home.,I made a mistake that sent me home.,regret,sadness,moderate
+00:21:06.950995,00:21:10.711995,"You can either take one person to go up against,","You can either take one person to go up against,",decision,neutral,neutral
+00:21:10.711995,00:21:14.311995,or you can save just yourself.,or you can save just yourself.,resignation,sadness,moderate
+00:21:14.311995,00:21:17.151995,I'm gonna choose to go head-to-head with Shanika.,I'm gonna choose to go head-to-head with Shanika.,determination,neutral,moderate
+00:21:17.151995,00:21:17.990995,I'm ready.,I'm ready.,readiness,neutral,neutral
+00:21:17.990995,00:21:18.950995,Wow.,Wow.,amazement,surprise,mild
+00:21:18.950995,00:21:19.990995,Oh my God.,Oh my God.,astonishment,surprise,moderate
+00:21:19.990995,00:21:21.751995,"Oh no, her cake fell over.","Oh no, her cake fell over.",dismay,sadness,moderate
+00:21:23.070995,00:21:26.790995,The person leaving the MasterChef kitchen is Emily.,The person leaving the MasterChef kitchen is Emily.,resignation,sadness,moderate
+00:21:26.790995,00:21:29.390995,That moment is something that I do think about often.,That moment is something that I do think about often.,nostalgia,sadness,mild
+00:21:30.091995,00:21:32.730995,Let's just say if given the opportunity to save myself,Let's just say if given the opportunity to save myself,self-preservation,fear,moderate
+00:21:32.730995,00:21:34.931995,"or try to send someone else home,","or try to send someone else home,",suspicion,fear,mild
+00:21:34.931995,00:21:36.411995,I will be saving myself.,I will be saving myself.,determination,happiness,moderate
+00:21:36.411995,00:21:38.531995,I was crushed when I let it slip,I was crushed when I let it slip,regret,sadness,intense
+00:21:38.531995,00:21:39.811995,through my fingers the first time.,through my fingers the first time.,regret,sadness,mild
+00:21:39.811995,00:21:41.330995,"So having a second opportunity,","So having a second opportunity,",hope,happiness,mild
+00:21:41.330995,00:21:43.651995,you can bet I'm not gonna make the same mistakes.,you can bet I'm not gonna make the same mistakes.,determination,happiness,moderate
+00:21:43.651995,00:21:44.971995,"Just over 30 minutes to go, good luck.","Just over 30 minutes to go, good luck.",encouragement,happiness,mild
+00:21:44.971995,00:21:45.811995,Thank you.,Thank you.,gratitude,happiness,mild
+00:21:47.131995,00:21:48.730995,"Hi, Shanika, welcome back.","Hi, Shanika, welcome back.",warmth,happiness,mild
+00:21:48.730995,00:21:49.570995,Joe.,Joe.,neutrality,neutral,neutral
+00:21:49.570995,00:21:50.390995,How are you doing?,How are you doing?,curiosity,neutral,neutral
+00:21:50.390995,00:21:51.230995,I'm doing good.,I'm doing good.,contentment,happiness,mild
+00:21:51.230995,00:21:52.050995,What are you making today?,What are you making today?,curiosity,neutral,mild
+00:21:52.050995,00:21:54.411995,I am making strawberry arancini.,I am making strawberry arancini.,interest,neutral,neutral
+00:21:54.411995,00:21:55.371995,Arancini?,Arancini?,curiosity,surprise,mild
+00:21:55.371995,00:21:56.490995,"Yeah, stuffed with a honey goat cheese.","Yeah, stuffed with a honey goat cheese.",contentment,happiness,mild
+00:21:56.490995,00:21:57.330995,A sweet arancini?,A sweet arancini?,curiosity,surprise,mild
+00:21:57.330995,00:21:58.371995,A sweet arancini.,A sweet arancini.,desire,happiness,mild
+00:21:58.390995,00:22:00.390995,Isn't there a lot of love between season nine?,Isn't there a lot of love between season nine?,curiosity,neutral,mild
+00:22:00.390995,00:22:02.510995,I have fond memories of that season.,I have fond memories of that season.,nostalgia,happiness,mild
+00:22:02.510995,00:22:03.351995,"It's love, hate.","It's love, hate.",conflict,neutral,moderate
+00:22:03.351995,00:22:04.830995,"It's love, hate.","It's love, hate.",conflict,neutral,moderate
+00:22:04.830995,00:22:05.830995,We love each other.,We love each other.,affection,happiness,moderate
+00:22:06.911995,00:22:07.950995,"You and her, maybe not so much.","You and her, maybe not so much.",doubt,sadness,mild
+00:22:07.950995,00:22:09.670995,Maybe not so much.,Maybe not so much.,doubt,neutral,mild
+00:22:09.670995,00:22:11.031995,"I battled Emily before,","I battled Emily before,",reminiscence,neutral,neutral
+00:22:11.031995,00:22:14.390995,and what got me through that is me staying 100% focused.,and what got me through that is me staying 100% focused.,determination,neutral,moderate
+00:22:14.390995,00:22:16.510995,"And tonight, I'm gonna take that same energy","And tonight, I'm gonna take that same energy",determination,happiness,moderate
+00:22:16.510995,00:22:20.070995,because getting this apron gets me one step closer,because getting this apron gets me one step closer,hope,happiness,mild
+00:22:20.070995,00:22:22.311995,to becoming one of the greatest female chefs,to becoming one of the greatest female chefs,aspiration,happiness,moderate
+00:22:22.311995,00:22:23.351995,of my generation.,of my generation.,neutrality,neutral,neutral
+00:22:23.351995,00:22:25.591995,So I am not going down without a fight.,So I am not going down without a fight.,defiance,anger,intense
+00:22:25.591995,00:22:28.110995,So you think sweet arancini is a good way to go here?,So you think sweet arancini is a good way to go here?,curiosity,neutral,mild
+00:22:28.851995,00:22:29.691995,"It's a little bit risky, no?","It's a little bit risky, no?",apprehension,fear,mild
+00:22:29.691995,00:22:32.570995,"It is very risky, but Joe, this is MasterChef season 12.","It is very risky, but Joe, this is MasterChef season 12.",apprehension,fear,moderate
+00:22:32.570995,00:22:33.851995,You're gonna go big or go home.,You're gonna go big or go home.,determination,happiness,moderate
+00:22:33.851995,00:22:34.691995,Excellent.,Excellent.,satisfaction,happiness,mild
+00:22:34.691995,00:22:35.851995,30 minutes down.,30 minutes down.,resignation,neutral,neutral
+00:22:35.851995,00:22:37.770995,Last 15 minutes remaining.,Last 15 minutes remaining.,urgency,fear,moderate
+00:22:37.770995,00:22:38.971995,"Come on, ladies.","Come on, ladies.",encouragement,happiness,mild
+00:22:38.971995,00:22:39.811995,Come on.,Come on.,impatience,anger,mild
+00:22:40.751995,00:22:42.251995,"Well, let me brown my butter.","Well, let me brown my butter.",amusement,happiness,mild
+00:22:42.251995,00:22:44.691995,So Lindsay's making a sort of chicken and dumpling dish.,So Lindsay's making a sort of chicken and dumpling dish.,curiosity,neutral,neutral
+00:22:44.691995,00:22:45.790995,That looks delicious.,That looks delicious.,desire,happiness,mild
+00:22:47.050995,00:22:47.890995,That's good.,That's good.,satisfaction,happiness,mild
+00:22:47.890995,00:22:50.811995,So Julia's gonna make this almond cake.,So Julia's gonna make this almond cake.,expectation,neutral,neutral
+00:22:50.811995,00:22:52.251995,"Yeah, out of these four women,","Yeah, out of these four women,",consideration,neutral,neutral
+00:22:52.251995,00:22:54.131995,Julia actually got the highest in season nine.,Julia actually got the highest in season nine.,pride,happiness,mild
+00:22:54.131995,00:22:55.330995,She came seventh.,She came seventh.,disappointment,sadness,mild
+00:22:55.330995,00:22:58.091995,The performance a few years back was extraordinary.,The performance a few years back was extraordinary.,admiration,happiness,moderate
+00:22:58.950995,00:23:02.390995,Emily is doing a hand-rolled tortellini.,Emily is doing a hand-rolled tortellini.,interest,neutral,neutral
+00:23:02.390995,00:23:04.631995,"Joe, can pasta be made that quickly?","Joe, can pasta be made that quickly?",doubt,surprise,mild
+00:23:04.631995,00:23:06.031995,"Yeah, you should rest the pasta a little bit more,","Yeah, you should rest the pasta a little bit more,",suggestion,neutral,mild
+00:23:06.031995,00:23:07.191995,"but look, Emily's not stupid.","but look, Emily's not stupid.",defensiveness,anger,mild
+00:23:07.191995,00:23:09.711995,So maybe she can accelerate the pasta process.,So maybe she can accelerate the pasta process.,hope,happiness,mild
+00:23:09.711995,00:23:11.411995,It's looking good.,It's looking good.,optimism,happiness,mild
+00:23:12.631995,00:23:14.191995,"All right, you gotta go in.","All right, you gotta go in.",encouragement,happiness,moderate
+00:23:14.191995,00:23:15.691995,"Shanika, she's doing her take","Shanika, she's doing her take",curiosity,neutral,neutral
+00:23:15.691995,00:23:17.351995,on arancini with strawberries.,on arancini with strawberries.,interest,surprise,mild
+00:23:17.351995,00:23:20.631995,"I mean, we know arancini comes from leftover risotto,","I mean, we know arancini comes from leftover risotto,",certainty,neutral,neutral
+00:23:20.631995,00:23:23.191995,"but to take a leap of faith and do a dessert,","but to take a leap of faith and do a dessert,",anticipation,surprise,moderate
+00:23:23.191995,00:23:24.031995,big risk.,big risk.,apprehension,fear,moderate
+00:23:24.031995,00:23:25.110995,It's one of those tricky dishes.,It's one of those tricky dishes.,wariness,fear,mild
+00:23:25.110995,00:23:25.950995,There.,There.,neutrality,neutral,neutral
+00:23:26.890995,00:23:29.230995,"Finish strong, finish strong!","Finish strong, finish strong!",motivation,happiness,intense
+00:23:30.170995,00:23:31.811995,I'm just waiting on this cake.,I'm just waiting on this cake.,impatience,neutral,mild
+00:23:31.811995,00:23:33.811995,Julia's cake is not out of the oven yet.,Julia's cake is not out of the oven yet.,concern,fear,mild
+00:23:33.811995,00:23:36.010995,We've got just over six minutes to go.,We've got just over six minutes to go.,urgency,fear,moderate
+00:23:36.010995,00:23:37.531995,How do you fast track a cake?,How do you fast track a cake?,frustration,anger,mild
+00:23:37.531995,00:23:38.570995,"You don't, you can't.","You don't, you can't.",resignation,sadness,mild
+00:23:39.531995,00:23:40.811995,"Come on, man.","Come on, man.",exasperation,anger,mild
+00:23:40.811995,00:23:42.170995,This is gonna go down for a while.,This is gonna go down for a while.,resignation,sadness,mild
+00:23:42.170995,00:23:44.770995,And you know cakes need time to rest.,And you know cakes need time to rest.,acceptance,neutral,neutral
+00:23:44.770995,00:23:46.290995,That's extremely important.,That's extremely important.,emphasis,neutral,neutral
+00:23:47.290995,00:23:49.790995,He's gonna be the death of me.,He's gonna be the death of me.,exasperation,anger,moderate
+00:23:56.450995,00:23:58.050995,Julia's cake is not out of the oven yet.,Julia's cake is not out of the oven yet.,expectation,neutral,neutral
+00:23:58.050995,00:24:00.651995,And you know cakes need time to rest.,And you know cakes need time to rest.,patience,neutral,neutral
+00:24:00.651995,00:24:01.770995,How do you fast track a cake?,How do you fast track a cake?,curiosity,neutral,neutral
+00:24:01.770995,00:24:03.450995,"You don't, you can't.","You don't, you can't.",resignation,sadness,moderate
+00:24:03.450995,00:24:04.811995,He's gonna be the death of me.,He's gonna be the death of me.,exasperation,anger,moderate
+00:24:04.811995,00:24:07.050995,This is gonna go down for a while.,This is gonna go down for a while.,resignation,sadness,mild
+00:24:07.050995,00:24:08.450995,Three and a half minutes remaining.,Three and a half minutes remaining.,anticipation,surprise,mild
+00:24:08.450995,00:24:09.651995,"Come on, keep it going.","Come on, keep it going.",encouragement,happiness,mild
+00:24:09.317982,00:24:11.957982,♪♪♪,♪♪♪,neutrality,neutral,neutral
+00:24:11.957982,00:24:14.757982,Who doesn't love some fried chicken skin?,Who doesn't love some fried chicken skin?,enthusiasm,happiness,mild
+00:24:14.757982,00:24:16.257982,Gina's cake's out.,Gina's cake's out.,anticipation,surprise,mild
+00:24:16.257982,00:24:18.257982,Cake is done.,Cake is done.,satisfaction,happiness,mild
+00:24:18.257982,00:24:19.257982,Beautiful.,Beautiful.,admiration,happiness,mild
+00:24:19.257982,00:24:20.797982,Thank God.,Thank God.,relief,happiness,moderate
+00:24:20.797982,00:24:22.297982,60 seconds remaining.,60 seconds remaining.,urgency,fear,moderate
+00:24:22.297982,00:24:23.297982,One minute.,One minute.,anticipation,neutral,neutral
+00:24:23.297982,00:24:32.276982,-♪♪♪,-♪♪♪,neutrality,neutral,neutral
+00:24:32.276982,00:24:37.276982,"10, 9, 8, 7, 6,","10, 9, 8, 7, 6,",anticipation,surprise,moderate
+00:24:37.276982,00:24:41.276982,"5, 4, 3, 2, 1.","5, 4, 3, 2, 1.",anticipation,surprise,mild
+00:24:41.276982,00:24:43.276982,"So, well done.","So, well done.",appreciation,happiness,mild
+00:24:43.276982,00:24:48.756982,♪♪♪♪,♪♪♪♪,neutrality,neutral,neutral
+00:24:48.756982,00:24:52.756982,Now it's time to see how the Season 9 showdown shakes out.,Now it's time to see how the Season 9 showdown shakes out.,anticipation,surprise,mild
+00:24:52.756982,00:24:54.256982,"Go, go, go!","Go, go, go!",excitement,happiness,intense
+00:24:54.256982,00:24:57.096982,This is probably going to be the most competitive season,This is probably going to be the most competitive season,anticipation,happiness,moderate
+00:24:57.096982,00:24:58.797982,in the history of MasterChef,in the history of MasterChef,anticipation,neutral,neutral
+00:24:58.797982,00:25:01.276982,because everybody has something to prove.,because everybody has something to prove.,insecurity,fear,moderate
+00:25:02.276982,00:25:03.276982,"Yay, Lindsay!","Yay, Lindsay!",excitement,happiness,moderate
+00:25:03.276982,00:25:04.276982,Beautiful!,Beautiful!,admiration,happiness,mild
+00:25:04.276982,00:25:07.276982,♪♪♪♪,♪♪♪♪,neutrality,neutral,neutral
+00:25:07.276982,00:25:09.276982,"Okay, Lindsay, please step forward.","Okay, Lindsay, please step forward.",anticipation,neutral,neutral
+00:25:09.276982,00:25:12.276982,♪♪♪♪,♪♪♪♪,neutrality,neutral,neutral
+00:25:12.276982,00:25:14.276982,"So, this is a take on a chicken and dumpling.","So, this is a take on a chicken and dumpling.",curiosity,neutral,neutral
+00:25:14.276982,00:25:16.276982,"So, I've got some Parisian-style gnocchi","So, I've got some Parisian-style gnocchi",anticipation,happiness,mild
+00:25:16.276982,00:25:19.297982,with a chicken roulade and pan gravy.,with a chicken roulade and pan gravy.,anticipation,happiness,mild
+00:25:19.297982,00:25:22.297982,♪♪♪♪,♪♪♪♪,neutrality,neutral,neutral
+00:25:22.297982,00:25:23.297982,And the pan sauce is a roux?,And the pan sauce is a roux?,curiosity,neutral,mild
+00:25:23.297982,00:25:26.297982,"Pan sauce is a roux, yes.","Pan sauce is a roux, yes.",certainty,neutral,neutral
+00:25:26.297982,00:25:28.297982,"When you're cooking out a roux base,","When you're cooking out a roux base,",focus,neutral,neutral
+00:25:28.297982,00:25:30.297982,it takes time for that flour to disappear.,it takes time for that flour to disappear.,patience,neutral,mild
+00:25:30.317982,00:25:32.317982,"And I've got a little bit of floury taste,","And I've got a little bit of floury taste,",disappointment,disgust,mild
+00:25:32.317982,00:25:33.317982,"but dumplings, exquisite.","but dumplings, exquisite.",admiration,happiness,mild
+00:25:33.317982,00:25:36.317982,"They're crisp on the outside, light and fluffy in the middle.","They're crisp on the outside, light and fluffy in the middle.",appreciation,happiness,mild
+00:25:36.317982,00:25:38.317982,"To accomplish that in 45 minutes, it's hard to believe.","To accomplish that in 45 minutes, it's hard to believe.",skepticism,surprise,moderate
+00:25:38.317982,00:25:39.317982,You got to push yourself and go big.,You got to push yourself and go big.,motivation,happiness,moderate
+00:25:39.317982,00:25:41.317982,This is not regular MasterChef.,This is not regular MasterChef.,expectation,surprise,mild
+00:25:41.317982,00:25:42.317982,We've all been here before.,We've all been here before.,resignation,neutral,mild
+00:25:42.317982,00:25:44.317982,"We got to step our game up, every one of us,","We got to step our game up, every one of us,",determination,happiness,moderate
+00:25:44.317982,00:25:45.317982,if we want to go on.,if we want to go on.,uncertainty,neutral,mild
+00:25:45.317982,00:25:46.317982,You are exactly right.,You are exactly right.,validation,happiness,mild
+00:25:46.317982,00:25:48.317982,"You know, Lindsay, this dish has a lot of flavor.","You know, Lindsay, this dish has a lot of flavor.",appreciation,happiness,mild
+00:25:48.317982,00:25:51.317982,It's rich and it's rustic and it's well-executed.,It's rich and it's rustic and it's well-executed.,appreciation,happiness,mild
+00:25:51.317982,00:25:52.317982,Good job.,Good job.,appreciation,happiness,mild
+00:25:52.317982,00:25:53.317982,"Thanks, Chef.","Thanks, Chef.",gratitude,happiness,mild
+00:25:53.317982,00:25:54.317982,"Thanks, Lindsay.","Thanks, Lindsay.",gratitude,happiness,mild
+00:25:54.317982,00:25:55.317982,"Thank you, Lindsay.","Thank you, Lindsay.",gratitude,happiness,mild
+00:25:55.317982,00:25:58.317982,"Miss Julia, can you please bring up your dish?","Miss Julia, can you please bring up your dish?",politeness,neutral,neutral
+00:25:58.336982,00:26:01.336982,"When I baked for you, it was an Italian almond cake","When I baked for you, it was an Italian almond cake",nostalgia,happiness,mild
+00:26:01.336982,00:26:03.336982,"with an espresso mascarpone mousse,","with an espresso mascarpone mousse,",anticipation,happiness,mild
+00:26:03.336982,00:26:07.336982,"some Pizzarono braised cherries, and some almond glass.","some Pizzarono braised cherries, and some almond glass.",curiosity,neutral,neutral
+00:26:07.336982,00:26:10.336982,Why dessert when you're up against,Why dessert when you're up against,confusion,neutral,mild
+00:26:10.336982,00:26:12.336982,three very strong ladies,three very strong ladies,admiration,happiness,mild
+00:26:12.336982,00:26:14.336982,and you've only had 45 minutes?,and you've only had 45 minutes?,skepticism,surprise,mild
+00:26:14.336982,00:26:16.336982,Not a lot of people bake here.,Not a lot of people bake here.,indifference,neutral,neutral
+00:26:16.336982,00:26:18.337982,So I don't mind having the challenge,So I don't mind having the challenge,acceptance,neutral,mild
+00:26:18.337982,00:26:21.337982,and I want to let them know that I can get this done in 45.,and I want to let them know that I can get this done in 45.,confidence,happiness,mild
+00:26:21.337982,00:26:24.337982,So maybe they would be a little nervous.,So maybe they would be a little nervous.,nervousness,fear,mild
+00:26:24.356982,00:26:26.356982,"I like the choices that you made,","I like the choices that you made,",appreciation,happiness,mild
+00:26:26.356982,00:26:28.356982,thinking about how it's going to be composed.,thinking about how it's going to be composed.,contemplation,neutral,mild
+00:26:28.356982,00:26:31.356982,"You have a creamy element, you have something that's tart.","You have a creamy element, you have something that's tart.",curiosity,neutral,neutral
+00:26:31.356982,00:26:33.356982,I like the flavor a lot.,I like the flavor a lot.,enjoyment,happiness,moderate
+00:26:33.356982,00:26:35.356982,Reminds me of my childhood growing up.,Reminds me of my childhood growing up.,nostalgia,happiness,mild
+00:26:35.356982,00:26:36.356982,"My question, I ask myself,","My question, I ask myself,",reflection,neutral,mild
+00:26:36.356982,00:26:38.356982,is this enough to play at this level?,is this enough to play at this level?,uncertainty,fear,mild
+00:26:38.356982,00:26:40.356982,"The dish is good, but the big question is,","The dish is good, but the big question is,",uncertainty,neutral,mild
+00:26:40.356982,00:26:41.356982,is it good enough?,is it good enough?,doubt,fear,mild
+00:26:41.356982,00:26:43.356982,It's not your average Caesar.,It's not your average Caesar.,curiosity,surprise,mild
+00:26:43.356982,00:26:45.356982,It's not your average Caesar.,It's not your average Caesar.,curiosity,surprise,mild
+00:26:45.356982,00:26:47.356982,It's not your average Caesar.,It's not your average Caesar.,intrigue,surprise,mild
+00:26:47.356982,00:26:49.356982,It's not your average Caesar.,It's not your average Caesar.,curiosity,surprise,mild
+00:26:49.356982,00:26:51.356982,It's not your average Caesar.,It's not your average Caesar.,curiosity,surprise,mild
+00:26:51.356982,00:26:53.356982,It's not your average Caesar.,It's not your average Caesar.,curiosity,surprise,mild
+00:26:53.376982,00:26:55.376982,It's not your average Caesar.,It's not your average Caesar.,curiosity,surprise,mild
+00:26:55.376982,00:26:56.376982,Thank you.,Thank you.,gratitude,happiness,mild
+00:26:56.376982,00:26:57.376982,Thank you.,Thank you.,gratitude,happiness,mild
+00:26:57.376982,00:26:59.376982,"Next up, Emily, please.","Next up, Emily, please.",anticipation,neutral,mild
+00:27:02.376982,00:27:05.376982,It's a floured crab and mascarpone tortellini,It's a floured crab and mascarpone tortellini,neutrality,neutral,neutral
+00:27:05.376982,00:27:08.376982,in a lemon beurre blanc with seasoned crab salad.,in a lemon beurre blanc with seasoned crab salad.,anticipation,neutral,neutral
+00:27:08.376982,00:27:10.376982,"Emily, visually it looks beautiful,","Emily, visually it looks beautiful,",admiration,happiness,mild
+00:27:10.376982,00:27:13.376982,"but big risk making pasta, giving it time to rest.","but big risk making pasta, giving it time to rest.",apprehension,fear,moderate
+00:27:13.376982,00:27:15.376982,You started rolling that 20 minutes in.,You started rolling that 20 minutes in.,accusation,anger,mild
+00:27:16.376982,00:27:17.376982,What's in the filling?,What's in the filling?,curiosity,neutral,mild
+00:27:17.376982,00:27:19.376982,"It is crab and mascarpone cheese,","It is crab and mascarpone cheese,",description,neutral,neutral
+00:27:19.376982,00:27:21.376982,some shallots and chive.,some shallots and chive.,neutrality,neutral,neutral
+00:27:24.356982,00:27:26.376982,Pasta beautifully manipulated.,Pasta beautifully manipulated.,admiration,happiness,mild
+00:27:26.376982,00:27:28.376982,Just be careful when you add that mascarpone cheese.,Just be careful when you add that mascarpone cheese.,caution,fear,mild
+00:27:28.376982,00:27:30.376982,"It's distracting from the actual flavor of the crab,","It's distracting from the actual flavor of the crab,",annoyance,disgust,mild
+00:27:30.376982,00:27:32.376982,"so it sweetens everything up,","so it sweetens everything up,",appreciation,happiness,mild
+00:27:32.376982,00:27:34.376982,but the dish oozes precision,but the dish oozes precision,admiration,happiness,moderate
+00:27:34.376982,00:27:36.376982,and gives us all a stern reminder,and gives us all a stern reminder,warning,fear,mild
+00:27:36.376982,00:27:38.376982,how early you left this competition.,how early you left this competition.,disappointment,sadness,mild
+00:27:38.376982,00:27:40.376982,But what you have here is truly elegant.,But what you have here is truly elegant.,admiration,happiness,mild
+00:27:40.376982,00:27:41.376982,The flavors are clear.,The flavors are clear.,satisfaction,happiness,mild
+00:27:41.376982,00:27:42.376982,They're clean and robust.,They're clean and robust.,satisfaction,happiness,mild
+00:27:42.376982,00:27:43.376982,Thank you.,Thank you.,gratitude,happiness,mild
+00:27:43.376982,00:27:46.376982,This is the kind of dish that perhaps could get you,This is the kind of dish that perhaps could get you,anticipation,surprise,mild
+00:27:46.376982,00:27:48.376982,to compete with the best of the best.,to compete with the best of the best.,ambition,happiness,moderate
+00:27:48.376982,00:27:49.376982,Thank you.,Thank you.,gratitude,happiness,mild
+00:27:49.376982,00:27:50.376982,Thanks.,Thanks.,gratitude,happiness,mild
+00:27:50.376982,00:27:52.376982,"Shanika, please bring us your dish to try.","Shanika, please bring us your dish to try.",expectation,neutral,neutral
+00:27:53.376982,00:27:54.376982,Thank you.,Thank you.,gratitude,happiness,mild
+00:27:56.376982,00:27:58.376982,I have here for you guys a strawberry arancini,I have here for you guys a strawberry arancini,anticipation,happiness,mild
+00:27:58.376982,00:28:00.376982,"with a honey goat cheese filling,","with a honey goat cheese filling,",anticipation,happiness,mild
+00:28:00.376982,00:28:02.376982,strawberry balsamic syrup reduction.,strawberry balsamic syrup reduction.,neutrality,neutral,neutral
+00:28:02.376982,00:28:04.376982,I hope it tastes better than it looks,I hope it tastes better than it looks,doubt,disgust,mild
+00:28:04.376982,00:28:07.376982,because it doesn't look that appetizing as a dessert.,because it doesn't look that appetizing as a dessert.,disinterest,disgust,mild
+00:28:07.376982,00:28:08.376982,Heard you.,Heard you.,acknowledgment,neutral,neutral
+00:28:10.376982,00:28:12.376982,"But I just hope that you like this, Joe.","But I just hope that you like this, Joe.",hope,happiness,mild
+00:28:19.376982,00:28:20.376982,Mmm.,Mmm.,contemplation,neutral,neutral
+00:28:20.376982,00:28:22.376982,That's a curve ball for you.,That's a curve ball for you.,surprise,surprise,moderate
+00:28:22.397982,00:28:23.397982,Yeah.,Yeah.,agreement,neutral,neutral
+00:28:23.397982,00:28:25.396982,My palate's bouncing all over the place.,My palate's bouncing all over the place.,confusion,surprise,moderate
+00:28:25.396982,00:28:26.396982,"What do you think, Shanika?","What do you think, Shanika?",curiosity,neutral,mild
+00:28:26.396982,00:28:28.396982,Do you think I like it or I hate it?,Do you think I like it or I hate it?,uncertainty,neutral,mild
+00:28:38.396982,00:28:39.396982,"What do you think, Shanika?","What do you think, Shanika?",curiosity,neutral,mild
+00:28:39.396982,00:28:41.396982,Do you think I like it or I hate it?,Do you think I like it or I hate it?,uncertainty,neutral,mild
+00:28:43.396982,00:28:45.396982,I think you might like it.,I think you might like it.,hope,happiness,mild
+00:28:46.396982,00:28:48.396982,This dish is incredible.,This dish is incredible.,admiration,happiness,moderate
+00:28:48.396982,00:28:50.396982,"Like, the rice is perfectly cooked.","Like, the rice is perfectly cooked.",satisfaction,happiness,mild
+00:28:50.396982,00:28:51.396982,The flavors are balanced.,The flavors are balanced.,satisfaction,happiness,mild
+00:28:51.417982,00:28:53.417982,"The sauce is a little excessive,","The sauce is a little excessive,",criticism,disgust,mild
+00:28:53.417982,00:28:55.417982,"but the rice ball itself, top-notch.","but the rice ball itself, top-notch.",appreciation,happiness,mild
+00:28:55.417982,00:28:57.417982,Is it a little too sweet on some notes?,Is it a little too sweet on some notes?,doubt,neutral,mild
+00:28:57.417982,00:28:59.417982,"Yeah, but there's a good acidity,","Yeah, but there's a good acidity,",appreciation,happiness,mild
+00:28:59.417982,00:29:00.417982,and that's helping a lot.,and that's helping a lot.,relief,happiness,mild
+00:29:00.417982,00:29:01.417982,"Thank you, Chef.","Thank you, Chef.",gratitude,happiness,mild
+00:29:01.417982,00:29:04.417982,"I don't know if it is as good as Joe and Neron make out,","I don't know if it is as good as Joe and Neron make out,",doubt,neutral,mild
+00:29:04.417982,00:29:06.417982,"but it's not supposed to work,","but it's not supposed to work,",doubt,sadness,mild
+00:29:06.417982,00:29:09.417982,"and bizarrely, it actually tastes quite nice.","and bizarrely, it actually tastes quite nice.",surprise,surprise,mild
+00:29:09.417982,00:29:10.417982,"Thank you, Chef.","Thank you, Chef.",gratitude,happiness,mild
+00:29:10.417982,00:29:11.417982,Thank you.,Thank you.,gratitude,happiness,mild
+00:29:12.417982,00:29:14.417982,"Ladies, please give us a moment.","Ladies, please give us a moment.",politeness,neutral,neutral
+00:29:14.417982,00:29:15.417982,We have a lot to discuss.,We have a lot to discuss.,anticipation,neutral,mild
+00:29:15.417982,00:29:17.417982,"Um, this is gonna be very tough.","Um, this is gonna be very tough.",apprehension,fear,moderate
+00:29:17.417982,00:29:19.417982,This is getting real.,This is getting real.,anticipation,surprise,moderate
+00:29:19.436982,00:29:20.436982,"Is that a fluke, Shanika's?","Is that a fluke, Shanika's?",doubt,surprise,mild
+00:29:20.436982,00:29:22.436982,I don't know if she just got lucky.,I don't know if she just got lucky.,uncertainty,neutral,mild
+00:29:22.436982,00:29:23.436982,I have no idea.,I have no idea.,confusion,neutral,mild
+00:29:23.436982,00:29:25.436982,Lindsay took a risk with those dumplings.,Lindsay took a risk with those dumplings.,uncertainty,fear,mild
+00:29:25.436982,00:29:26.436982,It actually tasted quite decent.,It actually tasted quite decent.,satisfaction,happiness,mild
+00:29:26.436982,00:29:27.436982,"That was quite good, yeah.","That was quite good, yeah.",satisfaction,happiness,mild
+00:29:27.436982,00:29:29.436982,Julia's cake was a very bold move,Julia's cake was a very bold move,admiration,happiness,moderate
+00:29:29.436982,00:29:31.436982,to put that dish up for an apron.,to put that dish up for an apron.,determination,neutral,neutral
+00:29:35.436982,00:29:38.436982,"So the first apron, this is a chance for redemption.","So the first apron, this is a chance for redemption.",hope,happiness,moderate
+00:29:38.436982,00:29:40.436982,It's a chance to right a wrong.,It's a chance to right a wrong.,hope,happiness,mild
+00:29:41.436982,00:29:43.436982,And that apron goes to...,And that apron goes to...,anticipation,surprise,moderate
+00:29:43.436982,00:29:44.436982,Emily.,Emily.,neutrality,neutral,neutral
+00:29:44.436982,00:29:45.436982,Great job.,Great job.,appreciation,happiness,mild
+00:29:46.436982,00:29:47.436982,This is for you.,This is for you.,generosity,happiness,mild
+00:29:47.457982,00:29:49.457982,I hope you can take this,I hope you can take this,hope,happiness,mild
+00:29:49.457982,00:29:51.457982,"and learn from all the mistakes you made before, all right?","and learn from all the mistakes you made before, all right?",encouragement,happiness,mild
+00:29:51.457982,00:29:52.457982,I will.,I will.,determination,happiness,mild
+00:29:52.457982,00:29:53.457982,Okay?,Okay?,uncertainty,neutral,mild
+00:29:53.457982,00:29:54.457982,I promise.,I promise.,commitment,neutral,mild
+00:29:54.457982,00:29:55.457982,"Oh, my God.","Oh, my God.",shock,surprise,moderate
+00:29:56.457982,00:29:58.457982,We have one more apron for this group.,We have one more apron for this group.,expectation,neutral,neutral
+00:29:58.457982,00:30:00.457982,Wasn't easy.,Wasn't easy.,struggle,sadness,mild
+00:30:00.457982,00:30:01.457982,The good news is,The good news is,hope,happiness,mild
+00:30:01.457982,00:30:04.457982,that the chef that will be moving forward,that the chef that will be moving forward,anticipation,surprise,mild
+00:30:04.457982,00:30:07.457982,has definitely redeemed herself since Season 9.,has definitely redeemed herself since Season 9.,approval,happiness,mild
+00:30:07.457982,00:30:10.457982,"The bad news is that, Shanika,","The bad news is that, Shanika,",apprehension,fear,mild
+00:30:10.457982,00:30:13.457982,you're gonna have to find a way to get along with Emily.,you're gonna have to find a way to get along with Emily.,insistence,neutral,moderate
+00:30:13.477982,00:30:15.477982,Come get your apron.,Come get your apron.,invitation,neutral,neutral
+00:30:17.477982,00:30:18.477982,"Thank you, chefs.","Thank you, chefs.",gratitude,happiness,mild
+00:30:18.477982,00:30:20.477982,Emily and I have an apron.,Emily and I have an apron.,contentment,happiness,mild
+00:30:20.477982,00:30:23.477982,That means this fight is not over.,That means this fight is not over.,determination,anger,moderate
+00:30:31.477982,00:30:33.477982,Getting this apron is that validation,Getting this apron is that validation,validation,happiness,moderate
+00:30:33.477982,00:30:35.477982,in saying I was eliminated too early.,in saying I was eliminated too early.,resentment,anger,mild
+00:30:35.477982,00:30:38.477982,So now I'm bringing back what I left on the table and more.,So now I'm bringing back what I left on the table and more.,determination,happiness,moderate
+00:30:38.477982,00:30:39.477982,I'm so ready.,I'm so ready.,anticipation,happiness,moderate
+00:30:39.477982,00:30:40.477982,Congrats.,Congrats.,congratulation,happiness,mild
+00:30:40.477982,00:30:41.477982,"Thank you, Lindsay.","Thank you, Lindsay.",gratitude,happiness,mild
+00:30:41.496982,00:30:43.496982,"Listen, it's not the desired outcome,","Listen, it's not the desired outcome,",disappointment,sadness,mild
+00:30:43.496982,00:30:46.496982,but I'm leaving MasterChef with a great sense of pride.,but I'm leaving MasterChef with a great sense of pride.,pride,happiness,moderate
+00:30:46.496982,00:30:48.496982,"I went out there, I killed it,","I went out there, I killed it,",pride,happiness,moderate
+00:30:48.496982,00:30:51.496982,so I walk away with my head held high.,so I walk away with my head held high.,pride,happiness,moderate
+00:30:54.496982,00:30:55.496982,Thank you very much.,Thank you very much.,gratitude,happiness,mild
+00:30:55.496982,00:30:56.496982,Ready for the next battle?,Ready for the next battle?,anticipation,surprise,mild
+00:30:56.496982,00:30:57.496982,"Yes, chef.","Yes, chef.",respect,neutral,neutral
+00:30:57.496982,00:30:58.496982,"Yes, chef.","Yes, chef.",respect,neutral,neutral
+00:30:58.496982,00:31:00.496982,"Ruta, Season 10, how does it feel to be back here?","Ruta, Season 10, how does it feel to be back here?",curiosity,neutral,neutral
+00:31:00.496982,00:31:01.496982,It feels amazing.,It feels amazing.,elation,happiness,intense
+00:31:01.496982,00:31:03.496982,Gotta show you what I can do now.,Gotta show you what I can do now.,determination,happiness,moderate
+00:31:03.496982,00:31:04.496982,"Amanda, Season 6,","Amanda, Season 6,",neutrality,neutral,neutral
+00:31:04.496982,00:31:06.496982,I know that you have your family here cheering you on.,I know that you have your family here cheering you on.,support,happiness,mild
+00:31:06.496982,00:31:08.496982,"Lexi, Season 11, phenomenal.","Lexi, Season 11, phenomenal.",admiration,happiness,moderate
+00:31:08.496982,00:31:09.496982,Thank you.,Thank you.,gratitude,happiness,mild
+00:31:09.517982,00:31:11.517982,"And lastly, Christian, Season 5,","And lastly, Christian, Season 5,",anticipation,neutral,mild
+00:31:11.517982,00:31:12.517982,you're a super confident guy.,you're a super confident guy.,admiration,happiness,mild
+00:31:12.517982,00:31:14.517982,Do you have any doubts tonight,Do you have any doubts tonight,curiosity,neutral,neutral
+00:31:14.517982,00:31:17.517982,looking at these cooks left and right of you?,looking at these cooks left and right of you?,curiosity,neutral,mild
+00:31:17.517982,00:31:18.517982,Hell no.,Hell no.,rejection,anger,moderate
+00:31:20.517982,00:31:21.517982,"Right, you guys ready?","Right, you guys ready?",anticipation,surprise,mild
+00:31:21.517982,00:31:22.517982,"Yes, chef.","Yes, chef.",respect,neutral,neutral
+00:31:22.517982,00:31:23.517982,45 minutes.,45 minutes.,anticipation,neutral,neutral
+00:31:23.517982,00:31:26.517982,Your time starts now.,Your time starts now.,anticipation,surprise,mild
+00:31:26.537982,00:31:28.537982,Whoo!,Whoo!,excitement,happiness,moderate
+00:31:36.537982,00:31:37.537982,Thank you.,Thank you.,gratitude,happiness,mild
+00:31:37.537982,00:31:39.537982,"Right, young lady, welcome back.","Right, young lady, welcome back.",warmth,happiness,mild
+00:31:39.537982,00:31:40.537982,Thank you so much.,Thank you so much.,gratitude,happiness,mild
+00:31:40.537982,00:31:41.537982,"Oh, my goodness me.","Oh, my goodness me.",astonishment,surprise,mild
+00:31:41.537982,00:31:42.537982,I still have nightmares,I still have nightmares,distress,fear,moderate
+00:31:42.537982,00:31:44.537982,on the last time you left this competition.,on the last time you left this competition.,reminiscence,neutral,neutral
+00:31:44.537982,00:31:47.537982,"On Season 6, I went home way too early.","On Season 6, I went home way too early.",regret,sadness,moderate
+00:31:47.537982,00:31:48.537982,My cake was raw.,My cake was raw.,disappointment,sadness,moderate
+00:31:48.537982,00:31:49.537982,That's raw.,That's raw.,disapproval,disgust,mild
+00:31:49.537982,00:31:50.537982,I know.,I know.,certainty,neutral,neutral
+00:31:50.537982,00:31:51.537982,Tell us about the dish.,Tell us about the dish.,curiosity,neutral,mild
+00:31:51.537982,00:31:52.537982,What are you making?,What are you making?,curiosity,neutral,mild
+00:31:52.537982,00:31:55.537982,I'm making a za'atar olive oil cake.,I'm making a za'atar olive oil cake.,enthusiasm,happiness,mild
+00:31:55.556982,00:31:57.556982,Another cake of all nights.,Another cake of all nights.,resignation,sadness,mild
+00:31:57.556982,00:31:58.556982,Why a cake?,Why a cake?,curiosity,neutral,mild
+00:31:58.556982,00:31:59.556982,"I had a bakery, chef,","I had a bakery, chef,",nostalgia,sadness,mild
+00:31:59.556982,00:32:01.556982,and I've been able to bake thousands of cakes,and I've been able to bake thousands of cakes,pride,happiness,moderate
+00:32:01.556982,00:32:04.556982,since I really make my name as a cake baker.,since I really make my name as a cake baker.,pride,happiness,mild
+00:32:04.556982,00:32:06.556982,We're so glad to have you back.,We're so glad to have you back.,relief,happiness,moderate
+00:32:06.556982,00:32:07.556982,"Thank you so much, chef.","Thank you so much, chef.",gratitude,happiness,moderate
+00:32:07.556982,00:32:08.556982,Good luck.,Good luck.,encouragement,happiness,mild
+00:32:08.556982,00:32:09.556982,Let's go.,Let's go.,readiness,happiness,mild
+00:32:09.556982,00:32:10.556982,Who thought?,Who thought?,curiosity,neutral,neutral
+00:32:10.556982,00:32:11.556982,What do you got going on tonight?,What do you got going on tonight?,curiosity,neutral,neutral
+00:32:12.423991,00:32:13.923991,"You know, I'm about to swag-drip this food.","You know, I'm about to swag-drip this food.",excitement,happiness,moderate
+00:32:13.923991,00:32:15.923991,"Look, I'm old. What is swag-drip?","Look, I'm old. What is swag-drip?",curiosity,surprise,mild
+00:32:15.923991,00:32:17.423991,A lot of style.,A lot of style.,admiration,happiness,mild
+00:32:17.423991,00:32:20.423991,"Oh, like style, orderly, swag-drip.","Oh, like style, orderly, swag-drip.",admiration,happiness,mild
+00:32:20.423991,00:32:22.423991,"After MasterChef Season 10,","After MasterChef Season 10,",anticipation,neutral,neutral
+00:32:22.423991,00:32:24.423991,I didn't just go back to being a teacher.,I didn't just go back to being a teacher.,defensiveness,anger,mild
+00:32:24.423991,00:32:27.423991,"I've been in the kitchen, and now I'm a private chef,","I've been in the kitchen, and now I'm a private chef,",pride,happiness,mild
+00:32:27.423991,00:32:30.923991,and I want the judges to see how I've elevated my palate,and I want the judges to see how I've elevated my palate,pride,happiness,moderate
+00:32:30.923991,00:32:32.423991,throughout the last three years.,throughout the last three years.,reflection,neutral,neutral
+00:32:32.423991,00:32:34.423991,"Now, this dish, talk to me a little bit about it.","Now, this dish, talk to me a little bit about it.",curiosity,neutral,mild
+00:32:34.423991,00:32:36.423991,"It's a shrimp burger. It's encrusted in panko,","It's a shrimp burger. It's encrusted in panko,",description,neutral,neutral
+00:32:36.423991,00:32:38.423991,"so we're gonna have that crunch, that crunch that you need.","so we're gonna have that crunch, that crunch that you need.",anticipation,happiness,mild
+00:32:38.423991,00:32:39.923991,"And I like that. Yes, sir.","And I like that. Yes, sir.",approval,happiness,mild
+00:32:39.923991,00:32:41.423991,"All right, keep on it, buddy.","All right, keep on it, buddy.",encouragement,happiness,mild
+00:32:41.923991,00:32:43.923991,"Go, Lexi! Yeah.","Go, Lexi! Yeah.",encouragement,happiness,moderate
+00:32:43.923991,00:32:45.423991,Lexi. Yes.,Lexi. Yes.,acceptance,neutral,neutral
+00:32:45.423991,00:32:46.923991,Tell me about the dish. What are you making?,Tell me about the dish. What are you making?,curiosity,neutral,mild
+00:32:46.923991,00:32:49.423991,"I have pan-seared scallops with fried calamari,","I have pan-seared scallops with fried calamari,",anticipation,happiness,mild
+00:32:49.423991,00:32:51.423991,"an herb salad, and a garlic cream sauce.","an herb salad, and a garlic cream sauce.",anticipation,happiness,mild
+00:32:51.423991,00:32:53.423991,Wow. You didn't even touch any of those ingredients,Wow. You didn't even touch any of those ingredients,disbelief,surprise,moderate
+00:32:53.423991,00:32:54.923991,"last time around. No, I did not.","last time around. No, I did not.",denial,neutral,neutral
+00:32:54.923991,00:32:56.423991,I was too scared to.,I was too scared to.,anxiety,fear,moderate
+00:32:56.423991,00:32:58.923991,"When I was here last, I was definitely an amateur cook.","When I was here last, I was definitely an amateur cook.",reminiscence,neutral,neutral
+00:32:58.923991,00:33:00.423991,I was cooking on a budget.,I was cooking on a budget.,restraint,neutral,neutral
+00:33:00.423991,00:33:02.923991,"My budget's like $40 a week for groceries, which is...","My budget's like $40 a week for groceries, which is...",resignation,sadness,mild
+00:33:02.923991,00:33:04.423991,A week? Yeah.,A week? Yeah.,acceptance,neutral,neutral
+00:33:04.423991,00:33:06.423991,"I cooked for my family and my husband,","I cooked for my family and my husband,",care,happiness,mild
+00:33:06.423991,00:33:07.923991,and that was about it.,and that was about it.,resignation,neutral,neutral
+00:33:07.923991,00:33:10.423991,"And now I have a small business where I cook for other people,","And now I have a small business where I cook for other people,",pride,happiness,mild
+00:33:10.423991,00:33:12.923991,"and they love my food, and just feeding off of that","and they love my food, and just feeding off of that",pride,happiness,moderate
+00:33:12.923991,00:33:14.923991,"has given me so much more confidence,","has given me so much more confidence,",confidence,happiness,moderate
+00:33:14.923991,00:33:16.923991,and I know that I can do this.,and I know that I can do this.,confidence,happiness,moderate
+00:33:16.923991,00:33:18.923991,Be smart with that dish. Taste everything.,Be smart with that dish. Taste everything.,encouragement,neutral,mild
+00:33:18.923991,00:33:20.423991,Yes. Get your hands on that apron.,Yes. Get your hands on that apron.,encouragement,happiness,mild
+00:33:20.423991,00:33:22.423991,Thank you. Good luck. Thank you so much.,Thank you. Good luck. Thank you so much.,gratitude,happiness,mild
+00:33:25.423991,00:33:27.423991,"Right, young man, tell me about the dish. What are you doing?","Right, young man, tell me about the dish. What are you doing?",curiosity,neutral,mild
+00:33:27.423991,00:33:29.423991,I'm making a bourbon-glazed salmon,I'm making a bourbon-glazed salmon,enthusiasm,happiness,mild
+00:33:29.423991,00:33:31.423991,served with a creamy mashed potato,served with a creamy mashed potato,contentment,neutral,neutral
+00:33:31.423991,00:33:33.423991,and a sauteed shallot white wine spinach.,and a sauteed shallot white wine spinach.,anticipation,neutral,neutral
+00:33:33.423991,00:33:35.423991,What I love about you is that you keep yourself super busy.,What I love about you is that you keep yourself super busy.,admiration,happiness,mild
+00:33:35.423991,00:33:37.923991,Yes. But you've also been a prolific private chef.,Yes. But you've also been a prolific private chef.,acknowledgment,neutral,neutral
+00:33:37.923991,00:33:39.923991,Yes. When you do so well at home...,Yes. When you do so well at home...,pride,happiness,mild
+00:33:39.923991,00:33:41.423991,Yes. ...you've got that reputation.,Yes. ...you've got that reputation.,judgment,disgust,mild
+00:33:41.423991,00:33:42.923991,Why come back? Why come back?,Why come back? Why come back?,confusion,sadness,moderate
+00:33:42.923991,00:33:44.423991,"Because I love what I do, and I'm passionate.","Because I love what I do, and I'm passionate.",passion,happiness,moderate
+00:33:44.423991,00:33:45.923991,"I mean, I want to win this.","I mean, I want to win this.",determination,happiness,moderate
+00:33:45.923991,00:33:47.923991,"You know, I just lost my grandmother last year, so...","You know, I just lost my grandmother last year, so...",grief,sadness,moderate
+00:33:47.923991,00:33:49.423991,So this is for her.,So this is for her.,dedication,neutral,neutral
+00:33:49.423991,00:33:51.423991,"Of course. You focus, and you make sure...","Of course. You focus, and you make sure...",determination,neutral,mild
+00:33:51.423991,00:33:52.923991,Yeah. ...you send that message up there...,Yeah. ...you send that message up there...,resignation,neutral,mild
+00:33:52.923991,00:33:54.423991,"Yes, sir. ...that you're back to win.","Yes, sir. ...that you're back to win.",confidence,happiness,mild
+00:33:54.423991,00:33:56.423991,"The passion for cooking comes from, you know, my late grandmother.","The passion for cooking comes from, you know, my late grandmother.",nostalgia,sadness,mild
+00:33:56.423991,00:33:57.923991,She could bake her ass off.,She could bake her ass off.,admiration,happiness,moderate
+00:33:57.923991,00:33:59.923991,"You know, I learned a lot from my grandmother.","You know, I learned a lot from my grandmother.",nostalgia,happiness,mild
+00:33:59.923991,00:34:01.923991,Me and her had a relationship,Me and her had a relationship,nostalgia,neutral,neutral
+00:34:01.923991,00:34:03.923991,that I'll never get from anybody else.,that I'll never get from anybody else.,longing,sadness,moderate
+00:34:03.923991,00:34:05.923991,"For her to see me on my season, like...","For her to see me on my season, like...",anticipation,happiness,mild
+00:34:06.923991,00:34:08.923991,"I know she's looking now,","I know she's looking now,",suspicion,fear,mild
+00:34:08.923991,00:34:10.923991,and I know she's proud.,and I know she's proud.,pride,happiness,mild
+00:34:10.923991,00:34:12.923991,"Good luck. Thank you, Chef.","Good luck. Thank you, Chef.",gratitude,happiness,mild
+00:34:15.923991,00:34:17.923991,Five minutes remaining. Come on.,Five minutes remaining. Come on.,urgency,fear,moderate
+00:34:17.923991,00:34:19.923991,Whoo!,Whoo!,excitement,happiness,moderate
+00:34:19.923991,00:34:20.923991,It's not raw.,It's not raw.,disappointment,sadness,mild
+00:34:20.923991,00:34:22.923991,That's good.,That's good.,satisfaction,happiness,mild
+00:34:22.923991,00:34:24.923991,One minute remaining.,One minute remaining.,urgency,fear,moderate
+00:34:24.923991,00:34:26.923991,Let's go!,Let's go!,excitement,happiness,moderate
+00:34:26.923991,00:34:29.923991,Taste everything. This is where it counts.,Taste everything. This is where it counts.,determination,happiness,moderate
+00:34:29.923991,00:34:32.923991,"Start dressing, Christian. Don't leave that too late.","Start dressing, Christian. Don't leave that too late.",concern,fear,mild
+00:34:32.923991,00:34:34.923991,"Go, Amanda!","Go, Amanda!",encouragement,happiness,moderate
+00:34:34.923991,00:34:36.923991,Amanda! That looks beautiful!,Amanda! That looks beautiful!,admiration,happiness,moderate
+00:34:36.923991,00:34:38.923991,"Come on, Christian. Let's go, babe.","Come on, Christian. Let's go, babe.",encouragement,happiness,mild
+00:34:38.923991,00:34:39.923991,"Yes, Chef.","Yes, Chef.",respect,neutral,neutral
+00:34:39.923991,00:34:41.923991,Christian's only worth nothing on the plate.,Christian's only worth nothing on the plate.,contempt,disgust,moderate
+00:34:43.923991,00:34:45.923991,What is Christian doing?,What is Christian doing?,curiosity,neutral,neutral
+00:34:52.923991,00:34:54.923991,45 seconds to go.,45 seconds to go.,anticipation,surprise,moderate
+00:34:54.923991,00:34:56.923991,"Come on, Christian. Let's go, babe.","Come on, Christian. Let's go, babe.",encouragement,happiness,mild
+00:34:56.923991,00:34:57.923991,"Yes, Chef.","Yes, Chef.",respect,neutral,neutral
+00:34:57.923991,00:34:59.923991,Christian's only worth nothing on the plate.,Christian's only worth nothing on the plate.,contempt,disgust,moderate
+00:34:59.923991,00:35:01.923991,"Christian, you got a plate, young man.","Christian, you got a plate, young man.",encouragement,happiness,mild
+00:35:01.923991,00:35:03.923991,Here we go. Here we go. He's going to the plate.,Here we go. Here we go. He's going to the plate.,anticipation,surprise,moderate
+00:35:03.923991,00:35:05.923991,"30 seconds to go. Come on, guys.","30 seconds to go. Come on, guys.",encouragement,happiness,moderate
+00:35:05.923991,00:35:07.923991,Here we go. Down the wire.,Here we go. Down the wire.,anticipation,fear,moderate
+00:35:07.923991,00:35:09.923991,Let's go. Come on.,Let's go. Come on.,encouragement,happiness,moderate
+00:35:09.923991,00:35:11.923991,20 seconds to go.,20 seconds to go.,anticipation,surprise,moderate
+00:35:11.923991,00:35:13.923991,"Gently, Christian. Gently, Christian.","Gently, Christian. Gently, Christian.",concern,fear,mild
+00:35:15.923991,00:35:17.923991,"Ten, eight, nine,","Ten, eight, nine,",confusion,surprise,mild
+00:35:17.923991,00:35:19.923991,"eight, seven,","eight, seven,",anticipation,neutral,mild
+00:35:19.923991,00:35:21.923991,"six, five,","six, five,",anticipation,neutral,neutral
+00:35:21.923991,00:35:23.923991,"four, three,","four, three,",anticipation,neutral,mild
+00:35:23.923991,00:35:25.923991,"two, one.","two, one.",neutrality,neutral,neutral
+00:35:29.923991,00:35:31.923991,Well done.,Well done.,appreciation,happiness,mild
+00:35:31.923991,00:35:33.923991,"Please, very carefully, bring those dishes through","Please, very carefully, bring those dishes through",concern,fear,mild
+00:35:33.923991,00:35:35.923991,and follow us into the MasterChef restaurant.,and follow us into the MasterChef restaurant.,invitation,neutral,neutral
+00:35:35.923991,00:35:37.923991,Thank you.,Thank you.,gratitude,happiness,mild
+00:35:37.923991,00:35:39.923991,"This is going to be tough, guys.","This is going to be tough, guys.",apprehension,fear,moderate
+00:35:41.923991,00:35:44.923991,"Wouter, can you please bring your dish forward?","Wouter, can you please bring your dish forward?",politeness,neutral,neutral
+00:35:46.923991,00:35:48.923991,So I have my shrimp burger,So I have my shrimp burger,contentment,happiness,mild
+00:35:48.923991,00:35:50.923991,"with chilli garlic,","with chilli garlic,",anticipation,happiness,mild
+00:35:50.923991,00:35:52.923991,"sriracha, aioli sauce","sriracha, aioli sauce",neutrality,neutral,neutral
+00:35:52.923991,00:35:54.923991,and some homemade tots.,and some homemade tots.,contentment,happiness,mild
+00:35:54.923991,00:35:57.923991,"Wouter, very few chefs dare to put shrimp in a burger.","Wouter, very few chefs dare to put shrimp in a burger.",admiration,happiness,mild
+00:35:57.923991,00:35:59.923991,"If this is cooked beautifully, then you're back to win.","If this is cooked beautifully, then you're back to win.",hope,happiness,mild
+00:35:59.923991,00:36:01.923991,"Yes, Chef.","Yes, Chef.",respect,neutral,neutral
+00:36:09.923991,00:36:11.923991,This dish is perplexing.,This dish is perplexing.,confusion,surprise,mild
+00:36:11.923991,00:36:13.923991,"I don't know why I like it so much,","I don't know why I like it so much,",fondness,happiness,mild
+00:36:13.923991,00:36:15.923991,but it's just straight-up delicious.,but it's just straight-up delicious.,enjoyment,happiness,moderate
+00:36:15.923991,00:36:17.923991,I love the courage elevating the concept of a shrimp burger,I love the courage elevating the concept of a shrimp burger,admiration,happiness,moderate
+00:36:17.923991,00:36:19.923991,up to top level.,up to top level.,determination,happiness,mild
+00:36:19.923991,00:36:21.923991,But is that good enough,But is that good enough,doubt,fear,mild
+00:36:21.923991,00:36:23.923991,to get back in this competition?,to get back in this competition?,hope,happiness,mild
+00:36:23.923991,00:36:25.923991,That's a really tough question.,That's a really tough question.,uncertainty,fear,moderate
+00:36:25.923991,00:36:27.923991,"Thank you, Wouter.","Thank you, Wouter.",gratitude,happiness,mild
+00:36:27.923991,00:36:29.923991,And show us your dish.,And show us your dish.,expectation,neutral,neutral
+00:36:31.923991,00:36:33.923991,What I've prepared for you is a bourbon-glazed salmon,What I've prepared for you is a bourbon-glazed salmon,pride,happiness,mild
+00:36:33.923991,00:36:35.923991,with creamy mashed potato,with creamy mashed potato,pride,happiness,mild
+00:36:35.923991,00:36:37.923991,and a sautéed garlic spinach.,and a sautéed garlic spinach.,pride,happiness,mild
+00:36:37.923991,00:36:39.923991,It looks straightforward.,It looks straightforward.,acceptance,neutral,neutral
+00:36:39.923991,00:36:41.923991,"That being said, the simplicity of the dish,","That being said, the simplicity of the dish,",concern,fear,mild
+00:36:41.923991,00:36:43.923991,everything's got to be perfect.,everything's got to be perfect.,pressure,fear,moderate
+00:36:43.923991,00:36:45.923991,You feel confident with the cook on the fish?,You feel confident with the cook on the fish?,doubt,fear,mild
+00:36:45.923991,00:36:47.923991,Yes.,Yes.,assurance,happiness,mild
+00:36:47.923991,00:36:49.923991,All right.,All right.,acceptance,neutral,neutral
+00:36:51.923991,00:36:53.923991,He's back.,He's back.,relief,happiness,mild
+00:36:57.923991,00:36:59.923991,"Christian,","Christian,",address,neutral,neutral
+00:36:59.923991,00:37:01.923991,the salmon's cooked beautifully.,the salmon's cooked beautifully.,admiration,happiness,moderate
+00:37:01.923991,00:37:03.923991,"What I love is the crispiness of it,","What I love is the crispiness of it,",appreciation,happiness,moderate
+00:37:03.923991,00:37:05.923991,and then you've got that nice bourbon glaze on top.,and then you've got that nice bourbon glaze on top.,appreciation,happiness,mild
+00:37:05.923991,00:37:07.923991,You extracted all the beautiful flavor from the bourbon.,You extracted all the beautiful flavor from the bourbon.,appreciation,happiness,mild
+00:37:07.923991,00:37:09.923991,"It's woody, it's nutty.","It's woody, it's nutty.",appreciation,happiness,mild
+00:37:09.923991,00:37:11.923991,"I mean, it's rocking. Good job.","I mean, it's rocking. Good job.",praise,happiness,intense
+00:37:11.923991,00:37:13.923991,Thank you.,Thank you.,gratitude,happiness,mild
+00:37:13.923991,00:37:15.923991,"Lexi, please.","Lexi, please.",pleading,sadness,mild
+00:37:15.923991,00:37:17.923991,I have hand-seared scallops,I have hand-seared scallops,pride,happiness,mild
+00:37:17.923991,00:37:19.923991,and fried calamari,and fried calamari,desire,happiness,mild
+00:37:19.923991,00:37:21.923991,in a lemon cream sauce.,in a lemon cream sauce.,anticipation,neutral,neutral
+00:37:27.923991,00:37:29.923991,"Lexi, these scallops are cooked beautifully.","Lexi, these scallops are cooked beautifully.",admiration,happiness,mild
+00:37:29.923991,00:37:31.923991,Love the acidity.,Love the acidity.,appreciation,happiness,mild
+00:37:31.923991,00:37:33.923991,Not a big fan of the calamari.,Not a big fan of the calamari.,dislike,disgust,mild
+00:37:33.923991,00:37:35.923991,"The sauce, for me, is a miss.","The sauce, for me, is a miss.",disappointment,sadness,mild
+00:37:35.923991,00:37:37.923991,It's kind of grainy.,It's kind of grainy.,disappointment,sadness,mild
+00:37:37.923991,00:37:39.923991,"The pickled salad, the greens, very, very nice contrast to the acidity.","The pickled salad, the greens, very, very nice contrast to the acidity.",appreciation,happiness,mild
+00:37:39.923991,00:37:41.923991,"You did very, very well.","You did very, very well.",pride,happiness,moderate
+00:37:41.923991,00:37:43.923991,"Amanda, please, bring us your desserts.","Amanda, please, bring us your desserts.",politeness,neutral,neutral
+00:37:43.923991,00:37:45.923991,Thank you.,Thank you.,gratitude,happiness,mild
+00:37:45.923991,00:37:47.923991,"Today I made for you a za'atar olive oil cake,","Today I made for you a za'atar olive oil cake,",generosity,happiness,mild
+00:37:47.923991,00:37:49.923991,"lemon sesame snow,","lemon sesame snow,",curiosity,surprise,mild
+00:37:49.923991,00:37:51.923991,and some pulled sugar.,and some pulled sugar.,neutrality,neutral,neutral
+00:37:51.923991,00:37:53.923991,It looks stunning. Shall we?,It looks stunning. Shall we?,admiration,happiness,mild
+00:37:57.923991,00:37:59.923991,"Amanda,","Amanda,",neutrality,neutral,neutral
+00:37:59.923991,00:38:01.923991,that cake's delicious. Let's get that right.,that cake's delicious. Let's get that right.,appreciation,happiness,mild
+00:38:01.923991,00:38:03.923991,"The cake is moist, light.","The cake is moist, light.",appreciation,happiness,mild
+00:38:03.923991,00:38:05.923991,"It's very, very evocative,","It's very, very evocative,",admiration,happiness,moderate
+00:38:05.923991,00:38:07.923991,very delicious.,very delicious.,satisfaction,happiness,moderate
+00:38:07.923991,00:38:09.923991,Have the confidence to soak a little bit of that sponge.,Have the confidence to soak a little bit of that sponge.,encouragement,happiness,mild
+00:38:09.923991,00:38:11.923991,It just warrants a touch more olive oil.,It just warrants a touch more olive oil.,preference,neutral,mild
+00:38:11.923991,00:38:13.923991,"The competition is rife,","The competition is rife,",tension,fear,moderate
+00:38:13.923991,00:38:15.923991,and so to come in in back-to-win with a cake,and so to come in in back-to-win with a cake,anticipation,happiness,mild
+00:38:15.923991,00:38:17.923991,when in season six,when in season six,curiosity,neutral,mild
+00:38:17.923991,00:38:19.923991,"it was a cake that sent you home,","it was a cake that sent you home,",regret,sadness,mild
+00:38:19.923991,00:38:21.923991,"it's a very, very, very courageous move.","it's a very, very, very courageous move.",admiration,happiness,intense
+00:38:21.923991,00:38:23.923991,Thank you.,Thank you.,gratitude,happiness,mild
+00:38:23.923991,00:38:25.923991,"Four incredible dishes,","Four incredible dishes,",admiration,happiness,mild
+00:38:25.923991,00:38:27.923991,and clearly this means a lot for all of you.,and clearly this means a lot for all of you.,appreciation,happiness,moderate
+00:38:27.923991,00:38:29.923991,"As you know,","As you know,",expectation,neutral,neutral
+00:38:29.923991,00:38:31.923991,"we only have two aprons to award,","we only have two aprons to award,",limitation,neutral,neutral
+00:38:31.923991,00:38:33.923991,and our first apron goes to...,and our first apron goes to...,anticipation,surprise,moderate
+00:38:33.923991,00:38:35.923991,Christian.,Christian.,neutrality,neutral,neutral
+00:38:35.923991,00:38:37.923991,Here you go.,Here you go.,neutrality,neutral,neutral
+00:38:37.923991,00:38:39.923991,"Well done, Miko.","Well done, Miko.",pride,happiness,mild
+00:38:39.923991,00:38:41.923991,Thank you.,Thank you.,gratitude,happiness,mild
+00:38:41.923991,00:38:43.923991,Here you go.,Here you go.,offering,neutral,neutral
+00:38:43.923991,00:38:45.923991,Miko's proud.,Miko's proud.,pride,happiness,mild
+00:38:45.923991,00:38:47.923991,I'm not gonna let y'all down.,I'm not gonna let y'all down.,determination,happiness,moderate
+00:38:47.923991,00:38:49.923991,Congratulations.,Congratulations.,congratulation,happiness,mild
+00:38:49.923991,00:38:51.923991,Well done.,Well done.,approval,happiness,mild
+00:38:51.923991,00:38:53.923991,I got what I came in for.,I got what I came in for.,satisfaction,happiness,moderate
+00:38:53.923991,00:38:55.923991,I know my grandmother's proud.,I know my grandmother's proud.,gratification,happiness,mild
+00:38:55.923991,00:38:57.923991,I just gotta win now.,I just gotta win now.,ambition,happiness,moderate
+00:38:57.923991,00:38:59.923991,"All right, guys.","All right, guys.",readiness,neutral,neutral
+00:38:59.923991,00:39:01.923991,Three very different dishes.,Three very different dishes.,observation,neutral,neutral
+00:39:01.923991,00:39:03.923991,Only one apron left to give.,Only one apron left to give.,anticipation,surprise,mild
+00:39:03.923991,00:39:05.923991,"This is a difficult one,","This is a difficult one,",difficulty,sadness,mild
+00:39:05.923991,00:39:07.923991,but this last apron,but this last apron,suspense,surprise,mild
+00:39:07.923991,00:39:09.923991,goes to...,goes to...,suspense,surprise,moderate
+00:39:13.923991,00:39:15.923991,Amanda.,Amanda.,announcement,neutral,neutral
+00:39:19.923991,00:39:21.923991,"I just won an apron for the second time,","I just won an apron for the second time,",triumph,happiness,moderate
+00:39:21.923991,00:39:23.923991,and I did it on a cake.,and I did it on a cake.,pride,happiness,mild
+00:39:25.923991,00:39:27.923991,You did it.,You did it.,encouragement,happiness,mild
+00:39:27.923991,00:39:29.923991,"Most people don't get second chances,","Most people don't get second chances,",gratitude,happiness,mild
+00:39:29.923991,00:39:31.923991,"so I'm so incredibly proud and excited,","so I'm so incredibly proud and excited,",excitement,happiness,intense
+00:39:31.923991,00:39:33.923991,and I just want to do the best that I possibly can.,and I just want to do the best that I possibly can.,determination,happiness,moderate
+00:39:35.923991,00:39:37.923991,"Next time,","Next time,",anticipation,surprise,mild
+00:39:37.923991,00:39:39.923991,the back-to-win audition battles continue.,the back-to-win audition battles continue.,expectation,neutral,neutral
+00:39:39.923991,00:39:41.923991,"So far, we've given out six aprons,","So far, we've given out six aprons,",recap,neutral,neutral
+00:39:41.923991,00:39:43.923991,which leaves 14 up for grabs.,which leaves 14 up for grabs.,anticipation,surprise,mild
+00:39:43.923991,00:39:45.923991,"As more returning faces, including...","As more returning faces, including...",anticipation,surprise,mild
+00:39:45.923991,00:39:47.923991,Junior.,Junior.,announcement,neutral,neutral
+00:39:47.923991,00:39:49.923991,I have unfinished business in the MasterChef kitchen.,I have unfinished business in the MasterChef kitchen.,determination,happiness,moderate
+00:39:49.923991,00:39:51.923991,Fight to get their hands,Fight to get their hands,competition,happiness,moderate
+00:39:51.923991,00:39:53.923991,on the coveted MasterChef apron.,on the coveted MasterChef apron.,desire,happiness,moderate
+00:39:53.923991,00:39:55.923991,I'm back to win.,I'm back to win.,resolve,happiness,moderate
+00:39:57.923991,00:39:59.923991,The competition is fierce.,The competition is fierce.,tension,fear,moderate
+00:39:59.923991,00:40:01.923991,We got a lot of fine cookery going on tonight.,We got a lot of fine cookery going on tonight.,admiration,happiness,mild
+00:40:01.923991,00:40:03.923991,No mistakes can be made.,No mistakes can be made.,pressure,fear,moderate
+00:40:05.923991,00:40:07.923991,You know as well as I do that that's wrong.,You know as well as I do that that's wrong.,disapproval,anger,mild

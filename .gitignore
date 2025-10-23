@@ -2,3 +2,12 @@ Embeddings/
 /Task 4/data/
 /Task 6/data/EMO_KNOW_v1.csv
 /Task 6/data/EMO_KNOW_v1.pkl
+/Task 6/data/emotions_dataset.parquet
+models/
+/Task 6/outputs*/**
+/Task 6/artifacts_lstm/
+/Task 9/best_model_v3/
+/Task 9/best_model_v3.zip
+/Task 6/data/EMO_KNOW_masked.csv
+/*.safetensors
+/Task 9/error_analysis/**

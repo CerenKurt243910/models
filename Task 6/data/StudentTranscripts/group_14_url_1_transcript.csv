@@ -1,0 +1,1025 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+1900-01-01 00:00:00,1900-01-01 00:00:05,КАЗАТЬ ГОРОДА УКРАИНСКИЙ ХАРАКТЕР,TO SAY CITIES UKRAINIAN CHARACTER,confusion,neutral,neutral
+1900-01-01 00:00:05,1900-01-01 00:00:20,МУЗЫКАЛЬНАЯ ЗАСТАВКА,MUSICAL INTRO,neutrality,neutral,neutral
+1900-01-01 00:00:23,1900-01-01 00:00:26.400000,Манаус. Самый большой мегаполис Северной Бразилии.,Manaus. The largest metropolis in Northern Brazil.,description,neutral,neutral
+1900-01-01 00:00:26.400000,1900-01-01 00:00:29.719000,И самый уникальный среди больших городов планеты.,And the most unique among the big cities of the planet.,admiration,happiness,mild
+1900-01-01 00:00:29.719000,1900-01-01 00:00:33.200000,Манаус со всех сторон окружен самыми дикими на планете,Manaus is surrounded on all sides by the wildest on the planet,awe,surprise,moderate
+1900-01-01 00:00:33.200000,1900-01-01 00:00:36.959000,"амазонскими джунглями, которые примыкают к городской черте.","by the Amazonian jungles, which adjoin the city limits.",description,neutral,neutral
+1900-01-01 00:00:36.959000,1900-01-01 00:00:40.840000,В прошлом веке за счет продажи каучука Манаус умудрился стать,"In the last century, thanks to the sale of rubber, Manaus managed to become",nostalgia,neutral,mild
+1900-01-01 00:00:40.840000,1900-01-01 00:00:42.840000,самым богатым городом страны.,the richest city in the country.,pride,happiness,mild
+1900-01-01 00:00:42.840000,1900-01-01 00:00:47.080000,"Сегодня о роскошном прошлом напоминает только Центральный район,","Today, only the Central District reminds us of the luxurious past,",nostalgia,sadness,mild
+1900-01-01 00:00:47.080000,1900-01-01 00:00:50.880000,оперный театр и сохранившиеся особняки каучуковых баронов.,the opera house and the preserved mansions of the rubber barons.,nostalgia,neutral,mild
+1900-01-01 00:00:50.880000,1900-01-01 00:00:55.279000,А совсем рядом с театром Амазонос начинается совсем другая жизнь.,"And right next to the Amazonas Theater, a completely different life begins.",curiosity,surprise,mild
+1900-01-01 00:00:55.279000,1900-01-01 00:00:59.439000,"Это трущобы Манауса, которые находятся прямо в центре города.","These are the slums of Manaus, which are located right in the city center.",observation,neutral,neutral
+1900-01-01 00:00:59.919000,1900-01-01 00:01:04.599000,"Не советую соваться туристам, потому что здесь действительно криминал.","I do not recommend tourists to meddle here, because there really is crime.",warning,fear,moderate
+1900-01-01 00:01:04.599000,1900-01-01 00:01:10.080000,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,energy,happiness,moderate
+1900-01-01 00:01:10.080000,1900-01-01 00:01:11.080000,Монтжи.,Montji.,neutrality,neutral,neutral
+1900-01-01 00:01:11.080000,1900-01-01 00:01:12.599000,"Монтарджи, извините.","Montardji, sorry.",apology,sadness,mild
+1900-01-01 00:01:13.919000,1900-01-01 00:01:15.599000,Как райончик называется?,What's the name of the neighborhood?,curiosity,neutral,neutral
+1900-01-01 00:01:15.599000,1900-01-01 00:01:16.599000,Небо.,Sky.,neutrality,neutral,neutral
+1900-01-01 00:01:16.599000,1900-01-01 00:01:20.360000,Район Небо. Отсюда очень легко попасть прямо в небо.,"Sky District. From here, it's very easy to get straight into the sky.",wonder,happiness,mild
+1900-01-01 00:01:20.360000,1900-01-01 00:01:23.160000,"Да. Если тебя тут убьют, ты уже на небе.","Yes. If you get killed here, you are already in heaven.",resignation,sadness,mild
+1900-01-01 00:01:23.160000,1900-01-01 00:01:24.160000,Всего доброго.,All the best.,farewell,neutral,neutral
+1900-01-01 00:01:24.160000,1900-01-01 00:01:26.519000,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,energy,happiness,moderate
+1900-01-01 00:01:26.559000,1900-01-01 00:01:30.879000,"Очень многие здесь занимаются, естественно, наркотиками.","Very many people here, naturally, are involved with drugs.",resignation,sadness,moderate
+1900-01-01 00:01:30.879000,1900-01-01 00:01:34.879000,"Боюсь вслух говорить, но кокаин здесь купить не проблема.","I'm afraid to say it out loud, but buying cocaine here is not a problem.",apprehension,fear,moderate
+1900-01-01 00:01:34.879000,1900-01-01 00:01:37.320000,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,excitement,happiness,moderate
+1900-01-01 00:01:37.320000,1900-01-01 00:01:41.239000,"В период разлива Амазонки все это затапливает,","During the Amazon flood season, all of this gets flooded,",description,neutral,neutral
+1900-01-01 00:01:41.239000,1900-01-01 00:01:44.239000,и это превращается в такое своего рода болото.,and it turns into a kind of swamp.,resignation,sadness,moderate
+1900-01-01 00:01:44.239000,1900-01-01 00:01:48.639000,"Вот по количеству мусора вы можете увидеть, насколько здесь ужасно.","By the amount of garbage, you can see how terrible it is here.",disapproval,disgust,moderate
+1900-01-01 00:01:48.639000,1900-01-01 00:01:51.760000,"И запах камеры не передает, но я его чувствую.","And the camera doesn't convey the smell, but I can feel it.",nostalgia,sadness,mild
+1900-01-01 00:01:52.959000,1900-01-01 00:01:54.440000,Это все жилые дома.,These are all residential buildings.,matter-of-factness,neutral,neutral
+1900-01-01 00:01:54.680000,1900-01-01 00:01:58,"Наскорую руку сделаны из фанерок, из дощечек.","Hastily made from plywood, from planks.",dismissiveness,disgust,mild
+1900-01-01 00:01:58,1900-01-01 00:02:00.680000,Такие маленькие замочки очень скромные.,Such little locks are very modest.,appreciation,neutral,mild
+1900-01-01 00:02:00.680000,1900-01-01 00:02:02.800000,То есть защита очень условная.,"That is, the protection is very conditional.",doubt,neutral,mild
+1900-01-01 00:02:02.800000,1900-01-01 00:02:05.279000,Все эти дома обычные самострои.,All these houses are just ordinary self-builds.,dismissiveness,disgust,mild
+1900-01-01 00:02:05.279000,1900-01-01 00:02:07.279000,Прав на землю ни у кого нет.,No one has rights to the land.,resignation,sadness,moderate
+1900-01-01 00:02:07.279000,1900-01-01 00:02:10.080000,Построить такой дом может любой желающий.,Anyone who wants can build such a house.,openness,neutral,neutral
+1900-01-01 00:02:10.080000,1900-01-01 00:02:12.160000,Документы и прописка не нужны.,Documents and registration are not needed.,indifference,neutral,neutral
+1900-01-01 00:02:12.160000,1900-01-01 00:02:15.600000,"Именно поэтому в таких районах, кроме бедных людей,","That is why in such areas, besides poor people,",resignation,sadness,mild
+1900-01-01 00:02:15.600000,1900-01-01 00:02:18.960000,часто живут и работают преступники и драгдиллеры.,Criminals and drug dealers often live and work here.,disapproval,disgust,moderate
+1900-01-01 00:02:18.960000,1900-01-01 00:02:19.960000,ВЗРЫВ,EXPLOSION,alarm,surprise,intense
+1900-01-01 00:02:19.960000,1900-01-01 00:02:22.279000,Здесь часто происходят убийства.,Murders often happen here.,unease,fear,moderate
+1900-01-01 00:02:22.279000,1900-01-01 00:02:25.440000,Тоже на почве наркотических разборок.,Also due to drug-related conflicts.,resignation,sadness,mild
+1900-01-01 00:02:25.440000,1900-01-01 00:02:26.800000,Бонтарджи!,Bontardzhi!,neutrality,neutral,neutral
+1900-01-01 00:02:26.800000,1900-01-01 00:02:39.399000,НАПРЯЖЕННАЯ МУЗЫКА,TENSE MUSIC,tension,fear,moderate
+1900-01-01 00:02:39.399000,1900-01-01 00:02:42.360000,"Вот, пожалуйста, тоже этот рущебный магазин.","Here, please, this wretched store as well.",contempt,disgust,moderate
+1900-01-01 00:02:42.360000,1900-01-01 00:02:45.039000,"Все, когда видят камеру, отворачиваются.",Everyone turns away when they see the camera.,self-consciousness,fear,mild
+1900-01-01 00:02:45.039000,1900-01-01 00:02:47.160000,Еще пора быстрее сюда уходить.,It's time to leave here faster.,urgency,fear,moderate
+1900-01-01 00:02:47.160000,1900-01-01 00:02:51.440000,"Таким людям, как мы, нужно проводить экскурсии максимально быстро.",People like us need to conduct tours as quickly as possible.,impatience,anger,mild
+1900-01-01 00:02:51.440000,1900-01-01 00:02:52.720000,Мы уже засветились.,We have already been exposed.,apprehension,fear,moderate
+1900-01-01 00:02:52.720000,1900-01-01 00:02:55.119000,"Дальше нужно быстрее отсюда уходить,","We need to get out of here faster now,",urgency,fear,moderate
+1900-01-01 00:02:55.119000,1900-01-01 00:02:58.320000,потому что могут произойти неприятности большие.,because big troubles may happen.,apprehension,fear,moderate
+1900-01-01 00:02:58.320000,1900-01-01 00:03:02.119000,"Опасны фавелы тем, что можно случайно попасть в перестрелку",Favelas are dangerous because you can accidentally get caught in a shootout,apprehension,fear,moderate
+1900-01-01 00:03:02.119000,1900-01-01 00:03:04.360000,между полицией и наркоторговцами.,between the police and drug dealers.,tension,fear,moderate
+1900-01-01 00:03:04.360000,1900-01-01 00:03:07.080000,"Или застать разборки между группировками,","Or to witness a showdown between gangs,",apprehension,fear,moderate
+1900-01-01 00:03:07.080000,1900-01-01 00:03:10.679000,которые бесконечно делят территорию продажи наркотиков.,who endlessly divide the territory for drug sales.,resentment,anger,moderate
+1900-01-01 00:03:10.679000,1900-01-01 00:03:14.479000,В Манаусе перестрелки и убийства происходят каждый день.,"In Manaus, shootings and murders happen every day.",alarm,fear,moderate
+1900-01-01 00:03:14.479000,1900-01-01 00:03:18.320000,А тело погибшего от огнестрельных ранений посреди города.,And the body of the deceased from gunshot wounds in the middle of the city.,horror,fear,intense
+1900-01-01 00:03:18.320000,1900-01-01 00:03:20.279000,Абсолютно обыденная ситуация.,Absolutely ordinary situation.,indifference,neutral,neutral
+1900-01-01 00:03:20.279000,1900-01-01 00:03:22.800000,"К сожалению, за время работы в Манаусе","Unfortunately, during my time working in Manaus",regret,sadness,mild
+1900-01-01 00:03:22.800000,1900-01-01 00:03:25.800000,нам тоже пришлось видеть смерть очень часто.,We also had to see death very often.,resignation,sadness,moderate
+1900-01-01 00:03:25.800000,1900-01-01 00:03:29.320000,СИРЕНА СКОРОЙ ПОМОЩИ,AMBULANCE SIREN,alarm,fear,moderate
+1900-01-01 00:03:29.320000,1900-01-01 00:03:39.600000,НАПРЯЖЕННАЯ МУЗЫКА,TENSE MUSIC,tension,fear,moderate
+1900-01-01 00:03:39.639000,1900-01-01 00:03:43.919000,Это убийство очень хорошо демонстрирует криминальную атмосферу.,This murder very well demonstrates the criminal atmosphere.,unease,fear,moderate
+1900-01-01 00:03:43.919000,1900-01-01 00:03:46.600000,Жертвой разборок может стать кто угодно.,Anyone can become a victim of a showdown.,apprehension,fear,moderate
+1900-01-01 00:03:46.600000,1900-01-01 00:03:51.199000,"Поэтому жители района с тревогой заглядывают под ткань или полиэтилен,","Therefore, the residents of the area anxiously look under the fabric or polyethylene,",anxiety,fear,moderate
+1900-01-01 00:03:51.199000,1900-01-01 00:03:53.279000,которым накрыт очередной труп.,which covers another corpse.,grimness,disgust,moderate
+1900-01-01 00:03:53.279000,1900-01-01 00:03:57.279000,"Они знают, что там может оказаться их близкий или знакомый.",They know that their loved one or acquaintance might be there.,concern,fear,moderate
+1900-01-01 00:03:57.279000,1900-01-01 00:04:00.080000,Здесь очень многие связаны с наркотиками.,Many people here are connected with drugs.,concern,fear,moderate
+1900-01-01 00:04:00.080000,1900-01-01 00:04:04.800000,"И, как правило, такие люди долго не живут и своей смертью не умирают.","And, as a rule, such people do not live long and do not die a natural death.",foreboding,fear,moderate
+1900-01-01 00:04:04.800000,1900-01-01 00:04:09.279000,НАПРЯЖЕННАЯ МУЗЫКА,TENSE MUSIC,tension,fear,moderate
+1900-01-01 00:04:09.279000,1900-01-01 00:04:13.759000,"Вот так, друзья, мы сейчас стоим, подслушиваем разговор следователей","So, friends, we are now standing here, eavesdropping on the investigators' conversation",curiosity,surprise,mild
+1900-01-01 00:04:13.759000,1900-01-01 00:04:17.480000,"и их вердикт, что главная причина, по которой его убили,","and their verdict, that the main reason he was killed,",suspicion,fear,moderate
+1900-01-01 00:04:17.480000,1900-01-01 00:04:21.600000,неадекватная реакция на замечания полицейских.,Inadequate reaction to police officers' remarks.,irritation,anger,moderate
+1900-01-01 00:04:21.600000,1900-01-01 00:04:25.720000,"То есть его пытались остановить, пытались задать ему вопросы.","That is, they tried to stop him, tried to ask him questions.",concern,fear,mild
+1900-01-01 00:04:25.720000,1900-01-01 00:04:29.920000,Он реагировал агрессивно и не вступал в контакт.,He reacted aggressively and did not make contact.,hostility,anger,moderate
+1900-01-01 00:04:29.920000,1900-01-01 00:04:33.959000,"Наоборот, препятствовал этому контакту достаточно агрессивно.","On the contrary, he prevented this contact quite aggressively.",hostility,anger,moderate
+1900-01-01 00:04:34.119000,1900-01-01 00:04:35.640000,Здесь так поступают.,That's how things are done here.,resignation,neutral,neutral
+1900-01-01 00:04:35.640000,1900-01-01 00:04:38.040000,"Не нам судить, хорошо это или плохо,","It's not for us to judge whether it's good or bad,",acceptance,neutral,neutral
+1900-01-01 00:04:38.040000,1900-01-01 00:04:40.720000,"но здесь такая криминогенная обстановка,","but here the crime situation is so bad,",unease,fear,moderate
+1900-01-01 00:04:40.720000,1900-01-01 00:04:43.920000,что полицейские вынуждены быть очень жесткими.,that the police are forced to be very tough.,resignation,sadness,moderate
+1900-01-01 00:04:43.920000,1900-01-01 00:04:46.600000,"И если им не подчиняются, они убивают.","And if they are not obeyed, they kill.",threat,fear,intense
+1900-01-01 00:04:46.600000,1900-01-01 00:04:51.399000,Такие методы охраны порядка не всегда вызывают одобрение местных жителей.,Such methods of maintaining order do not always receive the approval of local residents.,disapproval,disgust,mild
+1900-01-01 00:04:51.399000,1900-01-01 00:04:54.079000,"Правда, говорят об этом только шепотом.","It's true, they only talk about it in whispers.",secrecy,fear,mild
+1900-01-01 00:04:54.079000,1900-01-01 00:04:56.640000,"Он просто кого-то ограбить хотел, да?","He just wanted to rob someone, right?",suspicion,neutral,mild
+1900-01-01 00:04:56.640000,1900-01-01 00:05:01.119000,"Нет, он просто не соображал, подходил к полицейскому вот так вот.","No, he just wasn't thinking, he approached the policeman like this.",bewilderment,surprise,mild
+1900-01-01 00:05:01.160000,1900-01-01 00:05:02.920000,А зачем же его убили тогда?,So why was he killed then?,confusion,surprise,moderate
+1900-01-01 00:05:02.920000,1900-01-01 00:05:04.480000,Я не знаю.,I don't know.,uncertainty,neutral,neutral
+1900-01-01 00:05:06.480000,1900-01-01 00:05:10.720000,"Полицейский убил этого парня, потому что парень был под наркотиками.",The policeman killed this guy because the guy was on drugs.,shock,surprise,intense
+1900-01-01 00:05:14.040000,1900-01-01 00:05:16.600000,Но у следователей совершенно другая версия.,But the investigators have a completely different version.,skepticism,neutral,mild
+1900-01-01 00:05:18.119000,1900-01-01 00:05:21.519000,"Во время конфликта преступник пробовал выстрелить в полицейского,","During the conflict, the criminal tried to shoot at the police officer,",danger,fear,intense
+1900-01-01 00:05:21.519000,1900-01-01 00:05:25.040000,"но вышла осечка, после чего он кинул справоохранителя топором.","but the shot misfired, after which he threw an axe at the law enforcement officer.",aggression,anger,intense
+1900-01-01 00:05:26.160000,1900-01-01 00:05:28.880000,"Вот так, друзья, следователь нам сообщил,","So, friends, that's how the investigator told us,",resignation,neutral,neutral
+1900-01-01 00:05:28.880000,1900-01-01 00:05:33.239000,"что это был известный преступник в этом районе, он был наркоман.","that he was a well-known criminal in this area, he was a drug addict.",contempt,disgust,moderate
+1900-01-01 00:05:33.239000,1900-01-01 00:05:36.040000,Регулярно принимал кокаин и крэк.,Regularly used cocaine and crack.,confession,neutral,neutral
+1900-01-01 00:05:36.040000,1900-01-01 00:05:40.040000,"Постоянно был под действием наркотиков и совершал обычно хулиганство,","He was constantly under the influence of drugs and usually committed hooliganism,",concern,sadness,moderate
+1900-01-01 00:05:40.040000,1900-01-01 00:05:41.239000,поэтому оставался живым.,therefore remained alive.,relief,happiness,mild
+1900-01-01 00:05:41.239000,1900-01-01 00:05:46,И вот сейчас он переступил черту и уже вступил в открытую агрессию,And now he has crossed the line and has already entered into open aggression,hostility,anger,intense
+1900-01-01 00:05:46,1900-01-01 00:05:50.640000,"против полицейского, поэтому он теперь накрыт полиэтиленом","against the policeman, so now he is covered with polyethylene",resignation,sadness,mild
+1900-01-01 00:05:50.640000,1900-01-01 00:05:53.040000,и его больше нет в живых.,and he is no longer alive.,grief,sadness,intense
+1900-01-01 00:05:59.880000,1900-01-01 00:06:02.519000,"Вот видите, мы идем по улице, отходим от места убийства,","You see, we are walking down the street, moving away from the scene of the murder,",unease,fear,mild
+1900-01-01 00:06:02.519000,1900-01-01 00:06:07.239000,"рядом с нами парень, тоже явно под действием наркотиков.","There is a guy next to us, also clearly under the influence of drugs.",unease,fear,moderate
+1900-01-01 00:06:07.239000,1900-01-01 00:06:12,"Вот примерно такого убили, примерно за такую же реакцию.","They killed someone like that, for about the same reaction.",foreboding,fear,moderate
+1900-01-01 00:06:12,1900-01-01 00:06:14.399000,"Вот так он подходил к полицейскому, что-то изображал,","That's how he approached the policeman, pretending something,",suspicion,surprise,mild
+1900-01-01 00:06:14.399000,1900-01-01 00:06:17.880000,"только еще был вооружен, достал топор в итоге.","He was also armed, ended up pulling out an axe.",threat,fear,moderate
+1900-01-01 00:06:17.880000,1900-01-01 00:06:22.359000,"И вот, к большому сожалению, эти люди, так вот днем они кажутся","And so, to my great regret, these people, well, during the day they seem",regret,sadness,moderate
+1900-01-01 00:06:22.359000,1900-01-01 00:06:25.320000,просто пьяными и просто нечистыми.,just drunk and just unclean.,contempt,disgust,moderate
+1900-01-01 00:06:25.519000,1900-01-01 00:06:30.480000,"Так вот днем они кажутся просто пьяными или обкуренными наркоманами,","So during the day they just seem like drunk or stoned addicts,",judgment,disgust,moderate
+1900-01-01 00:06:30.480000,1900-01-01 00:06:33.799000,а ночью многие из них становятся реально опасными.,"And at night, many of them become really dangerous.",apprehension,fear,moderate
+1900-01-01 00:06:33.799000,1900-01-01 00:06:37.799000,Это проблема большая. Не будем провоцировать его дальше.,This is a big problem. Let's not provoke him further.,apprehension,fear,moderate
+1900-01-01 00:06:37.799000,1900-01-01 00:06:40.920000,"Дружище, давай, все, дружище, давай, гуляй.","Buddy, come on, that's it, buddy, come on, go for a walk.",dismissal,anger,moderate
+1900-01-01 00:06:47.600000,1900-01-01 00:06:52.040000,Бразилия – второй в мире потребитель наркотиков после Соединенных Штатов Америки,Brazil is the second largest consumer of drugs in the world after the United States of America,concern,fear,moderate
+1900-01-01 00:06:52.040000,1900-01-01 00:06:55,и главный экспортер кокаина в Европу и Америку.,and the main exporter of cocaine to Europe and America.,accusation,disgust,moderate
+1900-01-01 00:06:56,1900-01-01 00:06:59.679000,"В таких больших городах, как Манаус, белый порошок потребляется","In large cities like Manaus, white powder is consumed",matter-of-factness,neutral,neutral
+1900-01-01 00:06:59.679000,1900-01-01 00:07:01.079000,и продается тоннами.,and it is sold by the ton.,indifference,neutral,neutral
+1900-01-01 00:07:01.079000,1900-01-01 00:07:04.600000,Это основной бизнес очень внушительной части бедного населения.,This is the main business of a very significant part of the poor population.,resignation,sadness,moderate
+1900-01-01 00:07:05.880000,1900-01-01 00:07:10,"Хотим вам продемонстрировать, как легко в Манаусе купить наркотики",We want to show you how easy it is to buy drugs in Manaus,curiosity,neutral,mild
+1900-01-01 00:07:10,1900-01-01 00:07:12.119000,и как дешево они стоят.,and how cheap they are.,appreciation,happiness,mild
+1900-01-01 00:07:12.119000,1900-01-01 00:07:15.880000,"У меня с собой очки с видеокамерой,","I have glasses with a video camera with me,",readiness,neutral,neutral
+1900-01-01 00:07:15.880000,1900-01-01 00:07:20.679000,"чтобы ни в коем случае никто не подумал, что я снимаю.",so that no one would think under any circumstances that I am filming.,apprehension,fear,mild
+1900-01-01 00:07:21,1900-01-01 00:07:22.519000,Я запускаю эти очки.,I am launching these glasses.,determination,neutral,neutral
+1900-01-01 00:07:22.519000,1900-01-01 00:07:25.079000,Сейчас мы по заранее известным координатам,Now we are using the previously known coordinates,anticipation,neutral,neutral
+1900-01-01 00:07:25.079000,1900-01-01 00:07:27.760000,"отправляемся на ту улочку, где торгуют наркотиками.",We are heading to that alley where they sell drugs.,apprehension,fear,mild
+1900-01-01 00:07:29.760000,1900-01-01 00:07:33.160000,Мы отправляемся в один из самых опасных районов Манауса.,We are heading to one of the most dangerous neighborhoods in Manaus.,apprehension,fear,moderate
+1900-01-01 00:07:33.160000,1900-01-01 00:07:36.320000,"Туда, где находятся многие точки продажи наркотиков.",To where many drug dealing spots are located.,unease,fear,mild
+1900-01-01 00:07:37.320000,1900-01-01 00:07:41.440000,"Никогда не скажешь, что этот район чем-то примечателен",You would never say that this neighborhood is remarkable in any way,indifference,neutral,neutral
+1900-01-01 00:07:41.440000,1900-01-01 00:07:46.239000,и что это эпицентр розничной торговли наркотиками.,and that this is the epicenter of retail drug trafficking.,accusation,anger,moderate
+1900-01-01 00:07:46.279000,1900-01-01 00:07:48.320000,"В принципе, обычные дома.","Basically, ordinary houses.",indifference,neutral,neutral
+1900-01-01 00:07:48.320000,1900-01-01 00:07:51.079000,Восточный район Манауса.,Eastern district of Manaus.,neutrality,neutral,neutral
+1900-01-01 00:07:51.079000,1900-01-01 00:07:52.799000,Называют его местный.,They call him the local one.,indifference,neutral,neutral
+1900-01-01 00:07:52.799000,1900-01-01 00:07:54.720000,"Конечно, вывесок никаких вы не увидите.","Of course, you won't see any signs.",resignation,neutral,mild
+1900-01-01 00:07:54.720000,1900-01-01 00:07:58.839000,Но знающие люди прекрасно ориентируются в ситуации,But knowledgeable people are perfectly oriented in the situation,confidence,happiness,mild
+1900-01-01 00:07:58.839000,1900-01-01 00:08:01.079000,"и подскажут вам, где.",and they will tell you where.,reassurance,neutral,neutral
+1900-01-01 00:08:01.079000,1900-01-01 00:08:03.920000,"Покупая кокаин, мы сильно рискуем.","By buying cocaine, we are taking a big risk.",apprehension,fear,moderate
+1900-01-01 00:08:03.920000,1900-01-01 00:08:06.519000,"Если полиция приедет сюда с плановым рейдом,","If the police come here with a planned raid,",apprehension,fear,moderate
+1900-01-01 00:08:06.519000,1900-01-01 00:08:09.160000,то удостоверение журналиста уже вряд ли поможет.,that journalist's ID is unlikely to help anymore.,resignation,sadness,moderate
+1900-01-01 00:08:09.160000,1900-01-01 00:08:10.959000,Притормаживаем.,We are slowing down.,caution,fear,mild
+1900-01-01 00:08:10.959000,1900-01-01 00:08:13.799000,Птица сейчас наша сидит за рулем.,Our bird is now sitting at the wheel.,curiosity,neutral,neutral
+1900-01-01 00:08:14.359000,1900-01-01 00:08:15.359000,Павел.,Pavel.,neutrality,neutral,neutral
+1900-01-01 00:08:15.359000,1900-01-01 00:08:16.720000,Павел останавливается.,Pavel stops.,pause,neutral,neutral
+1900-01-01 00:08:16.720000,1900-01-01 00:08:18.640000,И как вы должны спросить?,And how should you ask?,expectation,neutral,mild
+1900-01-01 00:08:18.640000,1900-01-01 00:08:20.760000,Если у вас багулио.,If you have a bugulio.,confusion,surprise,mild
+1900-01-01 00:08:20.760000,1900-01-01 00:08:21.760000,Багулио.,Bagulio.,neutrality,neutral,neutral
+1900-01-01 00:08:21.760000,1900-01-01 00:08:24,"Багулио, это штучка, да?","Bagulio, this is a thing, right?",curiosity,neutral,mild
+1900-01-01 00:08:24,1900-01-01 00:08:25,"Штучка, да.","Little thing, yes.",acceptance,neutral,neutral
+1900-01-01 00:08:25,1900-01-01 00:08:27.200000,"Если у вас штучка на местном сленге,","If you have a thing in the local slang,",curiosity,neutral,mild
+1900-01-01 00:08:27.200000,1900-01-01 00:08:31.559000,"и если так сказать, они поймут, что мы потребители.","And if we say it like that, they will understand that we are consumers.",apprehension,fear,mild
+1900-01-01 00:08:31.559000,1900-01-01 00:08:34.359000,"Наша легенда гласит, что сегодня у нас вечеринка.",Our legend says that today we have a party.,anticipation,happiness,mild
+1900-01-01 00:08:34.359000,1900-01-01 00:08:36.559000,"И нам нужно пару граммов багулио,","And we need a couple of grams of bagulio,",expectation,neutral,neutral
+1900-01-01 00:08:36.559000,1900-01-01 00:08:38.559000,чтобы весело провести.,to have a fun time.,anticipation,happiness,mild
+1900-01-01 00:08:37.696984,1900-01-01 00:08:45.296984,"время. Торговля выглядит совсем не так, как в американских фильмах. Вместо",time. Trading looks nothing like in American movies. Instead,disappointment,sadness,mild
+1900-01-01 00:08:45.296984,1900-01-01 00:08:49.496984,"татуированных мужиков, кокаином здесь торгуют обычные подростки.","Tattooed men, cocaine here is sold by ordinary teenagers.",unease,fear,moderate
+1900-01-01 00:08:49.496984,1900-01-01 00:08:59.096984,"Вот идет к нам. Как дела? Ты знаешь, где я могу купить вещь?",Here he comes to us. How are you? Do you know where I can buy a thing?,curiosity,neutral,mild
+1900-01-01 00:08:59.096984,1900-01-01 00:09:07.255984,Есть! Сколько ты хочешь? Мы собираемся пойти на вечеринку. Это для нас.,There is! How much do you want? We are going to a party. This is for us.,anticipation,happiness,moderate
+1900-01-01 00:09:07.415984,1900-01-01 00:09:13.056984,"Для употребления там. Ты не привози сюда этих людей, а то нас посадят.","For use there. Don't bring those people here, or we'll get arrested.",apprehension,fear,moderate
+1900-01-01 00:09:13.056984,1900-01-01 00:09:21.256984,Что именно тебе надо? Кокаин. Как вы продаете? По одному грамму или по два?,What exactly do you need? Cocaine. How do you sell it? By one gram or by two?,curiosity,neutral,mild
+1900-01-01 00:09:21.256984,1900-01-01 00:09:27.016984,По одному. Почем? Есть по десять и по двадцать реалов.,One by one. How much? There are for ten and for twenty reals.,curiosity,neutral,mild
+1900-01-01 00:09:27.016984,1900-01-01 00:09:34.576984,"Окей. Дай нам три пакетика по двадцать реалов. Сделай круг, развернись дальше, я принесу тебе.","Okay. Give us three packets for twenty reals each. Make a circle, turn around further, I'll bring it to you.",transaction,neutral,neutral
+1900-01-01 00:09:34.736984,1900-01-01 00:09:40.896984,"Мы получили вводные от продавцов кокаина. Проехать дальше, развернуться и ехать не останавливаясь.","We received instructions from the cocaine dealers. Drive further, turn around, and keep driving without stopping.",apprehension,fear,moderate
+1900-01-01 00:09:40.896984,1900-01-01 00:09:47.016984,"За кокаин мы отдали 15 долларов, но сам товар еще не увидели. Как нам передадут наркотик,","We paid $15 for the cocaine, but we haven't seen the product yet. How will they give us the drug,",uncertainty,fear,moderate
+1900-01-01 00:09:47.016984,1900-01-01 00:09:55.096984,пока непонятно. Заблокируй двери на всякий случай. Если вдруг сейчас оружие или вдруг какая-то,It's not clear yet. Lock the doors just in case. If suddenly there's a weapon now or suddenly something else,apprehension,fear,moderate
+1900-01-01 00:09:55.096984,1900-01-01 00:10:00.295984,"агрессия, попытка открыть дверь. Сразу, сразу, максимально улетаем отсюда. Там вот можно","aggression, attempt to open the door. Immediately, immediately, we get out of here as fast as possible. There you can",urgency,fear,intense
+1900-01-01 00:10:00.335984,1900-01-01 00:10:05.096984,"даже по встречной проехать, если что. Буквально через пару минут нас догоняет молодой парень.","Even to drive in the oncoming lane, if necessary. Literally a couple of minutes later, a young guy catches up with us.",expectation,surprise,mild
+1900-01-01 00:10:05.096984,1900-01-01 00:10:13.016984,"Вот он идет, он идет. Спасибо, друг.","Here he comes, he comes. Thank you, friend.",relief,happiness,mild
+1900-01-01 00:10:13.016984,1900-01-01 00:10:16.056984,"Поехали. Быстрее, быстрее все, поехали отсюда.","Let's go. Faster, everyone, let's get out of here.",urgency,fear,moderate
+1900-01-01 00:10:16.056984,1900-01-01 00:10:22.895984,"Мы отъезжаем от места сделки, так называемой глотки. Этот район нужно как можно быстрее покинуть,","We are leaving the place of the deal, the so-called throat. This area needs to be left as quickly as possible,",unease,fear,moderate
+1900-01-01 00:10:22.895984,1900-01-01 00:10:27.335984,"тут слишком опасно. Но самое парадоксальное, что проводя это журналистское расследование,","It's too dangerous here. But the most paradoxical thing is that while conducting this journalistic investigation,",apprehension,fear,moderate
+1900-01-01 00:10:27.935984,1900-01-01 00:10:32.975984,"мы сами на время стали наркодилерами. В машине кокаин. С точки зрения закона,","We ourselves became drug dealers for a while. There is cocaine in the car. From the point of view of the law,",apprehension,fear,moderate
+1900-01-01 00:10:32.975984,1900-01-01 00:10:36.895984,"мы сейчас преступники. Если нас остановит полиция, это тюрьма.","We are criminals now. If the police stop us, it's prison.",apprehension,fear,moderate
+1900-01-01 00:10:36.895984,1900-01-01 00:10:41.895984,"У меня в руках три конфеты. Сейчас мы отъедем отсюда подальше. Давай отъедем так,","I have three candies in my hands. Now we will drive away from here a bit. Let's drive away like this,",planning,neutral,neutral
+1900-01-01 00:10:41.895984,1900-01-01 00:10:52.696984,"смотри, чтобы хвоста не было. За нами. Друзья, я снимаю очки. У меня в руках белый","Make sure there's no tail. They're after us. Friends, I'm taking off my glasses. I have a white one in my hands",suspicion,fear,moderate
+1900-01-01 00:10:52.696984,1900-01-01 00:11:00.615984,"порошок, который погубил очень много жизней. Который стал причиной абсолютно другой судьбы.",The powder that took many lives. That became the cause of a completely different fate.,regret,sadness,moderate
+1900-01-01 00:11:00.615984,1900-01-01 00:11:07.735984,"Стал причиной тюрьмы и смерти. Тысяч, десятков тысяч. Я даже не знаю. Огромного","Became the cause of imprisonment and death. Thousands, tens of thousands. I don't even know. Enormous",remorse,sadness,intense
+1900-01-01 00:11:07.735984,1900-01-01 00:11:12.416984,количества людей. Это смертельный белый порошок. Это кокаин. Я впервые в жизни купил,number of people. This is a deadly white powder. This is cocaine. I bought it for the first time in my life,apprehension,fear,moderate
+1900-01-01 00:11:12.416984,1900-01-01 00:11:18.735984,"кокаин. И сделал это только для того, чтобы показать вам, насколько это просто и доступно в",Cocaine. And I did it only to show you how simple and accessible it is in,demonstration,neutral,neutral
+1900-01-01 00:11:18.735984,1900-01-01 00:11:23.296984,городе Маналас. Насколько это дешево и почему это себе может позволить абсолютно каждый.,the city of Manalas. How cheap it is and why absolutely everyone can afford it.,curiosity,neutral,mild
+1900-01-01 00:11:23.296984,1900-01-01 00:11:29.696984,У меня три грамма кокаина. В Киеве они стоили бы где-то 600 с чем-то долларов. Цена этих трех,"I have three grams of cocaine. In Kyiv, they would cost about 600-something dollars. The price of these three",calculation,neutral,neutral
+1900-01-01 00:11:29.696984,1900-01-01 00:11:37.615984,"пакетиков. Здесь они стоят 15. Если провести их через границу, они повысятся в цене сразу очень","Packets. Here they cost 15. If you take them across the border, they will immediately increase in price a lot.",calculation,neutral,neutral
+1900-01-01 00:11:37.615984,1900-01-01 00:11:43.615984,"сильно. Я, честно говоря, не разбираюсь в том, как должен выглядеть кокаин. Я бы посмотрел на","strongly. Honestly, I don't really know what cocaine is supposed to look like. I would take a look at",uncertainty,neutral,mild
+1900-01-01 00:11:43.615984,1900-01-01 00:11:51.016984,"структуру этого порошка. Вот он, да, друзья. Вот белый порошок. Белая смерть. Я беру это","the structure of this powder. Here it is, yes, friends. Here is the white powder. White death. I take this",foreboding,fear,moderate
+1900-01-01 00:11:51.016984,1900-01-01 00:11:57.296984,все и несу в ближайшую урну. Алю выброшу.,I carry everything to the nearest trash can. I will throw away Alyu.,resignation,sadness,mild
+1900-01-01 00:12:09.296984,1900-01-01 00:12:13.296984,"Вот так, друзья. Никогда не связывайтесь с этой гадостью. Никогда не связывайтесь с наркотиками.","That's it, friends. Never get involved with this filth. Never get involved with drugs.",warning,fear,moderate
+1900-01-01 00:12:13.296984,1900-01-01 00:12:21.175984,"Но здесь, в Бразилии, как вы видите, это абсолютно доступное зелье, которое продается буквально","But here in Brazil, as you can see, this is an absolutely accessible potion that is literally sold",observation,neutral,neutral
+1900-01-01 00:12:21.175984,1900-01-01 00:12:31.095984,на каждом углу и продается за копейки. Бразилия – мировой центр трафика кокаина. И об этой темной,on every corner and sold for pennies. Brazil is the world center of cocaine trafficking. And about this dark,concern,fear,moderate
+1900-01-01 00:12:31.095984,1900-01-01 00:12:36.936984,"стороне люди предпочитают молчать, потому что хотят жить. Кокаин – один из самых опасных и","On the other hand, people prefer to remain silent because they want to live. Cocaine is one of the most dangerous and",apprehension,fear,moderate
+1900-01-01 00:12:36.936984,1900-01-01 00:12:41.656984,"дорогих наркотиков на планете. Именно здесь, в Амазоне, его родина. Здесь его производят,","The most expensive drugs on the planet. It is here, in the Amazon, that is its homeland. Here it is produced,",curiosity,neutral,mild
+1900-01-01 00:12:41.696984,1900-01-01 00:12:45.696984,"и отсюда он разлетается по всей планете. Смирно-изнанку начинает свое расследование,","and from here it spreads all over the planet. Smirno-Iznanku begins its investigation,",curiosity,neutral,mild
+1900-01-01 00:12:45.696984,1900-01-01 00:12:52.455984,"которое посвящается демону Южной Америки – белому порошку. Мы проедем по тем самым тропам,","which is dedicated to the demon of South America – the white powder. We will travel along those very trails,",foreboding,fear,moderate
+1900-01-01 00:12:52.455984,1900-01-01 00:12:59.055984,которыми перемещаются и перевозят это ядовитое зелье нарко-трафикеры.,with which drug traffickers move and transport this poisonous potion.,condemnation,disgust,moderate
+1900-01-01 00:13:04.055984,1900-01-01 00:13:09.416984,"Дождевые леса Амазонки – самые дикие, большие, густые и нетронутые в мире. В общем,","The Amazon rainforests are the wildest, largest, densest, and most untouched in the world. In general,",admiration,happiness,mild
+1900-01-01 00:13:09.416984,1900-01-01 00:13:13.815984,"идеальное место, чтобы спрятать что-то нелегальное. В этих джунглях надежно","The perfect place to hide something illegal. In these jungles, it's safe.",cunning,neutral,mild
+1900-01-01 00:13:13.815984,1900-01-01 00:13:18.896984,"замаскированы нарколаборатории и тропы, по которым перемещают наркотики. И хотя никакой",Drug labs and trails used to transport drugs are disguised. And although no,concern,fear,moderate
+1900-01-01 00:13:18.896984,1900-01-01 00:13:23.456984,"инфраструктуры здесь нет, Великая река Амазонка стала основным путем распространения","There is no infrastructure here, the great Amazon River has become the main route of distribution",resignation,sadness,mild
+1900-01-01 00:13:23.456984,1900-01-01 00:13:28.016984,наркотиков. А одной из главных отправных точек белого порошка стал город Табатинга.,Drugs. And one of the main starting points of the white powder was the city of Tabatinga.,concern,fear,moderate
+1900-01-01 00:13:40.416984,1900-01-01 00:13:46.055984,"Это уникальный город в глуши амазонских джунглей, где в одной точке сходятся границы трех стран,","This is a unique city in the depths of the Amazon jungle, where the borders of three countries meet at one point,",wonder,surprise,mild
+1900-01-01 00:13:46.055984,1900-01-01 00:13:52.016984,"самых крупных поставщиков наркотиков в мире – Колумбии, Перу и Бразилии. Производят","the largest drug suppliers in the world – Colombia, Peru, and Brazil. Produce",statement,neutral,neutral
+1900-01-01 00:13:52.016984,1900-01-01 00:13:57.416984,"кокаин в Перу и Колумбии, а Бразилия стала основным транзитным пунктом на пути в Европу и Америку,","Cocaine in Peru and Colombia, and Brazil has become the main transit point on the way to Europe and America,",concern,fear,mild
+1900-01-01 00:13:57.416984,1900-01-01 00:14:03.576984,"а еще вторым потребителем наркотиков после США. Именно отсюда, из Табатинги, белый порошок по","and also the second largest consumer of drugs after the USA. It is from here, from Tabatinga, that the white powder",concern,fear,moderate
+1900-01-01 00:14:03.576984,1900-01-01 00:14:08.336984,"реке довозят до Атлантического океана, откуда он в кораблях начинает свой путь по всей планете.","They are brought by river to the Atlantic Ocean, from where it begins its journey across the whole planet in ships.",curiosity,neutral,neutral
+1900-01-01 00:14:09.416984,1900-01-01 00:14:17.616984,"Добро пожаловать в Табатингу, один из центров мирового наркотрафика.","Welcome to Tabatinga, one of the centers of global drug trafficking.",foreboding,fear,moderate
+1900-01-01 00:14:17.616984,1900-01-01 00:14:22.856984,"Его называют «трес фронтерос» или «три границы». Здесь все крутится вокруг стыка трех стран,","It is called 'tres fronteras' or 'three borders.' Here, everything revolves around the junction of three countries,",curiosity,neutral,neutral
+1900-01-01 00:14:22.856984,1900-01-01 00:14:34.775984,"которые являются в мире основными поставщиками кокаина. Из 53 тысяч жителей, каждый второй так","which are the world's main suppliers of cocaine. Out of 53 thousand inhabitants, every second one is like that",concern,fear,moderate
+1900-01-01 00:14:34.775984,1900-01-01 00:14:42.736984,"или иначе связан с белым золотом. И, собственно, поэтому этот город считается самым опасным","one way or another connected with white gold. And, in fact, that's why this city is considered the most dangerous",foreboding,fear,moderate
+1900-01-01 00:14:42.736984,1900-01-01 00:14:51.215984,"во всей Бразильской Амазонии. Вот здесь нужно всегда смотреть по сторонам. Видите, такие персоны","In all of the Brazilian Amazon. Here you always need to look around. You see, such people",alertness,fear,mild
+1900-01-01 00:14:51.215984,1900-01-01 00:14:55.975984,"явно агрессивные и всегда нужно быть на чеку. Я вот, честно говоря, иду, оглядываюсь, смотрю на","clearly aggressive and you always need to be on guard. Honestly, I walk, look around, watch",wariness,fear,moderate
+1900-01-01 00:14:55.975984,1900-01-01 00:14:59.655984,оператора Сашу. Тут реально очень опасно. Грабежи тут происходят каждый день и каждый день,Operator Sasha. It's really very dangerous here. Robberies happen here every day and every day,anxiety,fear,intense
+1900-01-01 00:14:59.696984,1900-01-01 00:15:04.815984,"кого-то убивают. В Бразилии происходит около 60 тысяч убийств каждый год. А это,","Someone is being killed. In Brazil, about 60,000 murders occur every year. And this,",alarm,fear,moderate
+1900-01-01 00:15:04.815984,1900-01-01 00:15:12.535984,"только представьте, 1250 убийств в неделю. В основном убивают людей, так или иначе связанных","Just imagine, 1,250 murders a week. Mostly, people who are in some way connected are being killed.",horror,fear,intense
+1900-01-01 00:15:12.535984,1900-01-01 00:15:17.456984,"с наркобизнесом. Табатинга еще и очень криминальный город. Здесь много оружия и преступников,","with the drug business. Tabatinga is also a very criminal city. There are a lot of weapons and criminals here,",unease,fear,moderate
+1900-01-01 00:15:17.456984,1900-01-01 00:15:24.016984,"а грабежи – обычное дело. Этот город олицетворяет все самое плохое, что мы знаем о Бразилии.",and robberies are commonplace. This city embodies everything bad we know about Brazil.,contempt,disgust,moderate
+1900-01-01 00:15:24.016984,1900-01-01 00:15:28.856984,"А все самое страшное, чего мы боимся, здесь вполне может произойти. Грабежи – это обычное",And all the scariest things we fear can easily happen here. Robberies are commonplace.,apprehension,fear,moderate
+1900-01-01 00:15:28.856984,1900-01-01 00:15:34.255984,"дело, особенно ночью. Посольство настоятельно не рекомендует туристам ехать в этот город. Тем","the matter, especially at night. The embassy strongly advises tourists not to go to this city. However",warning,fear,moderate
+1900-01-01 00:15:34.255984,1900-01-01 00:15:39.136984,"иностранцам, которые здесь оказались, местные советуют не выходить на улицу с наступлением","To foreigners who ended up here, the locals advise not to go outside after nightfall",caution,fear,moderate
+1900-01-01 00:15:39.136984,1900-01-01 00:15:44.255984,"темноты. Именно ночью уровень опасности просто зашкаливает, потому что основные сделки и","Darkness. It is at night that the level of danger just goes off the charts, because the main deals and",apprehension,fear,moderate
+1900-01-01 00:15:44.255984,1900-01-01 00:15:48.935984,транспортировку товара через границы проводят в темноте. Мы с оператором все же рискнули,The transportation of goods across borders is carried out in the dark. My operator and I still took the risk,daring,fear,moderate
+1900-01-01 00:15:48.935984,1900-01-01 00:15:54.255984,"пройтись по ночному городу. К счастью, нам повезло. Угрожали нам только один раз – кирпичом.","To walk through the city at night. Fortunately, we were lucky. We were only threatened once – with a brick.",relief,fear,moderate
+1900-01-01 00:15:55.255984,1900-01-01 00:15:57.176984,Валите отсюда!,Get out of here!,hostility,anger,intense
+1900-01-01 00:15:57.176984,1900-01-01 00:16:02.136984,"Агрессивных людей ночью немало, что неудивительно. Наркотики здесь купить","There are quite a few aggressive people at night, which is not surprising. You can buy drugs here",unease,fear,moderate
+1900-01-01 00:16:02.136984,1900-01-01 00:16:06.576984,"очень просто. Даже в обычном магазине возле городского порта можно найти товары,","Very simple. Even in an ordinary store near the city port you can find goods,",assurance,neutral,mild
+1900-01-01 00:16:06.576984,1900-01-01 00:16:13.016984,"содержащие наркотики. Смотрите, марихуана и кока. Нас бы посадили лет на 10 за","containing drugs. Look, marijuana and coca. We would be put in jail for 10 years for this",apprehension,fear,moderate
+1900-01-01 00:16:13.016984,1900-01-01 00:16:19.176984,"такую баночку. Это из марихуаны и коки? О, я не знаю, что это. Я не читала состав.","Such a jar. Is it made from marijuana and coca? Oh, I don't know what it is. I haven't read the ingredients.",uncertainty,surprise,mild
+1900-01-01 00:16:19.176984,1900-01-01 00:16:26.336984,"К нам это только пришло. Я понял, почему они не хотят рассказывать,","It has only just reached us. I understood why they don't want to talk about it,",suspicion,fear,mild
+1900-01-01 00:16:26.336984,1900-01-01 00:16:32.095984,"потому что на самом деле, друзья, это контрабанда из Перу. Потому что в Бразилии","because in fact, friends, this is contraband from Peru. Because in Brazil",confession,neutral,mild
+1900-01-01 00:16:32.095984,1900-01-01 00:16:38.456984,"такое не делают. Это мазь от ревматизма, которая сделана из марихуаны и коки.","They don't do that. This is an ointment for rheumatism, which is made from marijuana and coca.",disapproval,disgust,mild
+1900-01-01 00:16:38.456984,1900-01-01 00:16:41.616984,"Из листьев марихуаны и листьев коки. Сами знаете, что это такое.",From marijuana leaves and coca leaves. You know what that is.,implication,neutral,neutral
+1900-01-01 00:16:41.616984,1900-01-01 00:16:46.856984,"Вот также здесь есть другие мази из коки. Тоже для того, чтобы растирать травмированные",There are also other ointments made from coca here. Also for rubbing on injuries.,informing,neutral,neutral
+1900-01-01 00:16:46.896984,1900-01-01 00:16:51.375984,"суставы. Говорят, что все это очень действенно и эффективно. Нам рекомендуют",Joints. They say that all this is very effective and efficient. We are being recommended,hope,happiness,mild
+1900-01-01 00:16:51.375984,1900-01-01 00:16:56.655984,"особенно взять мазь из коки и марихуаны. Я возьму попробовать. Возможно, в джунглях",especially to take an ointment made from coca and marijuana. I will take it to try. Maybe in the jungle,curiosity,surprise,mild
+1900-01-01 00:16:56.655984,1900-01-01 00:17:01.095984,"она нам пригодится. Такая мазь, которую лучше не забыть выложить перед тем,","It will come in handy for us. Such an ointment, which is better not to forget to put out beforehand,",practicality,neutral,neutral
+1900-01-01 00:17:01.095984,1900-01-01 00:17:04.176984,как я буду возвращаться домой и лететь в самолете. А почем?,how I will return home and fly on the plane. And for how much?,uncertainty,fear,mild
+1900-01-01 00:17:04.176984,1900-01-01 00:17:09.456984,6 реалов. Надо уходить отсюда срочно. Тут очень опасно.,6 reals. We need to get out of here immediately. It's very dangerous here.,alarm,fear,intense
+1900-01-01 00:17:09.456984,1900-01-01 00:17:15.136984,"Слушайте, а вот объясните мне, почему мы здесь стоим, и нас и гид, и хозяин магазина,","Listen, so explain to me, why are we standing here, and both the guide and the shop owner,",confusion,surprise,moderate
+1900-01-01 00:17:15.393991,1900-01-01 00:17:17.393991,И все предупреждают опасно-опасно уходить.,"And everyone warns that it's dangerous, dangerous to leave.",apprehension,fear,moderate
+1900-01-01 00:17:17.393991,1900-01-01 00:17:19.393991,"У вас тут так опасно в городе, действительно?",Is it really so dangerous here in the city?,concern,fear,mild
+1900-01-01 00:17:19.393991,1900-01-01 00:17:21.393991,"Да, грабят у нас постоянно.","Yes, we are robbed all the time.",resignation,sadness,moderate
+1900-01-01 00:17:21.393991,1900-01-01 00:17:23.393991,"Мы стараемся не выходить на улицу,","We try not to go outside,",caution,fear,mild
+1900-01-01 00:17:23.393991,1900-01-01 00:17:24.393991,когда стемнеет.,when it gets dark.,anticipation,neutral,mild
+1900-01-01 00:17:24.393991,1900-01-01 00:17:26.393991,"Здесь фактически комендантский час,","There is effectively a curfew here,",oppression,fear,moderate
+1900-01-01 00:17:26.393991,1900-01-01 00:17:27.393991,можно сказать.,one can say.,indifference,neutral,neutral
+1900-01-01 00:17:27.393991,1900-01-01 00:17:28.393991,То есть после шести часов вечера,"That is, after six o'clock in the evening",expectation,neutral,neutral
+1900-01-01 00:17:28.393991,1900-01-01 00:17:30.393991,"не рекомендуют людям появляться на улице,","people are not recommended to appear on the street,",concern,fear,moderate
+1900-01-01 00:17:30.393991,1900-01-01 00:17:32.393991,потому что просто каждый день происходят,because things just happen every day,resignation,sadness,mild
+1900-01-01 00:17:32.393991,1900-01-01 00:17:34.393991,"окрабления. Особенно, когда иностранцы с техникой.",Robberies. Especially when foreigners have equipment.,unease,fear,moderate
+1900-01-01 00:17:34.393991,1900-01-01 00:17:36.393991,"Поэтому наш гид вызвал машину,","Therefore our guide called a car,",resignation,neutral,neutral
+1900-01-01 00:17:36.393991,1900-01-01 00:17:38.393991,подогнал ее прямо к порогу магазина.,He drove her right up to the store's doorstep.,determination,neutral,neutral
+1900-01-01 00:17:38.393991,1900-01-01 00:17:40.393991,И мы сразу прыгнем в машину отсюда и уедем.,And we'll immediately jump in the car from here and leave.,anticipation,happiness,mild
+1900-01-01 00:17:40.393991,1900-01-01 00:17:42.393991,Вот порт. Очень много сомнительных,Here is the port. Very many suspicious ones,suspicion,fear,moderate
+1900-01-01 00:17:42.393991,1900-01-01 00:17:43.393991,персон.,persons.,neutrality,neutral,neutral
+1900-01-01 00:17:43.393991,1900-01-01 00:17:45.393991,Быстрее садитесь.,Sit down faster.,impatience,anger,mild
+1900-01-01 00:17:45.393991,1900-01-01 00:17:47.393991,Гид очень нервничает.,The guide is very nervous.,anxiety,fear,intense
+1900-01-01 00:17:47.393991,1900-01-01 00:17:49.393991,Такая настороженность местных жителей,Such wariness of the local residents,wariness,fear,mild
+1900-01-01 00:17:49.393991,1900-01-01 00:17:51.393991,изначально показалась мне смешной.,At first it seemed funny to me.,amusement,happiness,mild
+1900-01-01 00:17:51.393991,1900-01-01 00:17:53.393991,"Тогда я еще не знал, что в ближайшее время","At that time, I still did not know that in the near future",uncertainty,fear,mild
+1900-01-01 00:17:53.393991,1900-01-01 00:17:55.393991,столкнусь со смертью лицом к лицу.,I will face death face to face.,dread,fear,intense
+1900-01-01 00:17:57.393991,1900-01-01 00:17:59.393991,Это какой-то экстрим.,This is some kind of extreme.,excitement,surprise,moderate
+1900-01-01 00:17:59.393991,1900-01-01 00:18:01.393991,Здесь все реально боятся.,Everyone here is really afraid.,anxiety,fear,intense
+1900-01-01 00:18:01.393991,1900-01-01 00:18:03.393991,Понеслись с бешеной скоростью.,Rushed at a frantic speed.,excitement,surprise,intense
+1900-01-01 00:18:03.393991,1900-01-01 00:18:05.393991,Табатинго очень мрачный город.,Tabatinga is a very gloomy city.,gloom,sadness,moderate
+1900-01-01 00:18:05.393991,1900-01-01 00:18:07.393991,Люди кучкуются в темных переулках,People are gathering in dark alleys,unease,fear,moderate
+1900-01-01 00:18:07.393991,1900-01-01 00:18:09.393991,и напряженно следят за каждой,and intently watch every one,vigilance,fear,moderate
+1900-01-01 00:18:09.393991,1900-01-01 00:18:11.393991,проезжающей машиной.,by a passing car.,indifference,neutral,neutral
+1900-01-01 00:18:12.393991,1900-01-01 00:18:14.393991,Страшное место.,Scary place.,dread,fear,moderate
+1900-01-01 00:18:20.393991,1900-01-01 00:18:22.393991,"Скажите, пожалуйста,","Please tell me,",politeness,neutral,neutral
+1900-01-01 00:18:22.393991,1900-01-01 00:18:24.393991,"неужели настолько действительно все опасно,","Is it really all that dangerous,",apprehension,fear,moderate
+1900-01-01 00:18:24.393991,1900-01-01 00:18:26.393991,"что нас предупреждают прямо не ходи по улице,","that we are being warned directly not to walk on the street,",apprehension,fear,moderate
+1900-01-01 00:18:26.393991,1900-01-01 00:18:28.393991,"забегай в машину, не ходи пешком, ограбят.","Get in the car, don't walk, you'll get robbed.",concern,fear,moderate
+1900-01-01 00:18:28.393991,1900-01-01 00:18:30.393991,"Да, это правда.","Yes, it's true.",acceptance,neutral,neutral
+1900-01-01 00:18:30.393991,1900-01-01 00:18:32.393991,Лучше ездить на такси.,It's better to take a taxi.,preference,neutral,neutral
+1900-01-01 00:18:32.393991,1900-01-01 00:18:34.393991,Туристам ходить пешком небезопасно.,It is unsafe for tourists to walk on foot.,concern,fear,moderate
+1900-01-01 00:18:34.393991,1900-01-01 00:18:36.393991,А что в основном происходит?,And what is mainly happening?,curiosity,neutral,mild
+1900-01-01 00:18:36.393991,1900-01-01 00:18:38.393991,"Нападают просто, да?","They just attack, right?",suspicion,fear,mild
+1900-01-01 00:18:38.393991,1900-01-01 00:18:40.393991,Ограбление в основном.,Robbery mostly.,unease,fear,mild
+1900-01-01 00:18:40.393991,1900-01-01 00:18:42.393991,Опасность не чувствуется особенно.,Danger is not particularly felt.,indifference,neutral,neutral
+1900-01-01 00:18:42.393991,1900-01-01 00:18:44.393991,"Она слышится из уст гида,","It is heard from the guide's lips,",curiosity,neutral,neutral
+1900-01-01 00:18:44.393991,1900-01-01 00:18:46.393991,слышится из уст водителя.,heard from the driver's mouth.,observation,neutral,neutral
+1900-01-01 00:18:46.393991,1900-01-01 00:18:48.393991,"Едешь по городу, вроде бы все обычно хорошо.","You drive through the city, everything seems to be usually fine.",contentment,happiness,mild
+1900-01-01 00:18:48.393991,1900-01-01 00:18:50.393991,"Обычный город, обычные люди.","An ordinary city, ordinary people.",indifference,neutral,neutral
+1900-01-01 00:18:50.393991,1900-01-01 00:18:52.393991,"Никогда не скажешь, что это",You would never say that this is,uncertainty,neutral,mild
+1900-01-01 00:18:52.393991,1900-01-01 00:18:54.393991,центр наркотрафика Бразилии.,center of drug trafficking in Brazil.,concern,fear,moderate
+1900-01-01 00:18:54.393991,1900-01-01 00:18:56.393991,Здесь законы устанавливает,Here the laws are set,authority,neutral,neutral
+1900-01-01 00:18:56.393991,1900-01-01 00:18:58.393991,"не власть, а местная мафия.","Not the authorities, but the local mafia.",contempt,disgust,moderate
+1900-01-01 00:18:58.393991,1900-01-01 00:19:00.393991,Именно наркокартели контролируют,It is the drug cartels who control,assertion,neutral,neutral
+1900-01-01 00:19:00.393991,1900-01-01 00:19:02.393991,весь бизнес в Табатинге,all the business in Tabatinga,curiosity,neutral,neutral
+1900-01-01 00:19:02.393991,1900-01-01 00:19:04.393991,и зарабатывают на этом миллионы.,and they make millions from it.,resentment,anger,moderate
+1900-01-01 00:19:04.393991,1900-01-01 00:19:06.393991,На самом деле в Бразилии,Actually in Brazil,curiosity,neutral,neutral
+1900-01-01 00:19:06.393991,1900-01-01 00:19:08.393991,работают три больших мафиозных клана.,Three large mafia clans are operating.,suspicion,fear,mild
+1900-01-01 00:19:08.393991,1900-01-01 00:19:10.393991,Самый известный и влиятельный,The most famous and influential,admiration,happiness,mild
+1900-01-01 00:19:10.393991,1900-01-01 00:19:12.393991,это красная команда из Рио-де-Жанейро.,This is the red team from Rio de Janeiro.,identification,neutral,neutral
+1900-01-01 00:19:12.393991,1900-01-01 00:19:14.393991,Красная команда,Red team,neutrality,neutral,neutral
+1900-01-01 00:19:14.393991,1900-01-01 00:19:16.393991,"самая старая преступная группировка в Бразилии,","the oldest criminal group in Brazil,",curiosity,neutral,neutral
+1900-01-01 00:19:16.393991,1900-01-01 00:19:18.393991,которая организовалась в тюрьме,which was organized in prison,curiosity,neutral,neutral
+1900-01-01 00:19:18.393991,1900-01-01 00:19:20.393991,Рио-де-Жанейро в 70-х годах прошлого века.,Rio de Janeiro in the 1970s of the last century.,nostalgia,sadness,mild
+1900-01-01 00:19:20.393991,1900-01-01 00:19:22.393991,Команда насчитывает,The team consists of,neutrality,neutral,neutral
+1900-01-01 00:19:22.393991,1900-01-01 00:19:24.393991,50 тысяч участников.,50 thousand participants.,awe,surprise,mild
+1900-01-01 00:19:24.393991,1900-01-01 00:19:26.393991,Главари Марсио Дос Сантос Нипамусена,Leaders Marcio Dos Santos Nipamusena,neutrality,neutral,neutral
+1900-01-01 00:19:26.393991,1900-01-01 00:19:28.393991,и Элиос Малука по кличке,and Elios Maluka by the nickname,neutrality,neutral,neutral
+1900-01-01 00:19:28.393991,1900-01-01 00:19:30.393991,Сумасшедший сейчас находятся в тюрьме.,The madman is now in prison.,concern,sadness,moderate
+1900-01-01 00:19:30.393991,1900-01-01 00:19:32.393991,Только этот клан переправляет в Бразилию,Only this clan smuggles to Brazil,exclusivity,neutral,neutral
+1900-01-01 00:19:32.393991,1900-01-01 00:19:34.393991,более 12 тонн колумбийского,more than 12 tons of Colombian,curiosity,neutral,neutral
+1900-01-01 00:19:34.393991,1900-01-01 00:19:36.393991,кокаина каждый год.,cocaine every year.,concern,fear,mild
+1900-01-01 00:19:36.393991,1900-01-01 00:19:38.393991,На втором месте будет первая столичная команда,In second place will be the first capital team,expectation,neutral,neutral
+1900-01-01 00:19:38.393991,1900-01-01 00:19:40.393991,из города Сан-Пауло.,from the city of São Paulo.,neutrality,neutral,neutral
+1900-01-01 00:19:40.393991,1900-01-01 00:19:42.393991,Это самая крупная преступная,This is the largest criminal,suspicion,fear,moderate
+1900-01-01 00:19:42.393991,1900-01-01 00:19:44.393991,группировка в Бразилии.,grouping in Brazil.,curiosity,neutral,neutral
+1900-01-01 00:19:44.393991,1900-01-01 00:19:46.393991,"Официально насчитывает 30 тысяч человек,","Officially, it numbers 30 thousand people,",objectivity,neutral,neutral
+1900-01-01 00:19:46.393991,1900-01-01 00:19:48.393991,6 тысяч из которых сидят в тюрьмах.,6 thousand of whom are in prison.,concern,sadness,moderate
+1900-01-01 00:19:48.393991,1900-01-01 00:19:50.393991,Но в действительности клан контролирует,But in reality the clan controls,suspicion,fear,moderate
+1900-01-01 00:19:50.393991,1900-01-01 00:19:52.393991,сотни тысяч людей.,hundreds of thousands of people.,neutrality,neutral,neutral
+1900-01-01 00:19:52.393991,1900-01-01 00:19:54.393991,Главарь по кличке Марколо отбывает,The leader nicknamed Markolo is serving,detachment,neutral,neutral
+1900-01-01 00:19:54.393991,1900-01-01 00:19:56.393991,44-летний срок в тюрьме строгого режима.,44-year sentence in a high-security prison.,dread,fear,intense
+1900-01-01 00:19:56.393991,1900-01-01 00:19:58.393991,Первая столичная команда продает,The first capital team is selling,indifference,neutral,neutral
+1900-01-01 00:19:58.393991,1900-01-01 00:20:00.393991,около 40 тонн кокаина каждый год.,about 40 tons of cocaine every year.,matter-of-factness,neutral,neutral
+1900-01-01 00:20:00.393991,1900-01-01 00:20:02.393991,На третьем месте,In third place,indifference,neutral,neutral
+1900-01-01 00:20:02.393991,1900-01-01 00:20:04.393991,Северная семья.,Northern family.,neutrality,neutral,neutral
+1900-01-01 00:20:04.393991,1900-01-01 00:20:06.393991,"Это официальная группировка,","This is an official group,",certainty,neutral,neutral
+1900-01-01 00:20:06.393991,1900-01-01 00:20:08.393991,которая контролирует сбыт наркотиков,which controls the distribution of drugs,detachment,neutral,neutral
+1900-01-01 00:20:08.393991,1900-01-01 00:20:10.393991,и изготовления.,and manufacturing.,neutrality,neutral,neutral
+1900-01-01 00:20:10.393991,1900-01-01 00:20:12.393991,"Они, в частности, контролируют","They, in particular, control",suspicion,neutral,neutral
+1900-01-01 00:20:12.393991,1900-01-01 00:20:14.393991,полностью безопасность в тюрьмах.,complete safety in prisons.,concern,fear,mild
+1900-01-01 00:20:14.393991,1900-01-01 00:20:16.393991,И большинство заключенных мечтает,And most prisoners dream,yearning,sadness,mild
+1900-01-01 00:20:16.393991,1900-01-01 00:20:18.393991,"стать членом клана, потому что","to become a member of the clan, because",desire,happiness,mild
+1900-01-01 00:20:18.393991,1900-01-01 00:20:20.393991,"это крыша и это гарантия того,","this is a roof and this is a guarantee that,",assurance,neutral,neutral
+1900-01-01 00:20:20.393991,1900-01-01 00:20:22.393991,что ты в безопасности.,that you are safe.,reassurance,happiness,mild
+1900-01-01 00:20:22.393991,1900-01-01 00:20:24.393991,Северная семья орудует в штате Амазонас.,The Northern family operates in the state of Amazonas.,suspicion,neutral,neutral
+1900-01-01 00:20:24.393991,1900-01-01 00:20:26.393991,Главари отбывают тюремное наказание.,The ringleaders are serving prison sentences.,resignation,sadness,mild
+1900-01-01 00:20:26.393991,1900-01-01 00:20:28.393991,Но это не мешает им управлять,But that doesn't stop them from controlling,resignation,neutral,mild
+1900-01-01 00:20:28.393991,1900-01-01 00:20:30.393991,кланом за пределами тюремных стен.,by the clan outside the prison walls.,alienation,sadness,mild
+1900-01-01 00:20:30.393991,1900-01-01 00:20:32.393991,Остановить этот процесс государство,"Stop this process, the state",demand,anger,moderate
+1900-01-01 00:20:32.393991,1900-01-01 00:20:34.393991,не в силах.,not able to.,helplessness,sadness,moderate
+1900-01-01 00:20:34.393991,1900-01-01 00:20:36.393991,"Вот, друзья, очередное подтверждение.","Here, friends, is yet another confirmation.",resignation,neutral,neutral
+1900-01-01 00:20:36.393991,1900-01-01 00:20:38.393991,"Я вижу, что мы находимся в зоне, которую",I see that we are in a zone that,uncertainty,neutral,mild
+1900-01-01 00:20:38.393991,1900-01-01 00:20:40.393991,правительство не контролирует.,The government does not control.,resignation,sadness,mild
+1900-01-01 00:20:40.393991,1900-01-01 00:20:42.393991,"Обычная таблиточка, которую установило государство,","An ordinary plaque installed by the government,",indifference,neutral,neutral
+1900-01-01 00:20:42.393991,1900-01-01 00:20:44.393991,"чтобы сообщить, что это Министерство",to inform that this is the Ministry,formality,neutral,neutral
+1900-01-01 00:20:44.393991,1900-01-01 00:20:46.393991,"юстиции, предупреждая, что тут племена под охраной.","Justice, warning that the tribes here are under protection.",caution,fear,mild
+1900-01-01 00:20:46.393991,1900-01-01 00:20:48.393991,И сверху краской,And on top with paint,indifference,neutral,neutral
+1900-01-01 00:20:48.393991,1900-01-01 00:20:50.393991,написаны буквы.,letters are written.,objectivity,neutral,neutral
+1900-01-01 00:20:50.393991,1900-01-01 00:20:52.393991,F.D.N.,F.D.N.,neutrality,neutral,neutral
+1900-01-01 00:20:52.393991,1900-01-01 00:20:54.393991,Северная семья.,Northern family.,neutrality,neutral,neutral
+1900-01-01 00:20:54.393991,1900-01-01 00:20:56.393991,Это один из самых влиятельных кланов,This is one of the most influential clans,respect,neutral,neutral
+1900-01-01 00:20:56.393991,1900-01-01 00:20:58.393991,"мафиозных здесь в стране,","mafia here in the country,",suspicion,fear,mild
+1900-01-01 00:20:58.393991,1900-01-01 00:21:00.393991,которые контролируют трафик наркотиков.,who control the drug traffic.,suspicion,fear,mild
+1900-01-01 00:21:00.393991,1900-01-01 00:21:02.393991,"И, написав эти три буквы сверху,","And, having written these three letters on top,",contemplation,neutral,neutral
+1900-01-01 00:21:02.393991,1900-01-01 00:21:04.393991,"намекают на то, что это",they hint that this is,suspicion,fear,mild
+1900-01-01 00:21:04.393991,1900-01-01 00:21:06.393991,особая территория.,special territory.,curiosity,neutral,neutral
+1900-01-01 00:21:06.393991,1900-01-01 00:21:08.393991,Здесь не работают бразильские правила.,Brazilian rules do not work here.,disappointment,sadness,mild
+1900-01-01 00:21:08.393991,1900-01-01 00:21:10.393991,Здесь свои законы и свои правители.,Here there are their own laws and their own rulers.,alienation,neutral,mild
+1900-01-01 00:21:12.393991,1900-01-01 00:21:14.393991,"Сейчас я на территории,","Now I am on the territory,",uncertainty,neutral,neutral
+1900-01-01 00:21:14.393991,1900-01-01 00:21:16.393991,которую контролирует Северная семья.,which is controlled by the Northern family.,detachment,neutral,neutral
+1900-01-01 00:21:16.393991,1900-01-01 00:21:18.393991,"Я здесь, чтобы найти",I am here to find,curiosity,neutral,neutral
+1900-01-01 00:21:18.393991,1900-01-01 00:21:20.393991,"человека, который расскажет,","a person who will tell,",anticipation,neutral,mild
+1900-01-01 00:21:20.393991,1900-01-01 00:21:22.393991,как наркотики попадают в табатингу,how do drugs get into Tabatinga,curiosity,neutral,neutral
+1900-01-01 00:21:22.393991,1900-01-01 00:21:24.393991,и перемещаются дальше.,and they move on.,continuation,neutral,neutral
+1900-01-01 00:21:24.393991,1900-01-01 00:21:26.393991,"Вот, друзья, у нас есть такой аксессуар.","Here, friends, we have such an accessory.",presentation,neutral,neutral
+1900-01-01 00:21:26.393991,1900-01-01 00:21:28.393991,"Это очки,","These are glasses,",neutrality,neutral,neutral
+1900-01-01 00:21:28.393991,1900-01-01 00:21:30.393991,в которые вмонтирована скрытая камера.,into which a hidden camera is built.,suspicion,fear,mild
+1900-01-01 00:21:30.393991,1900-01-01 00:21:32.393991,В них стоит флешка.,There is a flash drive in them.,neutrality,neutral,neutral
+1900-01-01 00:21:32.393991,1900-01-01 00:21:34.393991,Мы с Сашей по очереди будем использовать эти очки,Sasha and I will take turns using these glasses,cooperation,neutral,neutral
+1900-01-01 00:21:34.393991,1900-01-01 00:21:36.393991,"для того, чтобы записать то,","in order to write down that,",contemplation,neutral,neutral
+1900-01-01 00:21:36.393991,1900-01-01 00:21:38.393991,что на камеру никто и никогда в жизни не скажет.,that no one would ever say on camera in their life.,secrecy,neutral,mild
+1900-01-01 00:21:38.393991,1900-01-01 00:21:40.393991,Люди неохотно говорят с незнакомыми.,People are reluctant to talk to strangers.,reluctance,fear,mild
+1900-01-01 00:21:40.393991,1900-01-01 00:21:42.393991,Боятся.,They are afraid.,apprehension,fear,moderate
+1900-01-01 00:21:42.393991,1900-01-01 00:21:44.393991,Но мы не останавливаемся.,But we are not stopping.,determination,happiness,moderate
+1900-01-01 00:21:44.393991,1900-01-01 00:21:46.393991,"И в итоге находим человека,","And in the end we find the person,",anticipation,surprise,mild
+1900-01-01 00:21:46.393991,1900-01-01 00:21:48.393991,который знаком с системой изнутри.,who is familiar with the system from the inside.,familiarity,neutral,neutral
+1900-01-01 00:21:48.393991,1900-01-01 00:21:50.393991,И за определенный гонорар соглашается,"And for a certain fee, agrees",resignation,neutral,neutral
+1900-01-01 00:21:50.393991,1900-01-01 00:21:52.393991,встретиться и поговорить.,to meet and talk.,openness,neutral,neutral
+1900-01-01 00:21:52.393991,1900-01-01 00:21:54.393991,Я за 400 баксов договорились про интервью.,We agreed on an interview for 400 bucks.,satisfaction,happiness,mild
+1900-01-01 00:21:54.393991,1900-01-01 00:21:56.393991,Наш информатор,Our informant,curiosity,neutral,neutral
+1900-01-01 00:21:56.393991,1900-01-01 00:21:58.393991,подготовил встречу очень конфиденциально.,prepared the meeting very confidentially.,caution,fear,mild
+1900-01-01 00:21:58.393991,1900-01-01 00:22:00.393991,"Рассказал, куда подъехать, что сказать","Told where to go, what to say",instruction,neutral,neutral
+1900-01-01 00:22:00.393991,1900-01-01 00:22:02.393991,и куда пройти.,and where to go.,confusion,neutral,mild
+1900-01-01 00:22:02.393991,1900-01-01 00:22:04.393991,"Это встреча на его территории,","This is a meeting on his territory,",apprehension,fear,mild
+1900-01-01 00:22:04.393991,1900-01-01 00:22:06.393991,где нет лишних глаз и ушей.,where there are no extra eyes and ears.,wariness,fear,mild
+1900-01-01 00:22:06.393991,1900-01-01 00:22:08.393991,Мы сейчас едем,We are driving right now,calm,neutral,neutral
+1900-01-01 00:22:08.393991,1900-01-01 00:22:10.393991,в отель и где-то в тайном номере,to the hotel and somewhere in a secret room,mystery,neutral,mild
+1900-01-01 00:22:10.393991,1900-01-01 00:22:12.393991,пообщаемся с ним.,Let's talk to him.,openness,neutral,neutral
+1900-01-01 00:22:12.393991,1900-01-01 00:22:14.393991,Мы договорились с водителем тук-тука.,We made an agreement with the tuk-tuk driver.,agreement,neutral,neutral
+1900-01-01 00:22:14.393991,1900-01-01 00:22:16.393991,Он знает это место.,He knows this place.,familiarity,neutral,neutral
+1900-01-01 00:22:16.393991,1900-01-01 00:22:18.393991,"И сейчас просто едем за ним, потому что место какое-то","And now we're just following him, because the place is kind of",uncertainty,fear,mild
+1900-01-01 00:22:18.393991,1900-01-01 00:22:20.393991,"такое, что не получается его найти самостоятельно.",such that it is not possible to find it on your own.,frustration,sadness,mild
+1900-01-01 00:22:20.393991,1900-01-01 00:22:22.393991,А номер телефона нам человек не дал.,But the person did not give us their phone number.,disappointment,sadness,mild
+1900-01-01 00:22:22.393991,1900-01-01 00:22:24.393991,Он боится светиться.,He is afraid to stand out.,apprehension,fear,moderate
+1900-01-01 00:22:24.393991,1900-01-01 00:22:26.393991,Просто назначил встречу,Just scheduled a meeting,detachment,neutral,neutral
+1900-01-01 00:22:26.393991,1900-01-01 00:22:28.393991,"по конкретному адресу, но адрес найти","at a specific address, but to find the address",confusion,neutral,mild
+1900-01-01 00:22:28.393991,1900-01-01 00:22:30.393991,очень непросто. Здесь нет,Very difficult. There is no,struggle,sadness,moderate
+1900-01-01 00:22:30.393991,1900-01-01 00:22:32.393991,"3G интернета,","3G internet,",anticipation,neutral,neutral
+1900-01-01 00:22:32.393991,1900-01-01 00:22:34.393991,поэтому невозможно проехать по карте.,therefore it is impossible to drive according to the map.,frustration,sadness,moderate
+1900-01-01 00:22:40.393991,1900-01-01 00:22:42.393991,"Ёлки-палки! Это самое неудачное,","Gosh! This is the most unfortunate,",frustration,sadness,moderate
+1900-01-01 00:22:42.393991,1900-01-01 00:22:44.393991,"что можно сделать. Спросить у полицейских,","What can be done. Ask the police,",uncertainty,fear,mild
+1900-01-01 00:22:44.393991,1900-01-01 00:22:46.393991,куда ехать. Мы и так здесь уже,Where to go. We are already here anyway,impatience,anger,mild
+1900-01-01 00:22:46.393991,1900-01-01 00:22:48.393991,везде все про нас знают. Ещё у полицейских спрашивать,Everywhere everyone knows about us. And even ask the police,unease,fear,moderate
+1900-01-01 00:22:48.393991,1900-01-01 00:22:50.393991,кошмар.,nightmare.,dread,fear,intense
+1900-01-01 00:22:50.393991,1900-01-01 00:22:52.393991,Как бы не отстать от него,How not to fall behind him,worry,fear,mild
+1900-01-01 00:22:52.393991,1900-01-01 00:22:54.393991,в этом движении.,in this movement.,neutrality,neutral,neutral
+1900-01-01 00:22:54.393991,1900-01-01 00:22:56.393991,"Вот, вот, кажется, приехали.","Here, here, it seems we've arrived.",expectation,surprise,mild
+1900-01-01 00:22:56.393991,1900-01-01 00:22:58.393991,Вот он.,Here he is.,anticipation,surprise,mild
+1900-01-01 00:22:58.393991,1900-01-01 00:23:00.393991,"Убирай камеру, убирай. Убирай, убирай быстро.","Put the camera away, put it away. Put it away, put it away quickly.",impatience,anger,intense
+1900-01-01 00:23:00.393991,1900-01-01 00:23:02.393991,Быстро убирай камеру.,Quickly put the camera away.,urgency,fear,moderate
+1900-01-01 00:23:02.393991,1900-01-01 00:23:04.393991,Сейчас очень важно,It is very important right now,urgency,fear,moderate
+1900-01-01 00:23:04.393991,1900-01-01 00:23:06.393991,"изображать, что я абсолютно",to pretend that I am absolutely,pretense,neutral,mild
+1900-01-01 00:23:06.393991,1900-01-01 00:23:08.393991,"спокоен, расслаблен. Саша, не крути только головой так сильно.","Calm, relaxed. Sasha, just don't shake your head so much.",calmness,neutral,mild
+1900-01-01 00:23:08.393991,1900-01-01 00:23:10.393991,Будь естественным.,Be natural.,encouragement,neutral,mild
+1900-01-01 00:23:10.393991,1900-01-01 00:23:12.393991,"Место очень подозрительное. Признаюсь честно,","The place is very suspicious. I admit honestly,",unease,fear,moderate
+1900-01-01 00:23:12.393991,1900-01-01 00:23:14.393991,"я переживал, потому что чётко","I was worried, because clearly",worry,fear,moderate
+1900-01-01 00:23:14.393991,1900-01-01 00:23:16.393991,"осознавал, что копаюсь в запретной",I realized that I was delving into the forbidden,apprehension,fear,moderate
+1900-01-01 00:23:16.393991,1900-01-01 00:23:18.393991,теме. Трезво отдавал себе,topic. Soberly realized,reflection,neutral,neutral
+1900-01-01 00:23:18.393991,1900-01-01 00:23:20.393991,"отчёт в том, чем всё это может",a report on what all this can do,curiosity,neutral,neutral
+1900-01-01 00:23:20.393991,1900-01-01 00:23:22.393991,закончиться.,to end.,resignation,sadness,mild
+1900-01-01 00:23:22.393991,1900-01-01 00:23:24.393991,"Здесь проходят переговоры, стоят ширмочки.","Negotiations are taking place here, there are screens standing.",calmness,neutral,neutral
+1900-01-01 00:23:26.393991,1900-01-01 00:23:28.393991,"Выглядит или как какой-то публичный дом,","It looks like some kind of brothel,",disapproval,disgust,moderate
+1900-01-01 00:23:28.393991,1900-01-01 00:23:30.393991,или как массажный салон.,or like a massage parlor.,comparison,neutral,neutral
+1900-01-01 00:23:30.393991,1900-01-01 00:23:32.393991,Отгорожено. Непонятно.,Isolated. Unclear.,confusion,sadness,moderate
+1900-01-01 00:23:32.393991,1900-01-01 00:23:34.393991,Наконец появился наш тайный,"Finally, our secret one appeared",relief,happiness,mild
+1900-01-01 00:23:34.393991,1900-01-01 00:23:36.393991,"герой. Он очень переживал,","hero. He was very worried,",worry,fear,moderate
+1900-01-01 00:23:36.393991,1900-01-01 00:23:38.393991,"чтобы лица не было видно, а голос","so that the face is not visible, but the voice is",caution,fear,mild
+1900-01-01 00:23:38.393991,1900-01-01 00:23:40.393991,изменили. И я его прекрасно понимаю.,They changed. And I understand him perfectly.,empathy,happiness,mild
+1900-01-01 00:23:40.393991,1900-01-01 00:23:42.393991,Эта съёмка реально может стоить,This shoot can really cost,uncertainty,fear,mild
+1900-01-01 00:23:42.393991,1900-01-01 00:23:44.393991,ему жизни. Ничего не будет,His life. Nothing will happen,hopelessness,sadness,moderate
+1900-01-01 00:23:44.393991,1900-01-01 00:23:46.393991,видно. Гарантия 101%.,Visible. Guarantee 101%.,assurance,happiness,mild
+1900-01-01 00:23:46.393991,1900-01-01 00:23:48.393991,Мир очень тесен.,The world is very small.,recognition,surprise,mild
+1900-01-01 00:23:48.393991,1900-01-01 00:23:50.393991,Поэтому мы уточняем ещё раз.,"Therefore, we are clarifying once again.",determination,neutral,mild
+1900-01-01 00:23:50.393991,1900-01-01 00:23:52.393991,"Не в твоих интересах, чтобы моё лицо увидели.",It is not in your interest for my face to be seen.,warning,fear,moderate
+1900-01-01 00:23:52.393991,1900-01-01 00:23:54.393991,Окей. Первый вопрос.,Okay. First question.,anticipation,surprise,mild
+1900-01-01 00:23:54.393991,1900-01-01 00:23:56.393991,"Мы находимся здесь, на стыке","We are here, at the junction",contemplation,neutral,neutral
+1900-01-01 00:23:56.393991,1900-01-01 00:23:58.393991,трёх границ. И хочется узнать,three borders. And I want to know,curiosity,neutral,mild
+1900-01-01 00:23:58.393991,1900-01-01 00:24:00.393991,реальную ситуацию.,the real situation.,objectivity,neutral,neutral
+1900-01-01 00:24:00.393991,1900-01-01 00:24:02.393991,Потому что сплетни в интернете ходят,Because rumors are circulating on the internet,suspicion,fear,mild
+1900-01-01 00:24:02.393991,1900-01-01 00:24:04.393991,"разные. Одни говорят, что",Different. Some say that,uncertainty,neutral,neutral
+1900-01-01 00:24:04.393991,1900-01-01 00:24:06.393991,"этот регион уже очищен, и всё нормально,","this region has already been cleared, and everything is fine,",reassurance,happiness,mild
+1900-01-01 00:24:06.393991,1900-01-01 00:24:08.393991,здесь безопасно. Но очень,It's safe here. But very,uncertainty,fear,mild
+1900-01-01 00:24:08.393991,1900-01-01 00:24:10.393991,"многие другие источники говорят, что",many other sources say that,curiosity,neutral,neutral
+1900-01-01 00:24:10.393991,1900-01-01 00:24:12.393991,это эпицентр как раз,this is exactly the epicenter,certainty,neutral,neutral
+1900-01-01 00:24:12.393991,1900-01-01 00:24:14.393991,распространения,distribution,neutrality,neutral,neutral
+1900-01-01 00:24:14.393991,1900-01-01 00:24:16.393991,"в Колумбии и Перу, и производства.","in Colombia and Peru, and production.",neutrality,neutral,neutral
+1900-01-01 00:24:16.393991,1900-01-01 00:24:18.393991,То есть какая реальная ситуация?,So what is the real situation?,curiosity,neutral,neutral
+1900-01-01 00:24:18.393991,1900-01-01 00:24:20.393991,Да. Эта точка,Yes. This point,certainty,neutral,neutral
+1900-01-01 00:24:20.393991,1900-01-01 00:24:22.393991,одна из центровых в мире наркотрафика.,one of the central hubs in the world of drug trafficking.,concern,fear,moderate
+1900-01-01 00:24:22.393991,1900-01-01 00:24:24.393991,И с каждым днём ситуация всё хуже,And with each day the situation gets worse,despair,sadness,moderate
+1900-01-01 00:24:24.393991,1900-01-01 00:24:26.393991,и хуже. На границе Колумбии,and worse. At the border of Colombia,dread,fear,moderate
+1900-01-01 00:24:26.393991,1900-01-01 00:24:28.393991,"и Бразилии есть долина Джавари,","and in Brazil there is the Javari Valley,",curiosity,neutral,neutral
+1900-01-01 00:24:28.393991,1900-01-01 00:24:30.393991,где находятся самые большие плантации,where are the largest plantations located,curiosity,neutral,neutral
+1900-01-01 00:24:30.393991,1900-01-01 00:24:32.393991,"коки, и откуда наркотики","coke, and where do the drugs come from",curiosity,neutral,mild
+1900-01-01 00:24:32.393991,1900-01-01 00:24:34.393991,расползаются по миру. На самом деле,spread across the world. In fact,resignation,sadness,mild
+1900-01-01 00:24:34.393991,1900-01-01 00:24:36.393991,вся эта история началась ещё в 70-е,this whole story began back in the 70s,reminiscence,neutral,neutral
+1900-01-01 00:24:36.393991,1900-01-01 00:24:38.393991,годы. Местные жители из Колумбии,years. Local residents from Colombia,neutrality,neutral,neutral
+1900-01-01 00:24:38.393991,1900-01-01 00:24:40.393991,начали высаживать кусты коки.,They started planting coca bushes.,anticipation,neutral,neutral
+1900-01-01 00:24:40.393991,1900-01-01 00:24:42.393991,Их ещё как-то контролировало государство.,They were still somehow controlled by the state.,resignation,neutral,mild
+1900-01-01 00:24:42.393991,1900-01-01 00:24:44.393991,Но в связи с ростом безработицы,But due to the rise in unemployment,concern,fear,mild
+1900-01-01 00:24:44.393991,1900-01-01 00:24:46.393991,и открытием новой дороги в сторону,and the opening of a new road towards,anticipation,happiness,mild
+1900-01-01 00:24:46.393991,1900-01-01 00:24:48.393991,"Тихого океана, племенных жителей,","Pacific Ocean, tribal inhabitants,",curiosity,neutral,neutral
+1900-01-01 00:24:48.393991,1900-01-01 00:24:50.393991,"индейцев, втянули в продажу",Indians were drawn into selling,exploitation,sadness,moderate
+1900-01-01 00:24:50.393991,1900-01-01 00:24:52.393991,и распространение наркотиков.,and drug trafficking.,concern,fear,mild
+1900-01-01 00:24:52.393991,1900-01-01 00:24:54.393991,Такого раньше не было. Это,This has never happened before. This is,confusion,surprise,mild
+1900-01-01 00:24:54.393991,1900-01-01 00:24:56.393991,огромная сеть наркотрафика. Я бы,a huge drug trafficking network. I would,apprehension,fear,moderate
+1900-01-01 00:24:56.393991,1900-01-01 00:24:58.393991,не советовал тебе в этом копаться.,I didn't advise you to dig into this.,warning,fear,moderate
+1900-01-01 00:24:58.393991,1900-01-01 00:25:00.393991,Насколько опасно копаться,How dangerous is it to dig around,apprehension,fear,mild
+1900-01-01 00:25:00.393991,1900-01-01 00:25:02.393991,в этой теме для журналистов?,in this topic for journalists?,curiosity,neutral,mild
+1900-01-01 00:25:02.393991,1900-01-01 00:25:04.393991,Это очень опасно. Троих журналистов,This is very dangerous. Three journalists,alarm,fear,intense
+1900-01-01 00:25:04.393991,1900-01-01 00:25:06.393991,два месяца назад убили.,"Two months ago, (someone) was killed.",grief,sadness,intense
+1900-01-01 00:25:06.393991,1900-01-01 00:25:08.393991,"То есть убивают всех, кто",So they kill everyone who,dread,fear,moderate
+1900-01-01 00:25:08.393991,1900-01-01 00:25:10.393991,пытается что-то раскопать?,trying to dig something up?,curiosity,surprise,mild
+1900-01-01 00:25:10.393991,1900-01-01 00:25:12.393991,Да. И они могут найти тебя где угодно.,Yes. And they can find you anywhere.,apprehension,fear,moderate
+1900-01-01 00:25:12.393991,1900-01-01 00:25:14.393991,Это общий бизнес полиции,This is the general business of the police,indifference,neutral,neutral
+1900-01-01 00:25:14.393991,1900-01-01 00:25:16.393991,и наркодилеров. Они все между,and drug dealers. They are all among,suspicion,fear,mild
+1900-01-01 00:25:16.393991,1900-01-01 00:25:18.393991,собой взаимосвязаны. Поэтому,They are interconnected. Therefore,connection,neutral,neutral
+1900-01-01 00:25:18.393991,1900-01-01 00:25:20.393991,"одни провозят наркотики, а другие","Some smuggle drugs, and others",resentment,anger,moderate
+1900-01-01 00:25:20.393991,1900-01-01 00:25:22.393991,"делают вид, что этого не видят.",They pretend not to see it.,denial,disgust,moderate
+1900-01-01 00:25:22.393991,1900-01-01 00:25:24.393991,Какие суммы взяток получает полиция здесь?,What amounts of bribes does the police receive here?,suspicion,disgust,moderate
+1900-01-01 00:25:24.393991,1900-01-01 00:25:26.393991,"Всё зависит от количества, от объёма.","Everything depends on the quantity, on the volume.",consideration,neutral,neutral
+1900-01-01 00:25:26.393991,1900-01-01 00:25:28.393991,Невозможно так оценить.,It is impossible to evaluate like this.,frustration,anger,moderate
+1900-01-01 00:25:28.393991,1900-01-01 00:25:30.393991,"Ну, например, какие-то","Well, for example, some",uncertainty,neutral,neutral
+1900-01-01 00:25:30.393991,1900-01-01 00:25:32.393991,самые высшие границы.,the highest boundaries.,awe,surprise,mild
+1900-01-01 00:25:32.393991,1900-01-01 00:25:34.393991,За 100 килограммов кокаина взятка,A bribe for 100 kilograms of cocaine,corruption,disgust,moderate
+1900-01-01 00:25:34.393991,1900-01-01 00:25:36.393991,в среднем 10 тысяч долларов.,on average 10 thousand dollars.,indifference,neutral,neutral
+1900-01-01 00:25:36.393991,1900-01-01 00:25:38.393991,А как кокаин попадает,And how does cocaine get in,curiosity,neutral,mild
+1900-01-01 00:25:38.393991,1900-01-01 00:25:40.393991,"в Европу,","to Europe,",anticipation,happiness,mild
+1900-01-01 00:25:40.393991,1900-01-01 00:25:42.393991,в Америку?,To America?,curiosity,surprise,mild
+1900-01-01 00:25:42.393991,1900-01-01 00:25:44.393991,Все мы знаем о самых известных,We all know about the most famous ones,recognition,neutral,neutral
+1900-01-01 00:25:44.393991,1900-01-01 00:25:46.393991,"способах. То есть, например,","ways. That is, for example,",contemplation,neutral,neutral
+1900-01-01 00:25:46.393991,1900-01-01 00:25:48.393991,проглотить шарики и провести,swallow the balls and carry out,apprehension,fear,mild
+1900-01-01 00:25:48.393991,1900-01-01 00:25:50.393991,в желудки. Какие ещё,into the stomachs. What else,curiosity,neutral,mild
+1900-01-01 00:25:50.393991,1900-01-01 00:25:52.393991,есть экзотические способы?,Are there exotic ways?,curiosity,neutral,mild
+1900-01-01 00:25:53.090998,1900-01-01 00:25:56.450998,есть свои методы привоза и транспортировки наркотиков.,There are their own methods of importing and transporting drugs.,detachment,neutral,neutral
+1900-01-01 00:25:56.450998,1900-01-01 00:25:59.410998,Здесь используют деревья для экспорта кокаина.,Here they use trees for exporting cocaine.,concern,fear,moderate
+1900-01-01 00:25:59.410998,1900-01-01 00:26:04.170998,Складывают в дупло и провозят под видом срубленного леса.,They put it in a hollow and transport it as if it were felled timber.,cunning,neutral,neutral
+1900-01-01 00:26:04.170998,1900-01-01 00:26:07.410998,"Растет много бананов, и кокаин провозят в них,","A lot of bananas grow, and cocaine is smuggled in them,",suspicion,disgust,moderate
+1900-01-01 00:26:07.410998,1900-01-01 00:26:11.210998,наполняют кожуру и складывают их в ящики для бананов.,They fill the peel and put them in boxes for bananas.,routine,neutral,neutral
+1900-01-01 00:26:15.649998,1900-01-01 00:26:18.889998,Действительно ли границы абсолютно бесконтрольны?,Are the borders really absolutely uncontrolled?,skepticism,surprise,mild
+1900-01-01 00:26:18.889998,1900-01-01 00:26:21.049998,Есть ли хоть какая-то проверка?,Is there any kind of verification at all?,doubt,fear,mild
+1900-01-01 00:26:21.049998,1900-01-01 00:26:24.930998,Наверняка можно только одним способом – проверить лично.,There is only one sure way – to check it yourself.,determination,neutral,neutral
+1900-01-01 00:26:24.930998,1900-01-01 00:26:27.410998,Я решил испытать себя в роли трафикера,I decided to try myself as a trafficker,curiosity,happiness,mild
+1900-01-01 00:26:27.410998,1900-01-01 00:26:29.970998,"на границе Колумбии, Перу и Бразилии.","on the border of Colombia, Peru, and Brazil.",neutrality,neutral,neutral
+1900-01-01 00:26:29.970998,1900-01-01 00:26:33.209998,"Итак, друзья, мы заходим на самый обычный рынок,","So, friends, we are entering the most ordinary market,",anticipation,neutral,mild
+1900-01-01 00:26:33.209998,1900-01-01 00:26:35.889998,чтобы провести очень важный эксперимент.,to conduct a very important experiment.,determination,neutral,mild
+1900-01-01 00:26:35.889998,1900-01-01 00:26:38.209998,"Я хочу купить кое-что разрешенное,","I want to buy something permitted,",desire,neutral,mild
+1900-01-01 00:26:38.209998,1900-01-01 00:26:40.330998,"но очень похожее на запрещенное,","but very similar to something forbidden,",suspicion,fear,mild
+1900-01-01 00:26:40.330998,1900-01-01 00:26:41.849998,"и провести эксперимент,","and conduct an experiment,",curiosity,neutral,mild
+1900-01-01 00:26:41.849998,1900-01-01 00:26:44.889998,"посмотреть, какой здесь контроль на границах.",to see what kind of control is at the borders here.,curiosity,neutral,mild
+1900-01-01 00:26:44.889998,1900-01-01 00:26:46.130998,Заходим на рынок.,We are entering the market.,anticipation,neutral,neutral
+1900-01-01 00:26:46.130998,1900-01-01 00:26:48.130998,Белая мука пшеничная.,White wheat flour.,objectivity,neutral,neutral
+1900-01-01 00:26:48.130998,1900-01-01 00:26:50.130998,Я возьму три.,I'll take three.,decision,neutral,neutral
+1900-01-01 00:26:50.250998,1900-01-01 00:26:52.009998,Дальше все очень просто.,"Further on, everything is very simple.",assurance,neutral,neutral
+1900-01-01 00:26:52.009998,1900-01-01 00:26:55.049998,При помощи полиэтиленовых пакетов и скотча муки,With the help of plastic bags and tape of flour,confusion,neutral,mild
+1900-01-01 00:26:55.049998,1900-01-01 00:26:58.009998,можно легко придать вид брикетов с кокаином.,It is easy to make it look like bricks of cocaine.,detachment,neutral,neutral
+1900-01-01 00:26:58.009998,1900-01-01 00:27:01.810998,"Когда я закончу, то отличить пшеничный порошок от кокаина","When I finish, I will be able to distinguish wheat flour from cocaine",determination,neutral,mild
+1900-01-01 00:27:01.810998,1900-01-01 00:27:04.009998,на глаз будет уже не так просто.,It won't be so easy to do it by eye anymore.,apprehension,fear,mild
+1900-01-01 00:27:04.009998,1900-01-01 00:27:07.329998,А выглядеть мои пакеты будут очень подозрительно.,And my bags will look very suspicious.,apprehension,fear,moderate
+1900-01-01 00:27:07.329998,1900-01-01 00:27:09.609998,"Собственно, этого я и добиваюсь.","Actually, that's exactly what I'm trying to achieve.",determination,neutral,mild
+1900-01-01 00:27:09.609998,1900-01-01 00:27:12.289998,Три килограмма – это серьезная статья.,Three kilograms is a serious matter.,concern,fear,moderate
+1900-01-01 00:27:12.289998,1900-01-01 00:27:17.130998,"Здесь, кстати, самая низкая цена – полторы тысячи долларов за килограмм.","Here, by the way, the lowest price is one and a half thousand dollars per kilogram.",pragmatism,neutral,neutral
+1900-01-01 00:27:17.130998,1900-01-01 00:27:19.049998,"Когда добирается до Манауса,","When he gets to Manaus,",anticipation,neutral,mild
+1900-01-01 00:27:19.049998,1900-01-01 00:27:22.090998,оно стоит уже три тысячи долларов за килограмм.,It already costs three thousand dollars per kilogram.,astonishment,surprise,moderate
+1900-01-01 00:27:22.090998,1900-01-01 00:27:25.329998,"Когда добирается до берега Атлантического океана,","When he reaches the shore of the Atlantic Ocean,",anticipation,neutral,mild
+1900-01-01 00:27:25.329998,1900-01-01 00:27:28.170998,то стоит пять тысяч долларов за килограмм.,it costs five thousand dollars per kilogram.,astonishment,surprise,moderate
+1900-01-01 00:27:28.170998,1900-01-01 00:27:32.250998,"А когда попадает в Европу, не удивляйтесь, больше ста тысяч.","And when it gets to Europe, don't be surprised, more than a hundred thousand.",warning,fear,moderate
+1900-01-01 00:27:32.250998,1900-01-01 00:27:34.810998,"Мука нужна, буду хлебушек печь дома.","I need flour, I will bake bread at home.",anticipation,happiness,mild
+1900-01-01 00:27:42.689998,1900-01-01 00:27:44.810998,"То, что я сейчас буду делать,","What I am about to do now,",anticipation,neutral,mild
+1900-01-01 00:27:44.810998,1900-01-01 00:27:48.289998,"выглядеть будет, скажем, на сленге современном.","It will look, let's say, in modern slang.",expectation,neutral,neutral
+1900-01-01 00:27:48.289998,1900-01-01 00:27:53.570998,"Очень стремно, потому что если кто-то поверит, что это не мука,","It's very creepy, because if someone believes that this is not flour,",apprehension,fear,moderate
+1900-01-01 00:27:53.570998,1900-01-01 00:27:55.609998,за мной очень быстро придется.,They will have to come after me very quickly.,urgency,fear,moderate
+1900-01-01 00:27:55.609998,1900-01-01 00:27:58.009998,"Мужик, проходи. Проходи, проходи.","Man, come in. Come in, come in.",encouragement,neutral,mild
+1900-01-01 00:27:58.009998,1900-01-01 00:28:00.810998,"Кокс несет, целыми мешками кокс носит, а?","He carries coke, he carries coke in whole bags, huh?",suspicion,surprise,moderate
+1900-01-01 00:28:00.810998,1900-01-01 00:28:01.810998,СМЕЕТСЯ,LAUGHS,amusement,happiness,moderate
+1900-01-01 00:28:01.810998,1900-01-01 00:28:02.810998,Шутка.,Joke.,amusement,happiness,mild
+1900-01-01 00:28:02.810998,1900-01-01 00:28:05.970998,"Я возвращаюсь в отель, чтобы подготовить реквизит",I am returning to the hotel to prepare the props,focus,neutral,neutral
+1900-01-01 00:28:05.970998,1900-01-01 00:28:09.569998,для сумасшедшего эксперимента программы «Мир наизнанку».,for the crazy experiment of the program 'World Inside Out'.,curiosity,surprise,mild
+1900-01-01 00:28:09.569998,1900-01-01 00:28:13.810998,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,energy,happiness,moderate
+1900-01-01 00:28:13.810998,1900-01-01 00:28:15.129998,"Ну что, приступим?","So, shall we begin?",readiness,neutral,mild
+1900-01-01 00:28:15.129998,1900-01-01 00:28:18.129998,"Сказать по правде, занимаюсь я таким впервые.","To tell the truth, I'm doing this for the first time.",uncertainty,fear,mild
+1900-01-01 00:28:18.129998,1900-01-01 00:28:20.489998,"И пытаюсь максимально войти в роль,","And I try to get into the role as much as possible,",dedication,neutral,moderate
+1900-01-01 00:28:20.489998,1900-01-01 00:28:23.129998,представив себя настоящим наркодилером.,imagining himself as a real drug dealer.,fantasy,neutral,neutral
+1900-01-01 00:28:24.450998,1900-01-01 00:28:27.330998,Как там делают в фильмах про наркотики?,How do they do it in movies about drugs?,curiosity,neutral,mild
+1900-01-01 00:28:27.330998,1900-01-01 00:28:29.849998,"Обычно кладут на язык и говорят,","Usually, they put it on the tongue and say,",explanation,neutral,neutral
+1900-01-01 00:28:29.849998,1900-01-01 00:28:33.129998,"си, это кокаин чистый, перуанский.","Yes, this is pure Peruvian cocaine.",assertion,neutral,neutral
+1900-01-01 00:28:34.129998,1900-01-01 00:28:44.129998,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,excitement,happiness,moderate
+1900-01-01 00:28:44.129998,1900-01-01 00:28:46.849998,"Главное, чтобы никто не зашел в комнату,","The main thing is that no one enters the room,",apprehension,fear,mild
+1900-01-01 00:28:46.849998,1900-01-01 00:28:49.810998,иначе наше путешествие закончится мгновенно.,otherwise our journey will end instantly.,apprehension,fear,moderate
+1900-01-01 00:28:49.810998,1900-01-01 00:28:51.410998,"Тут же приедет полиция,","The police will arrive right away,",apprehension,fear,mild
+1900-01-01 00:28:51.410998,1900-01-01 00:28:54.729998,"и мы очень долго будем объяснять, что происходит.",and we will be explaining for a very long time what is happening.,resignation,sadness,mild
+1900-01-01 00:28:54.729998,1900-01-01 00:28:58.129998,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,excitement,happiness,moderate
+1900-01-01 00:28:58.129998,1900-01-01 00:29:01.129998,"Мы решили сделать это, друзья, для того,","We decided to do this, friends, in order to,",determination,neutral,mild
+1900-01-01 00:29:01.929998,1900-01-01 00:29:06.090998,"чтобы вы наглядно увидели, как выглядит этот процесс.",so that you can clearly see what this process looks like.,explanation,neutral,neutral
+1900-01-01 00:29:06.090998,1900-01-01 00:29:08.530998,А он приблизительно так и выглядит.,And that's approximately what he looks like.,acceptance,neutral,neutral
+1900-01-01 00:29:08.530998,1900-01-01 00:29:11.970998,"В тайных номерах, тайных отелях, квартирах, домах.","In secret rooms, secret hotels, apartments, houses.",mystery,neutral,mild
+1900-01-01 00:29:11.970998,1900-01-01 00:29:16.129998,Все это фасуется в пакеты и рассылается во всей планете.,All this is packed into bags and sent all over the planet.,matter-of-factness,neutral,neutral
+1900-01-01 00:29:16.129998,1900-01-01 00:29:22.849998,А вот еще какие-то несчастные 100 тысяч долларов легли на этот стол.,And here are some other miserable 100 thousand dollars that ended up on this table.,resentment,disgust,mild
+1900-01-01 00:29:22.849998,1900-01-01 00:29:25.009998,"Я боюсь, что кто-то зайдет.",I'm afraid that someone will come in.,apprehension,fear,moderate
+1900-01-01 00:29:25.009998,1900-01-01 00:29:26.410998,Мы закроемся.,We will close.,resignation,sadness,moderate
+1900-01-01 00:29:26.410998,1900-01-01 00:29:27.890998,Кто там?,Who is there?,curiosity,surprise,mild
+1900-01-01 00:29:27.929998,1900-01-01 00:29:29.410998,"Ай, милчонки!","Oh, girls!",excitement,happiness,mild
+1900-01-01 00:29:29.410998,1900-01-01 00:29:31.170998,СТУК В ДВЕРЬ,KNOCK AT THE DOOR,anticipation,surprise,moderate
+1900-01-01 00:29:31.170998,1900-01-01 00:29:34.289998,"Я как чувствовал дискульпу, извинилась женщина.","I felt an apology, the woman apologized.",remorse,sadness,mild
+1900-01-01 00:29:34.289998,1900-01-01 00:29:36.729998,"Хорошо, что она не успела заглянуть.",It's good that she didn't have time to look in.,relief,happiness,mild
+1900-01-01 00:29:36.729998,1900-01-01 00:29:41.369998,"Представляете, заходит работник отеля и видит вот такое.","Imagine, a hotel employee walks in and sees this.",curiosity,surprise,moderate
+1900-01-01 00:29:41.369998,1900-01-01 00:29:44.849998,Мы не успеем здесь выйти даже отсюда.,We won't even have time to get out of here from here.,hopelessness,sadness,moderate
+1900-01-01 00:29:44.849998,1900-01-01 00:29:49.810998,"Суть эксперимента в том, чтобы с вот таким трехкилограммовым пакетом,","The essence of the experiment is to use a three-kilogram bag like this,",explanation,neutral,neutral
+1900-01-01 00:29:49.810998,1900-01-01 00:29:52.849998,"якобы, кокаина, пройти через две границы.","allegedly, cocaine, to cross two borders.",suspicion,fear,moderate
+1900-01-01 00:29:52.849998,1900-01-01 00:29:56.289998,"Несмотря на то, что я лишь имитирую наркотрафик,","Despite the fact that I am only simulating drug trafficking,",defensiveness,neutral,mild
+1900-01-01 00:29:56.289998,1900-01-01 00:30:00.050998,"эксперимент опасный, потому что проходит он в табатинге.",The experiment is dangerous because it is taking place in Tabatinga.,apprehension,fear,moderate
+1900-01-01 00:30:00.050998,1900-01-01 00:30:02.530998,Тут шутки про наркотики не понимают.,Jokes about drugs are not understood here.,alienation,sadness,mild
+1900-01-01 00:30:02.530998,1900-01-01 00:30:05.530998,Косвенно это подтвердил и наш тайный спикер.,This was also indirectly confirmed by our secret speaker.,confirmation,neutral,neutral
+1900-01-01 00:30:05.530998,1900-01-01 00:30:08.369998,Крупные наркобароны никогда не попадаются.,Major drug lords never get caught.,resignation,sadness,moderate
+1900-01-01 00:30:08.369998,1900-01-01 00:30:09.970998,Они управляют бизнесом.,They run the business.,confidence,neutral,neutral
+1900-01-01 00:30:09.970998,1900-01-01 00:30:13.329998,А вот мелкие наркодилеры могут попасть за решетку.,But small-time drug dealers can end up behind bars.,concern,fear,moderate
+1900-01-01 00:30:13.329998,1900-01-01 00:30:16.649998,"При этом, когда человек начинает этим заниматься,","At the same time, when a person starts doing this,",anticipation,neutral,mild
+1900-01-01 00:30:16.649998,1900-01-01 00:30:18.369998,его сразу предупреждают.,he is immediately warned.,caution,fear,mild
+1900-01-01 00:30:18.369998,1900-01-01 00:30:21.250998,"Ты никогда не должен раскрывать свой рот,","You should never open your mouth,",warning,fear,moderate
+1900-01-01 00:30:21.250998,1900-01-01 00:30:24.810998,"иначе мы убьем тебя, твою мать, твоего отца, детей.","Otherwise we will kill you, your mother, your father, your children.",threat,fear,intense
+1900-01-01 00:30:25.810998,1900-01-01 00:30:28.889998,"Сейчас вернулся на базар, чтобы купить сумку,","Now I returned to the market to buy a bag,",purposefulness,neutral,neutral
+1900-01-01 00:30:28.889998,1900-01-01 00:30:31.690998,"для того, чтобы эффектнее перейти границу.",in order to cross the border more effectively.,calculation,neutral,neutral
+1900-01-01 00:30:31.690998,1900-01-01 00:30:34.730998,"Вот она, вот она, наша родная классика здесь,","Here it is, here it is, our beloved classic is here,",affection,happiness,mild
+1900-01-01 00:30:34.730998,1900-01-01 00:30:36.970998,глубоко в бразильских джунглях.,deep in the Brazilian jungles.,curiosity,neutral,neutral
+1900-01-01 00:30:36.970998,1900-01-01 00:30:39.570998,Бон диа! А почем сумочка?,Good day! How much is the handbag?,curiosity,neutral,mild
+1900-01-01 00:30:39.570998,1900-01-01 00:30:43.010998,Сумка стоит 15 реалов или 4 доллара.,The bag costs 15 reals or 4 dollars.,indifference,neutral,neutral
+1900-01-01 00:30:43.010998,1900-01-01 00:30:46.169998,А что в таких сумках обычно перевозят в Бразилии?,And what is usually transported in such bags in Brazil?,curiosity,neutral,mild
+1900-01-01 00:30:46.169998,1900-01-01 00:30:49.290998,"Вещи разные перевозят, продукты всякие.","They transport different things, all kinds of products.",matter-of-factness,neutral,neutral
+1900-01-01 00:30:49.290998,1900-01-01 00:30:51.810998,А кокаин тоже в них носят?,Do they also carry cocaine in them?,curiosity,neutral,mild
+1900-01-01 00:30:51.810998,1900-01-01 00:30:54.970998,"О, боже, ну и вопросы у вас. Не шутите так.","Oh, God, what questions you have. Don't joke like that.",discomfort,disgust,moderate
+1900-01-01 00:30:54.970998,1900-01-01 00:30:58.369998,"Дело в том, что у меня в стране, я из Украины,","The thing is, in my country, I'm from Ukraine,",concern,sadness,mild
+1900-01-01 00:30:58.369998,1900-01-01 00:31:01.929998,"тоже очень многие торговцы используют такие сумки,","also, very many merchants use such bags,",observation,neutral,neutral
+1900-01-01 00:31:01.929998,1900-01-01 00:31:03.250998,вот точно такие же.,Here are exactly the same ones.,certainty,neutral,neutral
+1900-01-01 00:31:03.250998,1900-01-01 00:31:06.690998,"И когда с такими сумками кто-то пересекает границу,","And when someone crosses the border with such bags,",suspicion,fear,mild
+1900-01-01 00:31:06.690998,1900-01-01 00:31:10.570998,"полиция всегда обыскивает, проверяет, нет ли чего лишнего.","The police always search, check if there is anything extra.",suspicion,fear,moderate
+1900-01-01 00:31:10.570998,1900-01-01 00:31:14.690998,"А ты не носи ничего запрещенного, тогда и обыскивать не будут.","And don't carry anything prohibited, then they won't search you.",admonition,neutral,mild
+1900-01-01 00:31:14.690998,1900-01-01 00:31:16.209998,Замечательная женщина.,Wonderful woman.,admiration,happiness,mild
+1900-01-01 00:31:16.209998,1900-01-01 00:31:19.010998,"Если бы она знала, что я не совсем шучу",If only she knew that I'm not entirely joking,longing,sadness,mild
+1900-01-01 00:31:19.010998,1900-01-01 00:31:23.649998,"и не могу переносить кокаин, она бы, конечно, не поверила.","and I can't tolerate cocaine, she, of course, wouldn't believe it.",resignation,sadness,mild
+1900-01-01 00:31:23.649998,1900-01-01 00:31:26.850998,"Чтобы не терять время, наполняю сумку товаром","So as not to waste time, I fill the bag with goods",pragmatism,neutral,neutral
+1900-01-01 00:31:26.850998,1900-01-01 00:31:29.449998,прямо возле рынка в центре Табатинги.,right next to the market in the center of Tabatinga.,neutrality,neutral,neutral
+1900-01-01 00:31:29.449998,1900-01-01 00:31:32.090998,"Я думаю, бразильский город Табатинга","I think, the Brazilian city of Tabatinga",contemplation,neutral,neutral
+1900-01-01 00:31:32.090998,1900-01-01 00:31:34.329998,давно не видел такой дерзости.,I haven't seen such audacity in a long time.,astonishment,surprise,moderate
+1900-01-01 00:31:34.329998,1900-01-01 00:31:38.049998,"В машине, которая припаркована возле базара в городе,","In the car that is parked near the market in the city,",curiosity,neutral,neutral
+1900-01-01 00:31:38.049998,1900-01-01 00:31:39.609998,происходит следующее.,The following is happening.,anticipation,neutral,neutral
+1900-01-01 00:31:44.609998,1900-01-01 00:31:48.649998,"Страшно, скажу честно, потому что все заглядывают в машину,","It's scary, I'll be honest, because everyone is peeking into the car,",anxiety,fear,moderate
+1900-01-01 00:31:49.290998,1900-01-01 00:31:55.609998,и наш эксперимент может обернуться драматически.,and our experiment may turn out dramatically.,apprehension,fear,moderate
+1900-01-01 00:31:55.609998,1900-01-01 00:31:59.810998,"И до тех пор, пока компетентные органы не узнают, что это мука,","And until the competent authorities find out that this is flour,",uncertainty,fear,mild
+1900-01-01 00:31:59.810998,1900-01-01 00:32:01.209998,могут быть проблемы.,There may be problems.,apprehension,fear,mild
+1900-01-01 00:32:01.209998,1900-01-01 00:32:05.010998,"Итак, вот сумочка. Сумочка с фейковым кокаином. Готово.","So, here is the purse. A purse with fake cocaine. Done.",preparation,neutral,neutral
+1900-01-01 00:32:06.290998,1900-01-01 00:32:10.410998,"Сделаю я это в машине, но поедем на границу мы по-народному,","I'll do it in the car, but we'll go to the border in a folksy way,",determination,neutral,mild
+1900-01-01 00:32:10.410998,1900-01-01 00:32:11.609998,на маршрутке.,by minibus.,neutrality,neutral,neutral
+1900-01-01 00:32:15.570998,1900-01-01 00:32:18.169998,"Ну что, друзья, пожелайте мне удачи.","Well, friends, wish me luck.",hope,happiness,mild
+1900-01-01 00:32:18.290998,1900-01-01 00:32:19.290998,Я пошел.,I went.,resignation,neutral,neutral
+1900-01-01 00:32:22.449998,1900-01-01 00:32:25.369998,"Вот, пожалуйста, идут маршрутки на Летисию.","Here you go, there are minibuses going to Leticia.",helpfulness,neutral,neutral
+1900-01-01 00:32:25.369998,1900-01-01 00:32:28.010998,"Это колумбийский город, и мы садимся.","This is a Colombian city, and we are landing.",anticipation,surprise,mild
+1900-01-01 00:32:28.010998,1900-01-01 00:32:29.010998,Остановитесь.,Stop.,command,neutral,neutral
+1900-01-01 00:32:29.010998,1900-01-01 00:32:31.169998,"Боже, мой любимый микроавтобус.","God, my beloved minibus.",affection,happiness,moderate
+1900-01-01 00:32:31.169998,1900-01-01 00:32:33.690998,Вольтсваген Т-1. Обожаю его просто.,Volkswagen T-1. I just adore it.,adoration,happiness,intense
+1900-01-01 00:32:34.530998,1900-01-01 00:32:35.970998,Сколько стоит проезд?,How much is the fare?,curiosity,neutral,neutral
+1900-01-01 00:32:35.970998,1900-01-01 00:32:36.970998,Три риала.,Three rials.,neutrality,neutral,neutral
+1900-01-01 00:32:36.970998,1900-01-01 00:32:38.449998,"Три риала, друзья.","Three rials, friends.",expectation,neutral,neutral
+1900-01-01 00:32:38.449998,1900-01-01 00:32:40.489998,"Это меньше одного доллара,","It's less than one dollar,",indifference,neutral,neutral
+1900-01-01 00:32:40.489998,1900-01-01 00:32:44.970998,"и это, наверное, самый дешевый международный вид транспорта.",and this is probably the cheapest form of international transport.,pragmatism,neutral,neutral
+1900-01-01 00:32:45.970998,1900-01-01 00:32:47.929998,"Вот, я получил сдачу.","Here, I got the change.",contentment,happiness,mild
+1900-01-01 00:32:47.929998,1900-01-01 00:32:52.290998,"И сейчас на маршрутке мы едем в Колумбию, друзья.","And now we are going to Colombia by minibus, friends.",excitement,happiness,moderate
+1900-01-01 00:32:56.169998,1900-01-01 00:32:57.169998,Бон дие!,Good day!,greeting,neutral,neutral
+1900-01-01 00:32:58.570998,1900-01-01 00:33:00.769998,А вы колумбийцы?,Are you Colombians?,curiosity,neutral,neutral
+1900-01-01 00:33:00.769998,1900-01-01 00:33:01.769998,Бразильцы.,Brazilians.,neutrality,neutral,neutral
+1900-01-01 00:33:01.769998,1900-01-01 00:33:05.850998,"А скажите, что здесь, правда, абсолютно нет никакого контроля?","And tell me, is it true that there is absolutely no control here?",skepticism,surprise,moderate
+1900-01-01 00:33:05.850998,1900-01-01 00:33:10.049998,Как нет? На границе Бразилии и Колумбии всегда стоит полиция.,How not? There is always police at the border between Brazil and Colombia.,incredulity,surprise,moderate
+1900-01-01 00:33:10.049998,1900-01-01 00:33:12.489998,"У меня, честно говоря, мороз по коже,","Honestly, I have goosebumps,",dread,fear,moderate
+1900-01-01 00:33:12.489998,1900-01-01 00:33:15.449998,потому что я просто сейчас прогнозирую себе ситуацию.,because I am just now predicting the situation for myself.,contemplation,neutral,neutral
+1900-01-01 00:33:15.449998,1900-01-01 00:33:20.010998,"Граница, останавливается наша маршрутка, сюда заходят полицейские,","Border, our minibus stops, police officers come in here,",apprehension,fear,moderate
+1900-01-01 00:33:20.010998,1900-01-01 00:33:22.530998,"говорят, предъявите документы и покажите, что у вас в сумках.","They say, show your documents and show what's in your bags.",apprehension,fear,moderate
+1900-01-01 00:33:22.530998,1900-01-01 00:33:28.090998,"Я открываю сумку, и у меня там три килограмма пакетов с белым порошком.","I open the bag, and I have three kilograms of bags with white powder in there.",bewilderment,surprise,moderate
+1900-01-01 00:33:28.090998,1900-01-01 00:33:30.369998,"Ну, мы сумасшедшие журналисты, Саша, правильно?","Well, we are crazy journalists, Sasha, right?",camaraderie,happiness,mild
+1900-01-01 00:33:32.369998,1900-01-01 00:33:33.850998,Готов немножко посидеть?,Are you ready to sit for a bit?,readiness,neutral,mild
+1900-01-01 00:33:33.850998,1900-01-01 00:33:36.049998,"Я скажу, если что, я и не сниму.","I'll say it, but if anything, I won't take it off.",defensiveness,fear,mild
+1900-01-01 00:33:36.169998,1900-01-01 00:33:41.649998,"Вот, друзья, граница, вот я вижу табличка, мы покидаем Бразилию,","Here, friends, is the border, here I see the sign, we are leaving Brazil,",departure,sadness,mild
+1900-01-01 00:33:41.649998,1900-01-01 00:33:43.649998,вот полицейские я вижу.,"Here are the police officers, I see.",observation,neutral,neutral
+1900-01-01 00:33:48.049998,1900-01-01 00:33:51.049998,"Через границу мы проехали, даже не притормозив.",We crossed the border without even slowing down.,relief,happiness,mild
+1900-01-01 00:33:51.049998,1900-01-01 00:33:54.250998,"Я даже не сразу понял, что уже нахожусь в другой стране.",I didn't even immediately realize that I was already in another country.,bewilderment,surprise,mild
+1900-01-01 00:33:55.850998,1900-01-01 00:33:59.649998,"Я в Колумбии. Я в Колумбии, я проехал, я провез.","I am in Colombia. I am in Colombia, I traveled, I carried through.",accomplishment,happiness,mild
+1900-01-01 00:33:59.649998,1900-01-01 00:34:02.649998,"Я в Колумбии. Я в Колумбии, я проехал, я провез.","I am in Colombia. I am in Colombia, I traveled, I carried through.",accomplishment,happiness,mild
+1900-01-01 00:34:03.250998,1900-01-01 00:34:07.250998,"Я в Колумбии, я проехал, я провез то, что я хотел провести.","I am in Colombia, I have traveled, I have brought what I wanted to bring.",satisfaction,happiness,moderate
+1900-01-01 00:34:07.250998,1900-01-01 00:34:09.649998,"С ума сойти, граница вообще условная, друзья.","It's crazy, the border is completely arbitrary, friends.",amazement,surprise,moderate
+1900-01-01 00:34:09.649998,1900-01-01 00:34:13.049998,"То есть стоит полицейский, даже их несколько, мне показалось,","So there is a policeman standing, even several of them, it seemed to me,",uncertainty,fear,mild
+1900-01-01 00:34:13.049998,1900-01-01 00:34:15.049998,есть табличка «Добро пожаловать в Колумбию».,There is a sign that says 'Welcome to Colombia.',openness,neutral,neutral
+1900-01-01 00:34:15.049998,1900-01-01 00:34:18.649998,"Мы даже не остановились, нас никто не проверил.","We didn't even stop, no one checked us.",relief,happiness,mild
+1900-01-01 00:34:18.649998,1900-01-01 00:34:20.049998,И вот я уже в другой стране.,And now I am already in another country.,transition,surprise,mild
+1900-01-01 00:34:20.049998,1900-01-01 00:34:23.250998,"И что примечательно, там вывески были на португальском,","And what is remarkable, the signs there were in Portuguese,",curiosity,surprise,mild
+1900-01-01 00:34:23.250998,1900-01-01 00:34:27.249998,"а вот тут я сейчас смотрю, вывески уже все на испанском языке.","And here, as I look now, all the signs are already in Spanish.",observation,neutral,neutral
+1900-01-01 00:34:27.249998,1900-01-01 00:34:30.449998,"Сразу. Вот проехали 50 метров, поменялось все.","Immediately. We drove 50 meters, and everything changed.",bewilderment,surprise,moderate
+1900-01-01 00:34:30.787982,1900-01-01 00:34:38.787982,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,excitement,happiness,moderate
+1900-01-01 00:34:38.787982,1900-01-01 00:34:39.787982,Так.,So.,neutrality,neutral,neutral
+1900-01-01 00:34:39.787982,1900-01-01 00:34:42.307982,"Ну все, я на Колумбийской земле.","Well, that's it, I'm on Colombian soil.",arrival,happiness,mild
+1900-01-01 00:34:43.587982,1900-01-01 00:34:44.587982,Абригадо.,Obrigado.,gratitude,happiness,mild
+1900-01-01 00:34:45.907982,1900-01-01 00:34:48.746982,Вот здесь атмосфера уже совершенно другая.,Here the atmosphere is already completely different.,curiosity,surprise,mild
+1900-01-01 00:34:48.746982,1900-01-01 00:34:51.187982,"Я вижу, что этот цивилизованный город",I see that this civilized city,observation,neutral,neutral
+1900-01-01 00:34:51.187982,1900-01-01 00:34:53.707982,отличается очень сильно от Табатинги.,It is very different from Tabatinga.,comparison,neutral,neutral
+1900-01-01 00:34:53.707982,1900-01-01 00:34:56.707982,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,energy,happiness,moderate
+1900-01-01 00:34:56.707982,1900-01-01 00:35:00.746982,"Мы сейчас сначала вернемся на границу и попробуем пройти ее пешком,","We will now first return to the border and try to cross it on foot,",determination,neutral,mild
+1900-01-01 00:35:00.746982,1900-01-01 00:35:02.746982,прогуляемся по Колумбии.,Let's take a walk around Colombia.,curiosity,happiness,mild
+1900-01-01 00:35:02.746982,1900-01-01 00:35:05.787982,"Здесь, как в Индии, тук-туки распространены.","Here, like in India, tuk-tuks are common.",observation,neutral,neutral
+1900-01-01 00:35:05.787982,1900-01-01 00:35:08.147982,"И флаг уже другой, колумбийский.","And the flag is already different, Colombian.",noticing,neutral,neutral
+1900-01-01 00:35:09.147982,1900-01-01 00:35:10.906982,Так. Забираюсь.,Okay. I'm climbing up.,determination,neutral,mild
+1900-01-01 00:35:10.906982,1900-01-01 00:35:17.226982,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,energy,happiness,moderate
+1900-01-01 00:35:17.226982,1900-01-01 00:35:20.386982,Возвращаемся тем же маршрутом в сторону границы.,We are returning by the same route towards the border.,resignation,neutral,neutral
+1900-01-01 00:35:20.386982,1900-01-01 00:35:23.187982,Сейчас мы ее пересечем на тук-туке.,Now we will cross it by tuk-tuk.,expectation,neutral,mild
+1900-01-01 00:35:23.187982,1900-01-01 00:35:25.947982,"И будем надеяться, что сегодня мой день.",And let's hope that today is my day.,hope,happiness,mild
+1900-01-01 00:35:25.947982,1900-01-01 00:35:29.066982,"Вот граница, мы ее проезжаем, полицейский пост.","Here is the border, we are passing it, a police checkpoint.",alertness,surprise,mild
+1900-01-01 00:35:29.066982,1900-01-01 00:35:32.507982,"Мы сейчас как раз на границе, вот линия пересечения.","We are right at the border now, here is the line of intersection.",alertness,neutral,neutral
+1900-01-01 00:35:32.507982,1900-01-01 00:35:35.187982,"Мы в Колумбии, все, мы в Бразилии.","We are in Colombia, everyone, we are in Brazil.",confusion,surprise,mild
+1900-01-01 00:35:35.187982,1900-01-01 00:35:40.426982,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,energy,happiness,moderate
+1900-01-01 00:35:40.426982,1900-01-01 00:35:42.746982,Провез второй раз через границу.,Smuggled across the border for the second time.,defiance,surprise,moderate
+1900-01-01 00:35:44.306982,1900-01-01 00:35:46.666982,"Остановите, пожалуйста, остановите.","Stop, please, stop.",pleading,fear,moderate
+1900-01-01 00:35:46.666982,1900-01-01 00:35:50.666982,"Это показатель, что здесь можно возить туда-сюда без проблем.",This is an indication that you can transport things back and forth here without any problems.,confidence,neutral,neutral
+1900-01-01 00:35:50.666982,1900-01-01 00:35:52.386982,Держите десятку. Спасибо.,Here's a ten. Thank you.,gratitude,happiness,mild
+1900-01-01 00:35:52.386982,1900-01-01 00:35:54.787982,"Скажите, так честно, весь мир знает,","Tell me, honestly, the whole world knows,",curiosity,neutral,mild
+1900-01-01 00:35:54.787982,1900-01-01 00:35:58.227982,что здесь основной трафик наркотиков в этих городах.,that here is the main drug traffic in these cities.,concern,fear,moderate
+1900-01-01 00:35:58.227982,1900-01-01 00:35:59.386982,Это правда?,Is it true?,doubt,surprise,mild
+1900-01-01 00:35:59.386982,1900-01-01 00:36:03.107982,Я ничего не знаю о наркотиках и даже никогда не пробовал.,I don't know anything about drugs and have never even tried them.,disavowal,neutral,neutral
+1900-01-01 00:36:03.107982,1900-01-01 00:36:04.746982,Я простой водитель.,I am a simple driver.,acceptance,neutral,neutral
+1900-01-01 00:36:04.746982,1900-01-01 00:36:06.227982,Ага. Все.,Aha. That's all.,resignation,neutral,neutral
+1900-01-01 00:36:06.907982,1900-01-01 00:36:08.706982,Удачи вам. И тебе удачи.,Good luck to you. And good luck to you too.,well-wishing,happiness,mild
+1900-01-01 00:36:08.706982,1900-01-01 00:36:12.267982,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,energy,happiness,moderate
+1900-01-01 00:36:12.267982,1900-01-01 00:36:14.467982,"Ну что, дубль три.","Well, take three.",resignation,neutral,mild
+1900-01-01 00:36:14.467982,1900-01-01 00:36:18.467982,Попробуем пронести эту сумочку через границу уже пешком.,Let's try to carry this bag across the border on foot now.,determination,neutral,mild
+1900-01-01 00:36:18.467982,1900-01-01 00:36:19.666982,Идем.,Let's go.,readiness,neutral,neutral
+1900-01-01 00:36:19.666982,1900-01-01 00:36:23.187982,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,excitement,happiness,moderate
+1900-01-01 00:36:23.187982,1900-01-01 00:36:24.426982,И вот все.,And that's all.,resignation,sadness,mild
+1900-01-01 00:36:24.426982,1900-01-01 00:36:25.746982,Я в Колумбии.,I am in Colombia.,contentment,happiness,mild
+1900-01-01 00:36:26.746982,1900-01-01 00:36:27.827982,Еще раз.,One more time.,determination,neutral,mild
+1900-01-01 00:36:28.827982,1900-01-01 00:36:30.026982,В Бразилии.,In Brazil.,neutrality,neutral,neutral
+1900-01-01 00:36:31.306982,1900-01-01 00:36:32.467982,Колумбии.,Colombia.,neutrality,neutral,neutral
+1900-01-01 00:36:33.386982,1900-01-01 00:36:37.066982,Да уж. Выражение стертые границы – это про табатингу.,Yeah. The phrase 'blurred boundaries' is about Tabatinga.,resignation,neutral,mild
+1900-01-01 00:36:37.066982,1900-01-01 00:36:41.706982,Пересекать государственную границу тут можно абсолютно без ограничений.,You can cross the state border here absolutely without restrictions.,assurance,neutral,neutral
+1900-01-01 00:36:41.706982,1900-01-01 00:36:43.227982,Хоть сотни раз в день.,Even hundreds of times a day.,resignation,neutral,neutral
+1900-01-01 00:36:43.227982,1900-01-01 00:36:46.307982,"И с порошком в сумке, как видите, тоже можно.","And with powder in the bag, as you can see, it's also possible.",defiance,surprise,mild
+1900-01-01 00:36:46.307982,1900-01-01 00:36:49.307982,Пограничный контроль отсутствует как таковой.,Border control is virtually nonexistent.,indifference,neutral,neutral
+1900-01-01 00:36:49.307982,1900-01-01 00:36:52.826982,"Вместо традиционных блокпостов, пунктов пограничного","Instead of traditional checkpoints, border posts",anticipation,neutral,mild
+1900-01-01 00:36:52.826982,1900-01-01 00:36:56.426982,и таможенного контроля – небольшой торговый пятачок.,and customs control – a small trading spot.,description,neutral,neutral
+1900-01-01 00:36:56.426982,1900-01-01 00:36:58.307982,И сразу есть обмен валют.,And there is immediately a currency exchange.,practicality,neutral,neutral
+1900-01-01 00:36:58.307982,1900-01-01 00:37:00.186982,"Буэнос-тардес, девчонки.","Buenas tardes, girls.",greeting,neutral,neutral
+1900-01-01 00:37:00.186982,1900-01-01 00:37:03.947982,Мне нужно купить колумбийские деньги.,I need to buy Colombian money.,desire,neutral,neutral
+1900-01-01 00:37:05.227982,1900-01-01 00:37:07.546982,Один реал – это 680 песо.,One real is 680 pesos.,information,neutral,neutral
+1900-01-01 00:37:07.546982,1900-01-01 00:37:11.426982,Давайте я сейчас поменяю 50 реалов на песо.,Let me exchange 50 reals for pesos now.,determination,neutral,neutral
+1900-01-01 00:37:11.426982,1900-01-01 00:37:13.867982,Это будет 34 тысячи реалов.,It will be 34 thousand reals.,expectation,neutral,neutral
+1900-01-01 00:37:13.867982,1900-01-01 00:37:17.507982,"Вот так вот. Было 50 реалов, а теперь 34 тысячи.","That's how it is. There were 50 reals, and now there are 34 thousand.",amazement,surprise,moderate
+1900-01-01 00:37:17.507982,1900-01-01 00:37:19.027982,"Слушайте, здорово.","Listen, that's great.",enthusiasm,happiness,mild
+1900-01-01 00:37:19.027982,1900-01-01 00:37:21.227982,А сто долларов – это сколько?,And a hundred dollars – how much is that?,curiosity,neutral,mild
+1900-01-01 00:37:22.947982,1900-01-01 00:37:24.867982,275 тысяч.,275 thousand.,neutrality,neutral,neutral
+1900-01-01 00:37:24.867982,1900-01-01 00:37:27.787982,300 чем-то долларов. И я миллионер.,300 something dollars. And I am a millionaire.,sarcasm,happiness,mild
+1900-01-01 00:37:27.787982,1900-01-01 00:37:31.227982,"У вас можно стать миллионером, имея 300 долларов с небольшим?",Can you become a millionaire with just over 300 dollars?,curiosity,neutral,mild
+1900-01-01 00:37:31.227982,1900-01-01 00:37:33.027982,"Да, вообще без проблем.","Yes, no problem at all.",assurance,neutral,neutral
+1900-01-01 00:37:34.227982,1900-01-01 00:37:38.546982,"Вот так вот. Ой, класс. И конфетки дают. Просто.","That's how it is. Oh, cool. And they give out candies. Just.",delight,happiness,mild
+1900-01-01 00:37:38.546982,1900-01-01 00:37:42.826982,Хочешь конфетку? Колумбийская. С волшебным порошком.,Do you want a candy? Colombian. With magic powder.,temptation,happiness,mild
+1900-01-01 00:37:42.826982,1900-01-01 00:37:45.027982,Колумбия принимает очень гостеприимно.,Colombia is very welcoming.,warmth,happiness,mild
+1900-01-01 00:37:45.027982,1900-01-01 00:37:47.466982,Я снова перехожу в сторону Бразилии возле полицейских.,I'm crossing over to the Brazilian side again near the police officers.,unease,fear,mild
+1900-01-01 00:37:47.466982,1900-01-01 00:37:51.186982,"Вот они, кстати. Я уже решил стать просто дерзким пацаном.","Here they are, by the way. I have already decided to just become a bold guy.",determination,happiness,moderate
+1900-01-01 00:37:51.186982,1900-01-01 00:37:54.266982,Самому подойти к полицейским на границе Колумбии и Бразилии,Approach the police officers at the Colombia-Brazil border by yourself,apprehension,fear,moderate
+1900-01-01 00:37:54.266982,1900-01-01 00:37:58.507982,"с такой сумкой – это уже даже не дерзко, а просто вызывающе нагло.","With such a bag – it's not even bold anymore, it's just provocatively brazen.",provocation,disgust,moderate
+1900-01-01 00:37:58.507982,1900-01-01 00:38:02.906982,"Но я делаю это намеренно, чтобы подтвердить бесконтрольность этой границы.",But I do this deliberately to confirm the uncontrollability of this boundary.,determination,neutral,moderate
+1900-01-01 00:38:02.906982,1900-01-01 00:38:07.667982,"Скажите, пожалуйста, здесь действительно на границе можно бесконтрольно?","Tell me, please, is it really possible to be uncontrolled at the border here?",doubt,fear,mild
+1900-01-01 00:38:07.667982,1900-01-01 00:38:09.626982,"Из Бразилии в Колумбию и обратно, да?","From Brazil to Colombia and back, right?",curiosity,neutral,mild
+1900-01-01 00:38:09.626982,1900-01-01 00:38:11.747982,Контроль? Что вы имеете в виду?,Control? What do you mean?,confusion,surprise,mild
+1900-01-01 00:38:11.747982,1900-01-01 00:38:13.747982,"Ну, там паспорт, виза.","Well, there's a passport, a visa.",resignation,neutral,neutral
+1900-01-01 00:38:13.747982,1900-01-01 00:38:17.826982,Зачем визы? Визы не нужны. Можно проходить без них.,Why visas? Visas are not needed. You can go through without them.,dismissiveness,neutral,mild
+1900-01-01 00:38:17.826982,1900-01-01 00:38:19.507982,Моя бригада.,My crew.,pride,happiness,mild
+1900-01-01 00:38:19.507982,1900-01-01 00:38:23.426982,Что сказать? Миролюбивые тут в Колумбии полицейские.,What can I say? The police here in Colombia are peaceful.,appreciation,happiness,mild
+1900-01-01 00:38:23.667982,1900-01-01 00:38:27.507982,"Интересно, если бы я подошел к ним с брикетом настоящего кокаина,","I wonder if I approached them with a brick of real cocaine,",curiosity,neutral,mild
+1900-01-01 00:38:27.507982,1900-01-01 00:38:29.507982,они бы отреагировали так же?,Would they have reacted the same way?,curiosity,neutral,mild
+1900-01-01 00:38:30.626982,1900-01-01 00:38:35.227982,"Все настолько бесконтрольно, что кажется, будто ситуация создана специально,","Everything is so out of control that it seems as if the situation was created on purpose,",suspicion,fear,moderate
+1900-01-01 00:38:35.227982,1900-01-01 00:38:37.227982,чтобы не мешать наркобизнесу.,so as not to interfere with the drug business.,cynicism,disgust,mild
+1900-01-01 00:38:39.147982,1900-01-01 00:38:41.147982,Граница должна контролироваться.,The border must be controlled.,determination,neutral,neutral
+1900-01-01 00:38:41.147982,1900-01-01 00:38:44.826982,Есть договоренность между тремя странами о совместной работе полиции.,There is an agreement between three countries on joint police work.,cooperation,neutral,neutral
+1900-01-01 00:38:44.826982,1900-01-01 00:38:47.466982,"Обмен информацией, спецоперацией и так далее.","Exchange of information, special operation, and so on.",detachment,neutral,neutral
+1900-01-01 00:38:47.466982,1900-01-01 00:38:50.066982,Но ситуация выглядит в реальности по-другому.,But the situation looks different in reality.,resignation,neutral,neutral
+1900-01-01 00:38:50.186982,1900-01-01 00:38:54.427982,"Молодежь, которая заканчивает школы или даже получает высшее образование,","Young people who graduate from schools or even receive higher education,",expectation,neutral,neutral
+1900-01-01 00:38:54.427982,1900-01-01 00:38:55.947982,не может найти работу.,Cannot find a job.,frustration,sadness,moderate
+1900-01-01 00:38:55.947982,1900-01-01 00:38:59.427982,"Людям нечего делать, и они начинают заниматься наркотиками.","People have nothing to do, and they start using drugs.",resignation,sadness,moderate
+1900-01-01 00:38:59.427982,1900-01-01 00:39:02.667982,А полицейские и военные получают минимальные зарплаты.,And police officers and soldiers receive minimum wages.,injustice,sadness,moderate
+1900-01-01 00:39:02.667982,1900-01-01 00:39:05.626982,"Вот они и начинают между собой договариваться,","So now they are starting to make arrangements among themselves,",suspicion,fear,mild
+1900-01-01 00:39:05.626982,1900-01-01 00:39:07.626982,чтобы всем было за что жить.,so that everyone has something to live for.,hope,happiness,mild
+1900-01-01 00:39:07.626982,1900-01-01 00:39:10.906982,"А если даже полицейский увидит что-то незаконное,","And what if even a police officer sees something illegal,",concern,fear,mild
+1900-01-01 00:39:10.906982,1900-01-01 00:39:13.547982,"он трижды подумает, говорить об этом или нет.",He will think three times about whether to talk about it or not.,hesitation,fear,mild
+1900-01-01 00:39:13.547982,1900-01-01 00:39:16.267982,"У него же семья и дети, и все хотят жить.","He has a family and children, and everyone wants to live.",concern,fear,moderate
+1900-01-01 00:39:17.267982,1900-01-01 00:39:22.267982,От полицейских и наркоторговцев не отстают и законопослушные жители.,Law-abiding residents are not lagging behind the police and drug dealers either.,observation,neutral,neutral
+1900-01-01 00:39:22.267982,1900-01-01 00:39:26.107982,Они тоже приспосабливаются к специфике свободной приграничной зоны.,They also adapt to the specifics of the free border zone.,adaptation,neutral,neutral
+1900-01-01 00:39:26.107982,1900-01-01 00:39:29.866982,"Настолько, что даже умудряются жить в двух странах одновременно.",So much so that they even manage to live in two countries at the same time.,admiration,happiness,mild
+1900-01-01 00:39:29.866982,1900-01-01 00:39:32.906982,"Если пройти по линии границы, мы можем найти дом,","If we walk along the border line, we can find the house,",hope,happiness,mild
+1900-01-01 00:39:32.906982,1900-01-01 00:39:36.746982,который действительно находится в двух странах одновременно.,which is really located in two countries at the same time.,wonder,surprise,mild
+1900-01-01 00:39:36.746982,1900-01-01 00:39:38.746982,"Это уникально. Идемте, поищем.",This is unique. Let's go look for it.,curiosity,surprise,mild
+1900-01-01 00:39:40.466982,1900-01-01 00:39:43.227982,Вот милая девчонка сидит прямо на границе.,Here is a sweet girl sitting right on the border.,affection,happiness,mild
+1900-01-01 00:39:43.227982,1900-01-01 00:39:45.667982,"Ножки в Бразилии, а попа в Колумбии.","Legs in Brazil, and butt in Colombia.",amusement,happiness,mild
+1900-01-01 00:39:45.667982,1900-01-01 00:39:47.667982,Привет. Как тебя зовут?,Hello. What is your name?,curiosity,neutral,neutral
+1900-01-01 00:39:47.667982,1900-01-01 00:39:49.667982,Даниэла Фернандо.,Daniela Fernando.,neutrality,neutral,neutral
+1900-01-01 00:39:49.667982,1900-01-01 00:39:51.667982,"Даниэла Фернандо, я Дима.","Daniela Fernando, I am Dima.",introduction,neutral,neutral
+1900-01-01 00:39:51.667982,1900-01-01 00:39:53.667982,А как зовут твоего красавчика?,And what's your handsome guy's name?,curiosity,neutral,mild
+1900-01-01 00:39:53.667982,1900-01-01 00:39:55.667982,Меня.,Me.,confusion,neutral,neutral
+1900-01-01 00:39:55.667982,1900-01-01 00:39:57.667982,Ты из Бразилии или из Колумбии?,Are you from Brazil or from Colombia?,curiosity,neutral,mild
+1900-01-01 00:39:57.667982,1900-01-01 00:39:59.667982,Не знаю. Просто живу на этой улице.,I don't know. I just live on this street.,indifference,neutral,neutral
+1900-01-01 00:39:59.667982,1900-01-01 00:40:01.667982,Красивая девочка. И собачка у тебя супер.,Beautiful girl. And your dog is awesome.,admiration,happiness,mild
+1900-01-01 00:40:05.667982,1900-01-01 00:40:08.667982,"Вот, друзья, мы нашли этот легендарный дом.","Here, friends, we have found this legendary house.",excitement,happiness,moderate
+1900-01-01 00:40:08.667982,1900-01-01 00:40:11.667982,Именно по этой линии проходит граница.,It is precisely along this line that the border runs.,certainty,neutral,neutral
+1900-01-01 00:40:11.667982,1900-01-01 00:40:13.667982,Здесь мы видим надпись Колумбия.,Here we see the inscription Columbia.,observation,neutral,neutral
+1900-01-01 00:40:13.667982,1900-01-01 00:40:15.667982,Вот это колумбийская сторона.,This is the Colombian side.,neutrality,neutral,neutral
+1900-01-01 00:40:15.667982,1900-01-01 00:40:17.667982,А вот здесь мы видим надпись Бразилия.,And here we see the inscription Brazil.,observation,neutral,neutral
+1900-01-01 00:40:17.667982,1900-01-01 00:40:19.667982,Это бразильская сторона.,This is the Brazilian side.,neutrality,neutral,neutral
+1900-01-01 00:40:19.667982,1900-01-01 00:40:23.667982,И дом четко пополам разрезается границей.,And the house is clearly cut in half by the border.,division,sadness,moderate
+1900-01-01 00:40:23.667982,1900-01-01 00:40:25.667982,"Так, что здесь есть?","So, what is here?",curiosity,neutral,mild
+1900-01-01 00:40:25.667982,1900-01-01 00:40:27.667982,Здесь сейчас идет ремонт.,There is currently renovation going on here.,matter-of-factness,neutral,neutral
+1900-01-01 00:40:27.667982,1900-01-01 00:40:29.667982,"Вот линия границы,","Here is the border line,",anticipation,neutral,neutral
+1900-01-01 00:40:29.667982,1900-01-01 00:40:31.667982,"которая проходит прямо по террасе дома,","which runs right along the terrace of the house,",description,neutral,neutral
+1900-01-01 00:40:31.667982,1900-01-01 00:40:33.667982,по балкону.,on the balcony.,neutrality,neutral,neutral
+1900-01-01 00:40:33.667982,1900-01-01 00:40:35.667982,Класс.,Cool.,appreciation,happiness,mild
+1900-01-01 00:40:35.667982,1900-01-01 00:40:37.667982,"Ну что, идем, попробуем зайти внутрь.","Well, shall we go, let's try to go inside.",curiosity,surprise,mild
+1900-01-01 00:40:37.667982,1900-01-01 00:40:39.667982,Первый этаж уникального дома,The first floor of a unique house,curiosity,neutral,neutral
+1900-01-01 00:40:39.667982,1900-01-01 00:40:41.667982,"занимают небольшие магазинчики,","are occupied by small shops,",indifference,neutral,neutral
+1900-01-01 00:40:41.667982,1900-01-01 00:40:43.667982,пополам разделенные границей.,divided in half by a border.,separation,sadness,mild
+1900-01-01 00:40:43.667982,1900-01-01 00:40:45.667982,"Да, формально документы на дом","Yes, formally the documents are for the house",resignation,neutral,mild
+1900-01-01 00:40:45.667982,1900-01-01 00:40:47.667982,выданы одной страной.,issued by one country.,neutrality,neutral,neutral
+1900-01-01 00:40:47.667982,1900-01-01 00:40:49.667982,Но по факту все эти люди живут и работают,"But in fact, all these people live and work",acceptance,neutral,neutral
+1900-01-01 00:40:49.667982,1900-01-01 00:40:51.667982,сразу вдвух и относятся к этому с юмором.,"At the same time in both cases, and they treat it with humor.",amusement,happiness,mild
+1900-01-01 00:40:51.667982,1900-01-01 00:40:53.667982,Бойна здесь.,The slaughter is here.,dread,fear,intense
+1900-01-01 00:40:53.667982,1900-01-01 00:40:55.667982,"Смотрите, у вас уникальный дом.","Look, you have a unique house.",admiration,happiness,mild
+1900-01-01 00:40:55.667982,1900-01-01 00:40:57.667982,Его пополам разрезает линия границы.,It is cut in half by the border line.,division,sadness,mild
+1900-01-01 00:40:57.667982,1900-01-01 00:40:59.667982,"Получается, вы и в Колумбии,","So, you are in Colombia too,",curiosity,surprise,mild
+1900-01-01 00:40:59.667982,1900-01-01 00:41:01.667982,и в Бразилии сразу.,and in Brazil immediately.,anticipation,surprise,mild
+1900-01-01 00:41:01.667982,1900-01-01 00:41:03.667982,"Да, в моем магазине","Yes, in my store",certainty,neutral,neutral
+1900-01-01 00:41:03.667982,1900-01-01 00:41:05.667982,уборная подсобка в Бразилии.,utility restroom in Brazil.,curiosity,neutral,neutral
+1900-01-01 00:41:05.667982,1900-01-01 00:41:07.667982,А касса и витрина уже в Колумбии.,And the cash register and the display case are already in Colombia.,announcement,neutral,neutral
+1900-01-01 00:41:07.667982,1900-01-01 00:41:09.667982,Дом на границе,House on the border,uncertainty,neutral,neutral
+1900-01-01 00:41:09.667982,1900-01-01 00:41:11.667982,это классная местная достопримечательность.,This is a cool local attraction.,appreciation,happiness,mild
+1900-01-01 00:41:11.667982,1900-01-01 00:41:13.667982,Люди здесь привыкли к вниманию,People here are used to attention,acceptance,neutral,neutral
+1900-01-01 00:41:13.667982,1900-01-01 00:41:15.667982,"и с удовольствием показывают,","and they show with pleasure,",pleasure,happiness,mild
+1900-01-01 00:41:15.667982,1900-01-01 00:41:17.667982,"где в помещении бразильская часть,","where in the room is the Brazilian part,",curiosity,neutral,mild
+1900-01-01 00:41:17.667982,1900-01-01 00:41:19.667982,а где колумбийская.,And where is the Colombian one?,curiosity,neutral,mild
+1900-01-01 00:41:19.667982,1900-01-01 00:41:21.667982,"Мы в Колумбии, правильно?","We are in Colombia, right?",uncertainty,neutral,mild
+1900-01-01 00:41:21.667982,1900-01-01 00:41:23.667982,"Да, сейчас в Колумбии.","Yes, now in Colombia.",contentment,neutral,neutral
+1900-01-01 00:41:23.667982,1900-01-01 00:41:25.667982,А пошли в Бразилию.,Let's go to Brazil.,curiosity,happiness,mild
+1900-01-01 00:41:25.667982,1900-01-01 00:41:27.667982,В рамках одного помещения.,Within a single room.,neutrality,neutral,neutral
+1900-01-01 00:41:27.667982,1900-01-01 00:41:29.667982,Идем.,Let's go.,readiness,neutral,neutral
+1900-01-01 00:41:29.667982,1900-01-01 00:41:31.667982,"Вот этот дом,","Here is this house,",neutrality,neutral,neutral
+1900-01-01 00:41:31.667982,1900-01-01 00:41:33.667982,но уже на бразильской части.,but already on the Brazilian side.,transition,neutral,neutral
+1900-01-01 00:41:33.667982,1900-01-01 00:41:35.667982,"Есть особенные ощущения,","There are special sensations,",curiosity,surprise,mild
+1900-01-01 00:41:35.667982,1900-01-01 00:41:37.667982,"когда ты работаешь в помещении,","when you work indoors,",contemplation,neutral,neutral
+1900-01-01 00:41:37.667982,1900-01-01 00:41:39.667982,но для нас это обычное дело.,but for us it's a common thing.,acceptance,neutral,neutral
+1900-01-01 00:41:39.667982,1900-01-01 00:41:41.667982,Мы привыкли жить без границ.,We are used to living without boundaries.,acceptance,neutral,neutral
+1900-01-01 00:41:41.667982,1900-01-01 00:41:43.667982,Это удобно.,It's convenient.,satisfaction,happiness,mild
+1900-01-01 00:41:43.667982,1900-01-01 00:41:45.667982,Уникально.,Unique.,admiration,happiness,mild
+1900-01-01 00:41:45.667982,1900-01-01 00:41:47.667982,Продолжается этот дом.,This house continues.,perseverance,neutral,neutral
+1900-01-01 00:41:47.667982,1900-01-01 00:41:49.667982,И вот я вижу,And now I see,realization,surprise,mild
+1900-01-01 00:41:49.667982,1900-01-01 00:41:51.667982,"салон маникюра и педикюра,","manicure and pedicure salon,",neutrality,neutral,neutral
+1900-01-01 00:41:51.667982,1900-01-01 00:41:53.667982,который тоже находится в двух странах.,which is also located in two countries.,curiosity,neutral,neutral
+1900-01-01 00:41:53.667982,1900-01-01 00:41:55.667982,Буэнос диас.,Good morning.,politeness,neutral,neutral
+1900-01-01 00:41:59.667982,1900-01-01 00:42:01.667982,"Девчонки, можно вас побеспокоить?","Girls, may I bother you?",politeness,neutral,neutral
+1900-01-01 00:42:01.667982,1900-01-01 00:42:03.667982,Да.,Yes.,agreement,neutral,neutral
+1900-01-01 00:42:03.667982,1900-01-01 00:42:05.667982,А можно я у вас в туалет зайду в Бразилию?,Can I use your bathroom in Brazil?,awkwardness,neutral,mild
+1900-01-01 00:42:05.667982,1900-01-01 00:42:07.667982,Пожалуйста.,Please.,politeness,neutral,neutral
+1900-01-01 00:42:07.667982,1900-01-01 00:42:09.667982,Сейчас я в колумбийском салоне,Now I am in a Colombian salon,contentment,neutral,neutral
+1900-01-01 00:42:09.667982,1900-01-01 00:42:11.667982,маникюра и педикюра.,manicure and pedicure.,neutrality,neutral,neutral
+1900-01-01 00:42:11.667982,1900-01-01 00:42:13.667982,И захожу,And I enter,anticipation,surprise,mild
+1900-01-01 00:42:13.667982,1900-01-01 00:42:15.667982,в бразильский туалет.,to the Brazilian toilet.,neutrality,neutral,neutral
+1900-01-01 00:42:15.667982,1900-01-01 00:42:17.667982,Пожалуйста.,Please.,politeness,neutral,neutral
+1900-01-01 00:42:17.667982,1900-01-01 00:42:19.667982,Бразилия.,Brazil.,neutrality,neutral,neutral
+1900-01-01 00:42:19.667982,1900-01-01 00:42:21.667982,Колумбия.,Colombia.,neutrality,neutral,neutral
+1900-01-01 00:42:25.667982,1900-01-01 00:42:27.667982,"Я уже сбился со счета,","I've already lost count,",confusion,sadness,mild
+1900-01-01 00:42:27.667982,1900-01-01 00:42:29.667982,сколько раз пересек границу.,How many times did he cross the border.,curiosity,neutral,neutral
+1900-01-01 00:42:29.667982,1900-01-01 00:42:31.667982,И псевдококаин все это время при мне.,And the pseudo-cocaine has been with me all this time.,confession,neutral,neutral
+1900-01-01 00:42:31.667982,1900-01-01 00:42:33.667982,Эксперимент продолжается.,The experiment continues.,expectation,neutral,neutral
+1900-01-01 00:42:33.667982,1900-01-01 00:42:35.667982,Мы еще должны вместе с ним,We still have to (do something) together with him,expectation,neutral,neutral
+1900-01-01 00:42:35.667982,1900-01-01 00:42:37.667982,пересечь границу Колумбии и Перу.,to cross the border of Colombia and Peru.,anticipation,neutral,neutral
+1900-01-01 00:42:37.667982,1900-01-01 00:42:39.667982,Поэтому сейчас мы отправляемся,"Therefore, now we are leaving",anticipation,happiness,mild
+1900-01-01 00:42:39.667982,1900-01-01 00:42:41.667982,именно туда.,Exactly there.,certainty,neutral,neutral
+1900-01-01 00:42:41.667982,1900-01-01 00:42:43.667982,Перу опасная страна.,Peru is a dangerous country.,apprehension,fear,moderate
+1900-01-01 00:42:43.667982,1900-01-01 00:42:45.667982,"Недавно там официально разрешили сбивать самолеты,","Recently, they officially allowed shooting down planes there,",apprehension,fear,moderate
+1900-01-01 00:42:45.667982,1900-01-01 00:42:47.667982,которые перевозят наркотики.,who transport drugs.,suspicion,disgust,moderate
+1900-01-01 00:42:47.667982,1900-01-01 00:42:49.667982,Причем кто перевозит?,And who is transporting?,curiosity,neutral,mild
+1900-01-01 00:42:49.667982,1900-01-01 00:42:51.667982,"Сдают сами наркоторговцы,","The drug dealers themselves are turning people in,",suspicion,surprise,moderate
+1900-01-01 00:42:51.667982,1900-01-01 00:42:53.667982,когда хотят убрать конкурентов.,when they want to eliminate competitors.,suspicion,fear,moderate
+1900-01-01 00:42:53.667982,1900-01-01 00:42:55.667982,"То же самое они делают и на воде,","They do the same thing on the water,",indifference,neutral,neutral
+1900-01-01 00:42:55.667982,1900-01-01 00:42:57.667982,подставляя друг друга.,betraying each other.,betrayal,disgust,moderate
+1900-01-01 00:42:59.667982,1900-01-01 00:43:01.667982,Вот здесь мы сейчас возьмем лодку,Here we will now take a boat,expectation,neutral,neutral
+1900-01-01 00:43:01.667982,1900-01-01 00:43:03.667982,и по вот этому каналу,and through this channel,curiosity,neutral,neutral
+1900-01-01 00:43:03.667982,1900-01-01 00:43:05.667982,поплывем в сторону основной реки,let's swim towards the main river,determination,neutral,mild
+1900-01-01 00:43:05.667982,1900-01-01 00:43:07.667982,и там вдалеке уже просматривается,and there in the distance it is already visible,anticipation,happiness,mild
+1900-01-01 00:43:07.667982,1900-01-01 00:43:09.667982,Перуанка.,Peruvian woman.,neutrality,neutral,neutral
+1900-01-01 00:43:08.484989,1900-01-01 00:43:13.484989,Во всем Амазонском регионе наркотики транспортируют по рекам на лодках.,"Throughout the Amazon region, drugs are transported by river on boats.",concern,fear,mild
+1900-01-01 00:43:13.484989,1900-01-01 00:43:16.484989,Это местные водные такси или частные лодки.,These are local water taxis or private boats.,description,neutral,neutral
+1900-01-01 00:43:16.484989,1900-01-01 00:43:20.484989,Это уже потом кокаин на самолетах или кораблях отправляется в Европу.,"After that, cocaine is sent to Europe by planes or ships.",detachment,neutral,neutral
+1900-01-01 00:43:20.484989,1900-01-01 00:43:24.484989,"Теперь в рамках нашего сумасшедшего эксперимента я проверю,","Now, as part of our crazy experiment, I will check,",curiosity,surprise,mild
+1900-01-01 00:43:24.484989,1900-01-01 00:43:27.484989,"можно ли провести партию кокаина на водном такси,","Is it possible to transport a batch of cocaine on a water taxi,",curiosity,neutral,mild
+1900-01-01 00:43:27.484989,1900-01-01 00:43:30.484989,которым ежедневно пользуются местные жители.,which is used daily by local residents.,routine,neutral,neutral
+1900-01-01 00:43:30.484989,1900-01-01 00:43:33.484989,"Проверят ли меня при въезде в третью за день страну, Перу.","Will they check me when entering the third country of the day, Peru?",uncertainty,fear,mild
+1900-01-01 00:43:33.484989,1900-01-01 00:43:35.484989,Можно в Перу сплавать?,Can I go to Peru by boat?,curiosity,neutral,mild
+1900-01-01 00:43:35.484989,1900-01-01 00:43:37.484989,Сколько стоит?,How much does it cost?,curiosity,neutral,neutral
+1900-01-01 00:43:37.484989,1900-01-01 00:43:39.484989,5 тысяч песо за человека.,5 thousand pesos per person.,indifference,neutral,neutral
+1900-01-01 00:43:39.484989,1900-01-01 00:43:42.484989,"В общем, 5 тысяч за человека. У меня точно столько есть.","In general, 5 thousand per person. I definitely have that much.",certainty,neutral,neutral
+1900-01-01 00:43:42.484989,1900-01-01 00:43:45.484989,А нужен паспорт? Визу вам предъявлять нужно?,Do I need a passport? Do I need to show you a visa?,uncertainty,fear,mild
+1900-01-01 00:43:45.484989,1900-01-01 00:43:47.484989,"Нет, виза мне не нужна.","No, I don't need a visa.",certainty,neutral,neutral
+1900-01-01 00:43:47.484989,1900-01-01 00:43:49.484989,"Спасибо. С вещами можно, да?","Thank you. Can I bring my things, right?",uncertainty,fear,mild
+1900-01-01 00:43:49.484989,1900-01-01 00:43:51.484989,Да.,Yes.,agreement,neutral,neutral
+1900-01-01 00:43:51.484989,1900-01-01 00:43:53.484989,Хорошо.,Okay.,acceptance,neutral,neutral
+1900-01-01 00:44:00.484989,1900-01-01 00:44:03.484989,Совсем близко оказалось. Буквально 3 минуты.,It turned out to be very close. Literally 3 minutes.,relief,happiness,mild
+1900-01-01 00:44:03.484989,1900-01-01 00:44:07.484989,Я уже вижу берег нашей следующей на сегодня страны.,I can already see the shore of our next country for today.,anticipation,happiness,mild
+1900-01-01 00:44:07.484989,1900-01-01 00:44:09.484989,Подплываем.,We are approaching by swimming.,anticipation,neutral,neutral
+1900-01-01 00:44:13.484989,1900-01-01 00:44:15.484989,Добро пожаловать в Перу.,Welcome to Peru.,warmth,happiness,mild
+1900-01-01 00:44:15.484989,1900-01-01 00:44:18.484989,На перуанском речном вокзале нас тоже никто не проверил.,"At the Peruvian river station, no one checked us either.",indifference,neutral,neutral
+1900-01-01 00:44:18.484989,1900-01-01 00:44:21.484989,"Ни тебе таможенного контроля, ни паспортного.","No customs control for you, nor passport control.",indifference,neutral,neutral
+1900-01-01 00:44:21.484989,1900-01-01 00:44:23.484989,Проход в страну абсолютно свободен.,Entry to the country is absolutely free.,assurance,neutral,neutral
+1900-01-01 00:44:23.484989,1900-01-01 00:44:25.484989,Я пересек очередную границу.,I crossed another border.,resignation,neutral,neutral
+1900-01-01 00:44:25.484989,1900-01-01 00:44:27.484989,"Судя по всему, успешно и удачно.","Apparently, successfully and fortunately.",satisfaction,happiness,mild
+1900-01-01 00:44:27.484989,1900-01-01 00:44:29.484989,"Мы в очередной раз подтвердили,","We have once again confirmed,",certainty,neutral,neutral
+1900-01-01 00:44:29.484989,1900-01-01 00:44:33.484989,что трафик наркотиков здесь ничем не ограничен.,that drug trafficking here is not restricted in any way.,concern,fear,moderate
+1900-01-01 00:44:33.484989,1900-01-01 00:44:37.484989,Можно перевозить их через границу беспрепятственно.,They can be transported across the border without hindrance.,assurance,neutral,neutral
+1900-01-01 00:44:41.484989,1900-01-01 00:44:44.484989,"Да, друзья, конечно, контраст очень жесткий.","Yes, friends, of course, the contrast is very harsh.",unease,disgust,moderate
+1900-01-01 00:44:44.484989,1900-01-01 00:44:49.484989,"После роскошной Колумбии 3 минуты, и ты попадаешь в такую жесть.","After luxurious Colombia, 3 minutes and you end up in such a mess.",disappointment,sadness,moderate
+1900-01-01 00:44:49.484989,1900-01-01 00:44:52.484989,Из трех поселений на стыке трех границ,From the three settlements at the junction of three borders,curiosity,neutral,neutral
+1900-01-01 00:44:52.484989,1900-01-01 00:44:54.484989,перуанская Санта-Роза самая бедная.,Peruvian Santa Rosa is the poorest.,pity,sadness,mild
+1900-01-01 00:44:54.484989,1900-01-01 00:44:58.484989,"Здесь нет дорог, а все дома – примитивные избушки на курьих ножках.","There are no roads here, and all the houses are primitive huts on chicken legs.",contempt,disgust,moderate
+1900-01-01 00:44:58.484989,1900-01-01 00:45:00.484989,"Эти жилища стоят на высоких сваях,","These dwellings stand on high stilts,",description,neutral,neutral
+1900-01-01 00:45:00.484989,1900-01-01 00:45:04.484989,потому что Санта-Розу в период разлива реки сильно затапливает.,because Santa Rosa gets heavily flooded during the river's overflow period.,concern,fear,moderate
+1900-01-01 00:45:04.484989,1900-01-01 00:45:06.484989,"Здесь часто отключают электричество,","The electricity is often turned off here,",frustration,anger,mild
+1900-01-01 00:45:06.484989,1900-01-01 00:45:08.484989,а полиция практически не появляется.,and the police hardly ever show up.,disappointment,sadness,moderate
+1900-01-01 00:45:08.484989,1900-01-01 00:45:10.484989,"Но несмотря на деревенские пейзажи,","But despite the rural landscapes,",contemplation,neutral,neutral
+1900-01-01 00:45:10.484989,1900-01-01 00:45:13.484989,это место – ключевая точка на пути наркотрафика,this place is a key point on the drug trafficking route,seriousness,neutral,neutral
+1900-01-01 00:45:13.484989,1900-01-01 00:45:15.484989,и стратегически важная.,and strategically important.,importance,neutral,neutral
+1900-01-01 00:45:16.484989,1900-01-01 00:45:20.484989,Санта-Роза – самое уязвимое и опасное место на границе трех стран.,Santa Rosa is the most vulnerable and dangerous place on the border of three countries.,apprehension,fear,moderate
+1900-01-01 00:45:20.484989,1900-01-01 00:45:22.484989,"Там всего 6 или 7 полицейских,","There are only 6 or 7 police officers there,",uncertainty,neutral,neutral
+1900-01-01 00:45:22.484989,1900-01-01 00:45:25.484989,"которые после 6 вечера просто исчезают,","which simply disappear after 6 p.m.,",confusion,surprise,mild
+1900-01-01 00:45:25.484989,1900-01-01 00:45:27.484989,потому что они сами ничего сделать не могут.,because they themselves can't do anything.,frustration,anger,moderate
+1900-01-01 00:45:27.484989,1900-01-01 00:45:30.484989,Весь остров ночью остается без полиции.,The whole island is left without police at night.,unease,fear,moderate
+1900-01-01 00:45:30.484989,1900-01-01 00:45:33.484989,"Туда свозят порошок, там его хранят,","They bring the powder there, they store it there,",suspicion,fear,mild
+1900-01-01 00:45:33.484989,1900-01-01 00:45:35.484989,оттуда его забирают наркодилеры.,"From there, he is taken away by drug dealers.",apprehension,fear,moderate
+1900-01-01 00:45:35.484989,1900-01-01 00:45:38.484989,"Санта-Роза – это такой дистрибьюторский центр кокаина,","Santa Rosa is a kind of cocaine distribution center,",matter-of-factness,neutral,neutral
+1900-01-01 00:45:38.484989,1900-01-01 00:45:41.484989,и в этом задействованы почти все местные жители.,and almost all the local residents are involved in this.,involvement,neutral,neutral
+1900-01-01 00:45:42.484989,1900-01-01 00:45:44.484989,"Боже, какая грязюка, а!","God, what a mess, huh!",disgust,disgust,moderate
+1900-01-01 00:45:44.484989,1900-01-01 00:45:46.484989,Я хочу обратно в Колумбию.,I want to go back to Colombia.,longing,sadness,moderate
+1900-01-01 00:45:46.484989,1900-01-01 00:45:48.484989,"Собака, уйди, кокаин тут.","Dog, go away, cocaine is here.",alertness,fear,moderate
+1900-01-01 00:45:51.484989,1900-01-01 00:45:52.484989,Здравствуйте.,Hello.,politeness,neutral,neutral
+1900-01-01 00:45:52.484989,1900-01-01 00:45:54.484989,В центр города можно?,Is it possible to go to the city center?,curiosity,neutral,neutral
+1900-01-01 00:45:54.484989,1900-01-01 00:45:56.484989,"Так, забираемся.","Okay, let's climb up.",determination,neutral,mild
+1900-01-01 00:45:57.484989,1900-01-01 00:46:00.484989,Как мне надоел этот пакет с порошком.,I'm so fed up with this bag of powder.,frustration,anger,moderate
+1900-01-01 00:46:00.484989,1900-01-01 00:46:01.484989,"Поехали, шеф.","Let's go, boss.",readiness,neutral,neutral
+1900-01-01 00:46:06.484989,1900-01-01 00:46:08.484989,"Тут сразу становится очевидно,","Here it immediately becomes obvious,",realization,surprise,mild
+1900-01-01 00:46:08.484989,1900-01-01 00:46:11.484989,"что ты попал в другую страну, в другую реальность,","that you ended up in another country, in another reality,",disorientation,surprise,moderate
+1900-01-01 00:46:11.484989,1900-01-01 00:46:15.484989,"в какую-то первобытную полуплеменную деревушку,","into some primitive semi-tribal village,",contempt,disgust,mild
+1900-01-01 00:46:15.484989,1900-01-01 00:46:18.484989,"очень бедную, где люди, наверное, не живут,","very poor, where people probably do not live,",desolation,sadness,moderate
+1900-01-01 00:46:18.484989,1900-01-01 00:46:21.484989,"а выживают, судя по тем условиям, которые я вижу.","and they survive, judging by the conditions I see.",concern,fear,moderate
+1900-01-01 00:46:21.484989,1900-01-01 00:46:23.484989,"Избушкина-Курихножка,","Izbushkina-Kurikhnozhka,",neutrality,neutral,neutral
+1900-01-01 00:46:23.484989,1900-01-01 00:46:25.484989,очень бедные лачуги.,very poor shacks.,pity,sadness,moderate
+1900-01-01 00:46:26.484989,1900-01-01 00:46:29.484989,"Вот это центр города, центральная сцена.","This is the city center, the central stage.",description,neutral,neutral
+1900-01-01 00:46:29.484989,1900-01-01 00:46:31.484989,"И я, друзья, прошу прощения,","And I, friends, apologize,",remorse,sadness,mild
+1900-01-01 00:46:31.484989,1900-01-01 00:46:34.484989,что я в очередной раз обращаю ваше внимание,that I once again draw your attention,insistence,neutral,mild
+1900-01-01 00:46:34.484989,1900-01-01 00:46:36.484989,"на одну и ту же деталь,","on the same part,",indifference,neutral,neutral
+1900-01-01 00:46:36.484989,1900-01-01 00:46:38.484989,"но вот у меня сумочка,","but here I have a purse,",contentment,happiness,mild
+1900-01-01 00:46:38.484989,1900-01-01 00:46:40.484989,"я ее специально открываю,","I am opening it on purpose,",intentionality,neutral,neutral
+1900-01-01 00:46:40.484989,1900-01-01 00:46:42.484989,"показываю вам, что в ней.",I am showing you what's inside it.,openness,neutral,neutral
+1900-01-01 00:46:44.484989,1900-01-01 00:46:46.484989,Пакеты с мукой.,Bags of flour.,neutrality,neutral,neutral
+1900-01-01 00:46:46.484989,1900-01-01 00:46:49.484989,Наш эксперимент успешно завершен.,Our experiment was successfully completed.,satisfaction,happiness,mild
+1900-01-01 00:46:49.484989,1900-01-01 00:46:52.484989,Я провез якобы 3 кг кокаина,I allegedly transported 3 kg of cocaine,confession,neutral,neutral
+1900-01-01 00:46:52.484989,1900-01-01 00:46:55.484989,через границу Бразилии и Колумбии,across the border of Brazil and Colombia,curiosity,neutral,neutral
+1900-01-01 00:46:55.484989,1900-01-01 00:46:57.484989,"несколько раз,","several times,",anticipation,neutral,neutral
+1900-01-01 00:46:57.484989,1900-01-01 00:47:00.484989,а теперь через колумбийско-перуанскую границу.,and now across the Colombian-Peruvian border.,anticipation,neutral,mild
+1900-01-01 00:47:00.484989,1900-01-01 00:47:02.484989,Без проблем.,No problem.,acceptance,neutral,neutral
+1900-01-01 00:47:02.484989,1900-01-01 00:47:05.484989,"Поэтому те, кто занимаются этим делом профессионально,","Therefore, those who do this professionally,",contemplation,neutral,neutral
+1900-01-01 00:47:05.484989,1900-01-01 00:47:07.484989,"конечно же, провозят тонны.","Of course, they transport tons.",resignation,neutral,neutral
+1900-01-01 00:47:07.484989,1900-01-01 00:47:10.484989,"Дай бог, чтобы когда-нибудь нашлась сила,","God willing, may there someday be found the strength,",hope,happiness,mild
+1900-01-01 00:47:10.484989,1900-01-01 00:47:13.484989,которая остановила бы этот трафик.,that would stop this traffic.,frustration,anger,mild
+1900-01-01 00:47:13.484989,1900-01-01 00:47:16.484989,"Сумка мне уже, в принципе, не нужна,","The bag is basically no longer needed for me,",detachment,neutral,mild
+1900-01-01 00:47:16.484989,1900-01-01 00:47:18.484989,от нее можно смело избавляться.,You can safely get rid of it/her.,detachment,neutral,neutral
+1900-01-01 00:47:18.484989,1900-01-01 00:47:20.484989,"Содержимое сумки я отдам тем,","I will give the contents of the bag to those,",anticipation,neutral,mild
+1900-01-01 00:47:20.484989,1900-01-01 00:47:22.484989,что обязательно необходимо.,what is absolutely necessary.,necessity,neutral,neutral
+1900-01-01 00:47:22.484989,1900-01-01 00:47:25.484989,"В Санта-Розе, как и в любом небогатом месте Южной Америки,","In Santa Rosa, as in any poor place in South America,",resignation,sadness,mild
+1900-01-01 00:47:25.484989,1900-01-01 00:47:27.484989,самое важное и дорогое еда.,The most important and valuable thing is food.,appreciation,happiness,mild
+1900-01-01 00:47:27.484989,1900-01-01 00:47:29.484989,Она на вес золота.,She is worth her weight in gold.,appreciation,happiness,moderate
+1900-01-01 00:47:29.484989,1900-01-01 00:47:31.484989,В моем случае на вес белого золота.,"In my case, for the weight of white gold.",resignation,neutral,neutral
+1900-01-01 00:47:31.484989,1900-01-01 00:47:33.484989,В буквальном смысле.,In the literal sense.,clarification,neutral,neutral
+1900-01-01 00:47:33.484989,1900-01-01 00:47:36.484989,"Думаю, брикетам с порошком здешние хозяюшки обрадуются.",I think the local housewives will be happy about the powder briquettes.,expectation,happiness,mild
+1900-01-01 00:47:36.484989,1900-01-01 00:47:38.484989,"Женщины, здравствуйте.","Women, hello.",greeting,neutral,neutral
+1900-01-01 00:47:40.484989,1900-01-01 00:47:42.484989,"Смотрите, у меня с собой есть вещь,","Look, I have something with me,",curiosity,neutral,mild
+1900-01-01 00:47:42.484989,1900-01-01 00:47:44.484989,которая мне уже не нужна.,which I no longer need.,indifference,neutral,mild
+1900-01-01 00:47:44.484989,1900-01-01 00:47:46.484989,Можно я вам подарю?,Can I give you a gift?,generosity,happiness,mild
+1900-01-01 00:47:46.484989,1900-01-01 00:47:48.484989,"Но вы должны угадать, что это.",But you have to guess what it is.,expectation,surprise,mild
+1900-01-01 00:47:48.484989,1900-01-01 00:47:50.484989,Держите.,Here you go.,neutrality,neutral,neutral
+1900-01-01 00:47:50.484989,1900-01-01 00:47:52.484989,Нет? Вы хотите? Держите.,No? Do you want it? Here you go.,impatience,anger,mild
+1900-01-01 00:47:52.484989,1900-01-01 00:47:54.484989,"Там что, зверушки какие-то?",Are there some animals there or something?,curiosity,surprise,mild
+1900-01-01 00:47:56.484989,1900-01-01 00:47:58.484989,Что это?,What is this?,curiosity,surprise,mild
+1900-01-01 00:48:00.484989,1900-01-01 00:48:02.484989,Что это все набежали?,Why did everyone rush in?,confusion,surprise,mild
+1900-01-01 00:48:04.484989,1900-01-01 00:48:06.484989,"А, так это ж мука.","Ah, so it's just flour.",realization,surprise,mild
+1900-01-01 00:48:06.484989,1900-01-01 00:48:08.484989,"А почему вы сказали, что мука?",And why did you say it's flour?,curiosity,neutral,mild
+1900-01-01 00:48:08.484989,1900-01-01 00:48:10.484989,Почему вы не сказали кокаин?,Why didn't you say cocaine?,curiosity,neutral,mild
+1900-01-01 00:48:10.484989,1900-01-01 00:48:12.484989,Что? Кокаин? А на ощупь как мука.,What? Cocaine? But it feels like flour to the touch.,confusion,surprise,moderate
+1900-01-01 00:48:12.484989,1900-01-01 00:48:14.484989,Мне не нужно дарить кокаин.,I don't need to give cocaine as a gift.,disapproval,disgust,mild
+1900-01-01 00:48:14.484989,1900-01-01 00:48:16.484989,"Да ладно, это точно мука.","Come on, that's definitely flour.",doubt,surprise,mild
+1900-01-01 00:48:16.484989,1900-01-01 00:48:18.484989,"Фарина, фарина, прекрасная,","Farina, Farina, beautiful,",admiration,happiness,mild
+1900-01-01 00:48:18.484989,1900-01-01 00:48:20.484989,"хорошего качества, мука, фарина.","good quality, flour, farina.",appraisal,neutral,neutral
+1900-01-01 00:48:20.484989,1900-01-01 00:48:22.484989,"Вы знаете, вот можно обмануть полицию,","You know, you can fool the police,",cunning,neutral,mild
+1900-01-01 00:48:22.484989,1900-01-01 00:48:24.484989,"можно обмануть армию,","you can deceive the army,",cunning,neutral,mild
+1900-01-01 00:48:24.484989,1900-01-01 00:48:26.484989,но невозможно обмануть,but it is impossible to deceive,resignation,sadness,mild
+1900-01-01 00:48:26.484989,1900-01-01 00:48:28.484989,"настоящую хозяюшку хорошую,","a real good housewife,",admiration,happiness,mild
+1900-01-01 00:48:28.484989,1900-01-01 00:48:30.484989,которая муку видит за километр.,who can see flour from a kilometer away.,admiration,happiness,mild
+1900-01-01 00:48:30.484989,1900-01-01 00:48:32.484989,"Настоящие полицейские,","Real police officers,",respect,neutral,neutral
+1900-01-01 00:48:32.484989,1900-01-01 00:48:34.484989,"знаете, как проверяют?",Do you know how they check?,curiosity,neutral,mild
+1900-01-01 00:48:34.484989,1900-01-01 00:48:36.484989,"Берут, делают вот так,","They take it, do it like this,",demonstration,neutral,neutral
+1900-01-01 00:48:36.484989,1900-01-01 00:48:38.484989,вот так протыкают.,That's how they pierce.,resignation,sadness,mild
+1900-01-01 00:48:38.484989,1900-01-01 00:48:40.484989,"Настоящая чистая мука,","Real pure flour,",appreciation,happiness,mild
+1900-01-01 00:48:40.484989,1900-01-01 00:48:42.484989,пробуйте.,Try it.,encouragement,neutral,mild
+1900-01-01 00:48:44.484989,1900-01-01 00:48:46.484989,"Так это что, все мне?",So is this all for me?,bewilderment,surprise,moderate
+1900-01-01 00:48:46.484989,1900-01-01 00:48:48.484989,Для выпечки?,For baking?,curiosity,neutral,mild
+1900-01-01 00:48:48.484989,1900-01-01 00:48:50.484989,Да.,Yes.,agreement,neutral,neutral
+1900-01-01 00:48:50.484989,1900-01-01 00:48:52.484989,"И сумка, и мука,","Both the bag and the flour,",indifference,neutral,neutral
+1900-01-01 00:48:52.484989,1900-01-01 00:48:54.484989,все для вас.,Everything for you.,devotion,happiness,mild
+1900-01-01 00:49:00.484989,1900-01-01 00:49:02.484989,"Вот так вот, друзья,","That's how it is, friends,",resignation,neutral,neutral
+1900-01-01 00:49:02.484989,1900-01-01 00:49:04.484989,очень позитивно и творчески,Very positive and creative,optimism,happiness,intense
+1900-01-01 00:49:04.484989,1900-01-01 00:49:06.484989,"закончился наш эксперимент,","Our experiment is over,",resignation,sadness,mild
+1900-01-01 00:49:06.484989,1900-01-01 00:49:08.484989,который касался транспортировки наркотиков,which concerned the transportation of drugs,concern,neutral,neutral
+1900-01-01 00:49:08.484989,1900-01-01 00:49:10.484989,"через границы Бразилии, Колумбии","across the borders of Brazil, Colombia",neutrality,neutral,neutral
+1900-01-01 00:49:10.484989,1900-01-01 00:49:12.484989,"и Перу. Провести их можно,","and Peru. They can be held,",uncertainty,neutral,neutral
+1900-01-01 00:49:12.484989,1900-01-01 00:49:14.484989,"никаких проблем, абсолютно.","No problems, absolutely.",assurance,neutral,neutral
+1900-01-01 00:49:14.484989,1900-01-01 00:49:16.484989,"Но дай бог, чтобы это явление как можно быстрее","But God willing, may this phenomenon end as soon as possible",hope,happiness,mild
+1900-01-01 00:49:16.484989,1900-01-01 00:49:18.484989,ушло в прошлое. Не пробуйте,It's in the past. Don't try,resignation,sadness,mild
+1900-01-01 00:49:18.484989,1900-01-01 00:49:20.484989,"гадость, получайте удовольствие","Nastiness, enjoy yourselves",sarcasm,disgust,moderate
+1900-01-01 00:49:20.484989,1900-01-01 00:49:22.484989,"от любви, от путешествий и от жизни,","from love, from travel, and from life,",yearning,happiness,mild
+1900-01-01 00:49:22.484989,1900-01-01 00:49:24.484989,от общения со своей семьей.,from communicating with my family.,longing,sadness,mild
+1900-01-01 00:49:24.484989,1900-01-01 00:49:26.484989,Наркотики это лишнее.,Drugs are unnecessary.,disapproval,disgust,moderate
+1900-01-01 00:49:26.484989,1900-01-01 00:49:28.484989,Что могу сказать? Спасибо за интервью.,What can I say? Thank you for the interview.,gratitude,happiness,mild
+1900-01-01 00:49:28.484989,1900-01-01 00:49:30.484989,"Спасибо за смелость,","Thank you for your courage,",gratitude,happiness,mild
+1900-01-01 00:49:30.484989,1900-01-01 00:49:32.484989,спасибо за откровенность.,Thank you for your candor.,gratitude,happiness,mild
+1900-01-01 00:49:32.484989,1900-01-01 00:49:34.484989,И я желаю вашему региону,And I wish your region,goodwill,happiness,mild
+1900-01-01 00:49:34.484989,1900-01-01 00:49:36.484989,"расти в другом смысле,","grow in another sense,",contemplation,neutral,neutral
+1900-01-01 00:49:36.484989,1900-01-01 00:49:38.484989,"чтобы он был успешным,","so that he would be successful,",hope,happiness,mild
+1900-01-01 00:49:38.484989,1900-01-01 00:49:40.484989,но без наркотиков.,but without drugs.,insistence,neutral,neutral
+1900-01-01 00:49:40.484989,1900-01-01 00:49:42.484989,Спасибо большое. Будем верить в лучшее.,Thank you very much. Let's believe in the best.,hope,happiness,mild
+1900-01-01 00:49:42.484989,1900-01-01 00:49:44.484989,Спасибо.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:49:52.484989,1900-01-01 00:49:54.484989,"Так, вот он ушел, мы рассчитались, заплатили.","So, he left, we settled up, paid.",resignation,neutral,neutral
+1900-01-01 00:49:54.484989,1900-01-01 00:49:56.484989,"Честно говоря, такие тревожные чувства","Honestly, such anxious feelings",anxiety,fear,moderate
+1900-01-01 00:49:56.484989,1900-01-01 00:49:58.484989,остаются после этого интервью.,remain after this interview.,uncertainty,neutral,neutral
+1900-01-01 00:49:58.484989,1900-01-01 00:50:00.484989,"Я просто начинаю понимать, в принципе,","I'm just starting to understand, basically,",realization,neutral,mild
+1900-01-01 00:50:00.484989,1900-01-01 00:50:02.484989,куда мы ввязались.,What have we gotten ourselves into.,apprehension,fear,moderate
+1900-01-01 00:50:02.484989,1900-01-01 00:50:04.484989,Мы не можем включить,We can't turn it on,frustration,sadness,moderate
+1900-01-01 00:50:04.484989,1900-01-01 00:50:06.484989,"заднюю и пойти обратно,","reverse and go back,",hesitation,fear,mild
+1900-01-01 00:50:06.484989,1900-01-01 00:50:08.484989,но копаться в этой теме для журналиста,but to dig into this topic for a journalist,reluctance,disgust,mild
+1900-01-01 00:50:08.484989,1900-01-01 00:50:10.484989,"очень опасно, и мы с Сашей это понимаем.","It's very dangerous, and Sasha and I understand that.",apprehension,fear,moderate
+1900-01-01 00:50:10.484989,1900-01-01 00:50:12.484989,Действовать осторожно,Act carefully,caution,fear,mild
+1900-01-01 00:50:12.484989,1900-01-01 00:50:14.484989,"и надеяться на то,","and to hope for that,",hope,happiness,mild
+1900-01-01 00:50:14.484989,1900-01-01 00:50:16.484989,"что все пройдет хорошо,","that everything will go well,",hope,happiness,mild
+1900-01-01 00:50:16.484989,1900-01-01 00:50:18.484989,что Бог милует.,that God has mercy.,hope,happiness,mild
+1900-01-01 00:50:18.484989,1900-01-01 00:50:20.484989,"Идем, все, Саш, сняли.","Let's go, that's it, Sash, it's done.",relief,happiness,mild
+1900-01-01 00:50:38.484989,1900-01-01 00:50:40.484989,"Вот, по правой руке у меня Бразилия,","Here, on my right hand side is Brazil,",pointing,neutral,neutral
+1900-01-01 00:50:40.484989,1900-01-01 00:50:42.484989,по левую – Перу.,On the left – Peru.,neutrality,neutral,neutral
+1900-01-01 00:50:42.484989,1900-01-01 00:50:44.484989,В эти приграничные леса,Into these border forests,anticipation,neutral,neutral
+1900-01-01 00:50:44.484989,1900-01-01 00:50:46.484989,лучше без лишней нужды,better without unnecessary need,preference,neutral,neutral
+1900-01-01 00:50:46.484989,1900-01-01 00:50:48.484989,не соваться.,do not meddle.,warning,fear,mild
+1900-01-01 00:50:48.484989,1900-01-01 00:50:50.484989,"Мы покажем, для чего индейцы",We will show what the Indians are for,curiosity,neutral,neutral
+1900-01-01 00:50:50.484989,1900-01-01 00:50:52.484989,выращивают копы.,They grow cops.,confusion,neutral,neutral
+1900-01-01 00:50:52.484989,1900-01-01 00:50:54.484989,"Они его едят как кашу просто, младенцы.","They eat it like porridge, just like babies.",amusement,happiness,mild
+1900-01-01 00:50:56.484989,1900-01-01 00:50:58.484989,И станем участниками спецоперации,And we will become participants in the special operation,resignation,neutral,neutral
+1900-01-01 00:50:58.484989,1900-01-01 00:51:00.484989,бразильских полицейских.,Brazilian police officers.,neutrality,neutral,neutral
+1900-01-01 00:51:00.484989,1900-01-01 00:51:02.484989,Там выходят ***.,There are *** coming out there.,uncertainty,fear,mild
+1900-01-01 00:51:02.484989,1900-01-01 00:51:04.484989,Идет настоящая война.,There is a real war going on.,alarm,fear,intense
+1900-01-01 00:51:04.484989,1900-01-01 00:51:06.484989,Каждый день гибнут люди.,Every day people die.,grief,sadness,moderate
+1900-01-01 00:51:08.484989,1900-01-01 00:51:10.484989,ДИНАМИЧНАЯ МУЗЫКА,DYNAMIC MUSIC,energy,happiness,moderate
+1900-01-01 00:51:16.484989,1900-01-01 00:51:18.484989,Очень интересный сегодня выдался день.,Today turned out to be a very interesting day.,curiosity,happiness,mild
+1900-01-01 00:51:18.484989,1900-01-01 00:51:20.484989,Активный.,Active.,energy,happiness,mild
+1900-01-01 00:51:20.484989,1900-01-01 00:51:22.484989,"И вот сейчас я наконец-таки смог расслабиться,","And now I was finally able to relax,",relief,happiness,moderate
+1900-01-01 00:51:22.484989,1900-01-01 00:51:24.484989,"развалиться в гамаке,","to sprawl in a hammock,",relaxation,happiness,mild
+1900-01-01 00:51:24.484989,1900-01-01 00:51:26.484989,посмотреть на свои умные часы.,look at your smart watch.,curiosity,neutral,neutral
+1900-01-01 00:51:26.484989,1900-01-01 00:51:28.484989,И я очень приятно удивлен.,And I am very pleasantly surprised.,delight,surprise,intense
+1900-01-01 00:51:28.484989,1900-01-01 00:51:30.484989,У меня до сих пор есть заряд.,I still have energy.,confidence,happiness,mild
+1900-01-01 00:51:30.484989,1900-01-01 00:51:32.484989,Хотя я их не заряжал уже два дня.,Although I haven't charged them for two days already.,resignation,neutral,mild
+1900-01-01 00:51:32.484989,1900-01-01 00:51:34.484989,И есть возможность,And there is a possibility,hope,happiness,mild
+1900-01-01 00:51:34.484989,1900-01-01 00:51:36.484989,"посмотреть,","to look,",curiosity,neutral,mild
+1900-01-01 00:51:36.484989,1900-01-01 00:51:38.484989,как активным был сегодняшний день.,How active was today.,reflection,neutral,neutral

@@ -1,0 +1,446 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+1900-01-01 00:00:00,1900-01-01 00:00:02,WHAT'S UP SHOW!,WHAT'S UP SHOW!,excitement,happiness,moderate
+1900-01-01 00:00:13.400000,1900-01-01 00:00:15,"Pękła flaszka, wypiliśmy.","The bottle broke open, we drank it.",contentment,happiness,mild
+1900-01-01 00:00:15,1900-01-01 00:00:18.500000,"U mnie to zadziałała nam ta wódka, napiłam się.","For me, that vodka worked for us, I drank some.",contentment,happiness,mild
+1900-01-01 00:00:18.500000,1900-01-01 00:00:21,"A to, że my tu browary wyjebaliśmy.",And the fact that we smashed the beers here.,defiance,anger,moderate
+1900-01-01 00:00:21,1900-01-01 00:00:22.500000,Uuuu.,Uuuu.,discomfort,disgust,mild
+1900-01-01 00:00:22.500000,1900-01-01 00:00:24,"Eee, jestem trzeźwa.","Umm, I'm sober.",relief,happiness,mild
+1900-01-01 00:00:24,1900-01-01 00:00:26,Chłopaki się nawalili.,The guys got drunk.,amusement,happiness,mild
+1900-01-01 00:00:26,1900-01-01 00:00:27.500000,Gdzie jest Ewelina?,Where is Ewelina?,curiosity,neutral,mild
+1900-01-01 00:00:27.500000,1900-01-01 00:00:29,W muzykalni.,In the music room.,neutrality,neutral,neutral
+1900-01-01 00:00:29,1900-01-01 00:00:30.500000,Śpi tam sama?,Is she sleeping there alone?,concern,fear,mild
+1900-01-01 00:00:30.500000,1900-01-01 00:00:31.500000,Nie sama.,Not alone.,reassurance,happiness,mild
+1900-01-01 00:00:31.500000,1900-01-01 00:00:33,A z kim?,And with whom?,curiosity,neutral,mild
+1900-01-01 00:00:33,1900-01-01 00:00:35,"A, przyszedł taki...","And, he came like that...",curiosity,surprise,mild
+1900-01-01 00:00:35,1900-01-01 00:00:37.500000,"Nie, nie wierzę w to. Naprawdę śpi tam sama?","No, I don't believe it. Does she really sleep there alone?",incredulity,surprise,moderate
+1900-01-01 00:00:37.500000,1900-01-01 00:00:38.500000,Ze śmietany.,From cream.,neutrality,neutral,neutral
+1900-01-01 00:00:38.500000,1900-01-01 00:00:39.500000,Ja idę do Elizy.,I'm going to Eliza.,determination,neutral,neutral
+1900-01-01 00:00:39.500000,1900-01-01 00:00:41.500000,Ze śmietaną śpi.,He sleeps with cream.,contentment,happiness,mild
+1900-01-01 00:00:41.500000,1900-01-01 00:00:43,Przecież ty jesteś jej chłopakiem.,But you are her boyfriend.,accusation,anger,mild
+1900-01-01 00:00:43,1900-01-01 00:00:47,Coś tam nawinęłam właśnie do trybszona na temat Eweliny.,I just said something to Trybszon about Ewelina.,disclosure,neutral,neutral
+1900-01-01 00:00:47,1900-01-01 00:00:49,"Chyba ty, Koro.","Maybe you, Koro.",sarcasm,neutral,mild
+1900-01-01 00:00:49,1900-01-01 00:00:50.500000,Ja mogę być jej chłopakiem?,Can I be her boyfriend?,hope,happiness,mild
+1900-01-01 00:00:50.500000,1900-01-01 00:00:51,Co?,What?,confusion,surprise,mild
+1900-01-01 00:00:51,1900-01-01 00:00:52.500000,Ja mogę być jej chłopakiem?,Can I be her boyfriend?,hope,happiness,mild
+1900-01-01 00:00:52.500000,1900-01-01 00:00:54,No to być.,"Well, let it be.",resignation,neutral,mild
+1900-01-01 00:00:54,1900-01-01 00:00:55,Ale...,Ale...,hesitation,neutral,mild
+1900-01-01 00:00:55,1900-01-01 00:00:57,No to idź obzyknij tyle.,So go screw that much.,contempt,disgust,moderate
+1900-01-01 00:00:57,1900-01-01 00:01:00,"Coś tam powiedziała, że a może byś jej się obzyknęli czy coś takiego.","She said something like, maybe you two should hook up or something like that.",awkwardness,surprise,mild
+1900-01-01 00:01:00,1900-01-01 00:01:02,Nie pamiętam już dokładnie tych słów.,I don't remember those words exactly anymore.,forgetfulness,sadness,mild
+1900-01-01 00:01:02,1900-01-01 00:01:05,Ja ci nie kazałam jej obzyknąć. Czemu się znowu spinasz?,I didn't tell you to screw her. Why are you getting tense again?,defensiveness,anger,moderate
+1900-01-01 00:01:05,1900-01-01 00:01:07,"No bo wiem, że...",Because I know that...,hesitation,neutral,mild
+1900-01-01 00:01:07,1900-01-01 00:01:09,"Przecież są kurwa żarty, stary.","These are fucking jokes, man.",amusement,happiness,moderate
+1900-01-01 00:01:09,1900-01-01 00:01:11,"Ja bym jej nie tchnął kijem przez szmatę, rozumiesz?","I wouldn't touch her with a stick through a rag, you understand?",contempt,disgust,intense
+1900-01-01 00:01:11,1900-01-01 00:01:12,Co?,What?,confusion,surprise,mild
+1900-01-01 00:01:12,1900-01-01 00:01:13,Nie tchnąłby mnie.,He wouldn't touch me.,rejection,sadness,mild
+1900-01-01 00:01:13,1900-01-01 00:01:16,"Aaa, nie mówisz się tak, kurwa. Weź trochę czasami.","Aaa, you don't talk like that, fuck. Take it easy sometimes.",irritation,anger,moderate
+1900-01-01 00:01:16,1900-01-01 00:01:17,No to na chuj tak mówisz.,So why the fuck are you saying that then.,irritation,anger,moderate
+1900-01-01 00:01:17,1900-01-01 00:01:19,"No bo to są żarty, no stary.","Because these are jokes, man.",playfulness,happiness,mild
+1900-01-01 00:01:19,1900-01-01 00:01:20,No ale to ja nie kupuję takich żartów.,But I don't buy such jokes.,disapproval,disgust,mild
+1900-01-01 00:01:20,1900-01-01 00:01:22,"Ale spinasz się, stary, bez przesady.","But you're getting worked up, man, don't exaggerate.",irritation,anger,mild
+1900-01-01 00:01:22,1900-01-01 00:01:24,"No żartujemy, ja pierdolę.","We're just joking, fuck me.",exasperation,anger,moderate
+1900-01-01 00:01:24,1900-01-01 00:01:25,"Kurwa, no.","Fuck, no.",frustration,anger,moderate
+1900-01-01 00:01:25,1900-01-01 00:01:26,To nie żarty to jest.,"This is not a joke, it is.",seriousness,neutral,moderate
+1900-01-01 00:01:26,1900-01-01 00:01:30,"Wybuchnąłem i to było tylko i wyłącznie w mojej obronie,","I exploded and it was solely in my own defense,",defensiveness,anger,moderate
+1900-01-01 00:01:30,1900-01-01 00:01:33,żeby ona się zamknęła i zakończyła temat.,so that she would shut up and end the topic.,irritation,anger,moderate
+1900-01-01 00:01:33,1900-01-01 00:01:37,"Powiedziałem, że coś w stylu, że nie jest w moim typie","I said something like, that she's not my type",indifference,neutral,mild
+1900-01-01 00:01:37,1900-01-01 00:01:40,i że nie tknąłbym jej nawet kijem przez szmatę.,and that I wouldn't touch her even with a stick through a rag.,contempt,disgust,intense
+1900-01-01 00:01:40,1900-01-01 00:01:43,"Zbiołam się, bo mnie wkurwiłaś, ale cię nie obraziłaś.","I got pissed off because you pissed me off, but you didn't offend me.",irritation,anger,moderate
+1900-01-01 00:01:43,1900-01-01 00:01:46,"No, no ale już strasznie chciała mi się kłócić, nie?","No, no but I really wanted to argue, right?",irritation,anger,intense
+1900-01-01 00:01:46,1900-01-01 00:01:49,"No i ogólnie była tak, że wszyscy się chyba rozeszli spać.",And generally it was like everyone probably went to sleep.,resignation,neutral,neutral
+1900-01-01 00:01:56,1900-01-01 00:01:58,Dzisiaj byliśmy w action clubie.,Today we were at the action club.,recollection,neutral,neutral
+1900-01-01 00:01:58,1900-01-01 00:02:00,"Tak ją podciągnąłem, nie?","So I pulled her up, right?",uncertainty,neutral,mild
+1900-01-01 00:02:00,1900-01-01 00:02:02,"Ono nie wkładaj mi gęby w błoto, nie?","Hey, don't shove my face in the mud, okay?",resentment,anger,moderate
+1900-01-01 00:02:02,1900-01-01 00:02:03,Trypson jest kutasem.,Trypson is an asshole.,contempt,disgust,moderate
+1900-01-01 00:02:03,1900-01-01 00:02:05,"To to samo, bo powiedziałam, kurwa, prostowo,","It's the same, because I said it, fuck, straightforwardly,",frustration,anger,moderate
+1900-01-01 00:02:05,1900-01-01 00:02:07,czyż jest kutasem i tyle.,Czyż is a dick and that's it.,contempt,disgust,moderate
+1900-01-01 00:02:07,1900-01-01 00:02:09,"On nie szanuje w ogóle ludzi, więc...","He doesn't respect people at all, so...",contempt,disgust,moderate
+1900-01-01 00:02:09,1900-01-01 00:02:11,"Dowiedziałam się o tym, że Trypson robi mi koło dupy.",I found out that Trypson is scheming behind my back.,betrayal,anger,moderate
+1900-01-01 00:02:11,1900-01-01 00:02:14,"Podobno Trypson coś tam zaczął na mnie wyzywać,","Apparently Trypson started calling me names or insulting me or something,",resentment,anger,mild
+1900-01-01 00:02:14,1900-01-01 00:02:16,"że nie, że nie ze mną,","that no, that not with me,",rejection,sadness,mild
+1900-01-01 00:02:16,1900-01-01 00:02:18,"bo patykiem by mnie nie tknął, coś tam, coś tam, nie.","because he wouldn't touch me with a stick, something, something, no.",rejection,sadness,moderate
+1900-01-01 00:02:18,1900-01-01 00:02:21,"Ja bym jej nie tknął kijem przez szmatę, rozumiesz?","I wouldn't touch her with a stick through a rag, you understand?",contempt,disgust,intense
+1900-01-01 00:02:21,1900-01-01 00:02:22,Co?,What?,confusion,surprise,mild
+1900-01-01 00:02:22,1900-01-01 00:02:23,Nie tknąłby mnie.,He wouldn't touch me.,rejection,disgust,moderate
+1900-01-01 00:02:23,1900-01-01 00:02:25,Po prostu byłam w szoku totalnym.,I was just in total shock.,shock,surprise,intense
+1900-01-01 00:02:25,1900-01-01 00:02:28,"Naprawdę, po prostu tak mega przykro mi się zrobiło.","Really, I just felt so incredibly sad.",regret,sadness,intense
+1900-01-01 00:02:28,1900-01-01 00:02:31,"Przybija ze mną piątki, tutaj w oczy przyjacieli, w ogóle nie.","He gives me high fives, but here, he doesn't look friends in the eyes at all.",disappointment,sadness,moderate
+1900-01-01 00:02:31,1900-01-01 00:02:34,"Bo ja, kurwa, myślałam, że on jest w porządku.","Because I, fuck, thought he was okay.",disappointment,sadness,intense
+1900-01-01 00:02:34,1900-01-01 00:02:37,"No, ja traktowałam Trypsona jako brata.","No, I treated Trypson like a brother.",affection,happiness,mild
+1900-01-01 00:02:37,1900-01-01 00:02:40,"Żyj z ludźmi jeden, kurwa, miesiąc.","Live with people for one, fucking, month.",frustration,anger,intense
+1900-01-01 00:02:40,1900-01-01 00:02:42,"Traktujesz ich, kurwa, jak dobry kumpli,","You treat them, fuck, like good buddies,",resentment,anger,moderate
+1900-01-01 00:02:42,1900-01-01 00:02:45,"jakby znał ich, kurwa, od Bóg wie ilu lat.","as if he had known them, fuck, for God knows how many years.",astonishment,surprise,moderate
+1900-01-01 00:02:45,1900-01-01 00:02:47,"A oni ci, kurwa, koło dupy robią.","And they, fuck, are messing around your ass.",frustration,anger,moderate
+1900-01-01 00:02:53,1900-01-01 00:02:54,"No, myślę, że daliśmy radę.","No, I think we managed.",relief,happiness,mild
+1900-01-01 00:02:54,1900-01-01 00:02:56,Było dosyć lajtowo.,It was quite chill.,relaxation,happiness,mild
+1900-01-01 00:02:56,1900-01-01 00:02:59,"Widziałem ogólne zniechęcenie, zmęczenie w ich oczach.","I saw general discouragement, fatigue in their eyes.",weariness,sadness,moderate
+1900-01-01 00:03:00,1900-01-01 00:03:02,"Cieszę się, że już jest koniec.",I'm glad it's finally over.,relief,happiness,moderate
+1900-01-01 00:03:04,1900-01-01 00:03:06,Początki były trudne.,The beginnings were difficult.,struggle,sadness,mild
+1900-01-01 00:03:06,1900-01-01 00:03:08,"Ale myślę, że wszędzie początki są trudne.",But I think that beginnings are difficult everywhere.,resignation,sadness,mild
+1900-01-01 00:03:09,1900-01-01 00:03:13,"Ciężko było im zrozumieć, na czym polega praca.",It was hard for them to understand what the job was about.,confusion,sadness,mild
+1900-01-01 00:03:13,1900-01-01 00:03:15,"Później ci pokażę, wycieraj.","I'll show you later, wipe.",impatience,anger,mild
+1900-01-01 00:03:17,1900-01-01 00:03:20,Dziewczyny mnie były zainteresowane pracą.,The girls were not interested in the job.,rejection,sadness,mild
+1900-01-01 00:03:20,1900-01-01 00:03:24,"Bardziej tym, jak unikać tej pracy i jak tu się schować.",More about how to avoid this work and how to hide here.,avoidance,fear,moderate
+1900-01-01 00:03:25,1900-01-01 00:03:28,"Nie umiem, nie, nie, chcę mi się chupać.","I can't, no, no, I want to suck.",frustration,sadness,moderate
+1900-01-01 00:03:31,1900-01-01 00:03:33,"Panowie chcą się pobawić, chcą się napić,","The gentlemen want to have fun, they want to drink,",desire,happiness,mild
+1900-01-01 00:03:33,1900-01-01 00:03:35,"chcą popudrywać dziewczynę,","they want to flirt with the girl,",desire,happiness,mild
+1900-01-01 00:03:35,1900-01-01 00:03:37,"chcą dobrze wypaść, chcą się pokazać.","they want to make a good impression, they want to show themselves off.",ambition,happiness,moderate
+1900-01-01 00:03:37,1900-01-01 00:03:39,Ale czy chcą pracować?,But do they want to work?,doubt,neutral,mild
+1900-01-01 00:03:39,1900-01-01 00:03:41,"No, ciężko im idzie praca.","Well, their work is going badly.",discouragement,sadness,mild
+1900-01-01 00:03:41,1900-01-01 00:03:43,"Ciężko, chociaż się starają.","It's hard, although they are trying.",struggle,sadness,moderate
+1900-01-01 00:03:44,1900-01-01 00:03:46,"Trypson dał się poznać z dobrej strony,","Trypson showed himself in a good light,",approval,happiness,mild
+1900-01-01 00:03:46,1900-01-01 00:03:48,"bo nawet jeżeli były problemy z jakimiś pracami,","because even if there were problems with some works,",resignation,sadness,mild
+1900-01-01 00:03:48,1900-01-01 00:03:50,"to był zainteresowany, był chętny,","he was interested, he was willing,",interest,happiness,mild
+1900-01-01 00:03:50,1900-01-01 00:03:52,"żeby pomóc, żeby się czegoś nauczyć.","to help, to learn something.",motivation,neutral,mild
+1900-01-01 00:03:52,1900-01-01 00:03:56,"Mała Ania, mocno zainteresowana, ale nie pracą.","Little Ania, very interested, but not in work.",curiosity,neutral,moderate
+1900-01-01 00:03:59,1900-01-01 00:04:02,"Wojtek potrafi zająć się pracami,","Wojtek is able to take care of the tasks,",confidence,neutral,mild
+1900-01-01 00:04:02,1900-01-01 00:04:04,jest w miarę kreatywny.,he is fairly creative.,appreciation,happiness,mild
+1900-01-01 00:04:05,1900-01-01 00:04:09,"Ewelina, najmłodsza uczestniczka tego programu,","Ewelina, the youngest participant of this program,",description,neutral,neutral
+1900-01-01 00:04:09,1900-01-01 00:04:11,"może dlatego ma duży problem,","maybe that's why he has a big problem,",concern,sadness,moderate
+1900-01-01 00:04:11,1900-01-01 00:04:13,"żeby zrozumieć, co to znaczy praca,","to understand what work means,",curiosity,neutral,mild
+1900-01-01 00:04:13,1900-01-01 00:04:15,jak do pracy się podchodzi.,how one approaches work.,curiosity,neutral,neutral
+1900-01-01 00:04:16,1900-01-01 00:04:19,Paweł jest osobą mocno skoncentrowaną na sobie.,Paweł is a person strongly focused on himself.,criticism,disgust,mild
+1900-01-01 00:04:19,1900-01-01 00:04:21,Już pierwszego dnia dał się poznać,"Already on the first day, he made himself known",curiosity,neutral,mild
+1900-01-01 00:04:21,1900-01-01 00:04:23,"ze strony narcystycznej,","from the narcissistic side,",detachment,neutral,neutral
+1900-01-01 00:04:23,1900-01-01 00:04:25,"stanął w recepcji i pierwsze, co zrobił,","he stood at the reception and the first thing he did,",curiosity,neutral,neutral
+1900-01-01 00:04:25,1900-01-01 00:04:27,to zdjął koszulkę.,he took off his shirt.,indifference,neutral,neutral
+1900-01-01 00:04:29,1900-01-01 00:04:33,Pracę wykonywał na poziomie podstawowym.,He performed the work at a basic level.,indifference,neutral,neutral
+1900-01-01 00:04:35,1900-01-01 00:04:37,Śmietana pracował...,Śmietana worked...,anticipation,neutral,neutral
+1900-01-01 00:04:37,1900-01-01 00:04:39,"No, pracował.","No, he worked.",correction,neutral,neutral
+1900-01-01 00:04:41,1900-01-01 00:04:44,Eliza nie ma za bardzo celów w życiu i pomysłów.,Eliza doesn't really have goals in life or ideas.,aimlessness,sadness,moderate
+1900-01-01 00:04:44,1900-01-01 00:04:46,Pomysłu na siebie.,An idea for oneself.,uncertainty,sadness,mild
+1900-01-01 00:04:46,1900-01-01 00:04:50,"Nie potrafi, może nawet nie chce czegoś się nauczyć.","He can't, maybe he doesn't even want to learn something.",resignation,sadness,moderate
+1900-01-01 00:04:50,1900-01-01 00:04:53,Najlepszym pracownikiem dla mnie była Ania.,The best employee for me was Ania.,appreciation,happiness,mild
+1900-01-01 00:04:53,1900-01-01 00:04:55,"Nie muszę powiedzieć, wysoka Ania.","I don't have to say, tall Ania.",indifference,neutral,neutral
+1900-01-01 00:04:55,1900-01-01 00:04:57,Dawała radę.,She managed.,resilience,happiness,mild
+1900-01-01 00:04:57,1900-01-01 00:05:01,Dzięki ekipie poznałem nową definicję pracy zespołowej.,"Thanks to the team, I learned a new definition of teamwork.",gratitude,happiness,mild
+1900-01-01 00:05:15,1900-01-01 00:05:18,"Ludzie, którzy zwyciężyli konkurs na Facebooku,","People who won the contest on Facebook,",anticipation,happiness,mild
+1900-01-01 00:05:18,1900-01-01 00:05:20,dzisiaj nas odwiedzą.,They will visit us today.,anticipation,happiness,mild
+1900-01-01 00:05:20,1900-01-01 00:05:23,"Pokażemy im, jak mieszkamy, poznają nas lepiej.","We will show them how we live, they will get to know us better.",openness,happiness,mild
+1900-01-01 00:05:23,1900-01-01 00:05:25,My poznamy ich.,We will recognize them.,certainty,neutral,neutral
+1900-01-01 00:05:29,1900-01-01 00:05:31,Pojawili się tak nagle...,They appeared so suddenly...,startlement,surprise,moderate
+1900-01-01 00:05:31,1900-01-01 00:05:33,"Okej, to może od pokoju Ani zaczniemy.","Okay, so maybe we'll start with Ania's room.",readiness,neutral,neutral
+1900-01-01 00:05:33,1900-01-01 00:05:35,"Fajne bytkamery, jak śpią.","Nice baby monitors, when they sleep.",appreciation,happiness,mild
+1900-01-01 00:05:35,1900-01-01 00:05:37,"Tak, cały czas.","Yes, all the time.",resignation,sadness,mild
+1900-01-01 00:05:37,1900-01-01 00:05:40,"Byli bardzo chętni na alkohol,","They were very eager for alcohol,",craving,happiness,moderate
+1900-01-01 00:05:40,1900-01-01 00:05:42,więc ja to się ucieszyłam.,so I was happy about it.,pleasure,happiness,mild
+1900-01-01 00:05:42,1900-01-01 00:05:44,"Piją, piją, piją.","They drink, drink, drink.",resignation,sadness,moderate
+1900-01-01 00:05:44,1900-01-01 00:05:46,"Ale mówię, jestem ciekawa, jak to się skończy.","But I say, I'm curious how this will end.",curiosity,neutral,mild
+1900-01-01 00:05:49,1900-01-01 00:05:51,Już jest rozpierdól na chacie.,There's already chaos in the house.,chaos,anger,moderate
+1900-01-01 00:05:53,1900-01-01 00:05:55,Dwóch kolegów się zalało strasznie.,Two friends got terribly drunk.,amusement,happiness,moderate
+1900-01-01 00:05:58,1900-01-01 00:06:00,"A ten gość jeden leży na kanapie,","And this one guy is lying on the couch,",curiosity,neutral,neutral
+1900-01-01 00:06:00,1900-01-01 00:06:02,a my z Elizą zaczęliśmy go rozbierać.,and Eliza and I started to take it apart.,engagement,neutral,neutral
+1900-01-01 00:06:02,1900-01-01 00:06:04,Musimy ściągnąć spodnie.,We have to take off the pants.,resignation,neutral,neutral
+1900-01-01 00:06:04,1900-01-01 00:06:06,"A on nie, niby najebany,","And he, no, supposedly drunk,",skepticism,neutral,mild
+1900-01-01 00:06:06,1900-01-01 00:06:08,"ale tą rękę, wiesz, chodziła mu,","but that hand, you know, it was moving for him,",concern,fear,mild
+1900-01-01 00:06:08,1900-01-01 00:06:10,żeby mu nie odpinać tych spodni.,so as not to unfasten his pants.,concern,fear,mild
+1900-01-01 00:06:13,1900-01-01 00:06:15,Ktoś pomylił kibel z bidetem.,Someone confused the toilet with the bidet.,amusement,happiness,mild
+1900-01-01 00:06:15,1900-01-01 00:06:17,Najszczął nam do bidetu.,He peed in our bidet.,annoyance,anger,moderate
+1900-01-01 00:06:17,1900-01-01 00:06:19,W sumie chłopakom.,"Actually, to the guys.",indifference,neutral,neutral
+1900-01-01 00:06:19,1900-01-01 00:06:22,"Ej, kurwa, studenciki, pojebało was?","Hey, fuck, students, are you out of your minds?",contempt,anger,intense
+1900-01-01 00:06:22,1900-01-01 00:06:25,"Nie wiem, jak można pomylić kibel z bidetem.",I don't know how you can confuse a toilet with a bidet.,bewilderment,surprise,moderate
+1900-01-01 00:06:25,1900-01-01 00:06:27,Nie ma to być opróżnione i wyczyścione.,It is not supposed to be emptied and cleaned.,insistence,neutral,neutral
+1900-01-01 00:06:27,1900-01-01 00:06:30,Trybson zareagował na to i kazał im sprzątać.,Trybson reacted to this and told them to clean up.,authority,anger,moderate
+1900-01-01 00:06:30,1900-01-01 00:06:31,Sprzątać?,Clean up?,reluctance,neutral,mild
+1900-01-01 00:06:31,1900-01-01 00:06:33,"No dobra, w dupie to mamy.","Alright, we don't give a damn about it.",indifference,disgust,moderate
+1900-01-01 00:06:33,1900-01-01 00:06:35,Nie działa masz tego sprzątać.,"It doesn't work, you have to clean it up.",irritation,anger,moderate
+1900-01-01 00:06:37,1900-01-01 00:06:39,"Widzisz, już...","You see, already...",hesitation,neutral,mild
+1900-01-01 00:06:39,1900-01-01 00:06:40,Już nie!,Not anymore!,defiance,anger,intense
+1900-01-01 00:06:40,1900-01-01 00:06:42,"Kurwa, nie denerwuj mnie, gościu.","Fuck, don't annoy me, dude.",irritation,anger,moderate
+1900-01-01 00:06:42,1900-01-01 00:06:44,Trzeba to spowalniać.,It needs to be slowed down.,concern,fear,mild
+1900-01-01 00:06:44,1900-01-01 00:06:46,Spowalniać trzeba to?,Do we need to slow this down?,uncertainty,neutral,mild
+1900-01-01 00:06:46,1900-01-01 00:06:47,Trzeba.,It is necessary.,determination,neutral,neutral
+1900-01-01 00:06:47,1900-01-01 00:06:49,"Nie da się, widzisz, że się nie da.","It can't be done, you see, it can't be done.",resignation,sadness,moderate
+1900-01-01 00:06:53,1900-01-01 00:06:55,"Kurwa, w lodu, zjebie lodu.","Fuck, in the ice, fuck up the ice.",frustration,anger,intense
+1900-01-01 00:06:57,1900-01-01 00:06:58,"Kurwa, no nie da się.","Fuck, it's just not possible.",frustration,anger,moderate
+1900-01-01 00:06:58,1900-01-01 00:06:59,A ty nasikajesz do bidetu?,And do you pee in the bidet?,curiosity,neutral,mild
+1900-01-01 00:06:59,1900-01-01 00:07:00,Tak.,Yes.,agreement,neutral,neutral
+1900-01-01 00:07:00,1900-01-01 00:07:02,"Ale jeżeli tego nie otworzysz, to stąd nie wyjdziesz.","But if you don't open this, you won't get out of here.",threat,fear,moderate
+1900-01-01 00:07:02,1900-01-01 00:07:04,"No i tyle, masz zrobić tak, żeby to zeszło.","That's it, you have to do it so that it comes off.",impatience,anger,moderate
+1900-01-01 00:07:04,1900-01-01 00:07:05,I mnie to nie interesuje.,And I'm not interested in that.,indifference,neutral,neutral
+1900-01-01 00:07:05,1900-01-01 00:07:06,Nie widziałaś?,Didn't you see?,confusion,surprise,mild
+1900-01-01 00:07:06,1900-01-01 00:07:08,"Ale ty jesteś naszym gościem, my to rozumiemy,","But you are our guest, we understand that,",consideration,neutral,mild
+1900-01-01 00:07:08,1900-01-01 00:07:10,"ale wiesz, bidet służy do podmywania...","but you know, a bidet is used for washing...",explanation,neutral,neutral
+1900-01-01 00:07:10,1900-01-01 00:07:11,Sisiak.,Sisiak.,neutrality,neutral,neutral
+1900-01-01 00:07:11,1900-01-01 00:07:12,"...dół, dołu, rozumiesz?","...down, down, do you understand?",confusion,neutral,mild
+1900-01-01 00:07:12,1900-01-01 00:07:17,"Kobiety tam siadają na tym, myją sobie myszkę i jest fajnie.","Women sit on it there, wash their 'mouse', and it's nice.",amusement,happiness,mild
+1900-01-01 00:07:17,1900-01-01 00:07:18,Do tego się nie sika.,You don't pee on that.,disapproval,disgust,moderate
+1900-01-01 00:07:18,1900-01-01 00:07:20,"Tu, tu, tu, tu, tu, tu.","Tu, tu, tu, tu, tu, tu.",neutrality,neutral,neutral
+1900-01-01 00:07:20,1900-01-01 00:07:22,"I każdą kropelkę wszystko, co tam.","And every drop, everything that is there.",contemplation,neutral,neutral
+1900-01-01 00:07:22,1900-01-01 00:07:25,"Nie wiem, nie przyglądam się temu, bo to jest przecież obrzydliwe, nie?","I don't know, I don't look at it, because it's disgusting, right?",aversion,disgust,moderate
+1900-01-01 00:07:27,1900-01-01 00:07:29,"Nawet nie wiem, kiedy pojechali, bo się nie zorientowałam.","I don't even know when they left, because I didn't notice.",bewilderment,surprise,mild
+1900-01-01 00:07:33.492993,1900-01-01 00:07:36.492993,Dostały dwie dziewczyny u nas na noc.,Two girls stayed overnight at our place.,matter-of-factness,neutral,neutral
+1900-01-01 00:07:37.492993,1900-01-01 00:07:39.492993,"Chcieliśmy, żeby coś tam się działo, nie?","We wanted something to be happening there, right?",expectation,happiness,mild
+1900-01-01 00:07:39.492993,1900-01-01 00:07:47.492993,"Zawsze tam przychodzi z pomysłem, że upijemy Pawła, żeby sobie brzygnął koleżankę.",He always comes there with the idea that we'll get Paweł drunk so he can hit on a girl.,mischief,happiness,mild
+1900-01-01 00:07:47.492993,1900-01-01 00:07:50.492993,"Chłopacy nalewali sobie wody, mu nalewali wódkę.","The guys were pouring themselves water, but they were pouring him vodka.",injustice,anger,moderate
+1900-01-01 00:07:50.492993,1900-01-01 00:07:53.492993,"No nie wiem, o czym ty myślisz. Ja mi chodziło o coś takiego.","Well, I don't know what you're thinking. I meant something like this.",confusion,surprise,mild
+1900-01-01 00:07:53.492993,1900-01-01 00:07:55.492993,"Zboczona, nie?","Perverted, right?",judgment,disgust,mild
+1900-01-01 00:07:55.492993,1900-01-01 00:07:56.492993,"Ja mówię, nie słyszę.","I speak, I do not hear.",frustration,sadness,mild
+1900-01-01 00:07:56.492993,1900-01-01 00:07:58.492993,"Nie słyszę, nie słyszę.","I can't hear, I can't hear.",frustration,anger,moderate
+1900-01-01 00:07:58.492993,1900-01-01 00:08:00.492993,"Dawaj, jeszcze jedno popij, to jedziemy.","Come on, have one more drink, then we'll go.",encouragement,neutral,mild
+1900-01-01 00:08:00.492993,1900-01-01 00:08:02.492993,I wszyscy wrechtą między nami.,And everyone is interfering between us.,frustration,anger,moderate
+1900-01-01 00:08:04.492993,1900-01-01 00:08:06.492993,Skórę miał palić w garnku.,He was supposed to burn the skin in a pot.,disgust,disgust,moderate
+1900-01-01 00:08:06.492993,1900-01-01 00:08:08.492993,"Palić mi, daj, daj mi.","Light it for me, give, give it to me.",craving,happiness,intense
+1900-01-01 00:08:08.492993,1900-01-01 00:08:10.492993,"Miał taki, kurwa, łeb wczoraj do picia.",He had such a fucking head for drinking yesterday.,reminiscence,neutral,mild
+1900-01-01 00:08:10.492993,1900-01-01 00:08:11.492993,Byli wkurzeni już.,They were already pissed off.,irritation,anger,moderate
+1900-01-01 00:08:11.492993,1900-01-01 00:08:14.492993,"I tyle się wody opiłem, że się uprucha, uprucha.","And I drank so much water that I'm about to burst, about to burst.",discomfort,disgust,moderate
+1900-01-01 00:08:14.492993,1900-01-01 00:08:16.492993,"Oj, śmietana, śmietana.","Oh, cream, cream.",longing,sadness,mild
+1900-01-01 00:08:17.492993,1900-01-01 00:08:19.492993,"Oj, śmietana się naklał.","Oh, the cream has curdled.",disappointment,sadness,mild
+1900-01-01 00:08:19.492993,1900-01-01 00:08:24.492993,"Oj, śmietana się naklał, to będą jaja za chwilę, Krzysiu, śmietana się naklał.","Oh, the cream has curdled, there will be a mess in a moment, Krzysiu, the cream has curdled.",apprehension,fear,mild
+1900-01-01 00:08:24.492993,1900-01-01 00:08:29.492993,"Oj, śmietana się naklał, to będą jaja za chwilę, Krzysiu, śmietana się naklała.","Oh, the cream has curdled, there will be a mess in a moment, Krzysiu, the cream has curdled.",apprehension,fear,mild
+1900-01-01 00:08:29.492993,1900-01-01 00:08:31.492993,O tym wiemy doskonale.,We know this perfectly well.,certainty,neutral,neutral
+1900-01-01 00:08:31.492993,1900-01-01 00:08:33.492993,No i tak szkoda tego Pawła było.,"And still, it was a pity about Paweł.",pity,sadness,mild
+1900-01-01 00:08:33.492993,1900-01-01 00:08:35.492993,"Ej, Pawła, musisz się mnie, nie chcę pić.","Hey, Pawła, you have to let me go, I don't want to drink.",resistance,anger,moderate
+1900-01-01 00:08:35.492993,1900-01-01 00:08:38.492993,"Ej, no trzeba, pijemy wszyscy, albo, kurwa, wkurzamy się.","Hey, we have to, we all drink, or, fuck, we get pissed off.",irritation,anger,moderate
+1900-01-01 00:08:41.492993,1900-01-01 00:08:44.492993,No i później położyliśmy się rodzinnie w łóżeczkach.,And then later we lay down together as a family in our beds.,contentment,happiness,mild
+1900-01-01 00:08:44.492993,1900-01-01 00:08:48.492993,"Eliza z Trebsonem, mała z śmietaną.","Eliza with Trebson, a small one with cream.",contentment,neutral,neutral
+1900-01-01 00:08:49.492993,1900-01-01 00:08:50.492993,Idziesz zajarać?,Are you going to smoke?,curiosity,neutral,mild
+1900-01-01 00:08:50.492993,1900-01-01 00:08:52.492993,Idę.,I'm going.,determination,neutral,neutral
+1900-01-01 00:08:52.492993,1900-01-01 00:08:54.492993,To śpij dzisiaj tutaj.,So sleep here tonight.,acceptance,neutral,neutral
+1900-01-01 00:08:54.492993,1900-01-01 00:08:55.492993,Dobrze.,Okay.,acceptance,neutral,neutral
+1900-01-01 00:08:55.492993,1900-01-01 00:08:56.492993,"Dobrze, ja śpię tutaj.","Alright, I'll sleep here.",acceptance,neutral,neutral
+1900-01-01 00:08:56.492993,1900-01-01 00:08:57.492993,"Nie, ja tutaj śpię.","No, I sleep here.",defensiveness,anger,mild
+1900-01-01 00:08:57.492993,1900-01-01 00:08:58.492993,"Ja tutaj, chyba śpisz.","I'm here, I think you're sleeping.",loneliness,sadness,mild
+1900-01-01 00:08:58.492993,1900-01-01 00:08:59.492993,"Nie, ty tam śpisz, tam.","No, you sleep there, there.",insistence,anger,mild
+1900-01-01 00:08:59.492993,1900-01-01 00:09:01.492993,"Chyba śpisz, chyba śpisz.","You must be sleeping, you must be sleeping.",resignation,sadness,mild
+1900-01-01 00:09:01.492993,1900-01-01 00:09:02.492993,Chyba śpisz.,You must be sleeping.,assumption,neutral,neutral
+1900-01-01 00:09:02.492993,1900-01-01 00:09:05.492993,"No i mówię, Pawle, co ty w spodniach będziesz spał?","And I say, Pawel, are you going to sleep in your pants?",bewilderment,surprise,mild
+1900-01-01 00:09:05.492993,1900-01-01 00:09:07.492993,No i już tu nie wejdziesz.,And you won't come in here anymore.,exclusion,anger,moderate
+1900-01-01 00:09:07.492993,1900-01-01 00:09:09.492993,"Mówi, chcesz jeszcze, żebym bez majtek spał?","He says, do you still want me to sleep without underwear?",teasing,happiness,mild
+1900-01-01 00:09:09.492993,1900-01-01 00:09:10.492993,No.,No.,rejection,anger,mild
+1900-01-01 00:09:10.492993,1900-01-01 00:09:11.492993,Chcesz?,Do you want?,curiosity,neutral,mild
+1900-01-01 00:09:11.492993,1900-01-01 00:09:12.492993,No.,No.,rejection,anger,mild
+1900-01-01 00:09:12.492993,1900-01-01 00:09:13.492993,Do obu ja.,I'll take both.,decisiveness,neutral,neutral
+1900-01-01 00:09:13.492993,1900-01-01 00:09:14.492993,No dawaj.,Go ahead.,impatience,anger,mild
+1900-01-01 00:09:14.492993,1900-01-01 00:09:15.492993,Bez karpetnika?,Without a carpet beetle?,confusion,surprise,mild
+1900-01-01 00:09:15.492993,1900-01-01 00:09:16.492993,"Pokaż, no.","Show me, come on.",curiosity,neutral,mild
+1900-01-01 00:09:16.492993,1900-01-01 00:09:17.492993,Pokaż.,Show.,expectation,neutral,neutral
+1900-01-01 00:09:17.492993,1900-01-01 00:09:18.492993,No zaraz zobaczymy.,"Well, we'll see in a moment.",expectation,neutral,mild
+1900-01-01 00:09:18.492993,1900-01-01 00:09:19.492993,"No, dawaj.","No, go ahead.",impatience,anger,mild
+1900-01-01 00:09:19.492993,1900-01-01 00:09:20.492993,Ja się upuszczę.,I'm going to drop myself.,desperation,sadness,intense
+1900-01-01 00:09:23.492993,1900-01-01 00:09:25.492993,"Zjadł te gacie, połażył się.","He ate those underpants, he lay down.",bewilderment,surprise,moderate
+1900-01-01 00:09:25.492993,1900-01-01 00:09:26.492993,A ja spierdoliłam.,And I screwed up.,regret,sadness,moderate
+1900-01-01 00:09:30.492993,1900-01-01 00:09:36.492993,"Przykro mi było, bo to są bardzo fajne dziewczyny i zostawiliśmy je w tym naszym, moim pokoju.","I felt sorry, because they are really nice girls and we left them in that our, my room.",remorse,sadness,moderate
+1900-01-01 00:09:36.492993,1900-01-01 00:09:42.492993,"Pewnie jakbym miała więcej siły i pewnie jakby na przykład to było na początku, oni by przyjechali lub coś, to zapewne bym chlała z nimi do końca.","Probably if I had more strength and probably if, for example, it was at the beginning, they would have come or something, I would probably have drunk with them until the end.",regret,sadness,mild
+1900-01-01 00:09:43.492993,1900-01-01 00:09:46.492993,O szóstej w noc pojechałam do szpitala.,At six at night I went to the hospital.,apprehension,fear,mild
+1900-01-01 00:09:46.492993,1900-01-01 00:09:48.492993,Tak zajebiście źle się czułem.,I felt fucking awful.,misery,sadness,intense
+1900-01-01 00:09:48.492993,1900-01-01 00:09:50.492993,Tak dużo pracujesz?,Do you work so much?,concern,sadness,mild
+1900-01-01 00:09:50.492993,1900-01-01 00:09:52.492993,To jest mój mąż.,This is my husband.,affection,happiness,mild
+1900-01-01 00:09:52.492993,1900-01-01 00:09:54.492993,Także Wojtek nic nie powyrywał.,So Wojtek didn't tear anything out.,reassurance,neutral,neutral
+1900-01-01 00:09:54.492993,1900-01-01 00:10:01.492993,"Ludzie tam kurwa z Newcastle w ogóle, gdzie wszyscy o nich trąbią i tak dalej, przyjadą nas poznać.","People there, fucking from Newcastle, where everyone is talking about them and so on, will come to meet us.",anticipation,surprise,moderate
+1900-01-01 00:10:01.492993,1900-01-01 00:10:03.492993,O szóstej w noc pojechałam do szpitala.,At six at night I went to the hospital.,apprehension,fear,mild
+1900-01-01 00:10:03.492993,1900-01-01 00:10:05.492993,Tak zajebiście źle się czułem.,I felt fucking awful.,misery,sadness,intense
+1900-01-01 00:10:09.492993,1900-01-01 00:10:11.492993,Dopiero o godzinie dziewiątej wróciłem do domu.,I only returned home at nine o'clock.,resignation,sadness,mild
+1900-01-01 00:10:11.492993,1900-01-01 00:10:13.492993,Wziąłem lek i poszedłem spać.,I took the medicine and went to sleep.,resignation,neutral,neutral
+1900-01-01 00:10:21.492993,1900-01-01 00:10:23.492993,Wczoraj w noc pojechałem do szpitala.,Last night I went to the hospital.,concern,fear,moderate
+1900-01-01 00:10:23.492993,1900-01-01 00:10:25.492993,Tak zajebiście źle się czułem.,I felt fucking awful.,misery,sadness,intense
+1900-01-01 00:10:25.492993,1900-01-01 00:10:27.492993,Dopiero o godzinie dziewiątej wróciłem do domu.,I only returned home at nine o'clock.,resignation,sadness,mild
+1900-01-01 00:10:27.492993,1900-01-01 00:10:29.492993,I wielu ludzi pomodliło.,And many people prayed.,hope,happiness,mild
+1900-01-01 00:10:29.492993,1900-01-01 00:10:31.492993,I wielu ludzi pomodliło.,And many people prayed.,hope,happiness,mild
+1900-01-01 00:10:37.492993,1900-01-01 00:10:39.492993,"Mój facet, ja nie idę nie?","My boyfriend, I'm not going, right?",reluctance,sadness,mild
+1900-01-01 00:10:39.492993,1900-01-01 00:10:41.492993,"Jak chcesz idź, ja nie mogę.","If you want, go, I can't.",resignation,sadness,mild
+1900-01-01 00:10:42.492993,1900-01-01 00:10:44.492993,Muszę dobić jeszcze mocniej.,I have to hit even harder.,determination,anger,moderate
+1900-01-01 00:10:45.492993,1900-01-01 00:10:47.492993,Ja nie idę.,I'm not going.,reluctance,sadness,mild
+1900-01-01 00:10:47.492993,1900-01-01 00:10:50.492993,"Jesteśmy chorzy, dosyć mocno, co po nas widać.","We are sick, quite badly, as you can see.",discomfort,sadness,moderate
+1900-01-01 00:10:50.492993,1900-01-01 00:10:53.492993,"Widziałam, że oboje dogrywają, leżą słabiej.","I saw that both of them are struggling, they're lying weaker.",concern,sadness,moderate
+1900-01-01 00:10:53.492993,1900-01-01 00:10:55.492993,"Naprawdę, byli mega zajebiście chorzy.","Really, they were insanely, incredibly sick.",shock,surprise,intense
+1900-01-01 00:10:55.492993,1900-01-01 00:10:57.492993,"Czekasz jego się popieści, bo sam tam gówno zrobi.","You wait for him to pamper you, because he won't do shit himself.",resentment,anger,moderate
+1900-01-01 00:10:57.492993,1900-01-01 00:11:01.492993,"Tak naprawdę, i faceci to lubią, jak ktoś się nimi zajmuje.","In fact, men also like it when someone takes care of them.",appreciation,happiness,mild
+1900-01-01 00:11:05.492993,1900-01-01 00:11:07.492993,Ania ugotowała dla nas rosół.,Ania cooked broth for us.,appreciation,happiness,mild
+1900-01-01 00:11:07.492993,1900-01-01 00:11:10.492993,"A nóżkę chcesz osobę na talerzyku, czy w rosole?","And do you want the leg, person, on a plate or in the broth?",curiosity,neutral,neutral
+1900-01-01 00:11:10.492993,1900-01-01 00:11:12.492993,"Jak jakaś żona, co najmniej.","Like some wife, at least.",resentment,anger,mild
+1900-01-01 00:11:12.492993,1900-01-01 00:11:15.492993,"Mówi, zaufaj mi Pawełku, będzie dobrze.","She says, trust me Pawełek, it will be fine.",reassurance,happiness,mild
+1900-01-01 00:11:17.492993,1900-01-01 00:11:19.492993,"Muszę wiedzieć, że to był bardzo miły gest.",I need to know that it was a very nice gesture.,appreciation,happiness,mild
+1900-01-01 00:11:19.492993,1900-01-01 00:11:22.492993,"Dzisiaj chcę zostać, bo mam nadzieję, że dzisiaj zostanę.","Today I want to stay, because I hope that today I will stay.",hope,happiness,mild
+1900-01-01 00:11:23.492993,1900-01-01 00:11:25.492993,"Poleżę, wypoczę się, to jutro będzie okej.","I'll lie down, rest, and tomorrow will be okay.",hope,happiness,mild
+1900-01-01 00:11:25.492993,1900-01-01 00:11:27.492993,"Byli wdzięczni, ucieszyli się, zjedli.","They were grateful, they were glad, they ate.",gratitude,happiness,mild
+1900-01-01 00:11:28.492993,1900-01-01 00:11:32.492993,"Sam Kataniu później mówił, że rzeczywiście pomógł mu ten rosówek.",Sam Kataniu later said that indeed that earthworm helped him.,gratitude,happiness,mild
+1900-01-01 00:11:32.492993,1900-01-01 00:11:34.492993,Jak się czujesz?,How are you feeling?,curiosity,neutral,neutral
+1900-01-01 00:11:34.492993,1900-01-01 00:11:36.492993,Najpiękniej niż w nocy.,More beautiful than at night.,admiration,happiness,mild
+1900-01-01 00:11:37.492993,1900-01-01 00:11:40.492993,"A w nocy czułeś się, jakby całe życie ci przeleciało przed oczymi?",And at night did you feel as if your whole life flashed before your eyes?,reflection,surprise,moderate
+1900-01-01 00:11:40.492993,1900-01-01 00:11:41.492993,No.,No.,rejection,anger,mild
+1900-01-01 00:11:41.492993,1900-01-01 00:11:43.492993,Jezus Maria.,Jesus Mary.,shock,surprise,moderate
+1900-01-01 00:11:43.492993,1900-01-01 00:11:45.492993,"Zrobiła to chyba szczerze, od sojuszka.","She probably did it sincerely, from an ally.",sincerity,happiness,mild
+1900-01-01 00:11:45.492993,1900-01-01 00:11:47.492993,No bo od razu mi to wszystko pomogło.,Because all of this helped me right away.,relief,happiness,moderate
+1900-01-01 00:11:47.492993,1900-01-01 00:11:49.492993,Od razu poczułem się lepiej.,I immediately felt better.,relief,happiness,moderate
+1900-01-01 00:11:50.492993,1900-01-01 00:11:52.492993,"Zjedli, jeszcze zrobiłam im herbaty.","They ate, I also made them some tea.",contentment,happiness,mild
+1900-01-01 00:11:52.492993,1900-01-01 00:11:54.492993,"Czekaj, czekaj.","Wait, wait.",impatience,anger,mild
+1900-01-01 00:11:54.492993,1900-01-01 00:11:56.492993,Ja ci to zrobię po mojemu.,I'll do it for you my way.,determination,neutral,moderate
+1900-01-01 00:11:56.492993,1900-01-01 00:11:57.492993,Co znaczy?,What does it mean?,curiosity,neutral,mild
+1900-01-01 00:11:57.492993,1900-01-01 00:11:59.492993,Taki duży dzban herbaty.,Such a big jug of tea.,wonder,surprise,mild
+1900-01-01 00:11:59.492993,1900-01-01 00:12:02.492993,Ja po tej herbacie chyba cukrzykiem zostanę.,"After this tea, I think I'll become diabetic.",exaggeration,surprise,mild
+1900-01-01 00:12:02.492993,1900-01-01 00:12:05.492993,Także dbała o mnie.,She also took care of me.,gratitude,happiness,mild
+1900-01-01 00:12:05.492993,1900-01-01 00:12:07.492993,"To mi się podoba, za co jej dziękuję.","I like it, for which I thank her.",gratitude,happiness,mild
+1900-01-01 00:12:09.492993,1900-01-01 00:12:11.492993,Na pewno się jakoś tak poczułem lepiej.,I definitely somehow felt better.,relief,happiness,mild
+1900-01-01 00:12:11.492993,1900-01-01 00:12:13.492993,To było miłe z Izoną.,That was nice with Izona.,appreciation,happiness,mild
+1900-01-01 00:12:20.492993,1900-01-01 00:12:21.492993,"Siema, siema.","Hi, hi.",friendliness,happiness,mild
+1900-01-01 00:12:21.492993,1900-01-01 00:12:23.492993,"Siema, siema, siema, siema.","Hi, hi, hi, hi.",greeting,neutral,neutral
+1900-01-01 00:12:23.492993,1900-01-01 00:12:27.492993,Za wieczorkiem poszliśmy do Hula Hula na naukę salsy.,In the evening we went to Hula Hula for salsa lessons.,interest,happiness,mild
+1900-01-01 00:12:30.492993,1900-01-01 00:12:32.492993,Jesteś nienormalny.,You are abnormal.,contempt,disgust,moderate
+1900-01-01 00:12:37.492993,1900-01-01 00:12:39.492993,"Trochę Wojtek mnie wyciągnął na parkie dalej,","Wojtek kind of pulled me further onto the dance floor,",reluctance,neutral,mild
+1900-01-01 00:12:39.492993,1900-01-01 00:12:41.492993,a ja wczoraj byłam taka trochę przymulona.,and yesterday I was kind of sluggish.,lethargy,sadness,mild
+1900-01-01 00:12:42.492993,1900-01-01 00:12:45.492993,"Wojtek w ogóle nie miał kroków żadnych, kompletnie.","Wojtek didn't have any steps at all, completely.",disappointment,sadness,moderate
+1900-01-01 00:12:45.492993,1900-01-01 00:12:47.492993,Po prostu deptał mnie albo ja jego.,He was just stepping on me or I was stepping on him.,annoyance,anger,mild
+1900-01-01 00:12:47.492993,1900-01-01 00:12:51.492993,A też nie miałam za bardzo siły ani ochoty na takie rzeczy.,And I also didn't really have the strength or desire for such things.,apathy,sadness,mild
+1900-01-01 00:12:51.492993,1900-01-01 00:12:53.492993,"To podeszłam do tej całej tancerki i powiedziałam,","So I approached that whole dancer and said,",recollection,neutral,neutral
+1900-01-01 00:12:53.492993,1900-01-01 00:12:56.492993,"wiesz co koleżanko, bo tutaj kolega nie potrafi sobie poradzić z krokami.","You know what, girlfriend, because our colleague here can't handle the steps.",condescension,disgust,mild
+1900-01-01 00:12:56.492993,1900-01-01 00:12:58.492993,Może byś go czegoś nauczyła.,Maybe you could teach him something.,suggestion,neutral,mild
+1900-01-01 00:13:00.492993,1900-01-01 00:13:05.492993,I zostawiłam Wojtka w objęciach tej dziewczyny.,And I left Wojtek in the arms of that girl.,resignation,sadness,moderate
+1900-01-01 00:13:10.492993,1900-01-01 00:13:12.492993,"A potem przyszedł Wojtek i powiedział,","And then Wojtek came and said,",anticipation,neutral,mild
+1900-01-01 00:13:12.492993,1900-01-01 00:13:14.492993,"że ten ziomek, który z nią tańczył, to jest jej mąż.",that the guy who was dancing with her is her husband.,realization,surprise,mild
+1900-01-01 00:13:14.492993,1900-01-01 00:13:16.492993,Tak dużo pracujesz?,Do you work so much?,concern,sadness,mild
+1900-01-01 00:13:16.492993,1900-01-01 00:13:18.492993,To jest mój mąż.,This is my husband.,affection,happiness,mild
+1900-01-01 00:13:22.492993,1900-01-01 00:13:25.492993,Także Wojtek nic nie powyrywał.,So Wojtek didn't tear anything out.,relief,happiness,mild
+1900-01-01 00:13:27.492993,1900-01-01 00:13:30.492993,Chyba Ania się tak najbardziej wczuła w tę salsę.,I think Ania got the most into this salsa.,admiration,happiness,mild
+1900-01-01 00:13:30.492993,1900-01-01 00:13:33.492993,"Z jakimś kubańczykiem mówiła, że tańczyła i w ogóle.","She was talking with some Cuban guy, saying that she danced and all that.",reminiscence,neutral,neutral
+1900-01-01 00:13:36.492993,1900-01-01 00:13:39.492993,"Pyk, pyk, biederko, ciach, ciach, ciach.","Pyk, pyk, biederko, ciach, ciach, ciach.",playfulness,happiness,mild
+1900-01-01 00:13:40.492993,1900-01-01 00:13:43.492993,"Najbardziej, że trochę się też tam pogrzała,","Mostly, that she also got a bit heated there,",irritation,anger,mild
+1900-01-01 00:13:43.492993,1900-01-01 00:13:45.492993,tak że salsa dla niej to była...,so salsa for her was...,hesitation,neutral,neutral
+1900-01-01 00:13:45.492993,1900-01-01 00:13:48.492993,"Weszła tam i była u siebie w domu, nie?","She went in there and felt at home, right?",comfort,happiness,mild
+1900-01-01 00:13:48.492993,1900-01-01 00:13:50.492993,"No, nie myślałam, że tak się schleje, kurwa.","Well, I didn't think I'd get so drunk, fuck.",regret,sadness,moderate
+1900-01-01 00:13:50.492993,1900-01-01 00:13:52.492993,I się schlałam strasznie.,And I got terribly drunk.,regret,sadness,moderate
+1900-01-01 00:13:52.492993,1900-01-01 00:13:54.492993,"Słuchajcie, także będziemy teraz pili.","Listen, so now we will be drinking.",anticipation,happiness,mild
+1900-01-01 00:13:56.492993,1900-01-01 00:13:58.492993,Z godzinka jeliza się skończyło.,"In about an hour, Jeliza was finished.",resignation,sadness,mild
+1900-01-01 00:14:02.492993,1900-01-01 00:14:04.492993,"Przyszedł do nas Trybson i powiedział,","Trybson came to us and said,",expectation,neutral,neutral
+1900-01-01 00:14:04.492993,1900-01-01 00:14:06.492993,"że ma dwie dziewczyny, które idzie z nim zaradać.",that he has two girls who are going with him to make money.,boasting,happiness,mild
+1900-01-01 00:14:06.492993,1900-01-01 00:14:09.492993,"No to tam poszliśmy sobie na pięćdziesiątkę, napiliśmy się,","So we went there for a shot, we had a drink,",reminiscence,neutral,neutral
+1900-01-01 00:14:09.492993,1900-01-01 00:14:12.492993,"wróciliśmy na bilard, zrobimy sobie party i kiepek.","We came back to play billiards, we'll have a party and a snack.",anticipation,happiness,mild
+1900-01-01 00:14:12.492993,1900-01-01 00:14:13.492993,To zachowaliśmy.,We kept it.,contentment,neutral,neutral
+1900-01-01 00:14:13.492993,1900-01-01 00:14:14.492993,Wygrałem.,I won.,triumph,happiness,intense
+1900-01-01 00:14:14.492993,1900-01-01 00:14:15.492993,Wygrałeś.,You won.,triumph,happiness,moderate
+1900-01-01 00:14:15.492993,1900-01-01 00:14:16.492993,Zaczynacie.,You are starting.,anticipation,neutral,neutral
+1900-01-01 00:14:16.492993,1900-01-01 00:14:18.492993,"Ja już wyczułem klimat, że już nic z tego nie będzie,","I already sensed the vibe, that nothing will come of this,",resignation,sadness,moderate
+1900-01-01 00:14:18.492993,1900-01-01 00:14:20.492993,jak sobie wycięłem delikatnie za bioderko.,how I gently cut myself by the hip.,reminiscence,neutral,mild
+1900-01-01 00:14:20.492993,1900-01-01 00:14:22.492993,Teraz było odstawienie ręki.,Now there was a withdrawal of the hand.,observation,neutral,neutral
+1900-01-01 00:14:24.492993,1900-01-01 00:14:27.492993,Po prostu dziewczyny nie były konkretne i tyle.,"The girls just weren't specific, that's all.",disappointment,sadness,mild
+1900-01-01 00:14:28.492993,1900-01-01 00:14:30.492993,"Znaczy widziałam chwilę śmietanę,","I mean, I saw the cream for a moment,",confusion,neutral,mild
+1900-01-01 00:14:30.492993,1900-01-01 00:14:32.492993,że se tam dreptał nóżkami.,that he was shuffling his feet there.,amusement,happiness,mild
+1900-01-01 00:14:32.492993,1900-01-01 00:14:34.492993,"No śmietana jakby nie patrzyć,","Well, sour cream no matter how you look at it,",resignation,neutral,mild
+1900-01-01 00:14:34.492993,1900-01-01 00:14:37.492993,"a on kiedyś mi w ogóle powiedział, że wyłóczył ten lejsem.",and he once even told me that he turned it off with that lace.,recollection,neutral,neutral
+1900-01-01 00:14:39.492993,1900-01-01 00:14:42.492993,"Po hulagu li pojechałeś pod te mety, tak?","After the party, did you go to those places, right?",curiosity,neutral,mild
+1900-01-01 00:14:42.492993,1900-01-01 00:14:43.492993,Jeźdźmy.,Let's ride.,readiness,neutral,neutral
+1900-01-01 00:14:43.492993,1900-01-01 00:14:44.492993,Cześć.,Hello.,greeting,neutral,neutral
+1900-01-01 00:14:44.492993,1900-01-01 00:14:46.492993,"Albo na to, albo na inny.","Either for this one, or for another one.",indecision,neutral,neutral
+1900-01-01 00:14:52.492993,1900-01-01 00:14:55.492993,No po salcie to ja wróciłam sama praktycznie.,"Well, after the somersault, I practically came back by myself.",resignation,sadness,mild
+1900-01-01 00:14:55.492993,1900-01-01 00:14:57.492993,No i to było tak.,"So, it was like this.",recollection,neutral,neutral
+1900-01-01 00:14:58.492993,1900-01-01 00:15:02.492993,"No po salcie to ja wróciłam sama praktycznie,","Well, after the somersault I practically came back by myself,",resignation,sadness,mild
+1900-01-01 00:15:02.492993,1900-01-01 00:15:05.492993,bo naprawdę nie czułam się dobrze.,because I really didn't feel well.,discomfort,sadness,moderate
+1900-01-01 00:15:05.492993,1900-01-01 00:15:06.492993,No opowiadaj.,"Come on, tell me.",curiosity,neutral,mild
+1900-01-01 00:15:06.985986,1900-01-01 00:15:12.985986,"To chuj nie no, Trypsą kurwa ze śmietaną już wyrwali jakieś kurwa laski, nie wiadomo czy z nimi nie przyjadą.","Well, fuck, Trypsa and the guys with the cream already picked up some fucking girls, it's not clear if they're coming with them.",frustration,anger,moderate
+1900-01-01 00:15:15.985986,1900-01-01 00:15:17.985986,Anka oczywiście już jest pijana i tam...,Anka is of course already drunk and there...,judgment,disgust,mild
+1900-01-01 00:15:19.985986,1900-01-01 00:15:24.985986,"I w ogóle Wojtek ze mną cały czas siedział, nie? Ale ja zamulona jestem, nie chciałam się w chuj, nie?","And anyway, Wojtek was sitting with me the whole time, right? But I'm sluggish, I really didn't feel like it, you know?",apathy,sadness,moderate
+1900-01-01 00:15:24.985986,1900-01-01 00:15:32.985986,"Ale jak już zobaczyłam ludzi, których kocham i którzy tutaj ze mną są, moje dwie myszki, to zaraz zwrócił mi w ogóle humor.","But when I saw the people I love and who are here with me, my two little mice, my mood immediately improved.",relief,happiness,moderate
+1900-01-01 00:15:32.985986,1900-01-01 00:15:37.985986,"Spędziłam wieczór na opowiadaniu sobie opowieści dziwnych treści, mam nadzieję, że tego nie puścicie.","I spent the evening telling myself stories of strange content, I hope you won't let this slip.",apprehension,fear,mild
+1900-01-01 00:15:38.985986,1900-01-01 00:15:44.985986,"A wiecie co kiedyś zrobiłam? Wsiadałam do autobusu, ogólnie miałam gorączkę, spóźniłam się w chuj, nie?","And do you know what I once did? I was getting on the bus, I had a fever in general, I was really fucking late, right?",frustration,anger,moderate
+1900-01-01 00:15:44.985986,1900-01-01 00:15:49.985986,"I biegnę, biegnę, wybiegam z ulicy, a patrzę, autobus jedzie, nie? Tutaj, tak biegnę.","And I run, I run, I run out of the street, and I look, the bus is coming, right? Here, I'm running like this.",urgency,fear,moderate
+1900-01-01 00:15:49.985986,1900-01-01 00:15:52.985986,"Ale biegnę, patrzę, zatrzymał się dla mnie specjalnie, nie?","But I'm running, I look, he stopped just for me, right?",gratitude,happiness,mild
+1900-01-01 00:15:52.985986,1900-01-01 00:15:58.985986,"Wchodzę do tego autobusu, wchodzę po tych schodach, takie są schody do tych PKS-u, nie?","I get on this bus, I go up these stairs, there are these stairs to the PKS, right?",recollection,neutral,neutral
+1900-01-01 00:15:58.985986,1900-01-01 00:16:03.985986,"I mówię, poproszę, a on odjechał, a ja jestem tutaj.","And I say, please, and he drove away, and I am here.",abandonment,sadness,moderate
+1900-01-01 00:16:03.985986,1900-01-01 00:16:07.985986,"Przewróciłam się tak strasznie, że jak się idzie, są te miejsca w siedzeniach, nie?","I fell down so badly, you know when you walk, there are those spots in the seats, right?",embarrassment,sadness,moderate
+1900-01-01 00:16:07.985986,1900-01-01 00:16:09.985986,"Tu są siedzenia, a tu się idzie, nie?","Here are the seats, and here you walk, right?",clarification,neutral,neutral
+1900-01-01 00:16:09.985986,1900-01-01 00:16:11.985986,To się przewróciłam tak.,So I fell over like this.,embarrassment,sadness,mild
+1900-01-01 00:16:11.985986,1900-01-01 00:16:17.985986,"Ja bym cały autobus, bo to było po feriach, tych moich znajomych i wszyscy w śmiech, a ja leżę.","I would (have) the whole bus, because it was after the holidays, with my friends and everyone is laughing, and I'm lying down.",embarrassment,sadness,moderate
+1900-01-01 00:16:17.985986,1900-01-01 00:16:18.985986,I leżę.,And I am lying down.,resignation,neutral,neutral
+1900-01-01 00:16:18.985986,1900-01-01 00:16:24.985986,"Bo my mamy swoją fazę, my to czujemy, my kurwa śmiejemy się, wczoraj się śmiałyśmy, że jak wrócimy do domu,","Because we have our own vibe, we feel it, we fucking laugh, yesterday we laughed that when we get home,",amusement,happiness,moderate
+1900-01-01 00:16:25.985986,1900-01-01 00:16:27.985986,"no będzie głupio tak, nie? Wsiąść do tramwaju.","it will be stupid like that, right? To get on the tram.",embarrassment,sadness,mild
+1900-01-01 00:16:27.985986,1900-01-01 00:16:31.985986,"Wiesz, normalnie, wiesz, wsiadasz do tramwaju z taką lipą, nie?","You know, normally, you know, you get on the tram with such a bummer, right?",resignation,sadness,mild
+1900-01-01 00:16:31.985986,1900-01-01 00:16:37.985986,"Wiesz, tu ekipa z Warszawy w ogóle, kurwa, ostro, sesje zdjęciowe do nas, a wsiadasz do tramwaju, wiesz, i jedziesz.","You know, here the crew from Warsaw, like, damn, it's intense, photo shoots for us, and you get on the tram, you know, and you go.",bewilderment,surprise,moderate
+1900-01-01 00:16:38.985986,1900-01-01 00:16:40.985986,Ja bym chciała jeździć puchami.,I would like to ride in the fluffies.,wishfulness,happiness,mild
+1900-01-01 00:16:40.985986,1900-01-01 00:16:42.985986,"Ja bym się tak chujowo czuła, bo ludzie będą...","I would feel so shitty, because people will...",dread,fear,moderate
+1900-01-01 00:16:44.985986,1900-01-01 00:16:45.985986,"Ja będę siedziała, a oni wszyscy...","I will be sitting, and they all...",resignation,sadness,mild
+1900-01-01 00:16:46.985986,1900-01-01 00:16:52.985986,"I po nich słyszałeś, pojechała, to jedzie puchom, a była w programie w Warszawie.","And after them you heard, she left, so she's going by train, and she was on a show in Warsaw.",recollection,neutral,neutral
+1900-01-01 00:16:52.985986,1900-01-01 00:16:57.985986,"I dojdzie dla mnie taka szydera i kurwa, wiesz, i tak sobie napierdalasz.","And then I get this kind of mockery and fuck, you know, and you just keep going like that.",resentment,anger,moderate
+1900-01-01 00:16:57.985986,1900-01-01 00:17:02.985986,"No i śmiałyśmy się z Elizą wczoraj, że kurwa, że tak, ciśniemy sobie, nie?","And we laughed with Eliza yesterday, like, fuck, yeah, we tease each other, right?",amusement,happiness,moderate
+1900-01-01 00:17:02.985986,1900-01-01 00:17:06.985986,"Tramwajem będziemy sobie zapierdalać, jak wrócimy do domu i będziemy się obijać o ludzi.",We'll be fucking riding the tram when we get home and bumping into people.,impatience,anger,moderate
+1900-01-01 00:17:06.985986,1900-01-01 00:17:07.985986,"Przepraszam, przepraszam.","I'm sorry, I'm sorry.",remorse,sadness,moderate
+1900-01-01 00:17:12.985986,1900-01-01 00:17:14.985986,Ale gorsza taka prawda.,But such a truth is worse.,resignation,sadness,moderate
+1900-01-01 00:17:14.985986,1900-01-01 00:17:20.985986,"Bo w autobusie, w Warszawie, jak doda gazu, to jedziesz tak, a jak hamuje, to tak.","Because on the bus, in Warsaw, when the driver accelerates, you go like this, and when he brakes, you go like that.",resignation,neutral,neutral
+1900-01-01 00:17:20.985986,1900-01-01 00:17:21.985986,I wszyscy tak samo robią.,And everyone does the same.,resignation,sadness,mild
+1900-01-01 00:17:21.985986,1900-01-01 00:17:22.985986,I to jest takie fajne.,And this is so cool.,appreciation,happiness,mild
+1900-01-01 00:17:23.985986,1900-01-01 00:17:25.985986,"Ej, no mi to być tak głupio.","Hey, it's not supposed to be so stupid for me.",embarrassment,sadness,moderate
+1900-01-01 00:17:34.985986,1900-01-01 00:17:40.985986,W tym meczu właśnie dopiłam się i chwilę gdzieś tam się pobawiliśmy.,"In this match, I just finished my drink and we had some fun somewhere for a while.",contentment,happiness,mild
+1900-01-01 00:17:41.985986,1900-01-01 00:17:47.985986,"Nieudany balet, nieudany balet, nieudany to był balet.","Unsuccessful ballet, unsuccessful ballet, it was an unsuccessful ballet.",disappointment,sadness,moderate
+1900-01-01 00:17:47.985986,1900-01-01 00:17:48.985986,Już?,Already?,impatience,surprise,mild
+1900-01-01 00:17:48.985986,1900-01-01 00:17:49.985986,Już.,Already.,impatience,neutral,mild
+1900-01-01 00:18:11.985986,1900-01-01 00:18:12.985986,Dzień dobry!,Good morning!,greeting,neutral,neutral
+1900-01-01 00:18:14.985986,1900-01-01 00:18:16.985986,Mam dla Was bardzo dobre wieści tak naprawdę.,I actually have very good news for you.,optimism,happiness,moderate
+1900-01-01 00:18:17.985986,1900-01-01 00:18:21.985986,"Dostaliśmy informację, że we wtorek o dzień dwudziestej będziemy mieli gości.",We received information that on Tuesday at 8 p.m. we will have guests.,expectation,surprise,mild
+1900-01-01 00:18:21.985986,1900-01-01 00:18:27.985986,"I jestem mega bardzo szczęśliwa, ponieważ są to członkowie Egyptu Castle.","And I am super very happy, because these are the members of Egypt Castle.",joy,happiness,intense
+1900-01-01 00:18:28.985986,1900-01-01 00:18:34.985986,"Ludzie tam kurwa z Newcastle w ogóle, gdzie wszyscy o nich trąbią i tak dalej, przyjadą nas poznać.","People there, fucking from Newcastle, where everyone is talking about them and so on, will come to meet us.",anticipation,surprise,moderate
+1900-01-01 00:18:34.985986,1900-01-01 00:18:38.985986,"Wszyscy byliśmy niesamowicie ciekawi, jak oni wyglądają i jak są naprawdę.",We were all incredibly curious about what they look like and what they are really like.,curiosity,surprise,intense
+1900-01-01 00:18:38.985986,1900-01-01 00:18:40.985986,"Ciekawe kto przyjedzie teraz, nie?","I wonder who will come now, right?",curiosity,surprise,mild
+1900-01-01 00:18:40.985986,1900-01-01 00:18:42.985986,"Chciałam, żeby gaz i szary przyjechali.",I wanted gas and gray to come.,longing,sadness,mild
+1900-01-01 00:18:42.985986,1900-01-01 00:18:44.985986,"Bardziej bym wolała, żeby to było wczoraj.",I would have preferred it to be yesterday.,regret,sadness,mild
+1900-01-01 00:18:44.985986,1900-01-01 00:18:45.985986,Wczoraj to było wczoraj.,Yesterday was yesterday.,acceptance,neutral,neutral
+1900-01-01 00:18:45.985986,1900-01-01 00:18:46.985986,Wczoraj to było wczoraj.,Yesterday was yesterday.,acceptance,neutral,neutral
+1900-01-01 00:18:46.985986,1900-01-01 00:18:47.985986,Wczoraj to było wczoraj.,Yesterday was yesterday.,acceptance,neutral,neutral
+1900-01-01 00:18:47.985986,1900-01-01 00:18:48.985986,Wczoraj to było wczoraj.,Yesterday was yesterday.,acceptance,neutral,neutral
+1900-01-01 00:18:48.985986,1900-01-01 00:18:49.985986,Wczoraj to było wczoraj.,Yesterday was yesterday.,acceptance,neutral,neutral
+1900-01-01 00:18:49.985986,1900-01-01 00:18:50.985986,Wczoraj to było wczoraj.,Yesterday was yesterday.,acceptance,neutral,neutral
+1900-01-01 00:18:50.985986,1900-01-01 00:18:51.985986,Wczoraj to było wczoraj.,Yesterday was yesterday.,acceptance,neutral,neutral
+1900-01-01 00:18:51.985986,1900-01-01 00:18:52.985986,Wczoraj to było wczoraj.,Yesterday was yesterday.,acceptance,neutral,neutral
+1900-01-01 00:18:52.985986,1900-01-01 00:18:54.985986,"Ciekawe kto przyjedzie teraz, nie?","I wonder who will come now, right?",curiosity,neutral,mild
+1900-01-01 00:18:54.985986,1900-01-01 00:18:56.985986,"Chciałam, żeby gaz i szary przyjechali.",I wanted gas and gray to come.,longing,sadness,mild
+1900-01-01 00:18:56.985986,1900-01-01 00:18:59.985986,"Bardziej bym wolała gaza na przykład, jakby tutaj przyjechał.","I would rather have gas, for example, if it came here.",preference,neutral,mild
+1900-01-01 00:18:59.985986,1900-01-01 00:19:02.985986,"Nie, ja chciałem, żeby przyjechał gaz i Scott właśnie.","No, I wanted the gas and Scott to come, actually.",expectation,neutral,mild
+1900-01-01 00:19:02.985986,1900-01-01 00:19:03.985986,Chyba Scott by był na drugim miejscu.,Probably Scott would be in second place.,speculation,neutral,mild
+1900-01-01 00:19:03.985986,1900-01-01 00:19:08.985986,"Ogólnie nie jest, naprawdę nie jest brzydki, ale też tak jakoś mnie nie imponuje strasznie jego wygląd, charakter.","Overall, he's not, really not ugly, but somehow his looks and character don't impress me much either.",indifference,neutral,mild
+1900-01-01 00:19:08.985986,1900-01-01 00:19:14.985986,"Najbardziej z tych facetów wszystkich, którzy tam ogólnie byli w całej tej ekipie, to podoba mi się Jay.","Of all those guys, who were generally there in the whole crew, I like Jay the most.",preference,happiness,mild
+1900-01-01 00:19:14.985986,1900-01-01 00:19:16.985986,"Ze wszystkiego, z twarzy i z wyglądu.","From everything, from the face and from the appearance.",insecurity,sadness,moderate
+1900-01-01 00:19:17.985986,1900-01-01 00:19:25.985986,"A jeżeli chodzi o samą twarz ekipy, później jak już oni podchodzili, ktoś dochodzi i tak dalej, to gaz był najładniejszy.","And as for the team's face itself, later when they were already approaching, someone was coming up and so on, the gas was the nicest.",appreciation,happiness,mild
+1900-01-01 00:19:25.985986,1900-01-01 00:19:26.985986,Ale gazu mi się podoba.,But I like the gas.,liking,happiness,mild
+1900-01-01 00:19:26.985986,1900-01-01 00:19:28.985986,"Ale gaz akurat jest przy sobie u facetów, tak?","But gas is actually kept on hand by men, right?",curiosity,neutral,mild
+1900-01-01 00:19:28.985986,1900-01-01 00:19:29.985986,Mhm.,Mhm.,indifference,neutral,neutral
+1900-01-01 00:19:29.985986,1900-01-01 00:19:31.985986,Ale mimo wszystko by się z nim przyspała.,"But despite everything, she would still sleep with him.",desire,happiness,mild
+1900-01-01 00:19:31.985986,1900-01-01 00:19:35.985986,"Chociaż Jay, tylko że on se potem odszedł.","Although Jay, only he left afterwards.",resignation,sadness,mild
+1900-01-01 00:19:36.985986,1900-01-01 00:19:38.985986,Na tam jakąś dupę wyrwalił gaz.,"Over there, some chick got snatched by gas.",shock,surprise,moderate
+1900-01-01 00:19:38.985986,1900-01-01 00:19:40.985986,"Bo jakby tu przyjechał, to by został moim mężem.","Because if he came here, he would become my husband.",longing,sadness,mild
+1900-01-01 00:19:40.985986,1900-01-01 00:19:45.985986,"Ale, ale lubię Holly, bo jest taką śmieszną wariatką.","But, but I like Holly because she's such a funny crazy girl.",fondness,happiness,mild
+1900-01-01 00:19:46.985986,1900-01-01 00:19:53.985986,"Jest ładna, wyrywa kości na imprezach.","She is pretty, she picks up guys at parties.",admiration,happiness,mild
+1900-01-01 00:19:56.985986,1900-01-01 00:20:00.985986,"Też uważam, tak jak ona, że James jest najładniejszy z tego domu z chłopaków.","I also think, like her, that James is the most handsome of the boys in this house.",admiration,happiness,mild
+1900-01-01 00:20:04.985986,1900-01-01 00:20:07.985986,"Bardziej bym była jeszcze zajarana, gdybym umiała z nimi porozmawiać.",I would be even more excited if I could talk to them.,excitement,happiness,moderate
+1900-01-01 00:20:07.985986,1900-01-01 00:20:12.985986,"Bo to, że ja im powiem, hello, drink, maybe.","Because if I say to them, hello, drink, maybe.",uncertainty,neutral,mild
+1900-01-01 00:20:13.985986,1900-01-01 00:20:15.985986,To jednak jakieś wyzwanie.,It's still some kind of challenge.,challenge,surprise,mild
+1900-01-01 00:20:15.985986,1900-01-01 00:20:18.985986,"Ja ogólnie, kiedyś dobrze mi szło z angielskim, teraz półtora lat przerwy.","In general, I used to do well with English, now it's been a year and a half break.",regret,sadness,mild
+1900-01-01 00:20:21.985986,1900-01-01 00:20:27.985986,"Każdy niecierpliwie się czekał, jak to się wszystko potoczy dalej.",Everyone was waiting impatiently to see how it would all turn out.,anticipation,surprise,moderate
+1900-01-01 00:20:36.985986,1900-01-01 00:20:40.985986,"Czekajcie jeszcze, zanim zajaracie, bo chciałem pogadać z wami wszystkim.","Wait a moment before you light up, because I wanted to talk to all of you.",anticipation,neutral,mild
+1900-01-01 00:20:40.985986,1900-01-01 00:20:41.985986,"Wiem, wiem.","I know, I know.",resignation,neutral,mild
+1900-01-01 00:20:41.985986,1900-01-01 00:20:42.985986,"Ewelina, możesz tu przyjść?","Ewelina, can you come here?",request,neutral,neutral
+1900-01-01 00:20:42.985986,1900-01-01 00:20:43.985986,Zaraz.,In a moment.,expectation,neutral,neutral
+1900-01-01 00:20:44.985986,1900-01-01 00:20:46.985986,"To przyjdź, to pogadamy.","So come over, we'll talk.",invitation,neutral,neutral
+1900-01-01 00:20:46.985986,1900-01-01 00:20:50.985986,W końcu mieliśmy okazję usiąść w takim rodzinnym gronie przy kominku.,"Finally, we had the opportunity to sit together as a family by the fireplace.",contentment,happiness,mild
+1900-01-01 00:20:52.985986,1900-01-01 00:20:55.985986,"Dajebiście się siedzi przy kominku, jak jesteśmy wszyscy.",It's freaking awesome to sit by the fireplace when we're all together.,contentment,happiness,intense
+1900-01-01 00:20:55.985986,1900-01-01 00:20:57.985986,Nikt ze sobą się nie kłóci.,No one is arguing with each other.,calm,neutral,neutral
+1900-01-01 00:20:57.985986,1900-01-01 00:20:59.985986,Jest przyjemna atmosfera.,There is a pleasant atmosphere.,contentment,happiness,mild
+1900-01-01 00:20:59.985986,1900-01-01 00:21:01.985986,Chciałem pogadać z wami wszystkim.,I wanted to talk to all of you.,openness,neutral,neutral
+1900-01-01 00:21:01.985986,1900-01-01 00:21:04.985986,Chcę pogadać i się pogodzić.,I want to talk and make up.,reconciliation,happiness,mild
+1900-01-01 00:21:04.985986,1900-01-01 00:21:08.985986,"Dzisiaj Trybson właśnie do mnie podszedł, jak siedzieliśmy przy kominku.",Today Trybson just came up to me as we were sitting by the fireplace.,recollection,neutral,neutral
+1900-01-01 00:21:08.985986,1900-01-01 00:21:10.985986,"Bo ty wiesz, że jesteś ładną dziewczyną.",Because you know that you are a pretty girl.,admiration,happiness,mild
+1900-01-01 00:21:10.985986,1900-01-01 00:21:13.985986,"I jesteś ładną dziewczyną, tylko że ty nie jesteś w moim typie.","And you are a pretty girl, it's just that you are not my type.",rejection,sadness,mild
+1900-01-01 00:21:13.985986,1900-01-01 00:21:17.985986,"I to nie chodziło o to, żebym cię obraził, bo nie miałem zamiaru cię obrazić.","And it wasn't about me insulting you, because I had no intention of insulting you.",regret,sadness,mild
+1900-01-01 00:21:17.985986,1900-01-01 00:21:19.985986,"Ja bym jej nie tknął kijem przez szmatę, rozumiesz?","I wouldn't touch her with a stick through a rag, you understand?",contempt,disgust,intense
+1900-01-01 00:21:19.985986,1900-01-01 00:21:20.985986,Co?,What?,confusion,surprise,mild
+1900-01-01 00:21:20.985986,1900-01-01 00:21:21.985986,Nie tknąłbym jej.,I wouldn't touch her.,aversion,disgust,moderate
+1900-01-01 00:21:21.985986,1900-01-01 00:21:25.985986,"Nie powinienem tak powiedzieć, bo nie miałem zamiaru urazić Eweliny.","I shouldn't have said that, because I didn't mean to hurt Ewelina.",regret,sadness,moderate
+1900-01-01 00:21:25.985986,1900-01-01 00:21:27.985986,"Bardzo ją szanuję, dobrze się z nią dogaduję.","I respect her a lot, I get along with her well.",respect,happiness,mild
+1900-01-01 00:21:27.985986,1900-01-01 00:21:29.985986,Przepraszam cię szczerze za to.,I'm sincerely sorry for this.,remorse,sadness,moderate
+1900-01-01 00:21:29.985986,1900-01-01 00:21:32.985986,I traktuję cię naprawdę zajebiśną.,And I treat you as really awesome.,admiration,happiness,moderate
+1900-01-01 00:21:32.985986,1900-01-01 00:21:36.985986,"Jesteś jak siostra tutaj, wiesz?","You are like a sister here, you know?",affection,happiness,mild
+1900-01-01 00:21:36.985986,1900-01-01 00:21:38.985986,I kurwa zajebiście się z tobą bawię.,I fucking have an awesome time with you.,excitement,happiness,intense
+1900-01-01 00:21:39.985986,1900-01-01 00:21:44.985986,"No nie było w Trybsona stylu, ale widocznie musiało go zżerać wyrzuty sumienia.","Well, it wasn't in Trybson's style, but apparently he must have been eaten up by guilt.",guilt,sadness,moderate
+1900-01-01 00:21:45.985986,1900-01-01 00:21:47.985986,"No ale wróćmy, myślałam, jaka przykro zrobiła, nie?","But let's get back, I was thinking, how hurtful she was, right?",hurt,sadness,moderate
+1900-01-01 00:21:47.985986,1900-01-01 00:21:51.985986,"No powiedziałem, głupio powiedziałem, nie przemyślałem nawet tego, co powiem.","Well, I said it, I said it stupidly, I didn't even think through what I was going to say.",regret,sadness,moderate
+1900-01-01 00:21:51.985986,1900-01-01 00:21:53.985986,"No dobra, no już nieważne, kurwa.","Alright, never mind, fuck it.",frustration,anger,moderate
+1900-01-01 00:21:53.985986,1900-01-01 00:21:54.985986,Bez gitara.,Without a guitar.,longing,sadness,mild
+1900-01-01 00:21:54.985986,1900-01-01 00:21:55.985986,Piąteczkę.,High five.,camaraderie,happiness,mild
+1900-01-01 00:21:56.985986,1900-01-01 00:21:59.985986,W końcu jesteśmy jedną ekipą.,"After all, we are one team.",unity,happiness,mild
+1900-01-01 00:22:00.985986,1900-01-01 00:22:03.985986,I w końcu stanowimy całość.,And finally we are whole.,fulfillment,happiness,moderate
+1900-01-01 00:22:03.985986,1900-01-01 00:22:04.985986,No właśnie.,Exactly.,agreement,neutral,neutral
+1900-01-01 00:22:08.985986,1900-01-01 00:22:10.985986,Właśnie wszyscy tak zjednoczyliśmy bardziej.,We have all just become more united.,solidarity,happiness,moderate
+1900-01-01 00:22:10.985986,1900-01-01 00:22:13.985986,"Wiadomo, że nasze charaktery się bardzo różnią.",It is known that our personalities are very different.,acceptance,neutral,neutral
+1900-01-01 00:22:13.985986,1900-01-01 00:22:15.985986,I każdy jest inny.,And everyone is different.,acceptance,neutral,neutral
+1900-01-01 00:22:21.985986,1900-01-01 00:22:25.985986,"Chciałem codziennie z nimi usiąść, codziennie z nimi napić się wina, czy tam bez wina.","I wanted to sit with them every day, to have wine with them every day, or even without wine.",longing,sadness,moderate
+1900-01-01 00:22:25.985986,1900-01-01 00:22:27.985986,Cokolwiek w ogóle porozmawiać.,Anything at all to talk about.,resignation,sadness,mild
+1900-01-01 00:22:27.985986,1900-01-01 00:22:31.985986,"Na wszystko, co nam nie pasuje powiedzieć sobie w twarz, w oczy, tak jak dzisiaj Trybson to zrobił.","For everything that we don't like, to say it to each other's face, in the eyes, just like Trybson did today.",assertiveness,neutral,mild
+1900-01-01 00:22:31.985986,1900-01-01 00:22:32.985986,To jest genialne.,This is brilliant.,admiration,happiness,moderate
+1900-01-01 00:22:33.985986,1900-01-01 00:22:36.985986,KONIEC!,END!,finality,neutral,neutral

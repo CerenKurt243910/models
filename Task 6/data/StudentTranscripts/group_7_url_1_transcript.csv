@@ -1,0 +1,1255 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+1900-01-01 00:00:00,1900-01-01 00:00:03,"Valami csavar, bármi, fél csavarhoz.","Some screw, anything, for half a screw.",request,neutral,neutral
+1900-01-01 00:00:03.080000,1900-01-01 00:00:06.200000,"Tényleg? És komoly? Jó, akkor igen. Ha te mondod.","Really? And are you serious? Okay, then yes. If you say so.",skepticism,surprise,mild
+1900-01-01 00:00:06.280000,1900-01-01 00:00:10.680000,"Tinaék tovább erőltetik a hip-hop táncot, de most már délhenivel.","Tina and her group keep forcing the hip-hop dance, but now with Délheni.",annoyance,anger,mild
+1900-01-01 00:00:13.080000,1900-01-01 00:00:15.600000,Berkéék őrülten shoppingolnak Miamiban.,Berke and company are shopping like crazy in Miami.,excitement,happiness,intense
+1900-01-01 00:00:15.680000,1900-01-01 00:00:17.879000,"Ez jó peca tovább, menjünk át!","This is good fishing, let's move on!",enthusiasm,happiness,moderate
+1900-01-01 00:00:17.959000,1900-01-01 00:00:19.600000,"Komolyan mondom, hogy te tudod, milyen vagy.","I'm seriously telling you, you know what you're like.",assertiveness,anger,moderate
+1900-01-01 00:00:19.680000,1900-01-01 00:00:22.799000,"Én vagyok a nő, úgyhogy most itt én dirigálok.","I am the woman, so now I am in charge here.",assertiveness,anger,moderate
+1900-01-01 00:00:22.879000,1900-01-01 00:00:25.600000,"A Lekoszék úgy örülnek a télnek, mint kékek.",The Lekoszék are as happy about winter as the blues.,delight,happiness,mild
+1900-01-01 00:00:25.680000,1900-01-01 00:00:27.360000,"Na, puszd be!","Come on, push it in!",impatience,anger,mild
+1900-01-01 00:00:27.559000,1900-01-01 00:00:29.799000,Benyerítse? Benyerít!,Should he bray? He brays!,mockery,disgust,moderate
+1900-01-01 00:00:29.879000,1900-01-01 00:00:31.440000,"Jaj, de jó!","Oh, how good!",delight,happiness,intense
+1900-01-01 00:00:31.520000,1900-01-01 00:00:34.840000,"Kucseráik pedig azon gondolkodnak, hogy Fehérvárra költöznek.","The Kucsera family, on the other hand, are thinking about moving to Fehérvár.",contemplation,neutral,mild
+1900-01-01 00:00:34.919000,1900-01-01 00:00:37.160000,"Akkor egy kis pozitipályát is csinálunk a Beninek meg neked,","Then we'll make a little positive track for Beni and for you too,",encouragement,happiness,mild
+1900-01-01 00:00:37.240000,1900-01-01 00:00:38.360000,hogy tudtok ott játszani.,how can you play there.,confusion,surprise,mild
+1900-01-01 00:00:38.439000,1900-01-01 00:00:39.680000,És tudod mi kell még?,And do you know what else is needed?,curiosity,neutral,mild
+1900-01-01 00:00:39.759000,1900-01-01 00:00:41.480000,"Nem, nem, nem, nem. Levegőt kéne menjünk.","No, no, no, no. We should go get some air.",insistence,anger,moderate
+1900-01-01 00:00:41.560000,1900-01-01 00:00:42.439000,De várjál!,But wait!,impatience,surprise,moderate
+1900-01-01 00:00:42.520000,1900-01-01 00:00:45.720000,"Egy mondat után, jó? Nem, öt percig mondjál, megmondtok ott.","After one sentence, okay? No, speak for five minutes, you will say it there.",impatience,anger,mild
+1900-01-01 00:00:57.360000,1900-01-01 00:01:02.160000,Édes vélem!,My sweet opinion!,affection,happiness,mild
+1900-01-01 00:01:08.959000,1900-01-01 00:01:10.160000,"Na, gyere!","Come on, come!",encouragement,happiness,mild
+1900-01-01 00:01:10.239000,1900-01-01 00:01:11.480000,Na!,Na!,dismissal,anger,mild
+1900-01-01 00:01:11.559000,1900-01-01 00:01:12.959000,Jaj!,Ouch!,pain,sadness,mild
+1900-01-01 00:01:13.959000,1900-01-01 00:01:16.559000,"Figyelj, figyelj, elengedem a kezedet, jó?","Listen, listen, I'm letting go of your hand, okay?",reassurance,neutral,mild
+1900-01-01 00:01:17.959000,1900-01-01 00:01:19.559000,Ügyes vagy!,You are clever!,appreciation,happiness,mild
+1900-01-01 00:01:19.639000,1900-01-01 00:01:20.959000,"Gyere, apa itt van!","Come, dad is here!",excitement,happiness,moderate
+1900-01-01 00:01:21.040000,1900-01-01 00:01:22.160000,"Na, ennyi!","Well, that's it!",resignation,sadness,mild
+1900-01-01 00:01:22.239000,1900-01-01 00:01:23.239000,Hagyjad már!,Leave it already!,impatience,anger,moderate
+1900-01-01 00:01:23.320000,1900-01-01 00:01:24.440000,Ezért kellett ezt csinálni.,That's why this had to be done.,justification,neutral,neutral
+1900-01-01 00:01:24.519000,1900-01-01 00:01:26.440000,"Hát igen, ő szeretné, vissza fog jönni.","Well yes, he/she would like to, he/she will come back.",expectation,happiness,mild
+1900-01-01 00:01:26.639000,1900-01-01 00:01:28.040000,Kíváncsi? Hát gyere!,"Curious? Well, come on!",invitation,happiness,mild
+1900-01-01 00:01:28.120000,1900-01-01 00:01:30.239000,"De annak örülök, hogy sosem hagyja fel.",But I'm glad that he never gives up.,gratitude,happiness,mild
+1900-01-01 00:01:30.320000,1900-01-01 00:01:31.239000,"Gyönyörű, nem?","Beautiful, isn't it?",admiration,happiness,mild
+1900-01-01 00:01:31.320000,1900-01-01 00:01:33.040000,"Nem tudom, hogy kire ütött. Igen.",I don't know who he/she takes after. Yes.,confusion,neutral,mild
+1900-01-01 00:01:33.120000,1900-01-01 00:01:34.040000,Nézd!,Look!,alertness,surprise,moderate
+1900-01-01 00:01:34.120000,1900-01-01 00:01:35.239000,"Nézd, látod, jön vissza.","Look, you see, he's coming back.",expectation,surprise,mild
+1900-01-01 00:01:35.320000,1900-01-01 00:01:36.440000,Gyere!,Come!,invitation,neutral,neutral
+1900-01-01 00:01:37.839000,1900-01-01 00:01:39.239000,Ügyes vagy!,You are clever!,appreciation,happiness,mild
+1900-01-01 00:01:46.440000,1900-01-01 00:01:48.639000,"Na, mi van, elérte a lábadat?","So, what's up, did it reach your leg?",teasing,happiness,mild
+1900-01-01 00:01:48.720000,1900-01-01 00:01:50.040000,Igen?,Again?,confusion,surprise,mild
+1900-01-01 00:01:53.639000,1900-01-01 00:01:56.040000,"Kicsit, mintha balább hagyott volna a hóesés, nem?","It's a bit like the snowfall has let up, hasn't it?",curiosity,neutral,mild
+1900-01-01 00:01:56.040000,1900-01-01 00:01:57.839000,Te miről beszélsz? Szakad a hó!,What are you talking about? It's snowing heavily!,bewilderment,surprise,moderate
+1900-01-01 00:01:57.919000,1900-01-01 00:01:59.040000,Ezelőtt nagyon fejhegbe esett.,"Before, he was very conceited.",arrogance,disgust,moderate
+1900-01-01 00:01:59.120000,1900-01-01 00:02:00.440000,Hát nekem ez is elég nagy fejheg.,"Well, for me this is quite a big headache too.",frustration,anger,moderate
+1900-01-01 00:02:00.519000,1900-01-01 00:02:04.440000,"Én azt szeretem, amikor nagy, dió, nagyságú szemekbe esik a hó.","I like it when the snow falls in big, walnut-sized flakes.",fondness,happiness,mild
+1900-01-01 00:02:04.519000,1900-01-01 00:02:06.839000,"Én is azt szeretem, de csak otthonról, az ablakból nézve.","I like that too, but only from home, watching from the window.",reservation,neutral,mild
+1900-01-01 00:02:06.919000,1900-01-01 00:02:08.039000,Hát most nem onnan fogod.,"Well, now you won't get it from there.",resignation,sadness,mild
+1900-01-01 00:02:08.119000,1900-01-01 00:02:10.440000,"Tudod, milyen magasan leszünk mostra? Hova visznek téged?",Do you know how high we will be now? Where are they taking you?,curiosity,neutral,mild
+1900-01-01 00:02:10.520000,1900-01-01 00:02:14.639000,Kérlek szépen 1327 méterre viszlek.,"Please, I will take you 1327 meters.",politeness,neutral,mild
+1900-01-01 00:02:14.720000,1900-01-01 00:02:15.639000,Fantasztikus helyre.,To a fantastic place.,admiration,happiness,mild
+1900-01-01 00:02:15.720000,1900-01-01 00:02:17.240000,"De miért, Szlovákiába megyünk?","But why, are we going to Slovakia?",confusion,surprise,mild
+1900-01-01 00:02:18.240000,1900-01-01 00:02:19.240000,Nem megyünk Szlovákiába.,We are not going to Slovakia.,disappointment,sadness,mild
+1900-01-01 00:02:19.240000,1900-01-01 00:02:22.240000,"Csak azért, mert Magyarország legmagasabb pontja, 1014 méter, a kékes.","Just because Hungary's highest point, 1014 meters, is Kékes.",matter-of-factness,neutral,neutral
+1900-01-01 00:02:22.320000,1900-01-01 00:02:23.639000,De ezt honnan tudod?,But how do you know this?,curiosity,surprise,mild
+1900-01-01 00:02:23.720000,1900-01-01 00:02:25.039000,"Azért, mert jártam iskolába.",Because I went to school.,justification,neutral,neutral
+1900-01-01 00:02:25.119000,1900-01-01 00:02:27.440000,Az Éva hiába hivatkozik az ő tanulmányi eredményeire,Éva refers to her academic results in vain,frustration,sadness,moderate
+1900-01-01 00:02:27.520000,1900-01-01 00:02:29.440000,szemben az én nyolc általánosommal szemben.,compared to my eight years of primary school.,insecurity,sadness,mild
+1900-01-01 00:02:29.520000,1900-01-01 00:02:31.839000,"Én tudom, hogy a kékes tető 1015 méter,","I know that Kékes peak is 1015 meters,",certainty,neutral,neutral
+1900-01-01 00:02:31.919000,1900-01-01 00:02:35.039000,"de hát az idő múlásával, mint a gyermekek is, a hegyek is nőnek.","but over time, like children, mountains also grow.",reflection,neutral,neutral
+1900-01-01 00:02:35.119000,1900-01-01 00:02:38.240000,"Ott van a hóréteg, és ott van még a hütte, a hegy tetején.","There is the snow layer, and there is also the hut, on the top of the mountain.",description,neutral,neutral
+1900-01-01 00:02:38.320000,1900-01-01 00:02:41.839000,"Az is dob rajta legalább 15 métert, már mindjárt léljük az 1327-et.","That will add at least 15 meters to it, we are almost reaching 1327.",anticipation,happiness,moderate
+1900-01-01 00:02:41.919000,1900-01-01 00:02:44.839000,"Elvisznek a havasokba, elmegyünk a Magas Mátrába.","They are taking me to the snowy mountains, we are going to the High Mátra.",expectation,happiness,mild
+1900-01-01 00:02:44.919000,1900-01-01 00:02:47.320000,Ideálisak a körülmények egy igazi szánkázáshoz.,The conditions are ideal for real sledding.,enthusiasm,happiness,moderate
+1900-01-01 00:02:47.399000,1900-01-01 00:02:48.919000,"De most csak nem látod, hogy mekkora kóvihar van?",But now you just can't see how big the chaos storm is?,frustration,anger,moderate
+1900-01-01 00:02:49,1900-01-01 00:02:50.440000,Hát ilyenkor tudtak szánkázni.,"Well, at times like this they could go sledding.",nostalgia,happiness,mild
+1900-01-01 00:02:50.520000,1900-01-01 00:02:51.839000,"Nem szánkázni, szánkózni.","Not sledding, tobogganing.",correction,neutral,neutral
+1900-01-01 00:02:51.919000,1900-01-01 00:02:52.600000,Szánkázni?,Sledding?,curiosity,surprise,mild
+1900-01-01 00:02:52.679000,1900-01-01 00:02:53.520000,De kelepódja.,But it's not his fault.,defensiveness,neutral,mild
+1900-01-01 00:02:53.600000,1900-01-01 00:02:55.520000,Hol van a szánkó? Beraktad a csomagtartóba?,Where is the sled? Did you put it in the trunk?,curiosity,neutral,mild
+1900-01-01 00:02:57.880000,1900-01-01 00:02:59.600000,Hát mert mivel tudnánk szánkózni?,"Well, what could we use to go sledding?",curiosity,neutral,mild
+1900-01-01 00:02:59.679000,1900-01-01 00:03:01.279000,"Mert megmondjuk is, amikor kicsi voltam, volt otthon szánkónk,","Because, let me tell you, when I was little, we had a sled at home,",nostalgia,happiness,mild
+1900-01-01 00:03:01.360000,1900-01-01 00:03:01.919000,de én most itt nem látok.,but I can't see here now.,confusion,sadness,mild
+1900-01-01 00:03:02,1900-01-01 00:03:03.199000,"Ott van, hagyhatok a szánkát.","It's there, I can leave the sled.",relief,happiness,mild
+1900-01-01 00:03:04,1900-01-01 00:03:05.600000,De most akkor hogy akarsz szánkózni?,But then how do you want to go sledding now?,confusion,surprise,mild
+1900-01-01 00:03:05.679000,1900-01-01 00:03:08.759000,Vannak ott ilyen kialakított pavillonok.,There are such constructed pavilions there.,description,neutral,neutral
+1900-01-01 00:03:08.839000,1900-01-01 00:03:10.279000,"Lehet, hogy lehet kölcsönözni.",Maybe it can be borrowed.,uncertainty,neutral,mild
+1900-01-01 00:03:10.360000,1900-01-01 00:03:11.759000,Kölcsönözünk egy szánkát.,We are renting a sled.,expectation,neutral,neutral
+1900-01-01 00:03:15.440000,1900-01-01 00:03:17.080000,Nem férünk el ebbe a lakásba.,We don't fit in this apartment.,frustration,sadness,moderate
+1900-01-01 00:03:17.160000,1900-01-01 00:03:20.119000,"Komolyan mondom, a kabátoktól nem tudom becsukni ezt az ajtót.","Seriously, I can't close this door because of the coats.",frustration,anger,moderate
+1900-01-01 00:03:20.199000,1900-01-01 00:03:21.559000,Elegem van ebből az egészből.,I'm fed up with all of this.,frustration,anger,intense
+1900-01-01 00:03:21.639000,1900-01-01 00:03:22.960000,Minden dobozokba van.,Everything is in boxes.,resignation,neutral,neutral
+1900-01-01 00:03:23.039000,1900-01-01 00:03:23.960000,Nem hiszem el.,I can't believe it.,disbelief,surprise,moderate
+1900-01-01 00:03:24.039000,1900-01-01 00:03:26.399000,"Most akit kell valamit találni, mert nem férünk el ebbe a lakásba.","Now we have to find something, because we can't fit in this apartment.",frustration,sadness,moderate
+1900-01-01 00:03:26.479000,1900-01-01 00:03:27.320000,"Igen, az én cuccom.","Yes, it's my stuff.",possessiveness,neutral,neutral
+1900-01-01 00:03:27.399000,1900-01-01 00:03:29.479000,"Be volt oda állítva, meg nyitottam az ajtót,","It was put there, and I opened the door,",recollection,neutral,neutral
+1900-01-01 00:03:29.520000,1900-01-01 00:03:31.600000,"meg ki akartam venni az egyik kabátot, és kiborult az egész.","I just wanted to take out one of the coats, and everything fell out.",frustration,anger,moderate
+1900-01-01 00:03:31.679000,1900-01-01 00:03:32.880000,"Igen, és erre miért lehetek?","Yes, and why can I be for this?",confusion,surprise,mild
+1900-01-01 00:03:32.960000,1900-01-01 00:03:34.559000,Te szukcodod davant el az egész lakást.,You mess up the whole apartment in front of him.,annoyance,anger,moderate
+1900-01-01 00:03:34.639000,1900-01-01 00:03:36.800000,"Nézd meg, figyelj, egy kabát, enyém,","Look, pay attention, a coat, mine,",possessiveness,neutral,mild
+1900-01-01 00:03:37.279000,1900-01-01 00:03:41.039000,"Szabina, Szabina, Szabina, Szabina, Szabina.","Szabina, Szabina, Szabina, Szabina, Szabina.",fixation,neutral,neutral
+1900-01-01 00:03:41.119000,1900-01-01 00:03:42.759000,"A lényeg nem ez, hogy ki,","The point is not this, about who,",dismissal,neutral,neutral
+1900-01-01 00:03:42.839000,1900-01-01 00:03:45.279000,"hanem az, hogy már nem tudom, hány dobozt vegyek még.","but rather, that I no longer know how many more boxes I should buy.",confusion,sadness,moderate
+1900-01-01 00:03:45.800000,1900-01-01 00:03:47.360000,"Gábornak jogos ez a felvepése,","Gábor's objection is justified,",validation,neutral,mild
+1900-01-01 00:03:47.440000,1900-01-01 00:03:49.679000,"hogy hát igen, egy kicsit sok ruhám van és cipőm,","well yes, I do have a bit too many clothes and shoes,",admission,neutral,mild
+1900-01-01 00:03:49.759000,1900-01-01 00:03:51.199000,"de hát most úgy tegyek, nő vagyok.","but now I should act like this, I am a woman.",resignation,sadness,mild
+1900-01-01 00:03:51.279000,1900-01-01 00:03:52.679000,Hát te kirúgtad a lakást.,"Well, you really kicked out the house. (Hungarian idiom: You really threw a big party.)",admiration,happiness,mild
+1900-01-01 00:03:52.759000,1900-01-01 00:03:53.800000,Hát ezt mondom én is.,"Well, that's what I'm saying too.",agreement,neutral,neutral
+1900-01-01 00:03:53.919000,1900-01-01 00:03:57.119000,"Na, hát majd nézzünk itt a környéken valahol egy szép új lakást.","Well, let's look for a nice new apartment somewhere around here.",hope,happiness,mild
+1900-01-01 00:03:57.199000,1900-01-01 00:03:59.320000,"Nem a környéken, meg nem lakást,","Not in the neighborhood, and not an apartment,",dismissal,neutral,neutral
+1900-01-01 00:03:59.399000,1900-01-01 00:04:01.520000,"hanem most már megbeszéltük, hogy jó lenne,","but now we have already discussed that it would be good,",agreement,neutral,mild
+1900-01-01 00:04:01.600000,1900-01-01 00:04:02.720000,"hogyha majd lépjünk tovább,","if we move on later,",anticipation,neutral,mild
+1900-01-01 00:04:02.800000,1900-01-01 00:04:04.720000,"akkor a lakásból kertesházba megyünk, nem?","so we're moving from an apartment to a house with a garden, right?",expectation,surprise,mild
+1900-01-01 00:04:04.800000,1900-01-01 00:04:05.720000,Nem arról volt szó?,Wasn't that what we agreed on?,confusion,surprise,mild
+1900-01-01 00:04:05.800000,1900-01-01 00:04:06.720000,Kertesházba?,To a house with a garden?,curiosity,surprise,mild
+1900-01-01 00:04:06.800000,1900-01-01 00:04:07.720000,"Hát persze, hát ott...","Well of course, well there...",hesitation,neutral,mild
+1900-01-01 00:04:07.800000,1900-01-01 00:04:09.119000,"Szabi, nekem ez tökéletes így.","Szabi, this is perfect for me like this.",satisfaction,happiness,mild
+1900-01-01 00:04:09.399000,1900-01-01 00:04:11.520000,"Nem, nem, nem, nem, nem, biztos, hogy nem.","No, no, no, no, no, definitely not.",rejection,anger,intense
+1900-01-01 00:04:11.800000,1900-01-01 00:04:13.720000,"Ki fogja a füvet vágni, meg ilyenek, te fogod megcsinálni?","Who will mow the lawn, and things like that, will you do it?",doubt,neutral,mild
+1900-01-01 00:04:13.800000,1900-01-01 00:04:15.520000,"Nagyon megoldom, ne hajlj szívem, mindent megoldok.","I will really solve it, don't bend my heart, I will solve everything.",determination,happiness,intense
+1900-01-01 00:04:15.520000,1900-01-01 00:04:17.440000,"Ha a terasz se rajta tartod rendbe, nekem kell rendbe tartani.","If you don't keep the terrace in order, I have to keep it in order.",resentment,anger,moderate
+1900-01-01 00:04:17.519000,1900-01-01 00:04:19.440000,"Te miról beszélsz, te kucsara?","What are you talking about, you kucsara?",confusion,anger,mild
+1900-01-01 00:04:19.519000,1900-01-01 00:04:21.239000,"Hát nézd meg, a dobozajdatod a kirakóval.","Well, look, you mixed up your box with the puzzle.",annoyance,anger,mild
+1900-01-01 00:04:21.320000,1900-01-01 00:04:23.239000,"Utoljára mondd meg, mikor söpörted fel ezt a teraszt?","Tell me for the last time, when did you sweep this terrace?",impatience,anger,moderate
+1900-01-01 00:04:24.320000,1900-01-01 00:04:25.040000,Két napja.,Two days ago.,neutrality,neutral,neutral
+1900-01-01 00:04:25.119000,1900-01-01 00:04:26.440000,"Aha, álmodba, kisapám.","Aha, in your dreams, kiddo.",dismissiveness,disgust,mild
+1900-01-01 00:04:26.519000,1900-01-01 00:04:27.040000,Két napja.,Two days ago.,neutrality,neutral,neutral
+1900-01-01 00:04:27.119000,1900-01-01 00:04:28.440000,"Na, figyelj ide, az a lényeg.","Well, listen here, that's the point.",insistence,neutral,mild
+1900-01-01 00:04:28.519000,1900-01-01 00:04:30.839000,Én kertesházba nőttem fel kis kúhalasson.,I grew up in a house with a garden in little Kúhalas.,nostalgia,happiness,mild
+1900-01-01 00:04:30.920000,1900-01-01 00:04:32.440000,Ott kell nekünk egy nagy kert.,We need a big garden there.,desire,neutral,mild
+1900-01-01 00:04:32.519000,1900-01-01 00:04:33.839000,"Mi lehet kérdezni kis kúhalasra, vagy mire gondoltál?","What can you ask about little Kúhalas, or what did you have in mind?",curiosity,neutral,mild
+1900-01-01 00:04:33.839000,1900-01-01 00:04:37.359000,"Nem feltétlen, de lehet, hogy most kéne egy kicsit másba gondolkodnunk.","Not necessarily, but maybe now we should think a little differently.",uncertainty,neutral,mild
+1900-01-01 00:04:37.440000,1900-01-01 00:04:39.559000,"Szabi, én Pesten kívül nem tudom, mire akarsz kiukadni.","Szabi, apart from Pest, I don't know what you're getting at.",confusion,neutral,mild
+1900-01-01 00:04:39.640000,1900-01-01 00:04:40.760000,Én Pesten kívül nem megy sehová.,I won't go anywhere except Pest.,reluctance,neutral,mild
+1900-01-01 00:04:40.839000,1900-01-01 00:04:41.959000,"Na, mire akarok szerinted kiukadni?","So, what do you think I'm getting at?",curiosity,neutral,mild
+1900-01-01 00:04:42.040000,1900-01-01 00:04:44.359000,"Arra akarok kiukadni, hol játszom, Fehérváron.","What I'm getting at is where I play, in Fehérvár.",curiosity,neutral,mild
+1900-01-01 00:04:44.440000,1900-01-01 00:04:46.760000,"És az lenne a legjobb, hogyha most addig, amíg játszom,","And it would be best if now, while I am playing,",hope,happiness,mild
+1900-01-01 00:04:46.839000,1900-01-01 00:04:47.959000,lent vagyunk Fehérváron.,we are down in Fehérvár.,contentment,neutral,neutral
+1900-01-01 00:04:48.040000,1900-01-01 00:04:50.760000,"Legyél nevegődve, egy ilyen két percet nyomodom a logodat.","Be excited, I will press your logo for two minutes like this.",anticipation,happiness,mild
+1900-01-01 00:04:52.640000,1900-01-01 00:04:53.160000,Na.,Na.,dismissal,neutral,neutral
+1900-01-01 00:04:54.239000,1900-01-01 00:04:55.160000,Mi van már?,What's going on already?,impatience,anger,mild
+1900-01-01 00:04:57.040000,1900-01-01 00:04:59.359000,Most cseréltettem benned elemet. Mi van?,I just had your battery replaced. What's wrong?,confusion,surprise,moderate
+1900-01-01 00:05:00.040000,1900-01-01 00:05:01.160000,"Na jó, innen nem érek el.","Alright, I can't reach from here.",frustration,sadness,mild
+1900-01-01 00:05:04.839000,1900-01-01 00:05:07.359000,"Isteni. Na, legalább most működsz. Szuper.","Divine. Well, at least you work now. Super.",relief,happiness,moderate
+1900-01-01 00:05:16.839000,1900-01-01 00:05:17.440000,Na.,Na.,indifference,neutral,neutral
+1900-01-01 00:05:19.440000,1900-01-01 00:05:20.239000,Istenem.,My God.,dismay,surprise,mild
+1900-01-01 00:05:22.640000,1900-01-01 00:05:23.359000,"Na, mi van?","So, what's up?",curiosity,neutral,neutral
+1900-01-01 00:05:23.440000,1900-01-01 00:05:25.959000,"Teljesen váratlan esemény volt, ilyenre még sosem volt példa.","It was a completely unexpected event, there has never been anything like this before.",astonishment,surprise,intense
+1900-01-01 00:05:26.040000,1900-01-01 00:05:28.359000,"Ilyenkor nekem komplet listák börögnek az agyamban,","At times like this, complete lists are rattling around in my head,",overwhelm,fear,moderate
+1900-01-01 00:05:28.440000,1900-01-01 00:05:30.959000,"hogy akkor hogy értesítsem a Josi-t arról, hogy nem fogok odaérni.",so then how should I notify Josi that I won't be able to make it there.,concern,sadness,mild
+1900-01-01 00:05:31.040000,1900-01-01 00:05:32.760000,"Kit hívjak fel a szülők vagy a szomszédok közül,","Who should I call, the parents or the neighbors,",uncertainty,fear,mild
+1900-01-01 00:05:32.760000,1900-01-01 00:05:34.279000,hogy menjen el a gyerekemért az iskolába?,how should I go pick up my child from school?,uncertainty,fear,mild
+1900-01-01 00:05:34.359000,1900-01-01 00:05:36.279000,"Jaj, Marika, szia! Kérdezd el, nem indul a kocsim.","Oh, Marika, hi! Imagine, my car won't start.",frustration,sadness,moderate
+1900-01-01 00:05:36.359000,1900-01-01 00:05:38.279000,"Itthon van a Pisti, a fiad? Itthon van?","Is Pisti, your son, at home? Is he at home?",curiosity,neutral,mild
+1900-01-01 00:05:41.160000,1900-01-01 00:05:43.679000,"Meg akartam kérni, hogy segítsen már nekem valamit a kocsival,","I wanted to ask him to help me with something with the car,",hesitation,neutral,mild
+1900-01-01 00:05:43.760000,1900-01-01 00:05:45.880000,"mert egyszer nem indul, és három napja hoztam el a szervizből,","because it won't start once, and I picked it up from the service three days ago,",frustration,anger,moderate
+1900-01-01 00:05:45.959000,1900-01-01 00:05:48.679000,"és egyszerűen semmit sem csinál, mert az ajtót alig bírtam kinyitni.","and simply does nothing, because I could barely open the door.",frustration,anger,moderate
+1900-01-01 00:05:49.959000,1900-01-01 00:05:52.679000,"Egy óra múlva? Úristen, Adi, nekem bent kell lennem már a tévében.","In an hour? Oh my God, Adi, I have to be on TV already.",panic,fear,intense
+1900-01-01 00:05:52.760000,1900-01-01 00:05:54.679000,"Te jó ég, és aztán még a gyerekért is mennem kell.","Oh my God, and then I still have to go get the kid.",exasperation,anger,moderate
+1900-01-01 00:05:54.760000,1900-01-01 00:05:56.279000,"Hogyha úristen. Na jó, oké, köszi.","Oh my God. All right, okay, thanks.",resignation,surprise,mild
+1900-01-01 00:05:56.279000,1900-01-01 00:05:58.399000,"Köszi, mennem kell tovább. Bocsánat, szia, szia!","Thanks, I have to go on. Sorry, bye, bye!",politeness,neutral,mild
+1900-01-01 00:06:00.880000,1900-01-01 00:06:03.399000,"Drágám, az a kolbász, nagyon illata van, hogy az...","Darling, that sausage, it has such a smell, that...",craving,happiness,moderate
+1900-01-01 00:06:03.480000,1900-01-01 00:06:06.399000,Hagyjál már! Olyan ég van már.,Leave me alone! The sky is already like that.,irritation,anger,moderate
+1900-01-01 00:06:06.480000,1900-01-01 00:06:09.600000,"Hát így, idefigyel, ez egy vajdasági lány,","Well, like this, listen, this is a girl from Vojvodina,",introduction,neutral,neutral
+1900-01-01 00:06:09.679000,1900-01-01 00:06:11.399000,"hát nem virágot hiszel, drágám.","well, you don't believe it's a flower, darling.",disappointment,sadness,mild
+1900-01-01 00:06:11.480000,1900-01-01 00:06:14.399000,"Jó, de most elmész a térhelyéhez, és tudod jól, hogy milyen portalkat,","Okay, but now you go to the space, and you know well what kind of portals,",expectation,neutral,mild
+1900-01-01 00:06:14.480000,1900-01-01 00:06:16.399000,"meg mennyire oda vannak ódkásért, meg mennyit...","and how much they are into Ódka, and how much...",admiration,happiness,mild
+1900-01-01 00:06:16.480000,1900-01-01 00:06:17.600000,Mindenki szeret halózni.,Everyone likes to play Halo.,enjoyment,happiness,mild
+1900-01-01 00:06:17.679000,1900-01-01 00:06:19.600000,"És kolbászokat hodol neki, hagyjál már!","And you pay homage to him with sausages, come on, leave me alone!",annoyance,anger,moderate
+1900-01-01 00:06:19.679000,1900-01-01 00:06:23.399000,"Meg kenyere. Más olyan megy, egy nőnek virágot visz,","He brings bread. Others go and bring flowers to a woman,",resignation,sadness,mild
+1900-01-01 00:06:23.600000,1900-01-01 00:06:25.920000,vagy legalább salátát hoztál volna neki.,or at least you could have brought him some salad.,disappointment,sadness,mild
+1900-01-01 00:06:26,1900-01-01 00:06:29.519000,"De azt hiszed, mindenki úgy eszik, mint mi, olyan állapmódra.","But you think everyone eats like us, in such a manner.",judgment,disgust,mild
+1900-01-01 00:06:29.600000,1900-01-01 00:06:33.720000,"Drágám, aki a kolbászt szereti, rossz ember nem lehet.","Darling, whoever loves sausage cannot be a bad person.",affection,happiness,mild
+1900-01-01 00:06:33.799000,1900-01-01 00:06:35.519000,"Biztos, hogy nem vagyunk rossz emberek.",We are definitely not bad people.,reassurance,neutral,mild
+1900-01-01 00:06:35.600000,1900-01-01 00:06:37.519000,"Hát én úgy gondolom, hogy ha valahová mi elmegyünk,","Well, I think that if we go somewhere,",contemplation,neutral,mild
+1900-01-01 00:06:37.600000,1900-01-01 00:06:38.920000,"mi nem szoktunk öteskézzel menni,","we don't usually go with five hands,",confusion,neutral,mild
+1900-01-01 00:06:39,1900-01-01 00:06:40.720000,"de az én férjem ő ezt úgy szokta gondolni,","but my husband, he usually thinks of it this way,",reflection,neutral,neutral
+1900-01-01 00:06:40.799000,1900-01-01 00:06:42.320000,"hogy nem bombon meg virágot,","that not chocolates and flowers,",disappointment,sadness,mild
+1900-01-01 00:06:42.399000,1900-01-01 00:06:44.519000,"hanem hogy rögtön a közepébe belecsapt,","but that he immediately got to the heart of it,",immediacy,neutral,neutral
+1900-01-01 00:06:44.600000,1900-01-01 00:06:45.920000,megint kellemetlen helyzet lesz.,It will be an awkward situation again.,apprehension,fear,mild
+1900-01-01 00:06:46,1900-01-01 00:06:48.320000,"Enyi nagyon jól néz ki, teljesen kihangyúrva.","Enyi looks really good, totally ripped.",admiration,happiness,moderate
+1900-01-01 00:06:48.519000,1900-01-01 00:06:50.040000,"Biztos tornázik, vagy nem tudom mit csinál.","She is probably exercising, or I don't know what she is doing.",uncertainty,neutral,mild
+1900-01-01 00:06:50.119000,1900-01-01 00:06:52.440000,"Most megkérdezem tőle, mi a titka.",Now I will ask him what his secret is.,curiosity,neutral,mild
+1900-01-01 00:06:52.519000,1900-01-01 00:06:56.640000,"De amúgy meg elmondom neked, hogy én szerintem ez genetika is.","But anyway, I'll tell you, I think this is also genetics.",conviction,neutral,mild
+1900-01-01 00:06:56.720000,1900-01-01 00:06:57.640000,Dehogy genetika?,Of course not genetics?,skepticism,surprise,mild
+1900-01-01 00:06:57.720000,1900-01-01 00:06:59.040000,"Dehogy genetika is, hogy valaki olyan...","It's not genetics at all, that someone is like that...",dismissal,disgust,mild
+1900-01-01 00:06:59.119000,1900-01-01 00:07:01.040000,"Tudod, egy ducifrány volt, én nem nézzek rá.","You know, she was a chubby girl, I don't look at her.",dismissiveness,disgust,mild
+1900-01-01 00:07:02.519000,1900-01-01 00:07:04.440000,Vagy mi mindent mindig a genetikára fogunk.,Or we always blame everything on genetics.,resignation,sadness,mild
+1900-01-01 00:07:04.519000,1900-01-01 00:07:06.440000,"Egy életen át mindig azt hallottam a családtól is,","All my life I always heard that from the family too,",resignation,sadness,mild
+1900-01-01 00:07:06.519000,1900-01-01 00:07:10.839000,"hogy jó, hogy ő vagyunk, genetika, ne vastag a csontozatunk.","it's good that we are him, genetics, our bones are not thick.",appreciation,happiness,mild
+1900-01-01 00:07:10.920000,1900-01-01 00:07:13.040000,"Igen, vastag a hajhagymáink.","Yes, our hair follicles are thick.",pride,happiness,mild
+1900-01-01 00:07:13.119000,1900-01-01 00:07:15.839000,"Jó, ott vettem bárki füstölt.","Okay, I bought smoked (goods) there for anyone.",acceptance,neutral,neutral
+1900-01-01 00:07:15.839000,1900-01-01 00:07:16.959000,A legnagyobb.,The biggest.,pride,happiness,mild
+1900-01-01 00:07:17.040000,1900-01-01 00:07:18.559000,"Jó, na jó, tedd le.","Okay, okay, put it down.",resignation,neutral,mild
+1900-01-01 00:07:18.640000,1900-01-01 00:07:20.559000,"Már még képes vagy, mivel oda vagyunk, megesszed.","You are still able to, since we are there, you will eat it.",resignation,neutral,mild
+1900-01-01 00:07:29.640000,1900-01-01 00:07:30.959000,"Nézz arra, milyen gyönyörű!","Look over there, how beautiful!",admiration,happiness,moderate
+1900-01-01 00:07:31.040000,1900-01-01 00:07:33.359000,Merre akarsz? Merre szeretnél?,Where do you want to go? Where would you like to go?,curiosity,neutral,mild
+1900-01-01 00:07:34.239000,1900-01-01 00:07:36.760000,"Gyere! Nézz oda, életem! Nézz, nézz fennbe!","Come! Look there, my love! Look, look up!",excitement,happiness,intense
+1900-01-01 00:07:37.839000,1900-01-01 00:07:38.760000,"Látom, van ott.","I see, there is something there.",observation,neutral,neutral
+1900-01-01 00:07:38.839000,1900-01-01 00:07:41.359000,"Olyan hihetetlen szobadság érzetem, ha nem szólít semmi.",I have such an incredible sense of freedom when nothing calls me.,liberation,happiness,intense
+1900-01-01 00:07:42.239000,1900-01-01 00:07:43.959000,"Nem érzem, hogy vannak itt határaim.",I don't feel like I have boundaries here.,vulnerability,sadness,moderate
+1900-01-01 00:07:44.959000,1900-01-01 00:07:47.880000,"Amikára nagyon régóta mondják, hogy a lehetőségek országban,","They have been saying for a long time that America is the land of opportunities,",expectation,happiness,mild
+1900-01-01 00:07:47.959000,1900-01-01 00:07:49.279000,"én azt mondom, hogy a szabadság.",I say that freedom.,conviction,neutral,neutral
+1900-01-01 00:07:49.359000,1900-01-01 00:07:50.880000,"Amikor a barátnőd, akiben szerelmes vagy,","When your girlfriend, whom you are in love with,",longing,sadness,mild
+1900-01-01 00:07:50.959000,1900-01-01 00:07:52.480000,"aki egy tökéletes alakkal rendelkezik,","who has a perfect figure,",admiration,happiness,mild
+1900-01-01 00:07:52.559000,1900-01-01 00:07:54.679000,"érzed az illatát és lemész a partra, lemész a vícsre,","you smell it and go down to the shore, go down to the water,",serenity,happiness,mild
+1900-01-01 00:07:54.760000,1900-01-01 00:07:56.279000,"és csak annyit mond az, hogy hefám.","and he just says, hefám.",confusion,neutral,mild
+1900-01-01 00:07:56.359000,1900-01-01 00:07:58.279000,"Azért nagyon jó, hogy hármazsó vagyunk, nem?","It's really nice that there are three of us, isn't it?",appreciation,happiness,mild
+1900-01-01 00:07:58.359000,1900-01-01 00:07:59.279000,Igen.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:08:01.160000,1900-01-01 00:08:05.279000,"Imádom ezt a szellőt, a hangot, ahogy a tenger morajlik,","I love this breeze, the sound, the way the sea is roaring,",admiration,happiness,moderate
+1900-01-01 00:08:05.359000,1900-01-01 00:08:07.279000,nagyon szépen mennek át a színek.,the colors transition very beautifully.,admiration,happiness,mild
+1900-01-01 00:08:07.359000,1900-01-01 00:08:10.880000,"Figyelj, fél óra alatt egy teljes laptemente itt lezajlik.","Listen, in half an hour a whole lap change happens here.",impatience,anger,mild
+1900-01-01 00:08:13.959000,1900-01-01 00:08:15.279000,"Szia, Jani! Jaj, de jó, hogy fölvetted.","Hi, Jani! Oh, it's so good that you picked up.",relief,happiness,moderate
+1900-01-01 00:08:15.359000,1900-01-01 00:08:18.279000,"Figyelj, csak itt állok a kapuban, az ajtóban, vagy a ház előtt,","Listen, I'm just standing here at the gate, at the door, or in front of the house,",uncertainty,neutral,mild
+1900-01-01 00:08:18.359000,1900-01-01 00:08:20.880000,és nem tudok elindulni egyszerre. Most mit történheted?,and I can't start at the same time. Now what could happen?,confusion,fear,moderate
+1900-01-01 00:08:20.959000,1900-01-01 00:08:23.279000,Aksi? Na hát én most mit csináljak az aksival?,"Battery? Well, what am I supposed to do with the battery now?",confusion,surprise,mild
+1900-01-01 00:08:23.359000,1900-01-01 00:08:24.679000,"Most gyaloguljak el, és vegyek egy újat?",Should I walk there now and buy a new one?,uncertainty,neutral,mild
+1900-01-01 00:08:24.760000,1900-01-01 00:08:25.880000,Tehát azt most nem tudom megtenni.,So I can't do that now.,resignation,sadness,mild
+1900-01-01 00:08:25.959000,1900-01-01 00:08:27.880000,"Jó, hogy ne izguljak, persze, tudom, aranyos vagy, tudom,","Okay, don't be nervous, sure, I know, you're sweet, I know,",reassurance,happiness,mild
+1900-01-01 00:08:27.959000,1900-01-01 00:08:30.480000,"de kiugrik a szívem, mert mennem kell, rohannam kell.","but my heart is jumping out, because I have to go, I have to rush.",urgency,fear,intense
+1900-01-01 00:08:30.559000,1900-01-01 00:08:33.280000,"Oké. Jó, jó. Szia, szia, szia, szia.","Okay. Good, good. Bye, bye, bye, bye.",dismissal,neutral,neutral
+1900-01-01 00:08:33.359000,1900-01-01 00:08:35.280000,"Na, klassz. Ilyenkor vezek senki.","Well, great. At times like this, no one is driving.",frustration,anger,moderate
+1900-01-01 00:08:35.599000,1900-01-01 00:08:37.599000,Kit hívjak te jó szagú úristen?,"Who should I call, good gracious God?",exasperation,anger,moderate
+1900-01-01 00:08:37.679000,1900-01-01 00:08:40.799000,"Nekem van egy ismerősöm, aki szólt, hogy egy rettentő...",I have an acquaintance who said that a terrible...,apprehension,fear,mild
+1900-01-01 00:08:40.880000,1900-01-01 00:08:41.799000,"Figyelj már ide, légy fest.","Listen here, be honest.",insistence,anger,mild
+1900-01-01 00:08:41.880000,1900-01-01 00:08:43.599000,"Figyelj, figyelj, neki között tudok figyelni több helyis.","Listen, listen, I can pay attention to several places among them.",alertness,neutral,mild
+1900-01-01 00:08:43.679000,1900-01-01 00:08:47,"Szólt, hogy van egy rettentő jó kis családi házott Fejérváron.",He said that there is a really great little family house in Fejérvár.,interest,happiness,mild
+1900-01-01 00:08:47.080000,1900-01-01 00:08:50,"Igazából én ezt mára leszerveztem, hogy akkor meg tudnánk nézni,","Actually, I arranged this for today, so that we could watch it then,",expectation,happiness,mild
+1900-01-01 00:08:50.080000,1900-01-01 00:08:51.799000,tök jó áron lehetne hozzájutni.,It could be obtained at a really good price.,satisfaction,happiness,mild
+1900-01-01 00:08:51.880000,1900-01-01 00:08:53.799000,"Úgyhogy azt gondoltam, hogy akkor most lejössz el a Fejérváron,","So I thought that now you would come down to Fejérvár,",expectation,happiness,mild
+1900-01-01 00:08:53.880000,1900-01-01 00:08:55.200000,és akkor ezt megnézzük edzés előtt gyorsan.,and then we'll quickly check this before training.,readiness,neutral,neutral
+1900-01-01 00:08:55.200000,1900-01-01 00:08:58.520000,"Nagyon jó. Jó, hogy nem akkor szóltál, amikor megvettem kulcsok észen itthon a lakásban.",Very good. Good that you didn't say anything when I bought the keys and was already at home in the apartment.,sarcasm,anger,mild
+1900-01-01 00:08:58.599000,1900-01-01 00:09:00.919000,"Most, hogy mondod, igazából ezt is ki tudnám vittem.","Now that you mention it, I could actually have taken this out too.",realization,surprise,mild
+1900-01-01 00:09:00.977982,1900-01-01 00:09:01.977982,te lehetnél simán.,you could easily be.,possibility,neutral,neutral
+1900-01-01 00:09:02.077982,1900-01-01 00:09:03.577982,"Aha, vegyek-vegyek egy házat?","Aha, should I buy-buy a house?",uncertainty,surprise,mild
+1900-01-01 00:09:03.677982,1900-01-01 00:09:05.077982,Hány évig fogsz még játszani a Fejérváron?,How many more years will you play at Fejérvár?,curiosity,neutral,neutral
+1900-01-01 00:09:05.377982,1900-01-01 00:09:05.877982,Kb.,Kb.,neutrality,neutral,neutral
+1900-01-01 00:09:05.977982,1900-01-01 00:09:08.377982,"Most még van szerződésem, szívem, aztán meglátjuk.","For now I still have a contract, my dear, then we'll see.",uncertainty,neutral,mild
+1900-01-01 00:09:08.477982,1900-01-01 00:09:09.277982,Hát most figyelj!,"Well, now pay attention!",command,neutral,neutral
+1900-01-01 00:09:09.377982,1900-01-01 00:09:10.977982,"Azért vegyek lent egy lakásmete, egy évig vagy hétig","Should I buy an apartment down there, for a year or for a week",uncertainty,neutral,mild
+1900-01-01 00:09:11.077982,1900-01-01 00:09:12.977982,"van még szerződés, azért vegyek lent egy kertesházat.","there is still a contract, that's why I should buy a house with a garden down there.",resignation,sadness,mild
+1900-01-01 00:09:13.077982,1900-01-01 00:09:15.177982,"Ezt nem kerültett, hogy ezt a Fejérvára van róla költözést.","It could not be avoided, this move to Fejérvár.",resignation,sadness,mild
+1900-01-01 00:09:15.277982,1900-01-01 00:09:17.077982,"Én megértem, hogy neki könnyebb lenne.",I understand that it would be easier for him/her.,understanding,neutral,mild
+1900-01-01 00:09:17.677982,1900-01-01 00:09:20.077982,"A Nóir is egyszer penzegette, hogy mi lenne, ha,","Noir also once mused, what if,",curiosity,neutral,mild
+1900-01-01 00:09:20.577982,1900-01-01 00:09:22.577982,"de aztán mindig úgy van, hogy a Bencenek itt a legjobb,","but then it's always like, Bence has it best here,",resentment,anger,mild
+1900-01-01 00:09:22.577982,1900-01-01 00:09:24.776982,"meg nekünk is itt van a család, akik tudnak segíteni,","and we also have our family here, who can help,",reassurance,happiness,mild
+1900-01-01 00:09:24.877982,1900-01-01 00:09:25.977982,így senki nem tudja segíteni.,this way no one can help.,helplessness,sadness,moderate
+1900-01-01 00:09:26.077982,1900-01-01 00:09:26.977982,"Na, mi van, kicsim?","So, what's up, baby?",curiosity,neutral,mild
+1900-01-01 00:09:28.077982,1900-01-01 00:09:29.677982,"Anya, ki talált ilyen hülyességet, hallottad?","Mom, who came up with such nonsense, did you hear?",annoyance,anger,mild
+1900-01-01 00:09:30.477982,1900-01-01 00:09:32.077982,"Vagy mi Fejérvára leköltözünk, mi?","Or are we moving to Fejérvár, huh?",uncertainty,surprise,mild
+1900-01-01 00:09:32.276982,1900-01-01 00:09:33.776982,"Persze, nem megyünk mi sehol.","Of course, we're not going anywhere.",reassurance,neutral,mild
+1900-01-01 00:09:34.276982,1900-01-01 00:09:36.477982,"Itt van a mama, itt vannak a barátaid,","Here is mom, here are your friends,",reassurance,happiness,mild
+1900-01-01 00:09:36.677982,1900-01-01 00:09:40.276982,"az Ádi, Ádi, Ádi, nem a barátod már?","Ádi, Ádi, Ádi, is he not your friend anymore?",doubt,sadness,mild
+1900-01-01 00:09:40.576982,1900-01-01 00:09:41.276982,Csak Dani?,Only Dani?,curiosity,neutral,mild
+1900-01-01 00:09:41.477982,1900-01-01 00:09:41.977982,Nem.,No.,rejection,anger,mild
+1900-01-01 00:09:42.076982,1900-01-01 00:09:43.276982,"Én sem, Lily?","Me neither, Lily?",uncertainty,neutral,mild
+1900-01-01 00:09:43.377982,1900-01-01 00:09:43.877982,Nem.,No.,rejection,anger,mild
+1900-01-01 00:09:43.977982,1900-01-01 00:09:45.177982,"Nem, nincsenek barátaid?","No, you don't have any friends?",isolation,sadness,moderate
+1900-01-01 00:09:45.276982,1900-01-01 00:09:45.977982,Nincs.,There isn't.,indifference,neutral,neutral
+1900-01-01 00:09:46.076982,1900-01-01 00:09:47.377982,"Na, ne csináld már!","Come on, don't do that!",annoyance,anger,mild
+1900-01-01 00:09:48.076982,1900-01-01 00:09:49.276982,"Na, most még mindig itt ültek?","So, are you still sitting here?",curiosity,neutral,mild
+1900-01-01 00:09:49.377982,1900-01-01 00:09:51.677982,"Igen, beszélgetünk a fiadal, megpróbáltam vele megbeszélni,","Yes, we are talking about the young man, I tried to discuss it with him,",concern,neutral,mild
+1900-01-01 00:09:51.776982,1900-01-01 00:09:52.477982,mit szól hozzá.,what does he/she say to it.,curiosity,neutral,neutral
+1900-01-01 00:09:52.576982,1900-01-01 00:09:54.576982,"Jó, mert vele is lelünk, most üssünk el addig,","Good, because we can find it with him too, let's kill time until then,",resignation,neutral,mild
+1900-01-01 00:09:54.677982,1900-01-01 00:09:57.477982,"hogy nézzük meg, hogy milyen, mert azt mondják, hogy tök szuper.","let's check it out to see what it's like, because they say it's really great.",curiosity,surprise,mild
+1900-01-01 00:09:57.576982,1900-01-01 00:09:59.076982,"Tudod, jó, hogy itt már egy ideje van,","You know, it's good that he's been here for a while now,",appreciation,happiness,mild
+1900-01-01 00:09:59.177982,1900-01-01 00:10:01.177982,"beszéljünk róla, hogy kertes házat kell elköltözni.",let's talk about having to move from a house with a garden.,reluctance,sadness,mild
+1900-01-01 00:10:02.177982,1900-01-01 00:10:05.277982,"Igen, de mondjuk Pesten, abból én Fejérváron","Yes, but let's say in Pest, from that I'm in Fejérvár",confusion,neutral,mild
+1900-01-01 00:10:05.777982,1900-01-01 00:10:07.377982,kacsalából forgó pallokát veszek.,I am buying a spinning plank made of duck fat.,whimsy,neutral,neutral
+1900-01-01 00:10:19.676982,1900-01-01 00:10:21.777982,"Ha jól van, érted életet!","If he is fine, you understand life!",reassurance,happiness,mild
+1900-01-01 00:10:21.877982,1900-01-01 00:10:22.676982,Sziasztok!,Hello everyone!,greeting,neutral,neutral
+1900-01-01 00:10:22.777982,1900-01-01 00:10:23.977982,Sziasztok!,Hello everyone!,greeting,neutral,neutral
+1900-01-01 00:10:24.076982,1900-01-01 00:10:24.877982,"Szia, drágám!","Hi, darling!",affection,happiness,mild
+1900-01-01 00:10:24.977982,1900-01-01 00:10:25.477982,Mi?,Me?,confusion,surprise,mild
+1900-01-01 00:10:25.576982,1900-01-01 00:10:26.377982,Mi csináltok itt?,What are you doing here?,curiosity,neutral,mild
+1900-01-01 00:10:26.477982,1900-01-01 00:10:27.176982,Semmit nem csináltok.,You are not doing anything.,frustration,anger,moderate
+1900-01-01 00:10:27.977982,1900-01-01 00:10:28.877982,"Drágám, figyelj!","Darling, listen!",attention,neutral,mild
+1900-01-01 00:10:28.977982,1900-01-01 00:10:30.076982,Virágot a virágnak!,Flower to the flower!,affection,happiness,mild
+1900-01-01 00:10:30.176982,1900-01-01 00:10:31.076982,Nem mondjátok!,You don't say!,astonishment,surprise,moderate
+1900-01-01 00:10:31.176982,1900-01-01 00:10:31.777982,Kis halózás!,Little dying!,resignation,sadness,mild
+1900-01-01 00:10:31.877982,1900-01-01 00:10:32.977982,Hoztatok kockázt!,You brought dice!,excitement,happiness,moderate
+1900-01-01 00:10:33.076982,1900-01-01 00:10:34.676982,"De csak azért hozta neked ezt a szemét,","But he only brought you this trash,",contempt,disgust,moderate
+1900-01-01 00:10:34.777982,1900-01-01 00:10:38.076982,"hogy, mivel te jól nézel ki, meg tudja azt, hogy edzed,","that, since you look good, he knows that you work out,",admiration,happiness,mild
+1900-01-01 00:10:38.176982,1900-01-01 00:10:39.977982,hogy akkor nagymajó a részt érti.,so then nagymajó understands the part.,understanding,neutral,neutral
+1900-01-01 00:10:40.377982,1900-01-01 00:10:41.777982,"Jobban örülsz, mint egy virágnak?",Are you happier than for a flower?,curiosity,happiness,mild
+1900-01-01 00:10:41.877982,1900-01-01 00:10:43.676982,"Én jobban örülök, mint száz csokinak.",I am happier than if I had a hundred chocolates.,delight,happiness,intense
+1900-01-01 00:10:43.777982,1900-01-01 00:10:44.277982,Ó!,Oh!,exclamation,surprise,mild
+1900-01-01 00:10:44.377982,1900-01-01 00:10:44.977982,Komolyan!,Seriously!,exasperation,anger,moderate
+1900-01-01 00:10:45.076982,1900-01-01 00:10:45.576982,Akkor jó.,Then it's good.,acceptance,happiness,mild
+1900-01-01 00:10:45.676982,1900-01-01 00:10:47.877982,"És mindegy, ezt te volna abkulippált vagy a rózsát?","And does it matter, would you have clipped this or the rose?",confusion,neutral,mild
+1900-01-01 00:10:47.977982,1900-01-01 00:10:49.277982,"Ne, a legjobb ajándék!","No, the best gift!",enthusiasm,happiness,intense
+1900-01-01 00:10:49.377982,1900-01-01 00:10:50.176982,Köszönöm!,Thank you!,gratitude,happiness,mild
+1900-01-01 00:10:50.277982,1900-01-01 00:10:52.176982,"Egy nagy kölyeset lesz szívemről, amikor Henry Örömmel fogadta,","A great weight will be lifted from my heart when Henry welcomed it with joy,",relief,happiness,moderate
+1900-01-01 00:10:52.277982,1900-01-01 00:10:54.777982,"hogy kolbászt vitt neki, én azt hittem, hogy a fejébe fogja belehúzni.","that he brought him sausage, I thought he was going to smash it into his head.",apprehension,fear,moderate
+1900-01-01 00:10:54.877982,1900-01-01 00:10:56.877982,"Fejbe vágja vele, elmélt, sajnos nem így lett,","He hits him on the head with it, he thought, unfortunately it didn't turn out that way,",disappointment,sadness,moderate
+1900-01-01 00:10:56.977982,1900-01-01 00:10:58.977982,"bár én annak lehet, hogy jobban örültem volna a diszkon.",although I might have been happier with the discount.,preference,happiness,mild
+1900-01-01 00:10:59.076982,1900-01-01 00:11:01.576982,"Most jó is egyébként, mert most egy kicsit próbálok tanulni,","It's actually good now, because now I'm trying to study a bit,",focus,neutral,mild
+1900-01-01 00:11:01.676982,1900-01-01 00:11:02.977982,"táncolni, és rácokban...","to dance, and in bars...",yearning,happiness,mild
+1900-01-01 00:11:03.076982,1900-01-01 00:11:05.176982,"Nem baj, hogy belenézünk a koriszák mögötti dolgokban?",Is it okay if we look into the things behind the curtains?,curiosity,neutral,mild
+1900-01-01 00:11:05.176982,1900-01-01 00:11:08.176982,"Nem, sőt, gyertek, álljatok be, mert akkor én azt hiszem,","No, in fact, come on, join in, because then I think that",invitation,happiness,mild
+1900-01-01 00:11:08.277982,1900-01-01 00:11:09.876982,"hogy nem érzem, hogy magam annyira bézés.",that I don't feel that I am so at peace.,unease,sadness,mild
+1900-01-01 00:11:09.977982,1900-01-01 00:11:11.176982,"Ne, ne, nyugodtan, nyugodtan!","No, no, calmly, calmly!",reassurance,happiness,mild
+1900-01-01 00:11:11.277982,1900-01-01 00:11:12.176982,Ne viccelj már!,Don't joke!,annoyance,anger,mild
+1900-01-01 00:11:12.277982,1900-01-01 00:11:14.777982,"Én nem vagyok táncos, én énekenek, és eladom.","I am not a dancer, I sing, and I sell it.",assertiveness,neutral,mild
+1900-01-01 00:11:14.876982,1900-01-01 00:11:16.376982,Gyere ide mellé!,Come here next to me!,invitation,neutral,neutral
+1900-01-01 00:11:16.477982,1900-01-01 00:11:17.876982,"Tina, gyere, te is!","Tina, come, you too!",invitation,happiness,mild
+1900-01-01 00:11:17.977982,1900-01-01 00:11:18.777982,Nem jössz?,Aren't you coming?,disappointment,sadness,mild
+1900-01-01 00:11:18.876982,1900-01-01 00:11:20.577982,"Gyere! Tina, ne, ne, Tina!","Come! Tina, no, no, Tina!",alarm,fear,intense
+1900-01-01 00:11:20.676982,1900-01-01 00:11:25.376982,"Egymás titok van, hogy rám lett építve, tehát nem nehéz.","There is a secret between us, that it was built on me, so it's not difficult.",resignation,neutral,mild
+1900-01-01 00:11:25.477982,1900-01-01 00:11:28.376982,"Attól féltem, hogy megint valami új koreográfiát fognak mutatni,","I was afraid that they would show some new choreography again,",apprehension,fear,moderate
+1900-01-01 00:11:28.477982,1900-01-01 00:11:30.176982,"hogy táncoljak, és én 10 cikiben maradok,","that I should dance, and I stay in 10 embarrassments,",embarrassment,sadness,moderate
+1900-01-01 00:11:30.277982,1900-01-01 00:11:34.176982,"de hát most, ha lehetett, akkor inkább eméltoltam a középpont felé.","but now, if it was possible, then I rather pushed it towards the center.",preference,neutral,neutral
+1900-01-01 00:11:34.277982,1900-01-01 00:11:36.376982,"Nem nézzük meg ezt a kolbászt, hogy nem elromlod?",Aren't we going to check this sausage to see if it hasn't gone bad?,concern,fear,mild
+1900-01-01 00:11:36.477982,1900-01-01 00:11:38.077982,Már most legyünk bele?,Should we get into it already?,curiosity,neutral,mild
+1900-01-01 00:11:38.176982,1900-01-01 00:11:39.676982,De még hova? Míg nem is mozogtál?,But where to? When you haven't even moved?,confusion,surprise,moderate
+1900-01-01 00:11:39.777982,1900-01-01 00:11:41.876982,Megvan már ez a rész?,Do you already have this part?,curiosity,neutral,mild
+1900-01-01 00:11:41.977982,1900-01-01 00:11:42.577982,Tessék?,Pardon?,confusion,surprise,mild
+1900-01-01 00:11:42.676982,1900-01-01 00:11:43.376982,Megvan már?,Is it ready yet?,impatience,anger,mild
+1900-01-01 00:11:43.477982,1900-01-01 00:11:44.176982,Igen.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:11:44.277982,1900-01-01 00:11:46.376982,"Csinálj meg még egyszer is, akkor jutalom, hogy megesszük.","Do it again, then the reward is that we will eat it.",expectation,happiness,mild
+1900-01-01 00:11:46.477982,1900-01-01 00:11:47.876982,"Én simán, mert szeretném.","I would easily, because I would like to.",desire,happiness,mild
+1900-01-01 00:11:47.977982,1900-01-01 00:11:48.876982,Csinálj!,Do it!,command,anger,moderate
+1900-01-01 00:11:48.977982,1900-01-01 00:11:52.077982,"Kettőt belelépni, egyet beleharapni, három, négy.","Step into two, bite into one, three, four.",confusion,neutral,mild
+1900-01-01 00:11:52.176982,1900-01-01 00:11:55.176982,"Figyelj, ha jól megcsinálom, akkor itt a jutalom.","Listen, if I do it well, then here's the reward.",expectation,happiness,mild
+1900-01-01 00:11:55.277982,1900-01-01 00:11:56.876982,"Még ide berakjuk, itt nézzem.","We'll put it here, I'll look here.",focus,neutral,neutral
+1900-01-01 00:11:56.977982,1900-01-01 00:11:58.777982,"A drága kolbászt, nézzetek!","The expensive sausage, look!",amusement,happiness,mild
+1900-01-01 00:11:58.876982,1900-01-01 00:11:59.676982,Tényleg jó!,It's really good!,satisfaction,happiness,moderate
+1900-01-01 00:12:02.176982,1900-01-01 00:12:04.676982,"Jossikám, figyelj csak, tudom, hogy most lenne megbeszélésünk,","Jossikám, just listen, I know we were supposed to have a meeting now,",hesitation,neutral,mild
+1900-01-01 00:12:04.777982,1900-01-01 00:12:06.176982,"de nem tudok elindulni, képzeld el.","but I can't get started, imagine that.",frustration,sadness,moderate
+1900-01-01 00:12:06.277982,1900-01-01 00:12:08.077982,"Itt állok a kertben, mindjárt sírok,","I'm standing here in the garden, I'm about to cry,",despair,sadness,intense
+1900-01-01 00:12:08.176982,1900-01-01 00:12:10.977982,"és nem megy a kocsis se előre, se hátra, el se indul.","and the coachman doesn't go forward or backward, he doesn't even start.",frustration,anger,moderate
+1900-01-01 00:12:11.676982,1900-01-01 00:12:13.176982,"Nem tudnál ide jönni, értem?","Couldn't you come here, for me?",longing,sadness,mild
+1900-01-01 00:12:15.176982,1900-01-01 00:12:16.277982,"Gondold át, kérlek!","Think it over, please!",pleading,sadness,mild
+1900-01-01 00:12:17.176982,1900-01-01 00:12:19.977982,"Tereményre volt példa, hogy ő mentett volna ki engem bármilyen helyzetből,","There was hardly ever an example of him rescuing me from any situation,",disappointment,sadness,moderate
+1900-01-01 00:12:20.077982,1900-01-01 00:12:21.777982,"tehát nagyon váratlanul ért, de már az a tudat,","so it caught me very unexpectedly, but already the knowledge that,",bewilderment,surprise,moderate
+1900-01-01 00:12:21.876982,1900-01-01 00:12:23.977982,"hogy nem vagyok egyedül, már az nagyon megnyugtató volt.","That I am not alone, that was already very reassuring.",reassurance,happiness,moderate
+1900-01-01 00:12:24.077982,1900-01-01 00:12:26.176982,"Köszönöm, köszönöm, mindjárt sírok, ne haragudj,","Thank you, thank you, I'm about to cry, don't be angry,",gratitude,happiness,intense
+1900-01-01 00:12:26.277982,1900-01-01 00:12:28.176982,"csak annyira, annyira ki vagyok, mert annyi dolgom lenne,","I'm just so, so exhausted, because I have so much to do,",exhaustion,sadness,intense
+1900-01-01 00:12:28.277982,1900-01-01 00:12:29.477982,és el se tudok indulni.,and I can't even get started.,frustration,sadness,moderate
+1900-01-01 00:12:29.977982,1900-01-01 00:12:33.277982,"Ide jössz? Jaj, de jó, Istenem, nagyon-nagyon-nagyon várlak.","Are you coming here? Oh, that's so good, my God, I am really-really-really looking forward to seeing you.",anticipation,happiness,intense
+1900-01-01 00:12:33.376982,1900-01-01 00:12:35.077982,"Köszönöm, köszönöm, puszi, szia-szia!","Thank you, thank you, kiss, bye-bye!",gratitude,happiness,mild
+1900-01-01 00:12:38.977982,1900-01-01 00:12:40.176982,Régen nehezen veszi be ezt.,He/she used to have a hard time accepting this.,resistance,sadness,mild
+1900-01-01 00:12:40.977982,1900-01-01 00:12:41.977982,Itt valami nem stimmel.,Something is not right here.,unease,fear,mild
+1900-01-01 00:12:42.376982,1900-01-01 00:12:43.876982,"Azért, mert nyári gumi van rajta a lekhoz.",Because it has summer tires on it for the trip down.,justification,neutral,neutral
+1900-01-01 00:12:43.977982,1900-01-01 00:12:45.277982,"Várjál, kikapcsolom a kifölgésgátlót.","Wait, I'll turn off the traction control.",focus,neutral,neutral
+1900-01-01 00:12:45.376982,1900-01-01 00:12:46.077982,Az miért?,Why is that?,curiosity,neutral,mild
+1900-01-01 00:12:46.176982,1900-01-01 00:12:47.376982,"Hát, hogy föl tudjunk menni.","Well, so that we can go up.",expectation,neutral,mild
+1900-01-01 00:12:48.176982,1900-01-01 00:12:49.676982,Így fogunk felmenni a lek?,Are we going up like this?,uncertainty,fear,mild
+1900-01-01 00:12:50.277982,1900-01-01 00:12:51.376982,"Hát, így biztos, hogy nem.","Well, definitely not like this.",rejection,disgust,moderate
+1900-01-01 00:12:51.477982,1900-01-01 00:12:53.876982,"Hát, de vissza fog csúszni, becsúszunk oda, le a hegyre.","Well, but it will slip back, we will slide in there, down the mountain.",apprehension,fear,moderate
+1900-01-01 00:12:54.176982,1900-01-01 00:12:55.376982,"Na, kész?","So, ready?",impatience,anger,mild
+1900-01-01 00:12:57.577982,1900-01-01 00:12:58.577982,Nem tudunk fölmenni.,We can't go up.,frustration,sadness,moderate
+1900-01-01 00:12:59.577982,1900-01-01 00:13:01.577982,"De, ha tudtad, hogy szánkózni megyünk, akkor...","But if you knew we were going sledding, then...",confusion,surprise,mild
+1900-01-01 00:13:01.676982,1900-01-01 00:13:03.176982,"Na nézd meg, hát próbálom, de hát...","Well, look, I'm trying, but...",frustration,sadness,moderate
+1900-01-01 00:13:03.676982,1900-01-01 00:13:04.777982,"Ha tudtad, hogy szánkózni...",If you knew that sledding...,curiosity,neutral,mild
+1900-01-01 00:13:04.876982,1900-01-01 00:13:05.777982,...hogy az árogba is belecsúszunk.,...that we might even slip into the ditch.,apprehension,fear,mild
+1900-01-01 00:13:05.876982,1900-01-01 00:13:06.876982,Ne csúszd bele az árogba!,Don't slide into the ditch!,concern,fear,moderate
+1900-01-01 00:13:06.977982,1900-01-01 00:13:07.777982,Hát tudunk menni.,"Well, we can go.",acceptance,neutral,neutral
+1900-01-01 00:13:07.876982,1900-01-01 00:13:09.376982,De akkor miért ne kéltél ilyen gumival?,But then why didn't you rise with such a tire?,confusion,surprise,mild
+1900-01-01 00:13:09.477982,1900-01-01 00:13:10.676982,Hát akkor mindenkor várj ide!,"Well then, always wait for me here!",expectation,happiness,mild
+1900-01-01 00:13:10.777982,1900-01-01 00:13:11.777982,És hogy megyünk haza?,And how are we going home?,uncertainty,fear,mild
+1900-01-01 00:13:11.876982,1900-01-01 00:13:13.777982,"Én ennyire anyagias embert, mint nagy a lekhoz,","I have never seen such a materialistic person as nagy a lekhoz,",judgment,disgust,moderate
+1900-01-01 00:13:13.876982,1900-01-01 00:13:15.277982,még soha életemben nem láttam.,I have never seen it in my life.,curiosity,surprise,mild
+1900-01-01 00:13:15.376982,1900-01-01 00:13:17.376982,"Tehát, hogy a saját egészségére nem költ pénzt.","So, he doesn't spend money on his own health.",concern,sadness,mild
+1900-01-01 00:13:17.477982,1900-01-01 00:13:20.077982,"Az, hogy télen nyári gumival menjünk a minusz húsz fokba,","The fact that we drive with summer tires in minus twenty degrees in winter,",concern,fear,moderate
+1900-01-01 00:13:20.177982,1900-01-01 00:13:22.876982,"a hóba, a fagyba, majdnem balesetet is okozván,","into the snow, into the frost, almost causing an accident,",alarm,fear,moderate
+1900-01-01 00:13:22.977982,1900-01-01 00:13:24.376982,hát szerintem ez életveszélyes.,"well, I think this is life-threatening.",alarm,fear,moderate
+1900-01-01 00:13:24.776982,1900-01-01 00:13:26.276982,"Na, menjünk!","Well, let's go!",readiness,happiness,mild
+1900-01-01 00:13:27.577982,1900-01-01 00:13:28.876982,Csak elindul ez valahogy?,Will this get started somehow?,impatience,anger,mild
+1900-01-01 00:13:29.376982,1900-01-01 00:13:30.376982,Nem?,Not?,confusion,surprise,mild
+1900-01-01 00:13:31.577982,1900-01-01 00:13:33.376982,Szórakozzál már itt!,Have fun here already!,impatience,anger,moderate
+1900-01-01 00:13:33.477982,1900-01-01 00:13:34.876982,Mik ezek a hangok?,What are these sounds?,curiosity,surprise,mild
+1900-01-01 00:13:34.977982,1900-01-01 00:13:37.276982,"Na jó, megállunk, aztán készem.","Alright, we'll stop, then I'm done.",resignation,sadness,mild
+1900-01-01 00:13:37.376982,1900-01-01 00:13:38.376982,"Mi az, hogy aztán készem vagy?","What do you mean, then you're done?",confusion,surprise,mild
+1900-01-01 00:13:38.477982,1900-01-01 00:13:39.477982,"Várj, várj, várj!","Wait, wait, wait!",impatience,anger,moderate
+1900-01-01 00:13:39.577982,1900-01-01 00:13:40.077982,Hogy?,How?,confusion,surprise,mild
+1900-01-01 00:13:40.177982,1900-01-01 00:13:40.876982,Menjünk gyalog előre!,Let's go forward on foot!,determination,neutral,mild
+1900-01-01 00:13:40.977982,1900-01-01 00:13:41.876982,Te nem vagy normális!,You are not normal!,insult,anger,moderate
+1900-01-01 00:13:41.977982,1900-01-01 00:13:42.977982,Akkor jöjjünk a kocsijére!,Then let's go to his car!,readiness,neutral,neutral
+1900-01-01 00:13:43.077982,1900-01-01 00:13:44.077982,Te tényleg nem vagy normális!,You really are not normal!,contempt,disgust,intense
+1900-01-01 00:13:44.177982,1900-01-01 00:13:45.177982,"Na, hozd a kesztyűt!","Well, bring the glove!",impatience,anger,mild
+1900-01-01 00:13:45.276982,1900-01-01 00:13:47.276982,"Nézd már, milyen sáros lettem, most mit csinálok ezzel?","Look, I got so muddy, what do I do with this now?",frustration,anger,moderate
+1900-01-01 00:13:51.376982,1900-01-01 00:13:53.977982,Az Édes Élet pár perc múlva folytatódik!,The Sweet Life will continue in a few minutes!,anticipation,happiness,mild
+1900-01-01 00:13:54.677982,1900-01-01 00:13:55.677982,Beülhetsz!,You can sit in!,invitation,neutral,neutral
+1900-01-01 00:13:57.577982,1900-01-01 00:13:58.577982,"De, tényleg?","But, really?",skepticism,surprise,mild
+1900-01-01 00:13:59.077982,1900-01-01 00:14:00.276982,Nem robban fel semmi?,Nothing is going to explode?,doubt,fear,mild
+1900-01-01 00:14:00.577982,1900-01-01 00:14:01.577982,Felobt a kandalló?,Did you light the fireplace?,curiosity,neutral,neutral
+1900-01-01 00:14:01.677982,1900-01-01 00:14:02.876982,"Igen, kandallóban, igen.","Yes, in the fireplace, yes.",confirmation,neutral,neutral
+1900-01-01 00:14:02.977982,1900-01-01 00:14:03.977982,Lehet romantikázni vissza?,Can we go back to being romantic?,longing,sadness,mild
+1900-01-01 00:14:04.077982,1900-01-01 00:14:05.276982,"Az is lehet, igen.","That is possible too, yes.",acceptance,neutral,neutral
+1900-01-01 00:14:05.376982,1900-01-01 00:14:05.977982,Jaj!,Ouch!,pain,sadness,mild
+1900-01-01 00:14:06.077982,1900-01-01 00:14:07.077982,"Jaj, várjál!","Oh, wait!",impatience,surprise,mild
+1900-01-01 00:14:07.177982,1900-01-01 00:14:08.577982,Sökkenti a légellenállást!,It reduces air resistance!,enthusiasm,happiness,moderate
+1900-01-01 00:14:09.276982,1900-01-01 00:14:09.977982,Elkaplak!,I got you!,triumph,happiness,moderate
+1900-01-01 00:14:10.077982,1900-01-01 00:14:11.077982,"Kapjál, kapjál!","Catch it, catch it!",urgency,fear,moderate
+1900-01-01 00:14:11.177982,1900-01-01 00:14:12.177982,Rágybetem magam?,Am I overthinking it?,doubt,fear,mild
+1900-01-01 00:14:12.276982,1900-01-01 00:14:12.776982,Áh!,Ah!,surprise,surprise,mild
+1900-01-01 00:14:12.876982,1900-01-01 00:14:14.276982,Edzőterembe sem menj be egyedül!,Don't even go into the gym alone!,concern,fear,moderate
+1900-01-01 00:14:14.376982,1900-01-01 00:14:14.876982,"Nem, mi?","No, what?",confusion,surprise,mild
+1900-01-01 00:14:14.977982,1900-01-01 00:14:15.677982,Egy személyedzőbe.,To a personal trainer.,anticipation,neutral,neutral
+1900-01-01 00:14:15.776982,1900-01-01 00:14:16.776982,"Bocsássatok, megegpincére!","Excuse me, waiter!",politeness,neutral,neutral
+1900-01-01 00:14:16.876982,1900-01-01 00:14:17.876982,Bocsássatok!,Forgive me!,remorse,sadness,moderate
+1900-01-01 00:14:17.977982,1900-01-01 00:14:19.276982,"Hú, te ennyi a kitartásom!","Phew, that's all my endurance!",exhaustion,sadness,moderate
+1900-01-01 00:14:19.376982,1900-01-01 00:14:20.376982,"Nem, nem!","No, no!",rejection,anger,intense
+1900-01-01 00:14:20.477982,1900-01-01 00:14:23.977982,"Amikor már rá van olvasva, tudod a történet, akkor már inkább lelép!","When it's already been read to him, you know the story, then he'd rather just leave!",resignation,sadness,mild
+1900-01-01 00:14:24.376982,1900-01-01 00:14:27.376982,"Azért dolgokat lelkolt neked, anya, meg magának is!","But she kept things from you, mom, and from herself too!",accusation,anger,moderate
+1900-01-01 00:14:27.477982,1900-01-01 00:14:28.477982,Nagyon!,Very much!,enthusiasm,happiness,intense
+1900-01-01 00:14:28.577982,1900-01-01 00:14:30.577982,"Milyen jó, hogy a késznéző itt van az én zsebemben, látod?","How nice that the viewer is here in my pocket, you see?",contentment,happiness,mild
+1900-01-01 00:14:40.776982,1900-01-01 00:14:41.776982,Hé!,Hey!,greeting,neutral,neutral
+1900-01-01 00:14:47.876982,1900-01-01 00:14:50.376982,"Minden egyes nagy épület, amit jobbra látsz,","Every single large building you see on the right,",description,neutral,neutral
+1900-01-01 00:14:50.477982,1900-01-01 00:14:51.477982,Igen?,Again?,confusion,surprise,mild
+1900-01-01 00:14:51.577982,1900-01-01 00:14:53.577982,"közvetlenül az óceán mellett van, az mind szállodon.","it is right next to the ocean, it's all at your hotel.",contentment,happiness,mild
+1900-01-01 00:14:53.677982,1900-01-01 00:14:54.677982,Tényleg? És ezek nagyon...,Really? And these are very...,curiosity,surprise,mild
+1900-01-01 00:14:54.776982,1900-01-01 00:14:57.977982,"Van olyan, hogy főjebb majd Balhárbornál,","There are times when it's higher up, maybe at Balhárbor,",uncertainty,neutral,mild
+1900-01-01 00:14:58.077982,1900-01-01 00:15:02.577982,"ahol viszont lakóházak vannak, ugyanilyen magasak, toronyházak,","where, however, there are residential buildings, just as tall, tower blocks,",observation,neutral,neutral
+1900-01-01 00:15:03.577982,1900-01-01 00:15:09.577982,"és ott viszont, hogy ezeket a szállodó jelöli építményeket megvették lakásoknak.","and there, however, that these buildings designated as hotels were bought as apartments.",resignation,neutral,neutral
+1900-01-01 00:15:10.577982,1900-01-01 00:15:13.577982,"És képzeld el, hogy egy kisebb apartman ott több millió dollár vár.",And imagine that a small apartment there is worth several million dollars.,amazement,surprise,moderate
+1900-01-01 00:15:13.677982,1900-01-01 00:15:14.677982,Tényleg?,Really?,skepticism,surprise,mild
+1900-01-01 00:15:14.776982,1900-01-01 00:15:15.776982,Aha.,Aha.,realization,surprise,mild
+1900-01-01 00:15:15.876982,1900-01-01 00:15:16.876982,De ezek is kis szállodák?,But are these also small hotels?,curiosity,neutral,mild
+1900-01-01 00:15:16.977982,1900-01-01 00:15:18.977982,"Aha, ezek ilyen kis kisebben, igen.","Aha, these are like little ones, yes.",acknowledgment,neutral,neutral
+1900-01-01 00:15:19.077982,1900-01-01 00:15:20.077982,"De durva, nem?","But it's wild, isn't it?",amazement,surprise,moderate
+1900-01-01 00:15:20.177982,1900-01-01 00:15:22.677982,"Igen, mert tudod, hogy ezekben a szállodákban nagyon komoly szolgáltatás van,","Yes, because you know that in these hotels there are very serious services,",assurance,neutral,mild
+1900-01-01 00:15:22.776982,1900-01-01 00:15:24.776982,tehát igazából ki se kell jönnöd.,so actually you don't even have to come out.,reassurance,neutral,mild
+1900-01-01 00:15:24.876982,1900-01-01 00:15:26.876982,"Közvetlenül ugye óceán kapcsolata van,","Directly, it has a connection to the ocean, right,",curiosity,neutral,mild
+1900-01-01 00:15:26.977982,1900-01-01 00:15:30.977982,"van belső külsőmedencéje, van fodrász, van benne közéje.","it has an indoor and outdoor pool, there is a hairdresser, there is a buffet inside.",description,neutral,neutral
+1900-01-01 00:15:31.077982,1900-01-01 00:15:33.077982,"Mindjárt, hát hozzá shoppingolni kell kijönni, nem?","In a moment, well, you have to come out to shop for it, right?",expectation,neutral,mild
+1900-01-01 00:15:33.177982,1900-01-01 00:15:34.177982,"Nem, ki se kell jönni, ha nem akarsz.","No, you don't have to come out if you don't want to.",consideration,neutral,mild
+1900-01-01 00:15:34.276982,1900-01-01 00:15:35.276982,Miért?,Why?,confusion,surprise,mild
+1900-01-01 00:15:35.276982,1900-01-01 00:15:37.276982,Mert nagyon szeretek. Magában a szállodában.,Because I love very much. In the hotel itself.,affection,happiness,moderate
+1900-01-01 00:15:37.376982,1900-01-01 00:15:38.376982,Tényleg?,Really?,skepticism,surprise,mild
+1900-01-01 00:15:38.477982,1900-01-01 00:15:39.477982,Aha.,Aha.,realization,surprise,mild
+1900-01-01 00:15:46.077982,1900-01-01 00:15:47.077982,"Jó, hogy jöttél.",It's good that you came.,gratitude,happiness,mild
+1900-01-01 00:15:47.177982,1900-01-01 00:15:48.177982,"Hello, Móni!","Hello, Móni!",greeting,neutral,neutral
+1900-01-01 00:15:48.276982,1900-01-01 00:15:49.276982,"Nagyon nagy gázban, figyelj, sehova!","In big trouble, listen, nowhere!",alarm,fear,intense
+1900-01-01 00:15:49.376982,1900-01-01 00:15:50.376982,Sehova!,Sehova!,exclamation,surprise,mild
+1900-01-01 00:15:50.477982,1900-01-01 00:15:52.977982,"Sehova, se előre, se hátra, nem indul előtt,","Nowhere, neither forward nor backward, it doesn't start ahead,",frustration,anger,moderate
+1900-01-01 00:15:53.077982,1900-01-01 00:15:55.077982,"semmit se csinál, és nem csinál semmit.","He does nothing, and does not do anything.",apathy,sadness,mild
+1900-01-01 00:15:55.177982,1900-01-01 00:15:57.177982,"Hát figyelj, nézzük be, hát.","Well, listen, let's check it out, well.",openness,neutral,mild
+1900-01-01 00:15:58.477982,1900-01-01 00:15:59.477982,Próbálj meg!,Try it!,encouragement,happiness,mild
+1900-01-01 00:15:59.577982,1900-01-01 00:16:00.577982,Nézd meg!,Look!,alertness,surprise,moderate
+1900-01-01 00:16:00.677982,1900-01-01 00:16:01.677982,Próbálom!,I'm trying!,determination,happiness,moderate
+1900-01-01 00:16:03.376982,1900-01-01 00:16:04.776982,"Nézd meg, egyszerűen semmi.","Look, simply nothing.",disappointment,sadness,moderate
+1900-01-01 00:16:04.876982,1900-01-01 00:16:05.876982,A kocsival akkumulálta teljesen.,He/She/They completely charged it with the car.,satisfaction,happiness,mild
+1900-01-01 00:16:05.977982,1900-01-01 00:16:06.977982,Kocsra hagytam tegnap este.,I left it in the car last night.,regret,sadness,mild
+1900-01-01 00:16:07.077982,1900-01-01 00:16:08.077982,Igen?,Again?,confusion,surprise,mild
+1900-01-01 00:16:08.177982,1900-01-01 00:16:09.177982,Magnót.,Magnót.,neutrality,neutral,neutral
+1900-01-01 00:16:09.276982,1900-01-01 00:16:10.276982,Magnót.,Magnót.,neutrality,neutral,neutral
+1900-01-01 00:16:10.376982,1900-01-01 00:16:11.376982,"Úristen, bekapcsolva hagytam a magnót.","Oh my God, I left the tape recorder on.",alarm,fear,moderate
+1900-01-01 00:16:11.477982,1900-01-01 00:16:12.977982,"A kocsival kapcsolatban még ilyen nem történt,","Nothing like this has happened with the car before,",uncertainty,surprise,mild
+1900-01-01 00:16:13.077982,1900-01-01 00:16:14.077982,hogy valamit elfelejtettem volna.,that I might have forgotten something.,unease,fear,mild
+1900-01-01 00:16:14.177982,1900-01-01 00:16:17.177982,"Ez most engem is megdöbbentett, hogy rajta hagytam a magnót,","This also shocked me, that I left the tape recorder on,",astonishment,surprise,moderate
+1900-01-01 00:16:17.276982,1900-01-01 00:16:20.276982,"vagy benne hagytam a magnót, és ez meríthette le valószínűleg.","or I left the tape recorder in, and that probably drained it.",regret,sadness,mild
+1900-01-01 00:16:20.376982,1900-01-01 00:16:23.376982,"De ezt is csak a nagy rohanásnak, meg a rengeteg dolognak tudom be.",But I attribute this too only to the big rush and the many things going on.,resignation,neutral,mild
+1900-01-01 00:16:23.477982,1900-01-01 00:16:24.477982,Próbáljuk dikázni.,Let's try to record it.,determination,neutral,mild
+1900-01-01 00:16:24.577982,1900-01-01 00:16:26.077982,Te bele tudsz nézni a motorházba?,Can you look into the engine compartment?,curiosity,neutral,mild
+1900-01-01 00:16:26.177982,1900-01-01 00:16:27.177982,Bele?,Bele?,curiosity,surprise,mild
+1900-01-01 00:16:27.276982,1900-01-01 00:16:28.276982,"Nézz, nézz!","Look, look!",alertness,surprise,moderate
+1900-01-01 00:16:28.776982,1900-01-01 00:16:30.776982,"Várj itt velünk, majd megoldjuk.","Wait here with us, we'll solve it.",reassurance,happiness,mild
+1900-01-01 00:16:30.876982,1900-01-01 00:16:33.876982,"De jól gyűjt majd, úgy köszönöm, most már olyan megkönnyedésünk van.","But he will collect well, thank you so much, now we have such a relief.",relief,happiness,moderate
+1900-01-01 00:16:33.977982,1900-01-01 00:16:35.977982,"De nézzük meg a motorházt, hát így nézzük ki hát legalább.","But let's look at the hood, well, this is how it looks at least.",resignation,neutral,neutral
+1900-01-01 00:16:36.077982,1900-01-01 00:16:39.077982,"Van belül egy ilyen kis pötcök, amit meg kéne találja.",There is a little knob inside that needs to be found.,curiosity,neutral,mild
+1900-01-01 00:16:39.177982,1900-01-01 00:16:41.177982,Nem találom ezt a pötköt is sehol.,I can't find this little thing anywhere either.,frustration,sadness,moderate
+1900-01-01 00:16:41.276982,1900-01-01 00:16:42.276982,"Várjál, várjál.","Wait, wait.",impatience,neutral,mild
+1900-01-01 00:16:44.376982,1900-01-01 00:16:45.376982,Nem tudom.,I don't know.,uncertainty,neutral,neutral
+1900-01-01 00:16:45.477982,1900-01-01 00:16:46.477982,Hogy kell?,How do you do it?,curiosity,neutral,neutral
+1900-01-01 00:16:46.577982,1900-01-01 00:16:48.577982,"Úristen, hova kell még már benyúlni?","Oh my God, where do I still have to reach in?",exasperation,anger,moderate
+1900-01-01 00:16:48.677982,1900-01-01 00:16:49.677982,Ez az.,That's it.,satisfaction,happiness,mild
+1900-01-01 00:16:49.776982,1900-01-01 00:16:50.776982,"Az az, az az.","That's it, that's it.",acceptance,neutral,neutral
+1900-01-01 00:16:50.876982,1900-01-01 00:16:51.876982,"Úristen, úristen.","Oh my God, oh my God.",shock,surprise,intense
+1900-01-01 00:16:51.977982,1900-01-01 00:16:53.977982,"Kicsi erőszak, kicsi erőszak.","Little violence, little violence.",unease,fear,mild
+1900-01-01 00:16:54.077982,1900-01-01 00:16:55.077982,Az az.,That's it.,acceptance,neutral,neutral
+1900-01-01 00:16:55.876982,1900-01-01 00:16:56.876982,Az az.,That's it.,acceptance,neutral,neutral
+1900-01-01 00:16:56.977982,1900-01-01 00:16:58.977982,"Hú, de jó, hogy itt vagy, mondtam már.","Wow, it's so good that you're here, have I told you already.",gratitude,happiness,moderate
+1900-01-01 00:16:59.077982,1900-01-01 00:17:00.077982,De jó.,How nice.,appreciation,happiness,mild
+1900-01-01 00:17:00.177982,1900-01-01 00:17:01.177982,Megmond.,I will tell.,determination,neutral,neutral
+1900-01-01 00:17:01.276982,1900-01-01 00:17:02.276982,Nagyon ügyes vagy.,You are very clever.,admiration,happiness,mild
+1900-01-01 00:17:02.376982,1900-01-01 00:17:03.376982,Ez a plusz.,This is the extra.,acceptance,neutral,neutral
+1900-01-01 00:17:03.477982,1900-01-01 00:17:05.477982,"Csak valahol kell a test, az itt valahol lesz.","The body just needs to be somewhere, it will be somewhere here.",resignation,neutral,mild
+1900-01-01 00:17:05.577982,1900-01-01 00:17:07.577982,"Na, nézzem a bikakábet, jó?","Well, shall I look at the bull alphabet, okay?",curiosity,neutral,mild
+1900-01-01 00:17:07.677982,1900-01-01 00:17:09.677982,"Egy speckig mehetsz, valamelyikre ráindultunk.","You can go for a special one, we got interested in one of them.",interest,happiness,mild
+1900-01-01 00:17:12.977982,1900-01-01 00:17:14.977982,"Lassan, lenézzük a pályát.","Slowly, let's look down at the field.",calmness,neutral,mild
+1900-01-01 00:17:19.977982,1900-01-01 00:17:21.977982,"Ne, várjál, várjál, adj egy kis előny.","No, wait, wait, give me a little advantage.",pleading,fear,mild
+1900-01-01 00:17:22.077982,1900-01-01 00:17:23.577982,Kiúzom a biztosítószeget.,I pull out the safety pin.,determination,neutral,neutral
+1900-01-01 00:17:23.677982,1900-01-01 00:17:24.677982,Miért?,Why?,confusion,surprise,mild
+1900-01-01 00:17:24.776982,1900-01-01 00:17:26.776982,De nem is biztos állni.,But it's not even certain to stand.,uncertainty,fear,mild
+1900-01-01 00:17:28.177982,1900-01-01 00:17:29.177982,"Na, menjünk.","Well, let's go.",readiness,neutral,neutral
+1900-01-01 00:17:29.276982,1900-01-01 00:17:30.276982,Sosem érjük oda.,We will never get there.,hopelessness,sadness,moderate
+1900-01-01 00:17:33.776982,1900-01-01 00:17:35.776982,Valahol itt kerülsz.,Somewhere here you get involved.,uncertainty,neutral,mild
+1900-01-01 00:17:38.177982,1900-01-01 00:17:39.776982,"Figyelj már, hát hogyha már úgy se úsztál,","Listen, since you haven't swum anyway,",impatience,anger,mild
+1900-01-01 00:17:39.877982,1900-01-01 00:17:41.877982,számomra nem a bácsiéval a gyerekek.,"For me, it's not with the old man's, it's the children.",confusion,neutral,mild
+1900-01-01 00:17:41.977982,1900-01-01 00:17:42.977982,"Nem, már nekik van.","No, they already have it.",dismissal,neutral,neutral
+1900-01-01 00:17:43.076982,1900-01-01 00:17:44.076982,"Van? Ja, van, tényleg.","Is there? Yes, there is, really.",confirmation,neutral,mild
+1900-01-01 00:17:44.177982,1900-01-01 00:17:46.177982,Akkor szerintem közben lehet lenni.,Then I think you can be in the meantime.,contemplation,neutral,neutral
+1900-01-01 00:17:46.276982,1900-01-01 00:17:47.276982,"Várj, várj itt, én már közben lézek.","Wait, wait here, I'm already on my way.",impatience,neutral,mild
+1900-01-01 00:17:47.377982,1900-01-01 00:17:48.377982,Jó.,Good.,acceptance,happiness,mild
+1900-01-01 00:17:48.477982,1900-01-01 00:17:49.477982,Még elhúzom az egyiket.,I'll drag one of them out a bit more.,determination,neutral,mild
+1900-01-01 00:17:49.576982,1900-01-01 00:17:50.576982,"Várj, várj, várj még.","Wait, wait, wait more.",impatience,anger,moderate
+1900-01-01 00:17:50.677982,1900-01-01 00:17:51.677982,Jó.,Good.,acceptance,happiness,mild
+1900-01-01 00:17:51.776982,1900-01-01 00:17:52.776982,"Akkor csináljuk úgy, mintha most sejtünk.",Then let's pretend as if we are guessing now.,anticipation,surprise,mild
+1900-01-01 00:17:52.877982,1900-01-01 00:17:53.877982,De biztos van el?,But is there really?,doubt,fear,mild
+1900-01-01 00:17:53.977982,1900-01-01 00:17:54.977982,"Most vettünk ki a kocsit, ugye?","We just took out the car, right?",uncertainty,neutral,mild
+1900-01-01 00:17:55.076982,1900-01-01 00:17:56.076982,"Na jó, biztos?","Well, are you sure?",doubt,surprise,mild
+1900-01-01 00:17:56.177982,1900-01-01 00:17:57.177982,Majd ide visszatesszük.,We'll put it back here later.,expectation,neutral,neutral
+1900-01-01 00:17:57.276982,1900-01-01 00:17:58.276982,"Megjelöljük a helyét, hogy itt volt.","We will mark its place, that it was here.",reverence,sadness,mild
+1900-01-01 00:17:58.377982,1900-01-01 00:17:59.377982,"Na már meg van jelölve, látom.","Well, it's already marked, I see.",recognition,neutral,neutral
+1900-01-01 00:17:59.477982,1900-01-01 00:18:00.477982,Nincsen.,There isn't any.,indifference,neutral,neutral
+1900-01-01 00:18:00.576982,1900-01-01 00:18:02.576982,"Ugyanúgy, mint a többi lábnyom is.",Just like the other footprints too.,indifference,neutral,neutral
+1900-01-01 00:18:01.955986,1900-01-01 00:18:04.455986,Szeretnénk most filmes hasonlattal élni.,We would now like to use a movie analogy.,curiosity,neutral,neutral
+1900-01-01 00:18:04.555986,1900-01-01 00:18:06.655986,"Hát amikor a Terminátor megérkezik a jövőből,","Well, when the Terminator arrives from the future,",anticipation,surprise,mild
+1900-01-01 00:18:06.755986,1900-01-01 00:18:08.155986,neki is rögtön jármű kell.,he/she also immediately needs a vehicle.,impatience,anger,mild
+1900-01-01 00:18:08.255986,1900-01-01 00:18:09.855986,"Hát mi is megérkeztünk a szánkópályára,","Well, we have also arrived at the sledding track,",arrival,neutral,neutral
+1900-01-01 00:18:09.955986,1900-01-01 00:18:11.055986,nekünk is jármű kellett.,We also needed a vehicle.,need,neutral,neutral
+1900-01-01 00:18:11.155986,1900-01-01 00:18:13.655986,"Hát a legkézenfekvőbb az volt, hogy ott volt két szabad jármű,","Well, the most obvious thing was that there were two free vehicles there,",pragmatism,neutral,neutral
+1900-01-01 00:18:13.755986,1900-01-01 00:18:15.755986,"hát elvisszük, majd visszavisszük.","well, we'll take it, then we'll bring it back.",resignation,neutral,neutral
+1900-01-01 00:18:15.855986,1900-01-01 00:18:16.355986,Menjünk!,Let's go!,eagerness,happiness,moderate
+1900-01-01 00:18:16.455986,1900-01-01 00:18:17.055986,Na menjünk!,Let's go!,readiness,happiness,mild
+1900-01-01 00:18:17.155986,1900-01-01 00:18:17.955986,Húzzak addig!,Should I keep pulling until then?,impatience,anger,mild
+1900-01-01 00:18:18.055986,1900-01-01 00:18:19.355986,"Hát nem a kezed el, te mit akarnál?","Well, isn't it your hand, what would you want?",confusion,surprise,mild
+1900-01-01 00:18:19.455986,1900-01-01 00:18:20.355986,Húzzál!,Get lost!,dismissal,anger,moderate
+1900-01-01 00:18:20.455986,1900-01-01 00:18:21.355986,Húzzál!,Get lost!,dismissal,anger,moderate
+1900-01-01 00:18:21.455986,1900-01-01 00:18:23.855986,"Hát add akkor oda a gyeplőt, hát ne viccelj, már ezt fogod.","Well then give over the reins, come on, don't joke, you're already holding it.",impatience,anger,moderate
+1900-01-01 00:18:24.055986,1900-01-01 00:18:24.754986,Na húzzál!,Get lost!,dismissal,anger,moderate
+1900-01-01 00:18:24.855986,1900-01-01 00:18:25.754986,Jajj!,Jajj!,amusement,happiness,mild
+1900-01-01 00:18:25.855986,1900-01-01 00:18:26.555986,Benyerítse?,Should he/she/it bray?,confusion,surprise,mild
+1900-01-01 00:18:26.655986,1900-01-01 00:18:27.455986,Benyerít!,He/She/It neighs!,exclamation,surprise,mild
+1900-01-01 00:18:27.555986,1900-01-01 00:18:30.254986,"Jajj, de jó!","Oh, how good!",excitement,happiness,intense
+1900-01-01 00:18:30.355986,1900-01-01 00:18:31.254986,Juhu!,Yay!,excitement,happiness,intense
+1900-01-01 00:18:33.555986,1900-01-01 00:18:36.054986,"Minden rossz, mostanában, amit én kitalálok.",Everything is bad lately that I come up with.,self-doubt,sadness,moderate
+1900-01-01 00:18:36.155986,1900-01-01 00:18:39.455986,"Nem, Szabi, nem, nem rossz, csak nem értem ezt a fejérvár dolgot.","No, Szabi, no, it's not bad, I just don't understand this Fejérvár thing.",confusion,neutral,mild
+1900-01-01 00:18:39.554986,1900-01-01 00:18:41.754986,"Egy-kettő, meg mindig az utolsó pillanatban kell,","One-two, and it always has to be at the last minute,",frustration,anger,moderate
+1900-01-01 00:18:41.855986,1900-01-01 00:18:42.955986,"meg tudjak mindent, és most lemenjünk,","they know everything, and now let's go down,",resignation,neutral,mild
+1900-01-01 00:18:43.054986,1900-01-01 00:18:45.155986,"és egy több sz...kás lesz, meg egy ház, akkor mi van?","and if there will be a multi-ap...artment, and a house, then what?",confusion,surprise,mild
+1900-01-01 00:18:45.254986,1900-01-01 00:18:46.855986,Te jöttél feleslegesen?,Did you come unnecessarily?,accusation,anger,mild
+1900-01-01 00:18:46.955986,1900-01-01 00:18:48.054986,Hát milyen feleslegesen?,"Well, how unnecessarily?",confusion,surprise,mild
+1900-01-01 00:18:48.155986,1900-01-01 00:18:49.855986,"Edzésem van, velem lehetsz egész nap,","I have training, you can be with me all day,",invitation,happiness,mild
+1900-01-01 00:18:49.955986,1900-01-01 00:18:50.855986,ebben most mi a felesleges?,What is unnecessary in this now?,confusion,neutral,mild
+1900-01-01 00:18:50.855986,1900-01-01 00:18:53.554986,"És közben összekötjük azzal, hogy megnézzünk egy házat.","And in the meantime, we combine it with looking at a house.",planning,neutral,neutral
+1900-01-01 00:18:53.655986,1900-01-01 00:18:55.554986,"Most mondod, hogy edzésed van, mertsed van,","Now you say you have training, because you have an excuse,",suspicion,anger,mild
+1900-01-01 00:18:55.655986,1900-01-01 00:18:57.254986,akkor hogy leszek venni egész nap?,so how will I be able to buy all day?,confusion,fear,mild
+1900-01-01 00:18:57.355986,1900-01-01 00:18:58.754986,Magyarul most én megyek a sokkal.,"In Hungarian, now I am going with the many.",determination,neutral,mild
+1900-01-01 00:18:58.855986,1900-01-01 00:19:00.554986,"Elírtad célját, mert ha több nap a lehetőség szól,","You mistyped its purpose, because if the opportunity is for several days,",confusion,neutral,mild
+1900-01-01 00:19:00.655986,1900-01-01 00:19:01.855986,"akkor biztos valami kibugott találhatom,","then I must have found something that bugged out,",confusion,surprise,mild
+1900-01-01 00:19:01.955986,1900-01-01 00:19:02.855986,"mondod, hogy ne kell levenni.",you say that it doesn't have to be taken off.,reassurance,neutral,mild
+1900-01-01 00:19:02.955986,1900-01-01 00:19:05.054986,"Jobb túl esni rajtam, és ráhagyni a dolgokat,","It's better to get over me and leave things as they are,",resignation,sadness,moderate
+1900-01-01 00:19:05.155986,1900-01-01 00:19:07.255986,"vagy mondja, hagyj éjjel bele magát, és akkor én megyek velem.","or say, let yourself in at night, and then I'll go with me.",confusion,neutral,mild
+1900-01-01 00:19:07.355986,1900-01-01 00:19:08.755986,"Jó, akkor lesz kutya.","Okay, then there will be a dog.",acceptance,happiness,mild
+1900-01-01 00:19:09.755986,1900-01-01 00:19:13.455986,"Hát az majd az egy másik kérdés, na, na, na, na.","Well, that's another question, na, na, na, na.",deflection,neutral,neutral
+1900-01-01 00:19:13.554986,1900-01-01 00:19:14.855986,"Családi ház, akkor kutya.","Family house, then dog.",expectation,neutral,neutral
+1900-01-01 00:19:15.855986,1900-01-01 00:19:16.955986,Bence kutya.,I think it's a dog.,certainty,neutral,neutral
+1900-01-01 00:19:17.054986,1900-01-01 00:19:19.154986,"Majd megbeszéljük ezt még, jó? Majd azt meg...","We'll talk about this later, okay? And then that...",postponement,neutral,mild
+1900-01-01 00:19:19.255986,1900-01-01 00:19:20.154986,Bence kutya?,Is Bence a dog?,curiosity,neutral,mild
+1900-01-01 00:19:20.255986,1900-01-01 00:19:20.855986,Bence.,Bence.,neutrality,neutral,neutral
+1900-01-01 00:19:20.955986,1900-01-01 00:19:21.855986,Szó se lehet róla.,No way. / It's out of the question.,rejection,anger,moderate
+1900-01-01 00:19:21.955986,1900-01-01 00:19:22.654986,Kutya a bentre van.,The dog is inside.,calm,neutral,neutral
+1900-01-01 00:19:22.755986,1900-01-01 00:19:24.654986,"Nem, egy kutya nem való a házban.","No, a dog does not belong in the house.",disapproval,disgust,moderate
+1900-01-01 00:19:24.755986,1900-01-01 00:19:25.654986,Kutya a családtag.,The dog is a family member.,affection,happiness,mild
+1900-01-01 00:19:25.755986,1900-01-01 00:19:28.554986,"Nem elég, hogy van két gyerekem, még legyen egy kutyám is.","It's not enough that I have two children, I should have a dog as well.",resentment,anger,moderate
+1900-01-01 00:19:28.654986,1900-01-01 00:19:30.154986,De miért olyan messze szól idő alól?,But why does it sound so far away from under time?,confusion,sadness,moderate
+1900-01-01 00:19:30.255986,1900-01-01 00:19:32.355986,"Vesz rának veleteket mind a kettőt, amiket állunk.","He will buy both of you, the ones we are standing with.",uncertainty,neutral,mild
+1900-01-01 00:19:33.755986,1900-01-01 00:19:35.255986,"Na jó, erre majd még máskor visszatérünk,","Alright, we'll get back to this another time,",postponement,neutral,neutral
+1900-01-01 00:19:35.355986,1900-01-01 00:19:39.054986,"most koncentráljunk arra, hogy megnézzük ezt a családi házat,","now let's focus on looking at this family house,",focus,neutral,neutral
+1900-01-01 00:19:39.154986,1900-01-01 00:19:41.955986,"gondolkodjunk ebben, hogy mi lenne, ha leköltöznénk.",let's think about what it would be like if we moved down.,contemplation,neutral,mild
+1900-01-01 00:19:43.955986,1900-01-01 00:19:45.455986,"Látom, nagyon nem tetszik ez az ötlet.","I see, you really don't like this idea.",disapproval,disgust,moderate
+1900-01-01 00:19:45.554986,1900-01-01 00:19:46.955986,"Nem, én nem szeretnék leköltözni.","No, I don't want to move down.",reluctance,sadness,mild
+1900-01-01 00:19:47.054986,1900-01-01 00:19:48.355986,"Már gondoljuk, jó?","We're already thinking about it, okay?",expectation,neutral,mild
+1900-01-01 00:19:48.455986,1900-01-01 00:19:52.355986,"Megígérem, megbeszéljük, fölírjuk majd az érveket, ellenérveket,","I promise, we will discuss it, we will write down the arguments and counterarguments,",reassurance,happiness,mild
+1900-01-01 00:19:52.455986,1900-01-01 00:19:53.955986,"és akkor eldöntjük, jó?","and then we'll decide, okay?",expectation,neutral,mild
+1900-01-01 00:19:54.054986,1900-01-01 00:19:55.755986,"Jó, hosszú lesz az én oszlopomba, az biztos.","Okay, my column will be long, that's for sure.",resignation,neutral,mild
+1900-01-01 00:19:55.855986,1900-01-01 00:19:58.455986,"Na ne félj tőlem, én is tudok érválni a csémt.","Don't be afraid of me, I can also defend my honor.",reassurance,neutral,mild
+1900-01-01 00:20:00.955986,1900-01-01 00:20:02.455986,Hogy csalszol ilyen jó formában maga?,How do you manage to stay in such good shape?,admiration,happiness,mild
+1900-01-01 00:20:02.554986,1900-01-01 00:20:03.255986,Hát így.,"Well, like this.",resignation,neutral,neutral
+1900-01-01 00:20:03.355986,1900-01-01 00:20:04.255986,Máshoz én is azt gondolom.,I think the same about someone else too.,agreement,neutral,neutral
+1900-01-01 00:20:04.355986,1900-01-01 00:20:05.054986,Eszel mindent?,Do you eat everything?,curiosity,neutral,neutral
+1900-01-01 00:20:05.154986,1900-01-01 00:20:06.054986,Én mindent.,"Me, everything.",resignation,sadness,mild
+1900-01-01 00:20:09.154986,1900-01-01 00:20:10.755986,"Meg olyanokat csinálni, amiket el sem tudsz képzelni,","And to do things that you can't even imagine,",curiosity,surprise,mild
+1900-01-01 00:20:10.854986,1900-01-01 00:20:14.055986,"hanem szépen lassan sételni, nem brutálisakat futni,","but to walk slowly and nicely, not to run brutally,",preference,neutral,mild
+1900-01-01 00:20:14.154986,1900-01-01 00:20:16.455986,"és folyamatosan a saját hatáidat feszegedtük,","and we were constantly pushing your own limits,",challenge,neutral,moderate
+1900-01-01 00:20:16.555986,1900-01-01 00:20:17.755986,legalábbis nálam így volt.,at least that's how it was for me.,reminiscence,neutral,neutral
+1900-01-01 00:20:17.854986,1900-01-01 00:20:19.354986,"De ti mikor szoktátok, vagy hogy szoktátok enni?","But when do you usually eat, or how do you usually eat?",curiosity,neutral,neutral
+1900-01-01 00:20:19.455986,1900-01-01 00:20:21.354986,"Rendszertelenül, ez az első nap probléma.","Irregularly, this is a first day problem.",resignation,neutral,mild
+1900-01-01 00:20:21.455986,1900-01-01 00:20:23.755986,"Valamikor tudom, nincsenek pörköltet reggel vizet.","Sometimes I know, there is no stew, water in the morning.",resignation,sadness,mild
+1900-01-01 00:20:23.854986,1900-01-01 00:20:24.854986,Én is.,Me too.,agreement,neutral,neutral
+1900-01-01 00:20:24.955986,1900-01-01 00:20:28.354986,"Valamikor egész nap nem eszik,","Sometimes he doesn't eat all day,",concern,sadness,mild
+1900-01-01 00:20:28.455986,1900-01-01 00:20:31.654986,"és utána éjszaka, amik talál, a hűtőből mindent kihakol,","and then at night, whatever she finds, she takes everything out of the fridge,",compulsion,neutral,mild
+1900-01-01 00:20:31.755986,1900-01-01 00:20:32.755986,és akkor minden.,and then everything.,resignation,sadness,mild
+1900-01-01 00:20:32.854986,1900-01-01 00:20:34.555986,"Most már nagyon-nagyon elgondolkodható,","Now it's really, really thought-provoking,",contemplation,neutral,moderate
+1900-01-01 00:20:34.654986,1900-01-01 00:20:36.755986,"hogy átalakítom magam, le kell fogynom.","that I transform myself, I have to lose weight.",determination,neutral,moderate
+1900-01-01 00:20:36.854986,1900-01-01 00:20:37.755986,A legfontosabb...,The most important...,anticipation,neutral,neutral
+1900-01-01 00:20:37.854986,1900-01-01 00:20:38.555986,"Na, mondjad!","Well, say it!",impatience,anger,mild
+1900-01-01 00:20:38.654986,1900-01-01 00:20:40.154986,"... hogy ne az vagy, hogy egyszer elmész táncolni,","... so that you are not the kind of person who just goes dancing once,",expectation,neutral,mild
+1900-01-01 00:20:40.255986,1900-01-01 00:20:41.755986,"meg egyszer elmész egy jegyzőterembe,","and once you go to a notary's office,",anticipation,neutral,mild
+1900-01-01 00:20:41.854986,1900-01-01 00:20:43.154986,"és akkor nagy volt a lendület,","and then there was great momentum,",enthusiasm,happiness,moderate
+1900-01-01 00:20:43.255986,1900-01-01 00:20:44.654986,"hanem fogd meg a hegyi naptáradat,","but take your mountain calendar,",instruction,neutral,neutral
+1900-01-01 00:20:44.755986,1900-01-01 00:20:46.755986,"és minden héten, akár ha törik haza,","and every week, even if they break home,",resignation,sadness,mild
+1900-01-01 00:20:46.854986,1900-01-01 00:20:48.354986,akkor pakolj be három alkalmat erre.,then pack three occasions for this.,instruction,neutral,neutral
+1900-01-01 00:20:48.455986,1900-01-01 00:20:48.955986,Három?,Three?,confusion,surprise,mild
+1900-01-01 00:20:49.055986,1900-01-01 00:20:50.555986,De miért ön veszélyeztek ki?,But why did you endanger yourself?,confusion,surprise,moderate
+1900-01-01 00:20:50.654986,1900-01-01 00:20:52.255986,"Egy olyan embernek mondtad, aki ha haza,","You said it to a person who, if home,",confusion,neutral,mild
+1900-01-01 00:20:52.354986,1900-01-01 00:20:53.854986,"a tovább nem tud lepni a panyházadott helyje előtt,","he cannot move forward before the designated place of the pawnhouse,",frustration,sadness,mild
+1900-01-01 00:20:53.854986,1900-01-01 00:20:54.955986,"ahová megyünk, akkor nem lehet.","where we are going, then it is not possible.",resignation,sadness,mild
+1900-01-01 00:20:55.055986,1900-01-01 00:20:56.055986,"Az a lehet, hogy mennék körkörözni,","It could be that I would go spinning around,",contemplation,neutral,mild
+1900-01-01 00:20:56.154986,1900-01-01 00:20:57.755986,"de volt már a precizens, hogy haza megyünk,","but there was already the precision that we are going home,",resignation,sadness,mild
+1900-01-01 00:20:57.854986,1900-01-01 00:20:58.955986,mert nem volt helyékbe.,because there was no place for them.,exclusion,sadness,mild
+1900-01-01 00:20:59.055986,1900-01-01 00:21:00.654986,"Meg ő annyira lúszta, hogy nem gyalogolt.",And she is so lazy that she didn't walk.,judgment,disgust,moderate
+1900-01-01 00:21:00.755986,1900-01-01 00:21:02.055986,Annyira nem vagyok drágám.,I'm really not your darling.,rejection,disgust,moderate
+1900-01-01 00:21:02.154986,1900-01-01 00:21:04.455986,Mikor volt annyi lettek olyan drágáim a közében?,When did I have so many dear ones around me?,nostalgia,sadness,mild
+1900-01-01 00:21:04.555986,1900-01-01 00:21:06.255986,És egy edzőterembe sem menj be egyedül.,And don't go into a gym alone either.,concern,fear,mild
+1900-01-01 00:21:06.354986,1900-01-01 00:21:06.854986,"Nem, mi?","No, what?",confusion,surprise,mild
+1900-01-01 00:21:06.955986,1900-01-01 00:21:07.654986,Személyedzőbe.,To a personal trainer.,determination,neutral,neutral
+1900-01-01 00:21:07.755986,1900-01-01 00:21:08.955986,"Na, bocsáss, megyek vincére.","Well, excuse me, I'm going to Vince.",apology,neutral,mild
+1900-01-01 00:21:09.055986,1900-01-01 00:21:09.854986,Bocsáss ki.,Forgive me.,remorse,sadness,moderate
+1900-01-01 00:21:09.955986,1900-01-01 00:21:11.255986,"Ó, te, ennyi a kitartás.","Oh, you, that's all the perseverance.",disappointment,sadness,mild
+1900-01-01 00:21:11.354986,1900-01-01 00:21:12.255986,"Nem, nem, nem.","No, no, no.",rejection,anger,moderate
+1900-01-01 00:21:12.255986,1900-01-01 00:21:14.154986,"Amikor már rá van olvasva, tudod a történet,","When it has already been read to you, you know the story,",familiarity,neutral,neutral
+1900-01-01 00:21:14.255986,1900-01-01 00:21:15.854986,akkor már inkább lelép.,then he'd rather just leave.,resignation,sadness,mild
+1900-01-01 00:21:18.654986,1900-01-01 00:21:19.654986,Az valami test.,That's some kind of body.,curiosity,neutral,neutral
+1900-01-01 00:21:19.755986,1900-01-01 00:21:20.555986,Mi?,Me?,confusion,surprise,mild
+1900-01-01 00:21:20.654986,1900-01-01 00:21:24.154986,"Vagy valami csavar, bármi fénycsavarhoz.","Or some screw, anything for a lightbulb.",request,neutral,neutral
+1900-01-01 00:21:24.255986,1900-01-01 00:21:24.955986,Tényleg?,Really?,skepticism,surprise,mild
+1900-01-01 00:21:25.055986,1900-01-01 00:21:25.654986,Komoly?,Seriously?,skepticism,surprise,mild
+1900-01-01 00:21:25.755986,1900-01-01 00:21:26.654986,"Jó, akkor ide.","Okay, then here.",acceptance,neutral,neutral
+1900-01-01 00:21:26.755986,1900-01-01 00:21:27.654986,Ha te mondod.,If you say so.,resignation,neutral,mild
+1900-01-01 00:21:27.755986,1900-01-01 00:21:28.654986,"Na, akkor beindítom a kocsit.","Well, then I'll start the car.",readiness,neutral,neutral
+1900-01-01 00:21:28.755986,1900-01-01 00:21:30.654986,"Megy egy pár percig, aztán beindíthatod.","It runs for a few minutes, then you can start it.",expectation,neutral,neutral
+1900-01-01 00:21:30.755986,1900-01-01 00:21:33.154986,"Jól van, én odébb megyek, ha esetleg felrobbantam, vagy ilyesmi.","Alright, I'll move away, in case I explode or something like that.",apprehension,fear,mild
+1900-01-01 00:21:33.255986,1900-01-01 00:21:34.654986,Mit csináljak vele? Indítsam be?,What should I do with it? Should I start it?,uncertainty,fear,mild
+1900-01-01 00:21:37.255986,1900-01-01 00:21:38.654986,És ebből most tudod a történet?,"And from this, do you now know the story?",curiosity,neutral,mild
+1900-01-01 00:21:38.755986,1900-01-01 00:21:39.654986,Tényleg?,Really?,skepticism,surprise,mild
+1900-01-01 00:21:39.755986,1900-01-01 00:21:40.654986,Beülhetsz.,You can sit in.,permission,neutral,neutral
+1900-01-01 00:21:42.654986,1900-01-01 00:21:43.654986,"De, tényleg?","But, really?",skepticism,surprise,mild
+1900-01-01 00:21:43.755986,1900-01-01 00:21:45.154986,Nem robban fel semmi.,Nothing is exploding.,reassurance,neutral,neutral
+1900-01-01 00:21:45.255986,1900-01-01 00:21:47.154986,Nem fogja megadni magát.,He/She will not surrender.,determination,neutral,moderate
+1900-01-01 00:21:47.255986,1900-01-01 00:21:48.154986,Tudni?,To know?,curiosity,neutral,mild
+1900-01-01 00:21:48.255986,1900-01-01 00:21:49.154986,"Max, az enyém.","Max, it's mine.",possessiveness,anger,mild
+1900-01-01 00:21:49.255986,1900-01-01 00:21:50.154986,"Nyugodj fel, bár...","Calm down, though...",reassurance,neutral,mild
+1900-01-01 00:21:50.255986,1900-01-01 00:21:51.654986,"Igen, igen, igen, igen.","Yes, yes, yes, yes.",enthusiasm,happiness,moderate
+1900-01-01 00:21:55.654986,1900-01-01 00:21:56.654986,Tessék!,Here you go!,offering,neutral,neutral
+1900-01-01 00:21:56.755986,1900-01-01 00:21:57.654986,"Jaj, de jó!","Oh, how good!",excitement,happiness,intense
+1900-01-01 00:21:58.654986,1900-01-01 00:22:00.154986,"Jaj, de jó!","Oh, how good!",delight,happiness,intense
+1900-01-01 00:22:00.255986,1900-01-01 00:22:01.154986,"Hát, egy angyor vettem olyan.","Well, I bought one like that cheaper.",indifference,neutral,neutral
+1900-01-01 00:22:01.255986,1900-01-01 00:22:02.154986,Látod?,Do you see?,curiosity,neutral,mild
+1900-01-01 00:22:02.255986,1900-01-01 00:22:03.154986,"Köszönöm, köszönöm!","Thank you, thank you!",gratitude,happiness,moderate
+1900-01-01 00:22:03.255986,1900-01-01 00:22:05.154986,"Abszolút megelégedésemre ezt szolgált az,","To my absolute satisfaction, this served that purpose,",satisfaction,happiness,moderate
+1900-01-01 00:22:05.255986,1900-01-01 00:22:06.654986,"amit a Jossi művelt az autóban, mert olyan jó,","what Jossi did in the car, because it's so good,",admiration,happiness,mild
+1900-01-01 00:22:06.755986,1900-01-01 00:22:08.654986,"amikor egy férfi a helyzet magaslatán ránálkedik, nem?","when a man rises to the occasion, right?",expectation,neutral,mild
+1900-01-01 00:22:08.654986,1900-01-01 00:22:11.555986,"És ott áll veled egy gyengenő, aki éppen sír az autója miatt,","And there stands with you a weak woman, who is currently crying because of her car,",distress,sadness,moderate
+1900-01-01 00:22:11.654986,1900-01-01 00:22:13.555986,"és na majd én jövök, mint hőslovag, és megoldom.","Well, then I'll come as a heroic knight and solve it.",confidence,happiness,moderate
+1900-01-01 00:22:13.654986,1900-01-01 00:22:14.555986,És meg is oldotta.,And he solved it too.,satisfaction,happiness,mild
+1900-01-01 00:22:15.555986,1900-01-01 00:22:16.555986,Tessék!,Here you go!,offering,neutral,neutral
+1900-01-01 00:22:17.055986,1900-01-01 00:22:18.055986,"Jaj, de jó!","Oh, how good!",excitement,happiness,intense
+1900-01-01 00:22:18.155986,1900-01-01 00:22:19.555986,Akkor most már meg tudjuk beszélni a témákat nyugodtan.,So now we can discuss the topics calmly.,relief,happiness,mild
+1900-01-01 00:22:19.655986,1900-01-01 00:22:21.055986,Meg tudunk beszélni a holnapi témákat.,We can discuss tomorrow's topics.,readiness,neutral,neutral
+1900-01-01 00:22:21.155986,1900-01-01 00:22:22.555986,Beugratunk itt egy kávézóba? Jó lesz ez neked?,Shall we pop into a café here? Will this be good for you?,consideration,neutral,mild
+1900-01-01 00:22:22.655986,1900-01-01 00:22:24.055986,"Állj be a kocsidan, aztán megyünk.","Get in your car, then we'll go.",expectation,neutral,neutral
+1900-01-01 00:22:24.155986,1900-01-01 00:22:25.055986,"Oké, jó, jó!","Okay, good, good!",acceptance,happiness,mild
+1900-01-01 00:22:25.155986,1900-01-01 00:22:27.055986,"De most, majd csukd le ezt, jó?","But now, then close this, okay?",request,neutral,neutral
+1900-01-01 00:22:27.155986,1900-01-01 00:22:28.555986,Meg valamit csinálj vele!,And do something with it!,impatience,anger,moderate
+1900-01-01 00:22:37.055986,1900-01-01 00:22:38.055986,"Nem lehet, hogy még egy pirosat maradjon?",Is it possible for one more red one to remain?,hope,happiness,mild
+1900-01-01 00:22:38.055986,1900-01-01 00:22:40.955986,Miért? Mégis olyan sokáig tart egyébként egy piros.,"Why? Anyway, a red light lasts so long.",impatience,anger,mild
+1900-01-01 00:22:41.055986,1900-01-01 00:22:42.955986,"Hát de miért? Láttad már Budapesten bikinibe csajt,","But why? Have you ever seen a girl in a bikini in Budapest,",curiosity,surprise,mild
+1900-01-01 00:22:43.055986,1900-01-01 00:22:43.955986,hogy áll veled szemben?,how does he/she stand towards you?,curiosity,neutral,mild
+1900-01-01 00:22:44.055986,1900-01-01 00:22:44.455986,Hol?,Hol?,confusion,surprise,mild
+1900-01-01 00:22:44.555986,1900-01-01 00:22:45.455986,Ott!,Ott!,surprise,surprise,mild
+1900-01-01 00:22:45.555986,1900-01-01 00:22:47.455986,"Jaj, láttam! Valami fog a kezébe, nem?","Oh, I saw it! He's holding something in his hand, isn't he?",curiosity,surprise,moderate
+1900-01-01 00:22:47.555986,1900-01-01 00:22:49.455986,"Úgy állt be, mint aki kifutóra készülne.",She stood as if she were preparing for the runway.,confidence,happiness,mild
+1900-01-01 00:22:49.555986,1900-01-01 00:22:50.955986,"Nem tudom, én nem a kezét néztem.","I don't know, I wasn't looking at his hand.",indifference,neutral,neutral
+1900-01-01 00:22:51.055986,1900-01-01 00:22:51.955986,"Hát, mit néztél?","Well, what did you watch?",curiosity,neutral,mild
+1900-01-01 00:22:52.055986,1900-01-01 00:22:52.955986,"Hát innen nem látom, csak hogy...","Well, I can't see from here, just that...",uncertainty,neutral,mild
+1900-01-01 00:22:53.055986,1900-01-01 00:22:53.955986,Akkor mit néztél?,So what did you watch?,curiosity,neutral,mild
+1900-01-01 00:22:54.055986,1900-01-01 00:22:55.955986,"Hát furcsa volt, hogy úgy állok itt a pirosnál,","Well, it was strange that I was standing here at the red light like this,",strangeness,surprise,mild
+1900-01-01 00:22:56.055986,1900-01-01 00:22:57.955986,és szembe egy csaj bikinivel.,and opposite a girl in a bikini.,curiosity,surprise,mild
+1900-01-01 00:22:58.055986,1900-01-01 00:23:00.955986,Hát és két kávé van a kezébe. Elindulhatunk azt a dalt?,"Well, and he has two coffees in his hand. Can we start that song?",curiosity,neutral,mild
+1900-01-01 00:23:00.955986,1900-01-01 00:23:01.854986,Lehetünk.,We can be.,acceptance,neutral,neutral
+1900-01-01 00:23:01.955986,1900-01-01 00:23:04.854986,"Csak azért gyerekünkre is figyelj oda, légy szíves, jó?","Just please pay attention to our child as well, okay?",concern,fear,mild
+1900-01-01 00:23:06.955986,1900-01-01 00:23:07.854986,Szerintem menő.,I think it's cool.,admiration,happiness,mild
+1900-01-01 00:23:07.955986,1900-01-01 00:23:09.854986,Meg akartam mutatni a tetfójád biztos.,I wanted to show your head lice for sure.,embarrassment,disgust,mild
+1900-01-01 00:23:09.955986,1900-01-01 00:23:10.854986,Menő volt?,Was it cool?,curiosity,neutral,mild
+1900-01-01 00:23:10.955986,1900-01-01 00:23:11.854986,Aha.,Aha.,realization,surprise,mild
+1900-01-01 00:23:11.955986,1900-01-01 00:23:12.854986,Miért nem?,Why not?,confusion,surprise,mild
+1900-01-01 00:23:12.955986,1900-01-01 00:23:13.854986,Nem tudom.,I don't know.,uncertainty,neutral,neutral
+1900-01-01 00:23:13.955986,1900-01-01 00:23:15.854986,"Most én simán kéne ezzel mondom, hogy bikinibe itt végig csajtál.",Now I could just say with this that you strutted around here in a bikini.,teasing,happiness,mild
+1900-01-01 00:23:15.955986,1900-01-01 00:23:17.854986,"Azért, mert itt nem ismert senki.",Because no one knew me here.,isolation,sadness,moderate
+1900-01-01 00:23:17.955986,1900-01-01 00:23:18.854986,Hol van a bikinivel?,Where is she with the bikini?,curiosity,neutral,mild
+1900-01-01 00:23:18.955986,1900-01-01 00:23:19.854986,"Jó, azért nem.","Well, not really.",reluctance,neutral,mild
+1900-01-01 00:23:19.955986,1900-01-01 00:23:20.854986,De miért?,But why?,confusion,surprise,mild
+1900-01-01 00:23:20.955986,1900-01-01 00:23:22.854986,"Hát, mert lecsapnak a kezetről.","Well, because they'll slap your hand away.",apprehension,fear,mild
+1900-01-01 00:23:22.955986,1900-01-01 00:23:24.854986,Vállalom ezt a kockázatot.,I take this risk.,determination,happiness,moderate
+1900-01-01 00:23:24.955986,1900-01-01 00:23:26.854986,"Jaj, de nagy a szád, úristen.","Oh, you have such a big mouth, oh my god.",annoyance,anger,moderate
+1900-01-01 00:23:26.955986,1900-01-01 00:23:27.854986,Tényleg.,Really.,skepticism,surprise,mild
+1900-01-01 00:23:27.854986,1900-01-01 00:23:31.754986,"Ugyan olyan áron van egyébként ez a márka, mint mondjuk otthon?",Is this brand actually the same price as at home?,curiosity,neutral,mild
+1900-01-01 00:23:31.854986,1900-01-01 00:23:33.754986,Nem. Itt Amerikában minden olcsó.,"No. Here in America, everything is cheap.",assurance,neutral,neutral
+1900-01-01 00:23:33.854986,1900-01-01 00:23:34.754986,Tényleg?,Really?,skepticism,surprise,mild
+1900-01-01 00:23:34.854986,1900-01-01 00:23:35.754986,Minden.,Everything.,resignation,sadness,mild
+1900-01-01 00:23:35.854986,1900-01-01 00:23:38.754986,"De azért, mert más az adózási rendszer, valamint más az átfa tartomány.","But that's because the tax system is different, as well as the VAT range.",explanation,neutral,neutral
+1900-01-01 00:23:38.854986,1900-01-01 00:23:39.754986,De jó.,How nice.,appreciation,happiness,mild
+1900-01-01 00:23:39.854986,1900-01-01 00:23:41.754986,Melyemében 6% az átfa.,"In her core, the cross-section is 6%.",detachment,neutral,neutral
+1900-01-01 00:23:41.854986,1900-01-01 00:23:43.754986,Szembe a 27-e Magyarországon.,Facing the 27th in Hungary.,apprehension,fear,mild
+1900-01-01 00:23:43.854986,1900-01-01 00:23:44.754986,Tényleg.,Really.,skepticism,surprise,mild
+1900-01-01 00:23:44.854986,1900-01-01 00:23:45.754986,"Nem tudom, hogy ez mondja neked valamit.",I don't know if this says anything to you.,uncertainty,neutral,mild
+1900-01-01 00:23:45.854986,1900-01-01 00:23:46.754986,"Mond, igen.","Say it, yes.",expectation,neutral,neutral
+1900-01-01 00:23:46.854986,1900-01-01 00:23:49.754986,"Menjünk már át a túloldalot, látok jó üzleteket.","Let's go over to the other side already, I see good shops.",eagerness,happiness,moderate
+1900-01-01 00:23:49.854986,1900-01-01 00:23:50.754986,"Gyere, itt menjünk át.","Come, let's cross here.",encouragement,neutral,mild
+1900-01-01 00:23:50.854986,1900-01-01 00:23:52.754986,"És ha egy kicsivel tovább menjünk és ott megyünk át, az nem jó?","And if we go a little further and cross there, isn't that good?",uncertainty,fear,mild
+1900-01-01 00:23:52.754986,1900-01-01 00:23:54.655986,De ide vissza fog velem jönni?,But will he/she come back here with me?,uncertainty,fear,moderate
+1900-01-01 00:23:54.754986,1900-01-01 00:23:57.655986,"Én olyan üzletbe szeretnék bemenni, ami otthon nincsen.",I would like to go into a store that we don't have at home.,curiosity,neutral,mild
+1900-01-01 00:23:57.754986,1900-01-01 00:24:00.655986,Hát itt azért lényegesen sok jelződ lesz.,"Well, here you will have significantly more indicators.",expectation,neutral,mild
+1900-01-01 00:24:00.754986,1900-01-01 00:24:01.655986,Na olyanba vigyél el.,"Well, take me to a place like that.",desire,happiness,mild
+1900-01-01 00:24:01.754986,1900-01-01 00:24:03.655986,"Életem, tudod mennyi időnk van még?","My love, do you know how much time we have left?",uncertainty,fear,mild
+1900-01-01 00:24:03.754986,1900-01-01 00:24:05.655986,"Jó, minden elmondod, és a végén majd nem fogunk sokat.","Okay, you tell everything, and in the end we won't catch much.",resignation,sadness,mild
+1900-01-01 00:24:05.754986,1900-01-01 00:24:07.655986,"Egy olyan 30 aktív, meg egy 10 rossz időnk van még.",We still have about 30 active and about 10 bad times left.,resignation,sadness,mild
+1900-01-01 00:24:07.754986,1900-01-01 00:24:09.655986,Itt Melyemében.,Here in Melyem.,neutrality,neutral,neutral
+1900-01-01 00:24:09.754986,1900-01-01 00:24:11.655986,"Jó, de akkor is be szeretnék menni.","Okay, but I still want to go in.",determination,anger,moderate
+1900-01-01 00:24:11.754986,1900-01-01 00:24:13.655986,"Nem tudom igazából, Melyemében mi az, ami nem található.",I don't really know what is not found in Melyeme.,uncertainty,neutral,mild
+1900-01-01 00:24:13.754986,1900-01-01 00:24:14.655986,Megbeszélnem minden van.,I have everything to discuss.,readiness,neutral,neutral
+1900-01-01 00:24:14.655986,1900-01-01 00:24:18.555986,"Így hát azt gondolom, hogy a következő hettek azokkel velem sokkal fognak kerülni.",So I think that the next weeks with them will cost me a lot.,apprehension,fear,moderate
+1900-01-01 00:24:18.655986,1900-01-01 00:24:20.555986,"Ez jobb ez az oldal, menjünk át.","This page is better, let's move over.",preference,happiness,mild
+1900-01-01 00:24:20.655986,1900-01-01 00:24:22.555986,"Komolyan mondom, hogy te tudod milyen vagy.","I'm seriously telling you, you know what you're like.",assertion,neutral,mild
+1900-01-01 00:24:22.655986,1900-01-01 00:24:23.555986,Piacos.,Piacos.,neutrality,neutral,neutral
+1900-01-01 00:24:23.655986,1900-01-01 00:24:25.555986,"Én vagyok a nő, úgyhogy most itt én dirigálok.","I am the woman, so now I am in charge here.",assertiveness,anger,moderate
+1900-01-01 00:24:32.655986,1900-01-01 00:24:33.555986,Lábaddal irányít.,He/She/It controls with your foot.,instruction,neutral,neutral
+1900-01-01 00:24:33.655986,1900-01-01 00:24:34.555986,"Jaj, jaj.","Oh, oh.",distress,sadness,mild
+1900-01-01 00:24:34.655986,1900-01-01 00:24:35.555986,"Itt annak idején, hol vagy?","Here back in the day, where are you?",nostalgia,sadness,mild
+1900-01-01 00:24:35.655986,1900-01-01 00:24:36.555986,"Jaj, itt vagyok.","Oh, I'm here.",resignation,sadness,mild
+1900-01-01 00:24:36.655986,1900-01-01 00:24:37.555986,Ez miért megy erre?,Why is this going this way?,confusion,surprise,mild
+1900-01-01 00:24:37.655986,1900-01-01 00:24:39.555986,"Jaj, jaj, várjál!","Oh, oh, wait!",alarm,fear,moderate
+1900-01-01 00:24:39.655986,1900-01-01 00:24:41.555986,Csökkenti a légy ellenállást.,It reduces fly resistance.,indifference,neutral,neutral
+1900-01-01 00:24:41.655986,1900-01-01 00:24:42.555986,"Vegyek, vigyázz!","Take it, watch out!",alertness,fear,moderate
+1900-01-01 00:24:42.655986,1900-01-01 00:24:44.555986,"Odanézz, hogy irányítom, odanézz!","Look over there, see how I control it, look over there!",pride,happiness,moderate
+1900-01-01 00:24:44.655986,1900-01-01 00:24:45.555986,Elkaplak!,Elkaplak!,excitement,happiness,intense
+1900-01-01 00:24:45.655986,1900-01-01 00:24:46.555986,"Kapjál, kapjál!","Catch it, catch it!",urgency,fear,moderate
+1900-01-01 00:24:46.655986,1900-01-01 00:24:48.555986,Rádvetem magam!,I throw myself at you!,impulsiveness,surprise,intense
+1900-01-01 00:24:48.655986,1900-01-01 00:24:52.555986,"Én a sebességtől nem félek. Azok a szánkók, amiket mi csúsztunk, nagyon lassúak voltak.",I'm not afraid of speed. The sleds we used to slide on were very slow.,reminiscence,neutral,neutral
+1900-01-01 00:24:52.655986,1900-01-01 00:24:56.555986,"Nem tudom, hogy miért. Én mindig jól megszoktam magam lökni, hogy gyorsan menjek.",I don't know why. I always tend to push myself hard so that I go fast.,self-reflection,neutral,mild
+1900-01-01 00:24:56.655986,1900-01-01 00:25:00.555986,"Hogyha egy olyan nőt látok, aki fél, óckodik, én azt mindig örömmel karolom át.","If I see a woman who is afraid, who is hesitant, I always embrace her with joy.",compassion,happiness,mild
+1900-01-01 00:25:00.655986,1900-01-01 00:25:02.555986,"Na jó, csak nem képzeled ezt.","Okay, but you can't be serious about this.",incredulity,surprise,moderate
+1900-01-01 00:25:02.655986,1900-01-01 00:25:04.555986,"Egy picit, egy kicsit húzd már följebb!","A little bit, just a little bit, pull it up already!",impatience,anger,mild
+1900-01-01 00:25:04.655986,1900-01-01 00:25:06.555986,"Úgy, úgy, úgy.","That's right, that's right, that's right.",agreement,neutral,mild
+1900-01-01 00:25:06.655986,1900-01-01 00:25:09.555986,"Lesz gyereket, hogy fogod húzni? Azt is kell fölfele húzni.","Will there be a child, how will you pull it? You have to pull that up too.",curiosity,neutral,mild
+1900-01-01 00:25:09.555986,1900-01-01 00:25:11.455986,Hátamra nem akarsz húzni?,Don't you want to scratch my back?,rejection,sadness,mild
+1900-01-01 00:25:11.555986,1900-01-01 00:25:12.455986,"Nem, ne húzz!","No, don't pull!",protest,anger,moderate
+1900-01-01 00:25:12.555986,1900-01-01 00:25:13.455986,"Na jó, dehogy húzlak!","Alright, I'm not teasing you!",reassurance,happiness,mild
+1900-01-01 00:25:13.555986,1900-01-01 00:25:14.455986,Dehogy!,Of course not!,dismissal,anger,mild
+1900-01-01 00:25:14.555986,1900-01-01 00:25:15.455986,"Jaj, te!","Oh, you!",exasperation,anger,mild
+1900-01-01 00:25:15.555986,1900-01-01 00:25:16.455986,"Dehogy, 65!","No way, 65!",denial,surprise,mild
+1900-01-01 00:25:16.555986,1900-01-01 00:25:19.455986,Mi a 65? 50 kiló vagyok!,What is 65? I weigh 50 kilos!,confusion,surprise,moderate
+1900-01-01 00:25:19.555986,1900-01-01 00:25:20.455986,Na gyere!,Come on!,encouragement,happiness,mild
+1900-01-01 00:25:20.555986,1900-01-01 00:25:21.455986,"Jaj, Istenem!","Oh, my God!",exasperation,surprise,moderate
+1900-01-01 00:25:21.555986,1900-01-01 00:25:22.455986,Csapd a kezed!,Clap your hands!,encouragement,happiness,moderate
+1900-01-01 00:25:22.555986,1900-01-01 00:25:23.455986,Most értem!,I get it now!,realization,surprise,mild
+1900-01-01 00:25:23.555986,1900-01-01 00:25:24.455986,Öregezzünk!,Let's get old!,camaraderie,happiness,mild
+1900-01-01 00:25:24.555986,1900-01-01 00:25:25.455986,Csókolj meg!,Kiss me!,desire,happiness,moderate
+1900-01-01 00:25:25.555986,1900-01-01 00:25:27.455986,"Dehogy, csókolok!","No way, I kiss!",rejection,disgust,moderate
+1900-01-01 00:25:27.555986,1900-01-01 00:25:30.455986,"Na hol vagyunk már, szülem? Azt mondtad, tudod, hol van a hely.","So where are we now, my parent? You said you know where the place is.",impatience,anger,mild
+1900-01-01 00:25:30.555986,1900-01-01 00:25:31.455986,"Igen, szülingel!","Yes, it's birthdaying!",excitement,happiness,moderate
+1900-01-01 00:25:31.555986,1900-01-01 00:25:32.455986,"Minden szép, bolyogunk egy órája, megfagyok.","Everything is beautiful, we've been wandering for an hour, I'm freezing.",discomfort,sadness,moderate
+1900-01-01 00:25:32.555986,1900-01-01 00:25:33.455986,"Nem bolyogunk, nézd meg!","We're not lying, check it!",defensiveness,anger,moderate
+1900-01-01 00:25:33.455986,1900-01-01 00:25:36.354986,"Nézd csak, itt a Hallesz Park, itt futottunk egész nyáron,","Look, here is Hallesz Park, we ran here all summer,",nostalgia,happiness,mild
+1900-01-01 00:25:36.455986,1900-01-01 00:25:38.354986,"nagyon-nagyon jó, reggelente ki tudsz ide jönni,","very-very good, in the mornings you can come out here,",appreciation,happiness,moderate
+1900-01-01 00:25:38.455986,1900-01-01 00:25:40.354986,tök jó köröket lehet tudni futni.,You can run really good laps.,satisfaction,happiness,mild
+1900-01-01 00:25:40.455986,1900-01-01 00:25:43.354986,"Na nézd meg, ez lesz az a ház, meg ki van írva, hogy eladó,","Well, look, this will be the house, and it even says it's for sale,",curiosity,surprise,mild
+1900-01-01 00:25:43.455986,1900-01-01 00:25:45.354986,"ez lesz az, csukul.","this will be it, csukul.",expectation,neutral,mild
+1900-01-01 00:25:45.455986,1900-01-01 00:25:47.354986,"És hol a bejárat? Itt, itt, megyünk be?","And where is the entrance? Here, here, are we going in?",uncertainty,fear,mild
+1900-01-01 00:25:47.455986,1900-01-01 00:25:50.354986,"A háznak a elhelyezkedése, az nem tetszett, szóval szerintem túl hangos.","I didn't like the location of the house, so I think it's too noisy.",displeasure,disgust,moderate
+1900-01-01 00:25:50.455986,1900-01-01 00:25:54.354986,"Én kinézek a nappaliból, és például a tributat látom,","I look out from the living room, and for example, I see the tribute,",observation,neutral,neutral
+1900-01-01 00:25:54.455986,1900-01-01 00:25:56.354986,"hogy ott közekenek autók, az nem tetszett.","that there are cars driving there, I didn't like that.",displeasure,disgust,mild
+1900-01-01 00:25:56.455986,1900-01-01 00:25:57.354986,"Ez az, szülem?","Is this it, my child?",uncertainty,surprise,mild
+1900-01-01 00:25:57.354986,1900-01-01 00:25:59.254986,"Ez lesz az, szerintem, ugyanez a színű, mint előre.","This will be it, I think, the same color as before.",certainty,neutral,mild
+1900-01-01 00:25:59.354986,1900-01-01 00:26:01.254986,Megmasszírozom a sengőt.,I will massage the sengő.,calmness,neutral,neutral
+1900-01-01 00:26:03.354986,1900-01-01 00:26:04.254986,"Az az, látod?","That's it, do you see?",curiosity,neutral,mild
+1900-01-01 00:26:04.354986,1900-01-01 00:26:06.254986,"Pont akartam mondani, hogy nem jön senki, mehetünk haza.","I was just about to say that no one is coming, we can go home.",resignation,sadness,mild
+1900-01-01 00:26:06.354986,1900-01-01 00:26:08.254986,"Nem, nem, ezt megnézzük.","No, no, we will check this out.",determination,neutral,moderate
+1900-01-01 00:26:10.354986,1900-01-01 00:26:11.254986,"Tessék, Káros.","Here you go, Harmful.",sarcasm,disgust,mild
+1900-01-01 00:26:11.354986,1900-01-01 00:26:12.254986,Jó napot!,Good afternoon!,politeness,neutral,neutral
+1900-01-01 00:26:12.354986,1900-01-01 00:26:13.254986,Szerencsére köszönlek benneteket.,"Fortunately, I greet you all.",gratitude,happiness,mild
+1900-01-01 00:26:13.354986,1900-01-01 00:26:14.254986,Jó napot!,Good afternoon!,politeness,neutral,neutral
+1900-01-01 00:26:14.354986,1900-01-01 00:26:16.254986,Ezt is az ingatlant szeretném megnutatni nektek.,I would also like to show you this property.,interest,neutral,neutral
+1900-01-01 00:26:16.354986,1900-01-01 00:26:19.254986,"Bármi kérdés van, közben nyugodtan kérdezzetek, én mondom.","If you have any questions, feel free to ask in the meantime, I'll tell you.",openness,neutral,neutral
+1900-01-01 00:26:19.354986,1900-01-01 00:26:22.254986,"Ez egy ilyen nappali, egy kicsit így amerikai konyhás,","This is a kind of living room, a bit like an American-style kitchen,",description,neutral,neutral
+1900-01-01 00:26:22.254986,1900-01-01 00:26:24.155986,de mégis elválasztva.,but still separated.,longing,sadness,mild
+1900-01-01 00:26:24.254986,1900-01-01 00:26:25.155986,Szuper ott a kandalló.,The fireplace is great there.,appreciation,happiness,mild
+1900-01-01 00:26:25.254986,1900-01-01 00:26:26.155986,"Igen, kandallóval, igen.","Yes, with a fireplace, yes.",affirmation,neutral,neutral
+1900-01-01 00:26:26.254986,1900-01-01 00:26:27.155986,"Lehet romantikázni, viszont.","You can be romantic, however.",hesitation,neutral,mild
+1900-01-01 00:26:27.254986,1900-01-01 00:26:28.155986,"Azt is lehet, igen.","That is also possible, yes.",acceptance,neutral,neutral
+1900-01-01 00:26:30.254986,1900-01-01 00:26:32.155986,Mad én is megkóstolom a tédet.,Today I will also taste yours.,curiosity,surprise,mild
+1900-01-01 00:26:32.254986,1900-01-01 00:26:33.155986,"Na, látod?","Well, you see?",validation,neutral,mild
+1900-01-01 00:26:33.254986,1900-01-01 00:26:36.155986,"És belül van még valami, belül van a karamella.","And inside there is something else, inside there is the caramel.",curiosity,surprise,mild
+1900-01-01 00:26:36.254986,1900-01-01 00:26:38.155986,Ez mind a lemerült akkumulátornak köszönhetődik.,This is all due to the depleted battery.,resignation,sadness,mild
+1900-01-01 00:26:38.254986,1900-01-01 00:26:42.155986,"Nem gondoltam, hogy eljutunk ináig, hogy végre rátérhetünk a munkára,","I didn't think we would get this far, that we could finally get to work,",relief,happiness,moderate
+1900-01-01 00:26:42.254986,1900-01-01 00:26:44.155986,és még majd a gyerekek is oda fogok érni.,and I will even get there with the kids too.,anticipation,happiness,mild
+1900-01-01 00:26:44.254986,1900-01-01 00:26:46.155986,Ez valami kézcsoda.,This is some kind of hand miracle.,admiration,happiness,mild
+1900-01-01 00:26:46.254986,1900-01-01 00:26:51.155986,"Ilyen sokszor egyedül dolgozó gyereket, mert lehetsz sok minden.","A child who works alone so often, because you can be many things.",loneliness,sadness,moderate
+1900-01-01 00:26:52.155986,1900-01-01 00:26:54.054986,"Gyakran van ilyen, amikor héttelen valami baj van,","This often happens when suddenly something is wrong,",unease,fear,mild
+1900-01-01 00:26:54.155986,1900-01-01 00:26:55.054986,"és akkor meg kell udarni, akkor...","and then you have to shave, then...",resignation,sadness,mild
+1900-01-01 00:26:55.155986,1900-01-01 00:26:56.054986,Gyakran van ilyen.,This happens often.,resignation,neutral,neutral
+1900-01-01 00:26:56.155986,1900-01-01 00:26:57.054986,Mindig.,Always.,certainty,neutral,neutral
+1900-01-01 00:26:57.155986,1900-01-01 00:26:58.054986,Mindig.,Always.,certainty,neutral,neutral
+1900-01-01 00:26:58.155986,1900-01-01 00:27:03.054986,"Gyakorlatilag azt szoktam mondani, hogy soha, soha nem ereszthetek le teljesen.","I usually say that I can never, ever let myself fully relax.",resignation,sadness,moderate
+1900-01-01 00:27:02.933991,1900-01-01 00:27:06.933991,"hogy mindig nyitva kell lenni szememnek, fülemnek,","that my eyes and ears must always be open,",vigilance,fear,moderate
+1900-01-01 00:27:07.033991,1900-01-01 00:27:10.133991,"bármelyik érzékszervemnek, mert bármikor történhet valami,","to any of my senses, because something can happen at any time,",apprehension,fear,moderate
+1900-01-01 00:27:10.533991,1900-01-01 00:27:12.333991,"és tudod, hogyha így csak magadra számíthatsz,","and you know, if you can only count on yourself like this,",resignation,sadness,moderate
+1900-01-01 00:27:12.433991,1900-01-01 00:27:14.933991,"akkor soha nem, hogy is mondjam, figyelme,","then never, how should I say, attention,",hesitation,neutral,mild
+1900-01-01 00:27:15.033991,1900-01-01 00:27:19.433991,"soha nem lankadhat, mert csak ráúghatod meg a problémát.","You can never slack off, because only you can solve the problem.",pressure,fear,moderate
+1900-01-01 00:27:19.833991,1900-01-01 00:27:21.933991,"Ha meleg gondolod, akkor jön rá, hogy hozzat a nők,","If you think you're gay, then you realize that women attract you,",confusion,surprise,mild
+1900-01-01 00:27:22.033991,1900-01-01 00:27:25.533991,"amik egyedül nevelik a gyereket, mert te öntel tartolok,","who raise the child alone, because you are selfish,",resentment,anger,moderate
+1900-01-01 00:27:26.133991,1900-01-01 00:27:27.433991,mert minden nő kell logisztikálni.,because every woman needs to be logistically managed.,condescension,disgust,moderate
+1900-01-01 00:27:27.533991,1900-01-01 00:27:29.933991,"Tehát ez komolyan, én hiszek abban, hogy a női nem,","So seriously, I believe that the female gender,",conviction,neutral,mild
+1900-01-01 00:27:30.033991,1900-01-01 00:27:31.833991,"az erősebbik nem, nem a férfi, nem.","the stronger sex, not the man, no.",assertion,neutral,neutral
+1900-01-01 00:27:31.833991,1900-01-01 00:27:36.532991,"Tehát ez a hisz, nem az, mert szerepelőket egy műsorban,","So this is the belief, not that, because there are participants in a show,",confusion,neutral,mild
+1900-01-01 00:27:36.633991,1900-01-01 00:27:38.333991,"komolyan így gondolom, az komolyan.","I seriously think so, that's serious.",sincerity,neutral,moderate
+1900-01-01 00:27:38.433991,1900-01-01 00:27:41.133991,"Abszolút őszintének találtam azt, amikor Josi kielentette,","I found it absolutely sincere when Josi stated,",appreciation,happiness,mild
+1900-01-01 00:27:41.232991,1900-01-01 00:27:42.933991,hogy a nőket erősebbnek tartja.,that he considers women to be stronger.,admiration,happiness,mild
+1900-01-01 00:27:43.032991,1900-01-01 00:27:44.933991,"Nyilván vannak olyan férfiak is, akik tényleg nagyon sokat","Obviously, there are also men who really a lot",acknowledgment,neutral,neutral
+1900-01-01 00:27:45.032991,1900-01-01 00:27:48.933991,cipelnek a hátukon. Hát sajnos nekem így az utóbbi időben,"they carry it on their backs. Well, unfortunately for me, lately",resignation,sadness,mild
+1900-01-01 00:27:49.032991,1900-01-01 00:27:51.133991,"az volt a tanpasztalatom, hogy igen, akiktől én segítséget","my experience was that yes, from whom I received help",reflection,neutral,mild
+1900-01-01 00:27:51.232991,1900-01-01 00:27:52.732991,"kaptam, azok jó részt nők voltak.","I got them, most of them were women.",acknowledgment,neutral,neutral
+1900-01-01 00:27:52.833991,1900-01-01 00:27:55.732991,"Nézd, a nők jobban kezelik a problémás helyzeteket.","Look, women handle problematic situations better.",assertion,neutral,neutral
+1900-01-01 00:27:56.532991,1900-01-01 00:28:00.433991,"Nők sokkal hosszabb ideig élnek, idegrendszerük is.","Women live much longer, their nervous system too.",observation,neutral,neutral
+1900-01-01 00:28:00.532991,1900-01-01 00:28:01.633991,"Erősebb, igen?","Stronger, yes?",curiosity,neutral,mild
+1900-01-01 00:28:01.732991,1900-01-01 00:28:04.032991,"Erősebb. Jó, hát lehetnek a tömegyek idegre türemzenek.","Stronger. Okay, well, maybe the crowds are getting on your nerves.",irritation,anger,mild
+1900-01-01 00:28:04.133991,1900-01-01 00:28:05.232991,Azt biztosan tudom.,I know that for sure.,certainty,neutral,mild
+1900-01-01 00:28:05.333991,1900-01-01 00:28:08.032991,"Jó, egyébként az általában. Tehát ez le a kalappal.","Good, actually that's usually the case. So hats off to that.",admiration,happiness,mild
+1900-01-01 00:28:25.733991,1900-01-01 00:28:29.632991,"Ilyen jót vannak, így vannak.","They are so good, that's how they are.",contentment,happiness,mild
+1900-01-01 00:28:29.733991,1900-01-01 00:28:33.873991,"Tinem egy kicsit most félénk volt, pláne ezek az erotikus mozgások,","Tinem was a little shy now, especially with these erotic movements,",shyness,fear,mild
+1900-01-01 00:28:33.973991,1900-01-01 00:28:37.873991,"egy ilyen Brüdeb, az egy kis adconykám. Én meg,","such a Brüdeb, that's a little adconykám. And I,",affection,happiness,mild
+1900-01-01 00:28:37.973991,1900-01-01 00:28:40.593991,"én meg nagyon szeretem ezeket az erotikus táncokat,","I really love these erotic dances,",fondness,happiness,moderate
+1900-01-01 00:28:40.693991,1900-01-01 00:28:42.833991,óvatosan ismernek ezek a koreográfiát.,they know the choreography cautiously.,uncertainty,fear,mild
+1900-01-01 00:28:42.933991,1900-01-01 00:28:46.433991,De most mutatom a táncolatot.,But now I will show the dance.,anticipation,happiness,mild
+1900-01-01 00:28:46.532991,1900-01-01 00:28:48.433991,Így egy nyugdíjos táncolat.,This is how a pensioner dances.,amusement,happiness,mild
+1900-01-01 00:28:48.532991,1900-01-01 00:28:50.433991,Na gyere!,Come on!,encouragement,happiness,mild
+1900-01-01 00:28:50.532991,1900-01-01 00:28:54.433991,Minden pillanatban. Minden pillanatban.,At every moment. At every moment.,insistence,neutral,moderate
+1900-01-01 00:28:55.233991,1900-01-01 00:29:01.933991,Az édes élet pár perc múlva folytatódik.,The sweet life will continue in a few minutes.,expectation,neutral,neutral
+1900-01-01 00:29:02.032991,1900-01-01 00:29:04.333991,Csináljuk egy versenyt. Fölmegyünk.,Let's have a competition. We'll go up.,excitement,happiness,moderate
+1900-01-01 00:29:04.433991,1900-01-01 00:29:06.733991,"A vesztes állja a konyhokat, de csak egyet.","The loser pays for the drinks, but only one.",resignation,sadness,mild
+1900-01-01 00:29:06.833991,1900-01-01 00:29:11.132991,"Nagyon szép dolgokat látott neked, anya, meg magának is, nagyon.","He saw very beautiful things for you, mom, and for himself too, very much.",appreciation,happiness,moderate
+1900-01-01 00:29:11.233991,1900-01-01 00:29:13.332991,"Milyen jó, hogy a készpénz az itt van az én zsebemben, látod?","How good it is that the cash is here in my pocket, you see?",satisfaction,happiness,mild
+1900-01-01 00:29:13.433991,1900-01-01 00:29:15.533991,"Te építeni akarsz, figyelj, akkor nagyon jó.","You want to build, pay attention, then it's very good.",encouragement,happiness,mild
+1900-01-01 00:29:15.632991,1900-01-01 00:29:19.533991,"Szerintem jó, mert akkor kintre jöhet a szanguna, a medence,","I think it's good, because then the sanguna and the pool can go outside,",approval,happiness,mild
+1900-01-01 00:29:19.632991,1900-01-01 00:29:22.733991,akkor a jacuzi skádat veszük meg.,then we will buy the jacuzzi tub.,decision,neutral,neutral
+1900-01-01 00:29:23.132991,1900-01-01 00:29:24.233991,Elég már jó.,"That's enough, okay.",impatience,anger,mild
+1900-01-01 00:29:24.332991,1900-01-01 00:29:26.632991,"Azt nézem, hogy a lábad viszont vékonyabb.","I'm noticing that your leg, however, is thinner.",observation,neutral,neutral
+1900-01-01 00:29:26.733991,1900-01-01 00:29:28.632991,"Figyelj, sőt, nemhogy lába, bulája sincs.","Listen, in fact, not only does it not have legs, it doesn't even have a butt.",mockery,disgust,moderate
+1900-01-01 00:29:28.733991,1900-01-01 00:29:31.832991,"Tehát ő mindig azzal szoktunk röhögni, hogy a matrába nincs hemrég.",So we always laugh about the fact that there is no hemrég in the mattress.,amusement,happiness,mild
+1900-01-01 00:29:31.933991,1900-01-01 00:29:33.832991,De a helyén egy kis bulája van.,"But in its place, there's a little party going on.",amusement,happiness,mild
+1900-01-01 00:29:33.933991,1900-01-01 00:29:37.033991,"Szeretnék jogában lefelé néző kutyafósz, mert mindig az jut neked.","I would like a downward-facing dog fart in yoga, because you always get that.",resentment,anger,mild
+1900-01-01 00:29:37.132991,1900-01-01 00:29:39.832991,"Azért nem mondtam szóba, mert az enyhes, hogy te a lefelé néző kutyafósz",I didn't say anything because it's obvious that you're the downward-facing dog poop,contempt,disgust,moderate
+1900-01-01 00:29:39.933991,1900-01-01 00:29:41.433991,"csináltál, mikor nem tudsz meglátni.",You did it when you can't see.,frustration,anger,moderate
+1900-01-01 00:29:41.533991,1900-01-01 00:29:43.033991,Jogában.,In his right.,certainty,neutral,neutral
+1900-01-01 00:29:43.033991,1900-01-01 00:29:52.933991,"Volnapi témából kettő téma érdekel, amit jól átbeszélnénk.","From the topics of the day, there are two topics that interest me, which we could discuss well.",interest,neutral,mild
+1900-01-01 00:29:53.033991,1900-01-01 00:29:56.933991,Az egyik a borderline.,One of them is borderline.,detachment,neutral,neutral
+1900-01-01 00:29:57.033991,1900-01-01 00:29:58.533991,"A borderline, az nagyon jó.","A borderline, that's very good.",approval,happiness,mild
+1900-01-01 00:29:58.632991,1900-01-01 00:30:00.132991,Tehát ahhoz melyik pszichológust hívjuk?,So which psychologist do we call for that?,uncertainty,neutral,mild
+1900-01-01 00:30:00.233991,1900-01-01 00:30:04.533991,"Szerintem nem tudom, van az a barna hajú, hogy tudod, ő nagyon jó.","I don't know, I think, there's that brown-haired one, you know, she's really good.",uncertainty,neutral,mild
+1900-01-01 00:30:04.632991,1900-01-01 00:30:06.933991,"És ő már azt hiszem valamikor jól korábban már beszélt,","And I think he already spoke well sometime earlier,",recollection,neutral,mild
+1900-01-01 00:30:07.033991,1900-01-01 00:30:10.132991,"érintette ezt a témát, szóval neki valamennyire szakterülete.","He touched on this topic, so it's somewhat his area of expertise.",confidence,neutral,mild
+1900-01-01 00:30:10.132991,1900-01-01 00:30:11.033991,Úgyhogy szerintem...,So I think...,hesitation,neutral,mild
+1900-01-01 00:30:11.132991,1900-01-01 00:30:13.033991,Akkor szóljuk a szerkeztetőknek.,Then let's tell the editors.,determination,neutral,mild
+1900-01-01 00:30:13.132991,1900-01-01 00:30:16.033991,"Szólunk az Oli-nak, és akkor majd össze leszervezi.","We'll tell Oli, and then he'll organize it.",expectation,neutral,mild
+1900-01-01 00:30:16.132991,1900-01-01 00:30:18.433991,"És akkor, hogy legyen mellett egy könnyedett téma,","And then, to have a lighter topic alongside,",lightness,neutral,mild
+1900-01-01 00:30:18.533991,1900-01-01 00:30:22.033991,"most ugye majd jön a tavasz, hóvirágot, ültessünk virágot.","now spring is coming, snowdrops, let's plant flowers.",hope,happiness,mild
+1900-01-01 00:30:22.132991,1900-01-01 00:30:26.033991,"Szeretnék jogában lefelé néző kutyafósz, mert mindig az jut neked.","I would like a downward-facing dog fart in yoga, because you always get that.",resentment,anger,mild
+1900-01-01 00:30:26.132991,1900-01-01 00:30:29.033991,"Azért nem mondtam szóba, mert az enyhes, hogy te a lefelé néző kutyafósz","I didn't say it out loud because it's mild, that you are the downward-facing dog poop",contempt,disgust,mild
+1900-01-01 00:30:29.132991,1900-01-01 00:30:30.433991,"csináltál, mikor nem tudsz meglátni.",You did it when you can't see me.,resentment,anger,moderate
+1900-01-01 00:30:30.533991,1900-01-01 00:30:31.233991,Jogában.,In his right.,certainty,neutral,neutral
+1900-01-01 00:30:31.332991,1900-01-01 00:30:34.033991,"Annyira nem tartom olyan műülyes dolognak,","I don't really think it's such a silly thing,",acceptance,neutral,mild
+1900-01-01 00:30:34.033991,1900-01-01 00:30:35.433991,hogy az ember ott suszog masszol a földön.,that the person is there breathing and crawling on the ground.,unease,fear,mild
+1900-01-01 00:30:35.533991,1900-01-01 00:30:37.433991,Mind azen által tök jó gyakorlatokat csinálunk.,"Thanks to Mind azen, we do really good exercises.",appreciation,happiness,mild
+1900-01-01 00:30:37.533991,1900-01-01 00:30:39.933991,"Tehát nem szólt hasznos, én ezt nem ismerem,","So it wasn't useful, I don't know this,",confusion,sadness,mild
+1900-01-01 00:30:40.033991,1900-01-01 00:30:42.233991,"csak hát nem arra van kitalálva a tűsarkúcipő,","but high-heeled shoes are not made for that,",resignation,sadness,mild
+1900-01-01 00:30:42.332991,1900-01-01 00:30:44.433991,"meg a szűkforma, hogy az ember a földön fetrengik.","and the narrow form, that a person is writhing on the ground.",distress,sadness,moderate
+1900-01-01 00:30:44.533991,1900-01-01 00:30:46.433991,Viszont volna a konyhában húsos haja lesz.,"However, in the kitchen, she will have meaty hair.",confusion,neutral,mild
+1900-01-01 00:30:46.533991,1900-01-01 00:30:47.933991,Azt neked te megkóstolnod.,You should taste that.,suggestion,neutral,neutral
+1900-01-01 00:30:48.033991,1900-01-01 00:30:49.933991,"Én fetrengek, te eszel hús.","I am writhing, you are eating meat.",resentment,anger,moderate
+1900-01-01 00:30:54.433991,1900-01-01 00:30:55.933991,Jól felszántottuk ám.,We really plowed it well.,pride,happiness,mild
+1900-01-01 00:30:56.433991,1900-01-01 00:30:57.933991,Jézusom!,Jesus!,shock,surprise,intense
+1900-01-01 00:30:58.033991,1900-01-01 00:30:58.933991,Megindulok.,I'm starting off.,determination,neutral,neutral
+1900-01-01 00:30:59.033991,1900-01-01 00:31:00.433991,Azt a mindenit!,Wow!,astonishment,surprise,moderate
+1900-01-01 00:31:04.933991,1900-01-01 00:31:06.433991,Ez jó neked?,Is this good for you?,doubt,neutral,mild
+1900-01-01 00:31:10.433991,1900-01-01 00:31:11.433991,Ezt szeretnél látni?,Is this what you want to see?,curiosity,neutral,mild
+1900-01-01 00:31:11.533991,1900-01-01 00:31:12.433991,Várjál!,Wait!,impatience,anger,mild
+1900-01-01 00:31:12.533991,1900-01-01 00:31:13.433991,Hason gyere!,Come on your stomach!,command,neutral,neutral
+1900-01-01 00:31:13.533991,1900-01-01 00:31:15.433991,"Mi? Nem, úgy nem merek.","Me? No, I don't dare like that.",hesitation,fear,mild
+1900-01-01 00:31:15.533991,1900-01-01 00:31:17.433991,"Ha mondom, valamikor így mentek a Tököri utcába.","If I say so, at some time they went to Tököri Street like this.",reminiscence,neutral,neutral
+1900-01-01 00:31:17.533991,1900-01-01 00:31:19.433991,De hason!,But on the stomach!,insistence,anger,mild
+1900-01-01 00:31:19.533991,1900-01-01 00:31:20.433991,Állj meg!,Stop!,command,anger,moderate
+1900-01-01 00:31:20.533991,1900-01-01 00:31:22.433991,"Állj is meg, állj is meg!","Stop, stop!",alarm,fear,moderate
+1900-01-01 00:31:22.533991,1900-01-01 00:31:23.433991,Állj meg!,Stop!,command,anger,moderate
+1900-01-01 00:31:23.533991,1900-01-01 00:31:25.433991,"Ne, ne, ne, a lábam, a lábam!","No, no, no, my leg, my leg!",panic,fear,intense
+1900-01-01 00:31:25.533991,1900-01-01 00:31:26.933991,"Mondtam, hogy hason gyere!",I told you to come on your stomach!,impatience,anger,moderate
+1900-01-01 00:31:27.033991,1900-01-01 00:31:28.933991,"Nem merek hason, mert félek, hiverem a fogamat.","I don't dare to lie on my stomach because I'm afraid, I might break my tooth.",apprehension,fear,moderate
+1900-01-01 00:31:29.033991,1900-01-01 00:31:30.433991,"Én rengeteget szánkúztam gyerekkoromban,","I went sledding a lot as a child,",nostalgia,happiness,mild
+1900-01-01 00:31:30.533991,1900-01-01 00:31:31.433991,és soha nem féltem a szánkúzástól.,and I was never afraid of sledding.,confidence,neutral,neutral
+1900-01-01 00:31:31.533991,1900-01-01 00:31:32.933991,"Csak én attól félek, hogyha mondjuk","I'm just afraid that if, say,",apprehension,fear,mild
+1900-01-01 00:31:32.933991,1900-01-01 00:31:34.332991,"egy ilyen domboldalon le kell jönni,","you have to come down on such a hillside,",apprehension,fear,mild
+1900-01-01 00:31:34.433991,1900-01-01 00:31:36.332991,"akkor véletlenül akkorát buckázok,","then I accidentally make such a big bump,",embarrassment,sadness,mild
+1900-01-01 00:31:36.433991,1900-01-01 00:31:37.832991,"hogy a fejem így belemegy a húba,","that my head goes into the snow like this,",resignation,sadness,mild
+1900-01-01 00:31:37.933991,1900-01-01 00:31:38.832991,és mondjuk kitörik a fogam.,and let's say I break my tooth.,worry,fear,mild
+1900-01-01 00:31:38.933991,1900-01-01 00:31:40.332991,"Meg kéne inni egy konyakot, nem? Mert kívsz?","We should have a cognac, right? Because you want one?",temptation,happiness,mild
+1900-01-01 00:31:40.433991,1900-01-01 00:31:42.832991,"Hát én biztos nem, csak ha jó viselkedsz.","Well, I definitely won't, only if you behave well.",conditionality,neutral,neutral
+1900-01-01 00:31:42.933991,1900-01-01 00:31:44.332991,Csinálunk egy versenyt.,We are organizing a competition.,anticipation,happiness,mild
+1900-01-01 00:31:44.433991,1900-01-01 00:31:45.832991,Fölmegyünk.,We are going up.,anticipation,neutral,neutral
+1900-01-01 00:31:45.933991,1900-01-01 00:31:47.332991,A vesztes állja a konyakot.,The loser pays for the cognac.,resignation,neutral,neutral
+1900-01-01 00:31:47.433991,1900-01-01 00:31:48.332991,De csak egyet?,But only one?,doubt,surprise,mild
+1900-01-01 00:31:48.433991,1900-01-01 00:31:49.832991,"Hát ha egyet, hát ha én vagyok a vesztes,","Well, if it's one, well, if I'm the loser,",resignation,sadness,mild
+1900-01-01 00:31:49.933991,1900-01-01 00:31:50.832991,akkor te is hal egyet.,then you also die one.,resentment,anger,moderate
+1900-01-01 00:31:50.933991,1900-01-01 00:31:51.832991,"Ja, én nem, én te állt, jó?","Okay, not me, you stand, okay?",confusion,neutral,mild
+1900-01-01 00:31:51.933991,1900-01-01 00:31:52.832991,"Nem, konyakot.","No, brandy.",rejection,neutral,neutral
+1900-01-01 00:31:52.933991,1900-01-01 00:31:54.332991,"Jó, te álld, de akkor bele egy pici rumot.","Okay, you can handle it, but then put a little rum in it.",playfulness,happiness,mild
+1900-01-01 00:31:54.332991,1900-01-01 00:31:55.232991,Azt próbáld meg!,Try that!,challenge,anger,moderate
+1900-01-01 00:31:58.232991,1900-01-01 00:32:00.732991,"Van egy olyan dolog, hogy ha valaki akar,","There is such a thing, that if someone wants to,",contemplation,neutral,neutral
+1900-01-01 00:32:01.232991,1900-01-01 00:32:04.232991,"tehát itt bármikor, azonnal lehet grillezni is,","so here you can grill at any time, immediately, too,",openness,neutral,neutral
+1900-01-01 00:32:04.732991,1900-01-01 00:32:06.232991,"és ez egy nagyon jó dolog, úgyhogy...","and this is a very good thing, so...",appreciation,happiness,mild
+1900-01-01 00:32:06.332991,1900-01-01 00:32:07.732991,"Hát ezt nem hiszem, hogy sűrűn fogjuk használni.","Well, I don't think we'll be using this very often.",doubt,sadness,mild
+1900-01-01 00:32:07.832991,1900-01-01 00:32:09.232991,"Dehogy nem, szívem, ha megtanulsz most,","Of course you will, my dear, if you learn now,",encouragement,happiness,mild
+1900-01-01 00:32:09.332991,1900-01-01 00:32:11.232991,"mert te is főznél, de sőt, látod,","because you would also cook, but moreover, you see,",expectation,neutral,mild
+1900-01-01 00:32:11.332991,1900-01-01 00:32:14.232991,"ha leköltöznénk Fehérvárra, több időn maradna főzni is,","if we moved to Fehérvár, we would have more time to cook too,",hope,happiness,mild
+1900-01-01 00:32:14.332991,1900-01-01 00:32:16.232991,"és nem lenne az, hogy nincs, mikor főznek.",and it wouldn't be that there isn't any when they cook.,concern,sadness,mild
+1900-01-01 00:32:16.332991,1900-01-01 00:32:17.232991,Ez már egy jó érdek.,This is already a good interest.,approval,happiness,mild
+1900-01-01 00:32:17.332991,1900-01-01 00:32:19.232991,"Na, ez egy nagyon-nagyon kis tágaskárponyha.","Well, this is a very, very small spacious kitchen.",sarcasm,neutral,mild
+1900-01-01 00:32:20.232991,1900-01-01 00:32:22.133991,Itt lehet kimenni a teraszra.,Here you can go out to the terrace.,openness,neutral,neutral
+1900-01-01 00:32:23.232991,1900-01-01 00:32:25.133991,"A kertesházról beszéltem, mondtad a barátnőd,","I was talking about the house with a garden, you mentioned your girlfriend,",reminder,neutral,neutral
+1900-01-01 00:32:25.232991,1900-01-01 00:32:27.133991,"megnézted, ez kertes, de ez nem kertesház.","You checked it, this has a garden, but it's not a detached house.",correction,neutral,neutral
+1900-01-01 00:32:27.232991,1900-01-01 00:32:28.133991,Hát ez nem egészen.,"Well, this is not quite it.",disappointment,sadness,mild
+1900-01-01 00:32:28.232991,1900-01-01 00:32:29.133991,"Füvesíteni is lehet, szerintem.","You can also plant grass, I think.",suggestion,neutral,neutral
+1900-01-01 00:32:29.232991,1900-01-01 00:32:30.133991,"Igen, lehet füvesíteni is, igen.","Yes, it is possible to grass it as well, yes.",acceptance,neutral,neutral
+1900-01-01 00:32:30.232991,1900-01-01 00:32:32.133991,"Persze, fölvárom a betet, de azt elkezdek füvesíteni.","Of course, I will wait for the concrete, but then I will start to plant grass.",patience,neutral,mild
+1900-01-01 00:32:32.232991,1900-01-01 00:32:33.133991,Jó.,Good.,acceptance,happiness,mild
+1900-01-01 00:32:33.232991,1900-01-01 00:32:34.732991,"Nagyon nagy bereszolásom nem volt a dolgom,","I didn't have much say in my business,",resignation,sadness,mild
+1900-01-01 00:32:34.832991,1900-01-01 00:32:37.133991,"ők elkapták a fonalat, nagyon mondták a magukét megszolni,","they caught on, they were really saying their piece, criticizing,",criticism,anger,moderate
+1900-01-01 00:32:37.232991,1900-01-01 00:32:39.133991,"nem hagytak, nem tudtam, úgyhogy tényleg mindennyi rondban","they didn't let me, I couldn't, so really everything is messed up",frustration,sadness,moderate
+1900-01-01 00:32:39.133991,1900-01-01 00:32:40.033991,iránygattak jobbra-balra.,They directed me right and left.,confusion,sadness,mild
+1900-01-01 00:32:40.133991,1900-01-01 00:32:42.033991,"Itt lehetek egy nagyon nagy hálószoba,","Here I could be a very big bedroom,",desire,happiness,mild
+1900-01-01 00:32:42.133991,1900-01-01 00:32:43.033991,nagyon nagy gardróba.,very big wardrobe.,neutrality,neutral,neutral
+1900-01-01 00:32:43.133991,1900-01-01 00:32:45.033991,"Jaj, szuper, gardróp szekrény.","Oh, great, wardrobe closet.",enthusiasm,happiness,moderate
+1900-01-01 00:32:45.133991,1900-01-01 00:32:46.033991,Tökéletes.,Perfect.,satisfaction,happiness,mild
+1900-01-01 00:32:46.133991,1900-01-01 00:32:47.033991,Ilyen leemelő.,Such a lifter.,curiosity,neutral,neutral
+1900-01-01 00:32:47.133991,1900-01-01 00:32:49.033991,"Na, ez a szekrény, ez pont jól lesz arra a szívem,","Well, this cabinet, this will be just right for that, my dear,",contentment,happiness,mild
+1900-01-01 00:32:49.133991,1900-01-01 00:32:50.033991,hogy az én ruháim beférnek.,so that my clothes will fit in.,expectation,neutral,neutral
+1900-01-01 00:32:50.133991,1900-01-01 00:32:51.033991,Nagyon sok pénz.,A lot of money.,desire,happiness,mild
+1900-01-01 00:32:51.133991,1900-01-01 00:32:53.033991,"Igen, az enyém, tökéletes.","Yes, it's mine, perfect.",pride,happiness,moderate
+1900-01-01 00:32:53.133991,1900-01-01 00:32:54.033991,Ez nekem nagyon jól lesz.,This will be very good for me.,optimism,happiness,moderate
+1900-01-01 00:32:54.133991,1900-01-01 00:32:56.033991,"Nem tudom, mi a cuccaim azok, hol lesznének.","I don't know what my stuff is, where it would be.",confusion,fear,moderate
+1900-01-01 00:32:56.133991,1900-01-01 00:32:58.033991,"Valószínűleg, hogy hát mindenhol megint azt,","Probably, well, everywhere again that,",uncertainty,neutral,mild
+1900-01-01 00:32:58.133991,1900-01-01 00:33:00.033991,"amilyen a ruhái lennének, úgyhogy az én cuccaim,","what her clothes would be like, so my stuff,",contemplation,neutral,neutral
+1900-01-01 00:33:01.033991,1900-01-01 00:33:01.933991,azok kikerülnek az utcán.,those end up on the street.,resignation,sadness,mild
+1900-01-01 00:33:02.033991,1900-01-01 00:33:03.933991,"Tudod, mi lesz, ha megkapod a hálóban a szekrényt,","Do you know what will happen if you get the wardrobe in the bedroom,",curiosity,neutral,mild
+1900-01-01 00:33:04.033991,1900-01-01 00:33:04.933991,és ez az enyém.,and this is mine.,possessiveness,neutral,neutral
+1900-01-01 00:33:05.033991,1900-01-01 00:33:05.933991,"Ez így van, teljesen tökéletes.","That's right, it's absolutely perfect.",satisfaction,happiness,mild
+1900-01-01 00:33:06.033991,1900-01-01 00:33:06.933991,Minden eltért.,Everything has changed.,disappointment,sadness,moderate
+1900-01-01 00:33:07.033991,1900-01-01 00:33:08.933991,"Tökéletes, a gardróp szoba, látod?","Perfect, the wardrobe room, do you see?",satisfaction,happiness,mild
+1900-01-01 00:33:09.033991,1900-01-01 00:33:09.933991,"Mondtam, hogy ezt kell megtanulni.",I told you that this is what you have to learn.,insistence,anger,mild
+1900-01-01 00:33:10.033991,1900-01-01 00:33:11.933991,"Egyébként növségesre, például nagyobbítani is lehet a gardróbot.","By the way, you can also make the wardrobe bigger, for example, to a larger size.",suggestion,neutral,neutral
+1900-01-01 00:33:12.033991,1900-01-01 00:33:13.933991,"Simán ezt a falat egy kicsit kijártunk,","We simply wore out this wall a little,",nostalgia,neutral,mild
+1900-01-01 00:33:14.033991,1900-01-01 00:33:16.533991,"hogy biztos elég font szedjen meg helye a gardróp szoba,","so that the wardrobe room has enough space for sure,",consideration,neutral,neutral
+1900-01-01 00:33:16.633991,1900-01-01 00:33:17.933991,neked megmarad a hálóban a ruháid.,your clothes remain in the bedroom.,annoyance,anger,mild
+1900-01-01 00:33:18.033991,1900-01-01 00:33:19.933991,"Nézd meg, mekkora helyed van itt, Gábor.","Look how much space you have here, Gábor.",encouragement,happiness,mild
+1900-01-01 00:33:19.933991,1900-01-01 00:33:23.832991,"Azért ért be azzal, és nekem meg itt lesz a gardróp szoba.","That's why he came in with that, and for me, the wardrobe room will be here.",expectation,neutral,mild
+1900-01-01 00:33:23.933991,1900-01-01 00:33:25.832991,"Tökéletes, na, egész jó, nagyon.","Perfect, well, pretty good, very.",satisfaction,happiness,mild
+1900-01-01 00:33:25.933991,1900-01-01 00:33:27.832991,"Szép a lakás egyébként, tényleg.","The apartment is nice, actually, really.",appreciation,happiness,mild
+1900-01-01 00:33:33.933991,1900-01-01 00:33:35.832991,"Tetszenek az üzletek, Manu?","Do you like the shops, Manu?",curiosity,neutral,mild
+1900-01-01 00:33:35.933991,1900-01-01 00:33:36.832991,Nagyon.,Very much.,emphasis,neutral,neutral
+1900-01-01 00:33:36.933991,1900-01-01 00:33:37.832991,Igen?,Again?,confusion,surprise,mild
+1900-01-01 00:33:37.933991,1900-01-01 00:33:38.832991,Mindenhova bemennék.,I would go everywhere.,curiosity,happiness,mild
+1900-01-01 00:33:38.933991,1900-01-01 00:33:42.832991,"Mindenhova bemegyünk, azért, amíg a hazamegyünk, nyugdíjasok leszünk.","We go everywhere, so by the time we get home, we'll be retired.",weariness,sadness,mild
+1900-01-01 00:33:42.933991,1900-01-01 00:33:46.832991,"Azt nézd, ki van rakva, srácke van a csizmának a sarka.","Look at that, it's all set up, the heel of the boot is done, man.",pride,happiness,mild
+1900-01-01 00:33:47.832991,1900-01-01 00:33:50.732991,"Azt hiszem, rossz országba jöttünk való.",I think we came to the wrong country.,regret,sadness,mild
+1900-01-01 00:33:50.832991,1900-01-01 00:33:53.732991,"Én azt hittem, hogy a tenger fog minket elvarázsolni.",I thought that the sea would enchant us.,disappointment,sadness,mild
+1900-01-01 00:33:53.832991,1900-01-01 00:33:57.732991,"Azt látom, hogy a te összes igényekig kell rosszul elégíteni a soppingoláson.",I see that all your needs have to be poorly satisfied when shopping.,frustration,anger,moderate
+1900-01-01 00:33:57.832991,1900-01-01 00:34:00.732991,"De ilyeneket szoktam lenni az interneten, Krisztián.","But I usually am like this on the internet, Krisztián.",self-awareness,neutral,neutral
+1900-01-01 00:34:00.832991,1900-01-01 00:34:03.732991,Hogy a sportikra a gyereknek ki van rakva a sráckövvel.,That the kid's sports stuff is set out with the boy's stone.,confusion,neutral,neutral
+1900-01-01 00:34:03.832991,1900-01-01 00:34:05.732991,"Most elhoztad a kódot, hogy nekem bekapcsolja az internetet.",Now you brought the code so that it turns on the internet for me.,expectation,neutral,mild
+1900-01-01 00:34:05.832991,1900-01-01 00:34:07.732991,"Van elég nagy szüpős, ahhoz, hogy bejövünk ide?",Is there enough suspicion for us to come in here?,suspicion,fear,moderate
+1900-01-01 00:34:07.832991,1900-01-01 00:34:08.732991,"Menjen, életem.","Go, my love.",affection,happiness,mild
+1900-01-01 00:34:08.832991,1900-01-01 00:34:09.732991,És itt megvár?,And will you wait here?,uncertainty,fear,mild
+1900-01-01 00:34:09.832991,1900-01-01 00:34:11.732991,"Persze, megvárnak kicsit.","Of course, they'll wait a bit for me.",reassurance,happiness,mild
+1900-01-01 00:34:11.832991,1900-01-01 00:34:14.732991,Mi más csinálnék? Pont ráérett.,What else would I do? It's just the right time for it.,readiness,neutral,mild
+1900-01-01 00:34:17.832991,1900-01-01 00:34:21.732991,"Nézd meg, anya folyamatosan vásárolni akar. Látod?","Look, mom constantly wants to shop. Do you see?",exasperation,anger,moderate
+1900-01-01 00:34:21.832991,1900-01-01 00:34:25.732991,"Szerinted, anya, mit fog lenni?","What do you think, mom, what will it be?",curiosity,neutral,mild
+1900-01-01 00:34:25.832991,1900-01-01 00:34:28.732991,"Nagyon remélem, hogy kibírja és bebizonyítja, hogy semmit.",I really hope he can endure it and prove that nothing.,hope,happiness,moderate
+1900-01-01 00:34:28.832991,1900-01-01 00:34:29.732991,Mert direkt nem adtam neki pénzt.,Because I deliberately didn't give him money.,defiance,anger,mild
+1900-01-01 00:34:29.832991,1900-01-01 00:34:32.732991,"Nagyon szép dolgokat látott neked, anya, meg magának is.","She saw very beautiful things for you, mom, and for herself too.",appreciation,happiness,mild
+1900-01-01 00:34:32.832991,1900-01-01 00:34:33.732991,Nagyon.,Very much.,emphasis,neutral,neutral
+1900-01-01 00:34:35.832991,1900-01-01 00:34:36.732991,Nagyon fontos téma most.,This is a very important topic right now.,seriousness,neutral,moderate
+1900-01-01 00:34:36.832991,1900-01-01 00:34:37.732991,Igen.,Yes.,agreement,neutral,neutral
+1900-01-01 00:34:38.832991,1900-01-01 00:34:40.732991,A jamaikai gógcsapat a film.,The Jamaican bobsled team is the movie.,curiosity,neutral,neutral
+1900-01-01 00:34:40.832991,1900-01-01 00:34:41.732991,Azt tudom.,I know that.,certainty,neutral,neutral
+1900-01-01 00:34:41.832991,1900-01-01 00:34:42.732991,Jég bele.,Ice in it.,indifference,neutral,neutral
+1900-01-01 00:34:42.832991,1900-01-01 00:34:43.732991,Onnan tudtál.,You knew from there.,certainty,neutral,neutral
+1900-01-01 00:34:43.832991,1900-01-01 00:34:44.732991,Itt ismerem a filmet.,I know the movie here.,recognition,neutral,neutral
+1900-01-01 00:34:44.832991,1900-01-01 00:34:45.732991,Onnan tudtál.,You knew from there.,certainty,neutral,neutral
+1900-01-01 00:34:45.732991,1900-01-01 00:34:46.633991,"Ismerem, igen.","I know him/her, yes.",certainty,neutral,neutral
+1900-01-01 00:34:46.732991,1900-01-01 00:34:47.633991,Tudom.,I know.,certainty,neutral,neutral
+1900-01-01 00:34:47.732991,1900-01-01 00:34:49.633991,"Úgy szeretnék most elindulni, ahogy ők is elindultak.","I would like to set off now, just as they did.",longing,sadness,moderate
+1900-01-01 00:34:49.732991,1900-01-01 00:34:53.633991,"Amikor ott álltunk a startnál, én úgy éreztem magam, mint a Jég veled szívű filmben, amikor elindulnak.","When we were standing at the starting line, I felt like in the movie Cool Runnings, when they set off.",anticipation,happiness,moderate
+1900-01-01 00:34:53.732991,1900-01-01 00:34:59.633991,"Én azt akartam, hogy az Éva is érezze azt, ahogy filmben vagyunk, hogy a jamaikai gógcsapat tagja, részese.","I wanted Éva to feel that we are in a movie, that she is a member, a part of the Jamaican bobsled team.",inclusion,happiness,mild
+1900-01-01 00:34:59.732991,1900-01-01 00:35:01.633991,Rögtön le akartam őt igazolni.,I wanted to sign him immediately.,eagerness,happiness,moderate
+1900-01-01 00:35:01.732991,1900-01-01 00:35:04.633991,"Egy, kettő, három.","One, two, three.",neutrality,neutral,neutral
+1900-01-01 00:35:04.732991,1900-01-01 00:35:05.633991,Gyerünk.,Let's go.,motivation,happiness,mild
+1900-01-01 00:35:05.732991,1900-01-01 00:35:06.633991,Már most megelőzte.,He/she/it has already overtaken him/her/it.,surprise,surprise,mild
+1900-01-01 00:35:06.732991,1900-01-01 00:35:07.633991,"Na, menjünk.","Well, let's go.",readiness,neutral,neutral
+1900-01-01 00:35:07.732991,1900-01-01 00:35:08.633991,"Na, menjünk.","Well, let's go.",readiness,neutral,mild
+1900-01-01 00:35:08.732991,1900-01-01 00:35:09.633991,"Na, gyere.","Come on, come here.",invitation,neutral,neutral
+1900-01-01 00:35:09.732991,1900-01-01 00:35:10.633991,"Na, várjál.","Well, wait.",hesitation,neutral,mild
+1900-01-01 00:35:10.732991,1900-01-01 00:35:11.633991,"Ne, ne, ne.","No, no, no.",rejection,anger,moderate
+1900-01-01 00:35:11.633991,1900-01-01 00:35:12.533991,"De, hogy ki fog győzni, azt nézd.",But watch who will win.,anticipation,surprise,mild
+1900-01-01 00:35:12.633991,1900-01-01 00:35:13.533991,Én.,Me.,neutrality,neutral,neutral
+1900-01-01 00:35:13.633991,1900-01-01 00:35:14.533991,"Na, megyek előbb.","Well, I'll go first.",resignation,neutral,neutral
+1900-01-01 00:35:20.633991,1900-01-01 00:35:22.533991,"Én vagyok a bobb, a bobbban érzem magam.","I am the bobb, I feel myself in the bobb.",contentment,happiness,mild
+1900-01-01 00:35:23.633991,1900-01-01 00:35:24.533991,Gyerünk.,Let's go.,motivation,happiness,mild
+1900-01-01 00:35:24.633991,1900-01-01 00:35:25.533991,A bobbban érzem magam.,I feel in the groove.,contentment,happiness,mild
+1900-01-01 00:35:25.633991,1900-01-01 00:35:26.533991,Én gyertem.,I came.,assertion,neutral,neutral
+1900-01-01 00:35:26.633991,1900-01-01 00:35:27.533991,Hova mensz?,Where are you going?,curiosity,neutral,mild
+1900-01-01 00:35:27.633991,1900-01-01 00:35:29.533991,"Hát, nézz oda, hova megy?","Well, look at that, where is he going?",curiosity,surprise,mild
+1900-01-01 00:35:32.633991,1900-01-01 00:35:33.533991,Hátra kell dőlni.,You have to lean back.,calmness,neutral,neutral
+1900-01-01 00:35:34.633991,1900-01-01 00:35:35.532991,Én nyertem.,I won.,triumph,happiness,moderate
+1900-01-01 00:35:35.633991,1900-01-01 00:35:36.532991,"Hogy lehet ez, hogy te nyertél?",How is it possible that you won?,bewilderment,surprise,moderate
+1900-01-01 00:35:36.633991,1900-01-01 00:35:37.532991,Nem ez volt megbeszélve.,This was not what was agreed upon.,disappointment,sadness,moderate
+1900-01-01 00:35:37.633991,1900-01-01 00:35:38.532991,"Azért, mert eddig csak altattalak téged.",Because until now I have only lulled you to sleep.,revelation,surprise,mild
+1900-01-01 00:35:38.633991,1900-01-01 00:35:39.532991,Én nem tudok beszélgetni meg.,I can't talk anymore.,resignation,sadness,moderate
+1900-01-01 00:35:39.532991,1900-01-01 00:35:42.433991,"Figyelj, hogyha nyerés a tét, akkor nagyon oda teszem magamat.","Listen, if winning is at stake, then I really give it my all.",determination,happiness,intense
+1900-01-01 00:35:43.532991,1900-01-01 00:35:44.433991,"Hát, de hogy lehet ez, hogy te nyertél?","Well, but how is it possible that you won?",bewilderment,surprise,moderate
+1900-01-01 00:35:44.532991,1900-01-01 00:35:45.433991,És hogy csak nem is hasonló jöttél.,And that you didn't even come in a similar way.,disappointment,sadness,mild
+1900-01-01 00:35:45.532991,1900-01-01 00:35:46.433991,Nem.,No.,rejection,anger,mild
+1900-01-01 00:35:46.532991,1900-01-01 00:35:47.433991,Igen.,Yes.,agreement,neutral,neutral
+1900-01-01 00:35:47.532991,1900-01-01 00:35:49.433991,"Azért, mert eddig csak óvég adtam, és elhitettem veled, hogy rossz vagyok.","Because until now I only gave you bad grades, and I made you believe that I am bad.",regret,sadness,moderate
+1900-01-01 00:35:49.532991,1900-01-01 00:35:50.433991,Miért nem tudsz te?,Why can't you?,frustration,anger,moderate
+1900-01-01 00:35:50.532991,1900-01-01 00:35:51.433991,Ugye?,Right?,uncertainty,neutral,mild
+1900-01-01 00:35:51.532991,1900-01-01 00:35:52.433991,"Figyelj, közébb ütve szálld.","Listen, hit it in the middle and fly.",instruction,neutral,neutral
+1900-01-01 00:35:53.532991,1900-01-01 00:35:54.433991,"Hát, közébb ütve.","Well, hit in the middle.",resignation,neutral,mild
+1900-01-01 00:35:54.532991,1900-01-01 00:35:55.433991,Közébb ütve.,Hit in the middle.,frustration,anger,mild
+1900-01-01 00:35:55.532991,1900-01-01 00:35:56.433991,"Hát, ott a hűtő, lecsúszok odáig.","Well, there's the fridge, I'll slide down there.",resignation,neutral,mild
+1900-01-01 00:35:57.532991,1900-01-01 00:35:58.433991,Nem.,No.,rejection,anger,mild
+1900-01-01 00:35:58.532991,1900-01-01 00:35:59.433991,Lecsúszok.,I'm slipping down.,desperation,sadness,moderate
+1900-01-01 00:35:59.532991,1900-01-01 00:36:00.433991,Megállsz a melyára?,Will you stop at the station?,curiosity,neutral,mild
+1900-01-01 00:36:00.532991,1900-01-01 00:36:01.433991,"Meg is. Megjöttem, jöttem a procsém.","Here I am. I have arrived, I came for my problem.",readiness,neutral,neutral
+1900-01-01 00:36:01.433991,1900-01-01 00:36:03.333991,"Mire megérlek, addig kérd ki a konyakot.","By the time I beg you, order the cognac in the meantime.",expectation,neutral,mild
+1900-01-01 00:36:03.433991,1900-01-01 00:36:04.333991,Tényleg?,Really?,skepticism,surprise,mild
+1900-01-01 00:36:03.911995,1900-01-01 00:36:05.911995,"Várj! Na várjál, de csak egy kicsit!","Wait! Now wait, but just a little!",impatience,anger,mild
+1900-01-01 00:36:06.011995,1900-01-01 00:36:06.711995,Csak egy picit?,Just a little bit?,hope,happiness,mild
+1900-01-01 00:36:06.811995,1900-01-01 00:36:07.311995,De várjál!,But wait!,impatience,surprise,moderate
+1900-01-01 00:36:07.411995,1900-01-01 00:36:08.311995,"Úgy, hogy fölökjön valakit!",By knocking someone over!,irritation,anger,moderate
+1900-01-01 00:36:08.411995,1900-01-01 00:36:08.911995,Na jó!,Alright!,resignation,neutral,mild
+1900-01-01 00:36:09.011995,1900-01-01 00:36:10.111995,"Ne, ne, ne, ne, ne, ne! Várjál, várjál!","No, no, no, no, no, no! Wait, wait!",alarm,fear,intense
+1900-01-01 00:36:10.911995,1900-01-01 00:36:12.911995,"Ne szóltak, hogy nem szabad a sípájáról nézni!",They didn't say that it's not allowed to watch from the ski slope!,indignation,anger,moderate
+1900-01-01 00:36:17.111995,1900-01-01 00:36:17.811995,Hová mensz?,Where are you going?,curiosity,neutral,neutral
+1900-01-01 00:36:18.211995,1900-01-01 00:36:19.011995,Hová mennél?,Where would you go?,curiosity,neutral,mild
+1900-01-01 00:36:22.210995,1900-01-01 00:36:24.511995,És a sarokkádban esetleg van dzsakuzi?,And does your corner bathtub perhaps have a jacuzzi?,curiosity,neutral,mild
+1900-01-01 00:36:24.611995,1900-01-01 00:36:26.511995,"Nincsen sajnos itt, nincsen dzsakuzi.","Unfortunately, it's not here, there is no jacuzzi.",disappointment,sadness,mild
+1900-01-01 00:36:26.611995,1900-01-01 00:36:28.911995,"De egyébként bármikor ki lehet cserélni a kádat,","But anyway, the bathtub can be replaced at any time,",acceptance,neutral,neutral
+1900-01-01 00:36:29.011995,1900-01-01 00:36:30.011995,lehet ma már kapni olyat.,You can already get that today.,acceptance,neutral,neutral
+1900-01-01 00:36:30.111995,1900-01-01 00:36:30.611995,Igen!,Yes!,enthusiasm,happiness,moderate
+1900-01-01 00:36:30.710995,1900-01-01 00:36:31.210995,Nagy dolog!,Big deal!,sarcasm,disgust,mild
+1900-01-01 00:36:31.210995,1900-01-01 00:36:33.511995,"A sarokkád az túl kéletes, de csak húzik bele.","The corner bathtub is too perfect, but it just pulls you in.",temptation,happiness,mild
+1900-01-01 00:36:33.611995,1900-01-01 00:36:34.911995,"Felszel, lehet ilyet kapni már.","You slice it, you can already get this.",assurance,neutral,neutral
+1900-01-01 00:36:35.011995,1900-01-01 00:36:37.811995,"Évek óta arra várok, hogy végre legyen egy saját fürdőkádunk,","I've been waiting for years to finally have our own bathtub,",longing,sadness,moderate
+1900-01-01 00:36:37.911995,1900-01-01 00:36:38.811995,állandóan zuhanyozok.,I am constantly showering.,compulsion,neutral,mild
+1900-01-01 00:36:38.911995,1900-01-01 00:36:40.911995,Én szeretnék egy kicsit befeküdni esténként.,I would like to lie down a little in the evenings.,longing,sadness,mild
+1900-01-01 00:36:41.210995,1900-01-01 00:36:42.611995,"Relax, feladat.","Relax, task.",calm,neutral,mild
+1900-01-01 00:36:42.710995,1900-01-01 00:36:44.710995,Ennyi erővel építhetnénk is már a házat.,"With this much effort, we could already be building the house.",impatience,anger,mild
+1900-01-01 00:36:44.811995,1900-01-01 00:36:47.010995,"Kb. megjöttünk, és eddig mindent át akarsz építeni.","We just got here, and so far you want to rebuild everything.",frustration,anger,moderate
+1900-01-01 00:36:47.111995,1900-01-01 00:36:49.111995,"Szaminak a kezed néha bilibelóg, mint most is,","Szami, your hand is sometimes in the potty, like now too,",condescension,disgust,mild
+1900-01-01 00:36:49.210995,1900-01-01 00:36:52.911995,"hogy bementünk, aztán olyan elképzelései voltak már a házzal kapcsolatban,","that we went in, then he already had such ideas about the house,",expectation,happiness,mild
+1900-01-01 00:36:52.911995,1900-01-01 00:36:55.611995,"hogy konkrétan nem is ebbe a házba költöznék,","that I wouldn't actually move into this house,",reluctance,disgust,mild
+1900-01-01 00:36:55.710995,1900-01-01 00:36:57.210995,mert szerintem az egészet szétveretné.,because I think he would smash the whole thing up.,apprehension,fear,moderate
+1900-01-01 00:36:57.311995,1900-01-01 00:36:58.311995,Nagyon tetszik.,I like it very much.,admiration,happiness,moderate
+1900-01-01 00:36:59.210995,1900-01-01 00:37:01.510995,"Lenne egy-két dolog, amit kicsit átalakítanék benne?",There would be a couple of things I would change a bit in it?,doubt,neutral,mild
+1900-01-01 00:37:01.611995,1900-01-01 00:37:04.010995,"Na mondjam, mi lenne az egy-két dolog, amit átalakítanák?","So, should I say, what would be the one or two things I would change?",curiosity,neutral,mild
+1900-01-01 00:37:04.111995,1900-01-01 00:37:06.210995,"Igen, mert tudja, annyi, hogy a kert.","Yes, because you know, it's just that, the garden.",resignation,neutral,mild
+1900-01-01 00:37:06.311995,1900-01-01 00:37:09.311995,"Hát igen, én egy füves kertet képzeltem el.","Well yes, I imagined a grassy garden.",nostalgia,happiness,mild
+1900-01-01 00:37:10.510995,1900-01-01 00:37:12.211995,"Az lehet, hogy mindegy.",It may be that it doesn't matter.,resignation,sadness,mild
+1900-01-01 00:37:12.311995,1900-01-01 00:37:14.510995,"Figyelj, szerintem ezt beszéljük át este,","Listen, I think we should talk this over tonight,",caution,neutral,mild
+1900-01-01 00:37:14.610995,1900-01-01 00:37:16.510995,ez egy nagyon jó opció nekünk.,this is a very good option for us.,satisfaction,happiness,mild
+1900-01-01 00:37:16.610995,1900-01-01 00:37:19.911995,"Itt nagyon sok minden adott ahhoz, amit én elképzeltem.",A lot of things are given here for what I imagined.,satisfaction,happiness,mild
+1900-01-01 00:37:20.010995,1900-01-01 00:37:21.510995,Szerintem Pesten is van ilyen adott.,I think there is such a thing in Pest as well.,certainty,neutral,neutral
+1900-01-01 00:37:22.311995,1900-01-01 00:37:24.010995,"Jó, hát már átgondoljuk akkor.","Okay, well, we'll think it over then.",consideration,neutral,mild
+1900-01-01 00:37:24.110995,1900-01-01 00:37:26.411995,"Jó, hát ha te építeni akarsz, figyelj, akkor nagyon jó.","Well, if you want to build, listen, then that's very good.",approval,happiness,mild
+1900-01-01 00:37:26.510995,1900-01-01 00:37:29.211995,"Szerintem jó, mert akkor kintre jöhet a szanguna,","I think it's good, because then the sanguna can go outside,",approval,happiness,mild
+1900-01-01 00:37:29.311995,1900-01-01 00:37:32.510995,"a medence, akkor a dzsakuziskádat veszik meg.","If the pool, then they will buy your jacuzzi.",expectation,neutral,neutral
+1900-01-01 00:37:33.911995,1900-01-01 00:37:35.010995,"Elég már, jó?","That's enough, okay?",impatience,anger,moderate
+1900-01-01 00:37:35.110995,1900-01-01 00:37:37.010995,"Elég, elég, elég, elég.","Enough, enough, enough, enough.",frustration,anger,intense
+1900-01-01 00:37:37.610995,1900-01-01 00:37:38.610995,Elég szíves.,Quite kind.,kindness,happiness,mild
+1900-01-01 00:37:40.610995,1900-01-01 00:37:42.211995,"Na, Heli, legalább most már tudom, hogy te vagy az az ember,","Well, Heli, at least now I know that you are that person,",realization,surprise,mild
+1900-01-01 00:37:42.311995,1900-01-01 00:37:44.610995,"hogyha emlélelem, bírok, és akkor akarom, hogy egy kicsit","if I remember, I can, and then I want it a little",longing,happiness,mild
+1900-01-01 00:37:44.711995,1900-01-01 00:37:47.010995,"összegyél magát, akkor fölhívlak, hogy rázd már gatyába.","Pull yourself together, then I'll call you to get your act together.",impatience,anger,moderate
+1900-01-01 00:37:47.711995,1900-01-01 00:37:49.211995,"Én gatyába rázom, nem lesz könnyű.","I'll whip him into shape, it won't be easy.",determination,anger,moderate
+1900-01-01 00:37:49.311995,1900-01-01 00:37:51.010995,"Már látom, hogy ilyen kis csibész az, hogy nem...","I can already see that he's such a little rascal, that he doesn't...",amusement,happiness,mild
+1900-01-01 00:37:51.110995,1900-01-01 00:37:52.411995,"Ne, ne, ne, ne, ne, hogy ez legyen a vége,","No, no, no, no, no, let this not be the end,",dread,fear,intense
+1900-01-01 00:37:52.510995,1900-01-01 00:37:54.411995,"hogy elcsárpítson téged is valahová enni, mivel...","to lure you away somewhere to eat, because...",temptation,neutral,mild
+1900-01-01 00:37:54.510995,1900-01-01 00:37:55.811995,"Semmi baj nincs egyébként, mert azt nézem,","There's nothing wrong, actually, because I'm looking at it,",reassurance,neutral,mild
+1900-01-01 00:37:55.911995,1900-01-01 00:37:57.610995,"hogy a lábad, az viszont végkönnyebb, mint a gyerekek.","that your leg, on the other hand, is much lighter than the children.",comparison,neutral,neutral
+1900-01-01 00:37:57.711995,1900-01-01 00:37:59.811995,"Figyelj, sőt, mi több, nem, hogy lába bulája sincs.","Listen, moreover, not only does it not have a leg, it doesn't even have a 'bulája' (slang for private parts).",mockery,disgust,moderate
+1900-01-01 00:37:59.911995,1900-01-01 00:38:01.411995,"Tehát én mindig azzal szoktuk röhögni,","So I always used to laugh about that,",amusement,happiness,mild
+1900-01-01 00:38:01.510995,1900-01-01 00:38:03.411995,"hogy a matrápa nincs, hem nincs be.","that the matrápa is not there, it's just not there.",resignation,sadness,mild
+1900-01-01 00:38:03.510995,1900-01-01 00:38:04.510995,De a Helinek jobb bulája van.,But Heli has a better butt.,envy,sadness,mild
+1900-01-01 00:38:04.610995,1900-01-01 00:38:05.610995,Nagyobb.,Bigger.,anticipation,neutral,neutral
+1900-01-01 00:38:06.610995,1900-01-01 00:38:10.010995,"Akkor te is vennél egy ilyen edzésre, mert hát, ha kinő, neked biztos.","So you would also buy one of these trainings, because well, if it grows, for you for sure.",expectation,happiness,mild
+1900-01-01 00:38:10.110995,1900-01-01 00:38:11.110995,Ki fog?,Who will catch?,curiosity,neutral,neutral
+1900-01-01 00:38:11.211995,1900-01-01 00:38:12.810995,"Jaj, vannak nagyon jó ilyen penikgyakorlatok.","Oh, there are some really good penis exercises like these.",enthusiasm,happiness,mild
+1900-01-01 00:38:12.911995,1900-01-01 00:38:13.911995,Na.,Na.,indifference,neutral,neutral
+1900-01-01 00:38:14.011995,1900-01-01 00:38:15.011995,Meg kell csinálni.,It has to be done.,determination,neutral,moderate
+1900-01-01 00:38:15.110995,1900-01-01 00:38:16.110995,De neked is.,But to you too.,reciprocity,neutral,neutral
+1900-01-01 00:38:16.211995,1900-01-01 00:38:17.211995,Minden ilyen.,Everything is like this.,resignation,sadness,mild
+1900-01-01 00:38:17.310995,1900-01-01 00:38:18.310995,"Na, holnap is frisztályozunk.","Well, tomorrow we're grading again.",resignation,sadness,mild
+1900-01-01 00:38:18.411995,1900-01-01 00:38:19.411995,Oké.,Oké.,acceptance,neutral,neutral
+1900-01-01 00:38:19.511995,1900-01-01 00:38:20.511995,"Na, én hívlak.","Well, I'll call you.",initiative,neutral,neutral
+1900-01-01 00:38:20.610995,1900-01-01 00:38:21.610995,Nomjuk a...,Nomjuk a...,confusion,neutral,neutral
+1900-01-01 00:38:21.711995,1900-01-01 00:38:23.810995,Nomjuk már ezt a koromot közben.,Let's eat this soot already in the meantime.,impatience,anger,mild
+1900-01-01 00:38:23.911995,1900-01-01 00:38:26.011995,"Nem is kell zenelni, mert nem jön ekkora nagy.","You don't even need to play music, because something this big won't come.",resignation,sadness,mild
+1900-01-01 00:38:26.110995,1900-01-01 00:38:30.711995,"Annyira inspirációt kaptam tőle, hogy most egy energikus legyen,","I got so much inspiration from him/her that now I want to be energetic,",inspiration,happiness,moderate
+1900-01-01 00:38:30.810995,1900-01-01 00:38:33.011995,"mindent lehet tenni, és sokat kell edzeni,","everything is possible, and you have to train a lot,",determination,neutral,mild
+1900-01-01 00:38:33.011995,1900-01-01 00:38:36.911995,és zeneileg is érzem ezt a nagy energit.,and musically I also feel this great energy.,excitement,happiness,moderate
+1900-01-01 00:39:03.011995,1900-01-01 00:39:26.511995,"Köszönöm, köszönöm, nagyon-nagyon szépen köszönöm.","Thank you, thank you, thank you very, very much.",gratitude,happiness,intense
+1900-01-01 00:39:26.610995,1900-01-01 00:39:31.310995,"Még van pont egy tíz percem, amíg kifújom magam, és akkor köszönöm,","I still have exactly ten minutes to catch my breath, and then thank you,",relief,happiness,mild
+1900-01-01 00:39:31.711995,1900-01-01 00:39:34.511995,"akkor holnap találkozunk, és nagyon-nagyon-nagyon köszönöm még egyszer.","so we'll meet tomorrow, and thank you very-very-very much again.",gratitude,happiness,intense
+1900-01-01 00:39:34.610995,1900-01-01 00:39:35.610995,Jól van.,It's fine.,acceptance,neutral,neutral
+1900-01-01 00:39:35.711995,1900-01-01 00:39:37.211995,Akkor holnap találkozunk.,Then we'll meet tomorrow.,expectation,neutral,mild
+1900-01-01 00:39:37.310995,1900-01-01 00:39:38.310995,"Jól van, Móni.","It's okay, Móni.",reassurance,happiness,mild
+1900-01-01 00:39:38.411995,1900-01-01 00:39:40.011995,Köszönöm szépen.,Thank you very much.,gratitude,happiness,mild
+1900-01-01 00:39:40.110995,1900-01-01 00:39:41.711995,Jó híres magadra legközelebb.,Take better care of yourself next time.,concern,fear,mild
+1900-01-01 00:39:41.810995,1900-01-01 00:39:42.810995,Köszönöm.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:39:42.911995,1900-01-01 00:39:45.810995,"Te egy igazi angyal vagy, komolyan mondom, igazi angyal.","You are a real angel, I mean it, a real angel.",admiration,happiness,moderate
+1900-01-01 00:39:45.911995,1900-01-01 00:39:53.511995,Hol a kulcsom?,Where is my key?,confusion,surprise,mild
+1900-01-01 00:39:53.610995,1900-01-01 00:39:58.310995,"Hát itt, itt Jézusom, hát akkor Józsinál maradt.","Well here, here Jesus, so then it stayed with Józsi.",realization,surprise,mild
+1900-01-01 00:39:58.411995,1900-01-01 00:40:00.610995,"Ezt nem hiszem el, ezt nem hiszem el.","I can't believe this, I can't believe this.",incredulity,surprise,intense
+1900-01-01 00:40:00.711995,1900-01-01 00:40:02.110995,"Már meg a kulcs, nincs meg.","The key was here, now it's gone.",frustration,sadness,moderate
+1900-01-01 00:40:04.711995,1900-01-01 00:40:05.711995,"Hallom, Móni.","I hear you, Móni.",acknowledgment,neutral,neutral
+1900-01-01 00:40:05.810995,1900-01-01 00:40:08.511995,"Ne, el ne menj, el ne menj, mert a kulcsom szerintem nálad maradt,","No, don't go, don't go, because I think you still have my key,",pleading,fear,moderate
+1900-01-01 00:40:08.610995,1900-01-01 00:40:10.110995,"hogy kiess meg ezt a kocsiban, mert sehol nem,","that you drop this in the car, because nowhere else,",frustration,anger,mild
+1900-01-01 00:40:10.211995,1900-01-01 00:40:12.511995,"fogalmam szint sem a kocsiban, vagy a kocsiban,","I have no idea even in the car, or in the car,",confusion,neutral,mild
+1900-01-01 00:40:12.610995,1900-01-01 00:40:15.310995,"az sem a táskában, sem az ebben, de sehol nem találom,","It's not in the bag, nor in this one, but I can't find it anywhere,",frustration,sadness,moderate
+1900-01-01 00:40:15.411995,1900-01-01 00:40:16.610995,úgyhogy szerintem csak nálad lehet.,so I think it can only be at your place.,certainty,neutral,neutral
+1900-01-01 00:40:16.711995,1900-01-01 00:40:18.610995,"Megvan, meg itt van, itt van, kibontásban.","Got it, it's here, it's here, in the unboxing.",relief,happiness,mild
+1900-01-01 00:40:18.711995,1900-01-01 00:40:20.111995,"Kibontásban, viszem?","In unpacking, should I take it?",uncertainty,fear,mild
+1900-01-01 00:40:20.210995,1900-01-01 00:40:22.911995,"Nem igaz, köszönöm, köszönöm, gyere, sziasztok.","Not true, thank you, thank you, come, bye.",dismissal,neutral,mild
+1900-01-01 00:40:23.011995,1900-01-01 00:40:24.310995,"Sziasztok, sziasztok, sziasztok.","Hello, hello, hello.",greeting,neutral,neutral
+1900-01-01 00:40:26.411995,1900-01-01 00:40:27.611995,De rég láttalak.,I haven't seen you in a long time.,nostalgia,sadness,mild
+1900-01-01 00:40:28.611995,1900-01-01 00:40:30.710995,"Megtanultam már nevetni magamon, meg azt is megtanultam,","I have already learned to laugh at myself, and I have also learned,",acceptance,happiness,mild
+1900-01-01 00:40:30.810995,1900-01-01 00:40:33.911995,"hogy hiába kezdem el agyon idegesíteni magam egy helyzetben,","that no matter how much I start to get extremely nervous in a situation,",anxiety,fear,moderate
+1900-01-01 00:40:34.011995,1900-01-01 00:40:35.310995,"attól nem lesz jobb, csak sokkal rosszabb.","It won't get better from that, only much worse.",pessimism,sadness,moderate
+1900-01-01 00:40:35.411995,1900-01-01 00:40:37.911995,"Tudom, hogy ezt könnyű így kimondani, hogy jaj, ne idegesítsen magam.","I know it's easy to say like this, oh, don't let myself get annoyed.",resignation,sadness,mild
+1900-01-01 00:40:38.011995,1900-01-01 00:40:41.111995,"Nagyon nehéz kivitelezni, de már rájöttem, hogy jobban járok.","It's very hard to accomplish, but I've realized that I'll be better off.",resignation,sadness,moderate
+1900-01-01 00:40:41.210995,1900-01-01 00:40:43.710995,"Még egyszer. Szép hely ez, de ezért...","Once more. This is a beautiful place, but for this...",reluctance,sadness,mild
+1900-01-01 00:40:43.810995,1900-01-01 00:40:46.411995,"Ugye milyen szép? Tehát már jó, hogy erre metőltél és megnézted.",Isn't it beautiful? So it's good that you came this way and looked at it.,appreciation,happiness,mild
+1900-01-01 00:40:46.511995,1900-01-01 00:40:48.210995,"Megmetőltem, de könnyebb voltam.","I was scared, but I felt lighter.",relief,fear,mild
+1900-01-01 00:40:49.011995,1900-01-01 00:40:50.411995,"De még jó, hogy nem mentél messze.",But it's good that you didn't go far.,relief,happiness,mild
+1900-01-01 00:40:50.411995,1900-01-01 00:40:52.511995,"Még itt várok, hogy holnap reggelig hátra valami baj van.","I'm still waiting here, that by tomorrow morning something might be wrong.",apprehension,fear,moderate
+1900-01-01 00:40:53.611995,1900-01-01 00:40:55.111995,"Figyelj, holnap reggel viszont legyél bepacsolóan,","Listen, tomorrow morning, however, be on the ball,",expectation,neutral,mild
+1900-01-01 00:40:55.210995,1900-01-01 00:40:56.911995,"mert mennem kell dolgozni, és ha csak gáz van, te jössz.","because I have to go to work, and if there's any trouble, you come.",resignation,sadness,mild
+1900-01-01 00:40:57.011995,1900-01-01 00:40:58.011995,Jó volt.,It was good.,satisfaction,happiness,mild
+1900-01-01 00:40:58.611995,1900-01-01 00:41:00.011995,"Köszönöm, sziasztok!","Thank you, bye!",gratitude,happiness,mild
+1900-01-01 00:41:07.611995,1900-01-01 00:41:08.611995,Már hozom.,I'm bringing it already.,readiness,neutral,neutral
+1900-01-01 00:41:11.611995,1900-01-01 00:41:14.310995,"Testem parancsolni a győztest, illesse, konyak.","Let my body command the winner, let it be honored, cognac.",admiration,happiness,mild
+1900-01-01 00:41:14.810995,1900-01-01 00:41:16.710995,"Aj, de Alek, tudod, hogy nem iszom Alekhoz.","Oh, but Alek, you know I don't drink to Alek.",reluctance,disgust,mild
+1900-01-01 00:41:16.810995,1900-01-01 00:41:17.911995,Miért nem hoztál egy teát?,Why didn't you bring a tea?,disappointment,sadness,mild
+1900-01-01 00:41:18.011995,1900-01-01 00:41:19.111995,"Csak nem egy azért, nem?","It's not just one, is it?",suspicion,surprise,mild
+1900-01-01 00:41:19.111995,1900-01-01 00:41:21.810995,"Hát íd, mert te iszol konyakot, nem szeretem az alkoholt, tudod.","Well, drink it, because you drink cognac, I don't like alcohol, you know.",aversion,disgust,mild
+1900-01-01 00:41:21.911995,1900-01-01 00:41:23.210995,"Győztél, megérdemled.","You won, you deserve it.",admiration,happiness,mild
+1900-01-01 00:41:23.310995,1900-01-01 00:41:23.810995,Íd meg!,Drink it!,command,neutral,neutral
+1900-01-01 00:41:23.911995,1900-01-01 00:41:25.411995,De nem kell! Na!,But I don't need it! Come on!,rejection,anger,moderate
+1900-01-01 00:41:25.511995,1900-01-01 00:41:29.810995,"Hát ezután az igazán fázós és kicsit úgy fizikailag megterhelő,","Well, after this really chilly and somewhat physically exhausting,",weariness,sadness,mild
+1900-01-01 00:41:29.911995,1900-01-01 00:41:32.411995,"pszichésről nem is beszélve nap után,","Not to mention the psychological (effects) day after day,",weariness,sadness,moderate
+1900-01-01 00:41:32.511995,1900-01-01 00:41:34.710995,egy igazi megnyugvás volt ott a hűtőben.,it was a real relief there in the fridge.,relief,happiness,moderate
+1900-01-01 00:41:34.810995,1900-01-01 00:41:36.011995,"Jó, jössz azért, ez a meleg.","Okay, you're coming anyway, this heat.",resignation,neutral,mild
+1900-01-01 00:41:36.710995,1900-01-01 00:41:37.810995,Most már össze is bújhatok.,Now you can even cuddle up together.,warmth,happiness,mild
+1900-01-01 00:41:37.911995,1900-01-01 00:41:39.011995,"Kösz, azt azért kihagyom.","Thanks, I'll skip that though.",reluctance,neutral,mild
+1900-01-01 00:41:39.111995,1900-01-01 00:41:40.810995,"De figyelj, nem véletlenül nem vettem meg a kabátot.","But listen, I didn't accidentally not buy the coat.",defensiveness,anger,mild
+1900-01-01 00:41:40.911995,1900-01-01 00:41:41.411995,Miatta?,Miatta?,curiosity,neutral,neutral
+1900-01-01 00:41:41.511995,1900-01-01 00:41:42.011995,Igen.,Yes.,agreement,neutral,neutral
+1900-01-01 00:41:42.111995,1900-01-01 00:41:43.210995,Hát miért? Mert akarsz sietni?,"Well, why? Because you want to hurry?",impatience,anger,mild
+1900-01-01 00:41:43.210995,1900-01-01 00:41:45.511995,"Hát nem, csak azt nem akarom, hogy mellesleg odébb búj.","Well no, I just don't want you to move away on the side.",reluctance,fear,mild
+1900-01-01 00:41:45.611995,1900-01-01 00:41:46.710995,"De vannak így szobák, azért megbúj.","But there are rooms like this, so he hides.",caution,fear,mild
+1900-01-01 00:41:46.810995,1900-01-01 00:41:47.710995,"Kösz, kihagyom.","Thanks, I'll skip it.",disinterest,neutral,mild
+1900-01-01 00:41:47.810995,1900-01-01 00:41:49.111995,Te mindig csak a szobákat nézel.,You always just look at the rooms.,frustration,anger,mild
+1900-01-01 00:41:50.111995,1900-01-01 00:41:51.611995,Mert az árakat.,Because of the prices.,frustration,anger,mild
+1900-01-01 00:41:52.611995,1900-01-01 00:41:53.710995,"Spimi, olcsóbb legyen.","Spimi, make it cheaper.",demand,anger,mild
+1900-01-01 00:41:53.810995,1900-01-01 00:41:54.310995,Felsz.,Felsz.,neutrality,neutral,neutral
+1900-01-01 00:42:01.011995,1900-01-01 00:42:02.310995,"Azt javallom, injunk még egyet.",I suggest we have another drink.,suggestion,neutral,neutral
+1900-01-01 00:42:02.810995,1900-01-01 00:42:04.511995,"Jé, de akkor hozzál nekem egy teátlészi, jó?","Oh, but then bring me a tea, would you?",request,neutral,mild
+1900-01-01 00:42:04.810995,1900-01-01 00:42:05.511995,Tüstént jövök.,I'll be right back.,assurance,neutral,neutral
+1900-01-01 00:42:05.611995,1900-01-01 00:42:06.111995,Jó.,Good.,acceptance,happiness,mild
+1900-01-01 00:42:08.011995,1900-01-01 00:42:08.911995,"Ha bármi van, kim vagyok.","If anything happens, I'm outside.",reassurance,neutral,mild
+1900-01-01 00:42:09.011995,1900-01-01 00:42:09.511995,Jó.,Good.,acceptance,happiness,mild
+1900-01-01 00:42:09.611995,1900-01-01 00:42:10.611995,Melgeríztél.,You made me angry.,irritation,anger,moderate
+1900-01-01 00:42:14.210995,1900-01-01 00:42:17.710995,"Nem tudom, hogy a barátnőd azt tudja, hogy mi az a kertesház, vagy mi nem.","I don't know if your girlfriend knows what a house with a garden is, or not.",uncertainty,neutral,mild
+1900-01-01 00:42:17.810995,1900-01-01 00:42:18.310995,Hát igen.,"Well, yes.",acceptance,neutral,neutral
+1900-01-01 00:42:18.411995,1900-01-01 00:42:19.511995,Ez nem kertesház volt.,This was not a detached house.,disappointment,sadness,mild
+1900-01-01 00:42:19.611995,1900-01-01 00:42:20.310995,Ebben igazán van.,He is really right about this.,agreement,neutral,neutral
+1900-01-01 00:42:20.411995,1900-01-01 00:42:20.911995,Szerintem.,In my opinion.,neutrality,neutral,neutral
+1900-01-01 00:42:21.011995,1900-01-01 00:42:23.911995,Én a belit nem szeretném ki lenni a bölcsűből.,I wouldn't like to be thrown out of the cradle.,reluctance,fear,mild
+1900-01-01 00:42:24.011995,1900-01-01 00:42:26.111995,"Szülők, nagyszülők, akik tudnak segíteni, ott vannak.","Parents, grandparents, who can help, are there.",reassurance,happiness,mild
+1900-01-01 00:42:28.210995,1900-01-01 00:42:30.111995,"Hogy járnak, vagy Fehérvármestről fogok járni szerintem?","How do they run, or I think I will go from Fehérvármester?",uncertainty,neutral,mild
+1900-01-01 00:42:30.210995,1900-01-01 00:42:30.710995,Höh?,Huh?,confusion,surprise,mild
+1900-01-01 00:42:30.810995,1900-01-01 00:42:31.710995,Rodicsállal? Vagy hogy?,With Rodics? Or how?,confusion,surprise,mild
+1900-01-01 00:42:31.810995,1900-01-01 00:42:33.911995,"Hát, ó, itt is nagyon jó csapat van.","Well, oh, there is a very good team here too.",appreciation,happiness,mild
+1900-01-01 00:42:34.011995,1900-01-01 00:42:34.511995,Persze.,Of course.,acceptance,neutral,neutral
+1900-01-01 00:42:34.611995,1900-01-01 00:42:35.911995,Elintézem a vippáholyt neked.,I'll arrange the VIP box for you.,generosity,happiness,mild
+1900-01-01 00:42:36.011995,1900-01-01 00:42:37.511995,Nekem nem kell ilyen semmilyen páholy se.,I don't need any kind of box seat like this.,rejection,disgust,mild
+1900-01-01 00:42:37.511995,1900-01-01 00:42:40.411995,"Szerintem, figyelj, ezt a dolgot vessük el, maradjunk szépen Pesten.","I think, listen, let's drop this thing, let's just stay nicely in Pest.",reluctance,sadness,mild
+1900-01-01 00:42:41.511995,1900-01-01 00:42:42.611995,"Jó, ingázz már szépen.","Okay, just commute nicely already.",impatience,anger,mild
+1900-01-01 00:42:43.310995,1900-01-01 00:42:43.810995,Szeret vezetni.,He/she likes to drive.,enjoyment,happiness,mild
+1900-01-01 00:42:45.310995,1900-01-01 00:42:48.411995,"Jó, egyébként azt gondolom, hogy lehet, hogy igazad van.","Okay, actually I think you might be right.",concession,neutral,mild
+1900-01-01 00:42:49.511995,1900-01-01 00:42:53.810995,"Egy kicsit lehet, hogy hamar beleéltem ebben magamat, hogy ez egy jó ötlet lenne.","Maybe I got a little carried away too quickly, thinking this would be a good idea.",doubt,fear,mild
+1900-01-01 00:42:53.911995,1900-01-01 00:42:57.411995,"Szabi egyébként már látja, hogy idő után tényleg kész érveket állítasz elé,","Szabi, by the way, already sees that after a while you really present him with well-prepared arguments,",recognition,happiness,mild
+1900-01-01 00:42:57.511995,1900-01-01 00:42:59.411995,amik tényleg meggyőzőek.,which are really convincing.,admiration,happiness,mild
+1900-01-01 00:42:59.511995,1900-01-01 00:43:00.611995,"Hogy igen, igazad van.","That yes, you are right.",agreement,neutral,mild
+1900-01-01 00:43:00.710995,1900-01-01 00:43:04.411995,"Mindenesetre annak azért tényleg örülök, hogy ezt a meccset, ezt én jártam.","In any case, I am really glad that I attended this match.",gratitude,happiness,moderate
+1900-01-01 00:43:04.411995,1900-01-01 00:43:07.710995,"Most már az érvényed halva, lehet, hogy egyet értek vele.","Now your argument is dead, maybe I agree with it.",resignation,sadness,mild
+1900-01-01 00:43:09.210995,1900-01-01 00:43:09.710995,De?,De?,confusion,surprise,mild
+1900-01-01 00:43:09.810995,1900-01-01 00:43:10.310995,De.,De.,neutrality,neutral,neutral
+1900-01-01 00:43:10.411995,1900-01-01 00:43:11.511995,Akkor figyelj ide!,Then listen here!,command,anger,mild
+1900-01-01 00:43:12.210995,1900-01-01 00:43:14.710995,"Úgy is felmerült ez a téma, hogy mi lenne, ha épíkeznénk.","This topic also came up, like what if we built a house.",contemplation,neutral,mild
+1900-01-01 00:43:14.810995,1900-01-01 00:43:15.310995,Igen.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:43:15.411995,1900-01-01 00:43:17.511995,Akkor nekem vannak egyszerű ötleteim.,Then I have simple ideas.,confidence,neutral,mild
+1900-01-01 00:43:17.611995,1900-01-01 00:43:19.911995,"Tudom, hazudjunk este, én már le fogom rajzolni,","I know, let's lie tonight, I will already draw it,",cunning,neutral,mild
+1900-01-01 00:43:20.011995,1900-01-01 00:43:23.511995,"hogy melyik szoba honnan indulna, akkor a nappalit, jó?","about which room would start from where, then the living room, okay?",curiosity,neutral,mild
+1900-01-01 00:43:23.611995,1900-01-01 00:43:28.310995,"És a nagy kert, rengeteg fűvel, hogy nagyon sok virágot tudja kültetni,","And the big garden, with lots of grass, so that you can plant a lot of flowers,",longing,happiness,mild
+1900-01-01 00:43:28.411995,1900-01-01 00:43:29.310995,az is nagyon fontos.,that is also very important.,importance,neutral,mild
+1900-01-01 00:43:29.411995,1900-01-01 00:43:31.310995,"Akkor egy kis pocipánját is csinálunk a Beninek,","Then we'll make a little belly for Beni too,",affection,happiness,mild
+1900-01-01 00:43:31.310995,1900-01-01 00:43:32.810995,"meg neked, hogy tudok ott játszani.",I'll show you how I can play there.,determination,happiness,mild
+1900-01-01 00:43:32.911995,1900-01-01 00:43:34.011995,"És tudod, mi kell még?",And do you know what else is needed?,curiosity,neutral,mild
+1900-01-01 00:43:34.111995,1900-01-01 00:43:35.210995,"Nem, nem, nem.","No, no, no.",rejection,anger,moderate
+1900-01-01 00:43:35.310995,1900-01-01 00:43:37.210995,"Ó, nem figyeltem sose.","Oh, I never paid attention.",indifference,neutral,mild
+1900-01-01 00:43:37.310995,1900-01-01 00:43:37.810995,Én most mondok...,I am saying now...,hesitation,neutral,mild
+1900-01-01 00:43:37.911995,1900-01-01 00:43:39.210995,"Levegőt kéne megyünk, Kábé.","We should go get some air, Kábé.",concern,fear,mild
+1900-01-01 00:43:39.310995,1900-01-01 00:43:40.411995,"De várjál, mondok most egy...","But wait, I'll tell you one now...",anticipation,surprise,mild
+1900-01-01 00:43:40.511995,1900-01-01 00:43:41.210995,"Egy hónap után, jó?","After a month, okay?",uncertainty,neutral,mild
+1900-01-01 00:43:41.310995,1900-01-01 00:43:42.810995,"Nem, öt percig mondjál meg, mondhatod.","No, say it for five minutes, you can say it.",impatience,anger,mild
+1900-01-01 00:43:42.911995,1900-01-01 00:43:44.011995,"Megyél levegőt, nyugodtan.","Take a breath, calmly.",reassurance,happiness,mild
+1900-01-01 00:43:44.111995,1900-01-01 00:43:48.810995,"Egy utolsó ötletem volt, hogy a hálóba legyen kárd.","I had one last idea, to have a sword in the net.",hope,happiness,mild
+1900-01-01 00:43:48.911995,1900-01-01 00:43:51.210995,"És rögtön a hálóba egy ilyen dizájnerkárd,","And right into the net, a designer card like this,",admiration,happiness,mild
+1900-01-01 00:43:51.310995,1900-01-01 00:43:53.611995,és akkor ez nagyon romantikus tudna lenni.,and then this could be very romantic.,romanticism,happiness,moderate
+1900-01-01 00:43:53.611995,1900-01-01 00:43:55.511995,"Fel is fogom hívni az Andolt, hogy ezt átbeszéljük,","I will call Andol to discuss this,",determination,neutral,mild
+1900-01-01 00:43:55.611995,1900-01-01 00:43:56.511995,hogy hogy legyen.,how it should be.,uncertainty,neutral,mild
+1900-01-01 00:43:56.611995,1900-01-01 00:43:58.511995,"Nagyon jó ötlet, így gondolom.","Very good idea, that's what I think.",agreement,happiness,mild
+1900-01-01 00:43:58.611995,1900-01-01 00:44:01.511995,Édes élet...,Sweet life...,nostalgia,happiness,mild
+1900-01-01 00:44:01.611995,1900-01-01 00:44:03.511995,Itt főn az Édes Életben.,Here it is boiling in the Sweet Life.,excitement,happiness,moderate
+1900-01-01 00:44:03.611995,1900-01-01 00:44:06.511995,Perkiék kihajúznak a nyílt óceán felé.,Perki and his group are sailing out towards the open ocean.,anticipation,happiness,mild
+1900-01-01 00:44:06.611995,1900-01-01 00:44:08.511995,"Tök érdekes, hogy itt vagyunk.",It's really interesting that we're here.,curiosity,surprise,mild
+1900-01-01 00:44:08.611995,1900-01-01 00:44:10.511995,"Rövid ideje, és már másik házat nézek.","It's only been a short time, and I'm already looking at another house.",restlessness,sadness,mild
+1900-01-01 00:44:10.611995,1900-01-01 00:44:12.511995,Tehát én kifogom valaha nőni.,So I will ever grow out of it.,hope,happiness,mild
+1900-01-01 00:44:12.611995,1900-01-01 00:44:14.511995,Ahogy elfogy a lógiczki nővőt.,As the lógiczki sister runs out.,resignation,sadness,mild
+1900-01-01 00:44:14.611995,1900-01-01 00:44:18.511995,"Éva kitalálja, hogy színésznő lesz Pintér Tibor segítségével.",Éva decides that she will become an actress with the help of Tibor Pintér.,determination,happiness,mild
+1900-01-01 00:44:18.611995,1900-01-01 00:44:20.511995,"A csókot, a csókot akartam, a csókot.","The kiss, I wanted the kiss, the kiss.",longing,sadness,intense
+1900-01-01 00:44:20.511995,1900-01-01 00:44:22.411995,"Ne hagyj a csókot, ne hagyj a csókot.","Don't leave the kiss, don't leave the kiss.",longing,sadness,moderate
+1900-01-01 00:44:22.511995,1900-01-01 00:44:23.411995,De egyébként akartam.,"But actually, I wanted to.",regret,sadness,mild
+1900-01-01 00:44:23.511995,1900-01-01 00:44:24.411995,"A csókot, de szajnalmányos.","The kiss, but it's so pitiful.",pity,sadness,mild
+1900-01-01 00:44:24.511995,1900-01-01 00:44:26.411995,"Megmutatom az Éván, hogy működik a csók.",I'll show on Éva how a kiss works.,demonstration,neutral,neutral
+1900-01-01 00:44:26.511995,1900-01-01 00:44:28.411995,"Erőször is adsz egy csókot, de ez úgy,","First you give a kiss, but it's like,",hesitation,neutral,mild
+1900-01-01 00:44:28.511995,1900-01-01 00:44:29.411995,ahogy lett eddig a kezed.,as your hand has been so far.,curiosity,neutral,neutral
+1900-01-01 00:44:29.511995,1900-01-01 00:44:30.411995,Igen.,Yes.,agreement,neutral,neutral
+1900-01-01 00:44:30.511995,1900-01-01 00:44:32.411995,"Megfogadod, minden nagy, minden széles.","You vow, everything is big, everything is wide.",determination,neutral,mild
+1900-01-01 00:44:32.511995,1900-01-01 00:44:33.411995,"Oda nyúlsz, megfogod.","You reach there, you grab it.",determination,neutral,neutral
+1900-01-01 00:44:33.511995,1900-01-01 00:44:36.411995,"Csók, utána. Éva üt.","Kiss, afterwards. Éva hits.",confusion,surprise,moderate
+1900-01-01 00:44:36.510995,1900-01-01 00:44:39.411995,Kucseráig Tillával is összefutnak egy fogadáson.,They also run into Tilla with Kucsera at a party.,curiosity,surprise,mild
+1900-01-01 00:44:39.510995,1900-01-01 00:44:41.411995,Két millió forint meg az összeg.,Two million forints is the amount.,statement,neutral,neutral
+1900-01-01 00:44:41.510995,1900-01-01 00:44:43.411995,"Azt szeretnénk, hogy egy profi vakvezető.",We would like a professional guide dog.,desire,happiness,mild
+1900-01-01 00:44:43.411995,1900-01-01 00:44:44.311995,Várjunk belőle.,Let's wait for it.,patience,neutral,mild
+1900-01-01 00:44:44.411995,1900-01-01 00:44:46.311995,"Hogy megy az utcán, hogy elrobban egy macska előtte,","As he is walking down the street, a cat explodes in front of him,",shock,surprise,intense
+1900-01-01 00:44:46.411995,1900-01-01 00:44:47.311995,akkor is ugyanúgy megy.,it goes the same way even then.,acceptance,neutral,neutral
+1900-01-01 00:44:47.411995,1900-01-01 00:44:48.311995,"Igen, igen.","Yes, yes.",agreement,neutral,neutral
+1900-01-01 00:44:48.411995,1900-01-01 00:44:50.311995,Ez a jónő is.,This is a hot woman too.,appreciation,happiness,mild
+1900-01-01 00:44:50.411995,1900-01-01 00:44:52.311995,"Tinái újra azzal foglalkoznak,","Tinái are dealing with that again,",resignation,sadness,mild
+1900-01-01 00:44:52.411995,1900-01-01 00:44:54.311995,amihez a legjobban értenek.,what they are best at.,confidence,neutral,neutral
+1900-01-01 00:44:54.411995,1900-01-01 00:44:55.311995,Esznek.,They are eating.,contentment,neutral,neutral
+1900-01-01 00:44:55.411995,1900-01-01 00:44:58.311995,De van itt erőeszköz is.,But there is also a means of force here.,alertness,surprise,mild
+1900-01-01 00:44:58.411995,1900-01-01 00:44:59.311995,Nagyon finom.,Very delicious.,appreciation,happiness,mild

@@ -1,0 +1,1211 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+1900-01-01 00:00:00,1900-01-01 00:00:02.440000,"For the last several years, Chef Ramsay","For the last several years, Chef Ramsay",anticipation,neutral,neutral
+1900-01-01 00:00:02.440000,1900-01-01 00:00:04.740000,has traveled all across America.,has traveled all across America.,adventurousness,happiness,mild
+1900-01-01 00:00:04.740000,1900-01-01 00:00:05.840000,You are in denial.,You are in denial.,accusation,anger,moderate
+1900-01-01 00:00:05.840000,1900-01-01 00:00:07.040000,No.,No.,rejection,anger,mild
+1900-01-01 00:00:07.040000,1900-01-01 00:00:08.980000,And encountered some memorable owners.,And encountered some memorable owners.,nostalgia,happiness,mild
+1900-01-01 00:00:08.980000,1900-01-01 00:00:09.880000,Wake up!,Wake up!,urgency,surprise,moderate
+1900-01-01 00:00:09.880000,1900-01-01 00:00:11.180000,You wake up!,You wake up!,alertness,surprise,mild
+1900-01-01 00:00:11.180000,1900-01-01 00:00:12.480000,One being more stubborn.,One being more stubborn.,resistance,anger,mild
+1900-01-01 00:00:12.480000,1900-01-01 00:00:13.920000,I'm telling you one last time.,I'm telling you one last time.,warning,anger,moderate
+1900-01-01 00:00:13.920000,1900-01-01 00:00:14.820000,Than the next.,Than the next.,confusion,neutral,neutral
+1900-01-01 00:00:14.820000,1900-01-01 00:00:15.720000,It was fresh.,It was fresh.,contentment,happiness,mild
+1900-01-01 00:00:15.720000,1900-01-01 00:00:16.920000,Do it again.,Do it again.,impatience,anger,mild
+1900-01-01 00:00:16.920000,1900-01-01 00:00:18.120000,"They're not crap, and they're delicious.","They're not crap, and they're delicious.",defensiveness,anger,mild
+1900-01-01 00:00:18.120000,1900-01-01 00:00:19.320000,Why don't you get the fuck out of my restaurant?,Why don't you get the fuck out of my restaurant?,hostility,anger,intense
+1900-01-01 00:00:19.320000,1900-01-01 00:00:20.219000,Want me to go?,Want me to go?,uncertainty,fear,mild
+1900-01-01 00:00:20.219000,1900-01-01 00:00:21.520000,I would love you to go.,I would love you to go.,desire,happiness,mild
+1900-01-01 00:00:21.520000,1900-01-01 00:00:23.459000,"But tonight, on Kitchen Nightmares,","But tonight, on Kitchen Nightmares,",anticipation,surprise,mild
+1900-01-01 00:00:23.459000,1900-01-01 00:00:24.360000,you're nuts.,you're nuts.,insult,anger,mild
+1900-01-01 00:00:24.360000,1900-01-01 00:00:25.459000,Completely.,Completely.,certainty,neutral,neutral
+1900-01-01 00:00:25.459000,1900-01-01 00:00:26.959000,At an Italian restaurant in Denver.,At an Italian restaurant in Denver.,anticipation,neutral,neutral
+1900-01-01 00:00:26.959000,1900-01-01 00:00:28.260000,Denver's best pizza.,Denver's best pizza.,pride,happiness,mild
+1900-01-01 00:00:28.320000,1900-01-01 00:00:30.799000,There's a huge mistake on the awning.,There's a huge mistake on the awning.,frustration,anger,moderate
+1900-01-01 00:00:30.799000,1900-01-01 00:00:33.099000,Chef Ramsay faces off against the most stubborn,Chef Ramsay faces off against the most stubborn,determination,anger,moderate
+1900-01-01 00:00:33.099000,1900-01-01 00:00:34.459000,owner he has ever met.,owner he has ever met.,admiration,happiness,mild
+1900-01-01 00:00:34.459000,1900-01-01 00:00:37.160000,What the hell are you guys doing?,What the hell are you guys doing?,irritation,anger,moderate
+1900-01-01 00:00:37.160000,1900-01-01 00:00:39.540000,"Pete is clearly living in the past,","Pete is clearly living in the past,",nostalgia,sadness,moderate
+1900-01-01 00:00:39.540000,1900-01-01 00:00:42.580000,clinging to positive reviews from 20 years ago.,clinging to positive reviews from 20 years ago.,nostalgia,sadness,moderate
+1900-01-01 00:00:42.580000,1900-01-01 00:00:45.380000,"We are not in 1985, Pete.","We are not in 1985, Pete.",correction,neutral,neutral
+1900-01-01 00:00:45.380000,1900-01-01 00:00:47.639000,"His wife, Paulette, and son, Josh,","His wife, Paulette, and son, Josh,",neutrality,neutral,neutral
+1900-01-01 00:00:47.639000,1900-01-01 00:00:49.020000,have fought a losing battle.,have fought a losing battle.,defeat,sadness,moderate
+1900-01-01 00:00:49.020000,1900-01-01 00:00:49.919000,Pete!,Pete!,alertness,surprise,mild
+1900-01-01 00:00:49.919000,1900-01-01 00:00:50.820000,Get lost.,Get lost.,dismissiveness,anger,moderate
+1900-01-01 00:00:50.820000,1900-01-01 00:00:51.980000,Trying to get through to him.,Trying to get through to him.,frustration,anger,moderate
+1900-01-01 00:00:51.980000,1900-01-01 00:00:53.860000,But Pete simply refuses to listen,But Pete simply refuses to listen,frustration,anger,moderate
+1900-01-01 00:00:53.860000,1900-01-01 00:00:56.860000,to them or anyone else.,to them or anyone else.,detachment,neutral,neutral
+1900-01-01 00:00:56.860000,1900-01-01 00:00:57.919000,Just shut up.,Just shut up.,irritation,anger,moderate
+1900-01-01 00:00:58.580000,1900-01-01 00:00:59.480000,Including Chef Ramsay.,Including Chef Ramsay.,inclusion,neutral,neutral
+1900-01-01 00:00:59.480000,1900-01-01 00:01:00.380000,You're sinking.,You're sinking.,alarm,fear,moderate
+1900-01-01 00:01:00.380000,1900-01-01 00:01:01.459000,I know I'm not.,I know I'm not.,insecurity,sadness,mild
+1900-01-01 00:01:01.459000,1900-01-01 00:01:04.059000,The food is absolutely appalling.,The food is absolutely appalling.,disapproval,disgust,intense
+1900-01-01 00:01:04.059000,1900-01-01 00:01:05.959000,Have you any idea how bad that tasted?,Have you any idea how bad that tasted?,displeasure,disgust,moderate
+1900-01-01 00:01:05.959000,1900-01-01 00:01:07.320000,The portions are enormous.,The portions are enormous.,satisfaction,happiness,mild
+1900-01-01 00:01:07.320000,1900-01-01 00:01:11.199000,It looks like a giant diaper stuffed with meatballs.,It looks like a giant diaper stuffed with meatballs.,disdain,disgust,moderate
+1900-01-01 00:01:11.199000,1900-01-01 00:01:16.199000,It seems the only thing bigger than Pete's ego is his pizza.,It seems the only thing bigger than Pete's ego is his pizza.,sarcasm,disgust,mild
+1900-01-01 00:01:16.199000,1900-01-01 00:01:17.599000,I'll let you take that in.,I'll let you take that in.,consideration,neutral,mild
+1900-01-01 00:01:17.599000,1900-01-01 00:01:20.379000,"Tonight, Chef Ramsay pulls out all the stops.","Tonight, Chef Ramsay pulls out all the stops.",anticipation,surprise,moderate
+1900-01-01 00:01:20.379000,1900-01-01 00:01:23.480000,We are now just going so far backwards.,We are now just going so far backwards.,frustration,sadness,moderate
+1900-01-01 00:01:23.480000,1900-01-01 00:01:26.279000,"As he tries to save a restaurant, you're in denial.","As he tries to save a restaurant, you're in denial.",denial,sadness,moderate
+1900-01-01 00:01:26.279000,1900-01-01 00:01:27.739000,I am disagreeing with you.,I am disagreeing with you.,disagreement,anger,mild
+1900-01-01 00:01:27.739000,1900-01-01 00:01:29.279000,And a family as well.,And a family as well.,yearning,happiness,mild
+1900-01-01 00:01:29.279000,1900-01-01 00:01:30.180000,Stop.,Stop.,command,anger,mild
+1900-01-01 00:01:30.180000,1900-01-01 00:01:30.980000,Stop!,Stop!,alarm,fear,intense
+1900-01-01 00:01:34.980000,1900-01-01 00:01:35.879000,What is that?,What is that?,curiosity,surprise,mild
+1900-01-01 00:01:35.879000,1900-01-01 00:01:37.820000,You're serving rotten fruit.,You're serving rotten fruit.,disapproval,disgust,moderate
+1900-01-01 00:01:37.820000,1900-01-01 00:01:39.220000,"They're not crap, and they're delicious.","They're not crap, and they're delicious.",defensiveness,anger,mild
+1900-01-01 00:01:39.220000,1900-01-01 00:01:40.120000,Then wake up!,Then wake up!,impatience,anger,moderate
+1900-01-01 00:01:40.120000,1900-01-01 00:01:41.519000,You wake up!,You wake up!,alertness,surprise,mild
+1900-01-01 00:01:41.519000,1900-01-01 00:01:42.519000,Shut the place down.,Shut the place down.,command,anger,moderate
+1900-01-01 00:01:42.519000,1900-01-01 00:01:43.419000,Get out of here!,Get out of here!,rejection,anger,intense
+1900-01-01 00:01:43.419000,1900-01-01 00:01:45.400000,That is amazing.,That is amazing.,admiration,happiness,moderate
+1900-01-01 00:01:45.400000,1900-01-01 00:01:46.400000,That's embarrassing!,That's embarrassing!,embarrassment,sadness,moderate
+1900-01-01 00:01:46.400000,1900-01-01 00:01:47.900000,"Oh, God!","Oh, God!",alarm,fear,intense
+1900-01-01 00:01:47.900000,1900-01-01 00:01:48.860000,Thank you so much.,Thank you so much.,gratitude,happiness,mild
+1900-01-01 00:01:48.860000,1900-01-01 00:01:50.260000,Thank you so much.,Thank you so much.,gratitude,happiness,mild
+1900-01-01 00:01:55.260000,1900-01-01 00:01:58.320000,"Denver, Colorado, known as the Mile High City,","Denver, Colorado, known as the Mile High City,",neutrality,neutral,neutral
+1900-01-01 00:01:58.320000,1900-01-01 00:02:01.339000,"is home to almost 2,500 restaurants.","is home to almost 2,500 restaurants.",pride,happiness,mild
+1900-01-01 00:02:01.339000,1900-01-01 00:02:03.760000,Located just seven miles from the city center,Located just seven miles from the city center,description,neutral,neutral
+1900-01-01 00:02:03.760000,1900-01-01 00:02:10.740000,"is Pantaleon's, opened in 1985 by Pete and his wife, Paulette.","is Pantaleon's, opened in 1985 by Pete and his wife, Paulette.",nostalgia,happiness,mild
+1900-01-01 00:02:10.740000,1900-01-01 00:02:12.880000,I'm from an island in Greece.,I'm from an island in Greece.,pride,happiness,mild
+1900-01-01 00:02:12.880000,1900-01-01 00:02:16.419000,"When I first got to the US, I was a chef in another place.","When I first got to the US, I was a chef in another place.",reminiscence,neutral,neutral
+1900-01-01 00:02:16.440000,1900-01-01 00:02:19.479000,"I wanted to buy a place of my own,","I wanted to buy a place of my own,",yearning,happiness,mild
+1900-01-01 00:02:19.479000,1900-01-01 00:02:22.880000,because my pizza is the best in the whole world.,because my pizza is the best in the whole world.,pride,happiness,moderate
+1900-01-01 00:02:22.880000,1900-01-01 00:02:24.320000,I'm Paulette.,I'm Paulette.,neutrality,neutral,neutral
+1900-01-01 00:02:24.320000,1900-01-01 00:02:26.160000,"Pete and I own this, and we're married.","Pete and I own this, and we're married.",pride,happiness,mild
+1900-01-01 00:02:26.160000,1900-01-01 00:02:30.559000,"When we first opened, we did have wonderful reviews.","When we first opened, we did have wonderful reviews.",nostalgia,happiness,mild
+1900-01-01 00:02:30.559000,1900-01-01 00:02:33.960000,We just got award after award after award.,We just got award after award after award.,pride,happiness,intense
+1900-01-01 00:02:33.960000,1900-01-01 00:02:36.399000,My signature on the pizza is my crust.,My signature on the pizza is my crust.,pride,happiness,mild
+1900-01-01 00:02:36.399000,1900-01-01 00:02:38.800000,"Back in the 90s, it was busy.","Back in the 90s, it was busy.",nostalgia,happiness,mild
+1900-01-01 00:02:38.800000,1900-01-01 00:02:41.539000,But my grandfather thinks he's still in the 90s.,But my grandfather thinks he's still in the 90s.,concern,sadness,moderate
+1900-01-01 00:02:41.539000,1900-01-01 00:02:43.339000,I think my pizza is awesome.,I think my pizza is awesome.,pride,happiness,moderate
+1900-01-01 00:02:43.339000,1900-01-01 00:02:45.500000,Pete is stuck in a time warp.,Pete is stuck in a time warp.,confusion,fear,moderate
+1900-01-01 00:02:45.559000,1900-01-01 00:02:48.059000,"I'm 100 people, man, come on, by myself.","I'm 100 people, man, come on, by myself.",boastfulness,happiness,moderate
+1900-01-01 00:02:48.059000,1900-01-01 00:02:50.460000,That's a long time ago.,That's a long time ago.,nostalgia,sadness,mild
+1900-01-01 00:02:50.460000,1900-01-01 00:02:51.860000,Have a slow lunch.,Have a slow lunch.,calm,neutral,neutral
+1900-01-01 00:02:51.860000,1900-01-01 00:02:53.360000,We used to be back.,We used to be back.,nostalgia,sadness,mild
+1900-01-01 00:02:53.360000,1900-01-01 00:02:55.660000,"Now, we have no customers.","Now, we have no customers.",disappointment,sadness,moderate
+1900-01-01 00:02:55.660000,1900-01-01 00:02:59.100000,I cannot pinpoint the reason.,I cannot pinpoint the reason.,confusion,neutral,mild
+1900-01-01 00:02:59.100000,1900-01-01 00:03:02.279000,"I've been telling Pete for years we need to change things,","I've been telling Pete for years we need to change things,",frustration,anger,moderate
+1900-01-01 00:03:02.279000,1900-01-01 00:03:03.539000,but he doesn't listen.,but he doesn't listen.,frustration,anger,moderate
+1900-01-01 00:03:03.539000,1900-01-01 00:03:05.940000,I'm getting some bad feedback on your pizza.,I'm getting some bad feedback on your pizza.,criticism,disgust,moderate
+1900-01-01 00:03:05.940000,1900-01-01 00:03:07.979000,So what are you going to do?,So what are you going to do?,curiosity,neutral,mild
+1900-01-01 00:03:07.979000,1900-01-01 00:03:09.520000,My food is not the problem.,My food is not the problem.,defensiveness,anger,mild
+1900-01-01 00:03:09.520000,1900-01-01 00:03:13.259000,"My table's saying that it's too soggy, too soft on the dough.","My table's saying that it's too soggy, too soft on the dough.",disappointment,sadness,moderate
+1900-01-01 00:03:13.259000,1900-01-01 00:03:14.779000,There's got to be something else.,There's got to be something else.,restlessness,sadness,moderate
+1900-01-01 00:03:14.839000,1900-01-01 00:03:15.839000,Look at that.,Look at that.,curiosity,surprise,mild
+1900-01-01 00:03:15.839000,1900-01-01 00:03:16.839000,It's nasty.,It's nasty.,disdain,disgust,moderate
+1900-01-01 00:03:16.839000,1900-01-01 00:03:17.839000,It's not crust at all.,It's not crust at all.,disappointment,sadness,mild
+1900-01-01 00:03:17.839000,1900-01-01 00:03:19.880000,It's all grease and crust.,It's all grease and crust.,disgust,disgust,moderate
+1900-01-01 00:03:19.880000,1900-01-01 00:03:22.779000,Ponte Leonis has the worst pizza in Denver.,Ponte Leonis has the worst pizza in Denver.,disappointment,disgust,moderate
+1900-01-01 00:03:22.779000,1900-01-01 00:03:26.380000,My grandpa's pizza is like a white wall tire.,My grandpa's pizza is like a white wall tire.,amusement,happiness,mild
+1900-01-01 00:03:26.380000,1900-01-01 00:03:27.279000,It's mushy.,It's mushy.,disappointment,disgust,mild
+1900-01-01 00:03:27.279000,1900-01-01 00:03:29.259000,That's disgusting.,That's disgusting.,revulsion,disgust,intense
+1900-01-01 00:03:29.259000,1900-01-01 00:03:31.820000,"God forbid, if you said anything about his pizza, forget it.","God forbid, if you said anything about his pizza, forget it.",defensiveness,anger,moderate
+1900-01-01 00:03:31.820000,1900-01-01 00:03:34.360000,"He'll be like, eh, you don't know what you're talking about.","He'll be like, eh, you don't know what you're talking about.",dismissiveness,disgust,mild
+1900-01-01 00:03:34.360000,1900-01-01 00:03:35.360000,That's pretty bad.,That's pretty bad.,disapproval,disgust,moderate
+1900-01-01 00:03:35.360000,1900-01-01 00:03:38.119000,Just shut up.,Just shut up.,irritation,anger,moderate
+1900-01-01 00:03:38.119000,1900-01-01 00:03:40.360000,"Your veggie pizzas, they're a little soggy.","Your veggie pizzas, they're a little soggy.",disappointment,sadness,mild
+1900-01-01 00:03:40.360000,1900-01-01 00:03:42.300000,"OK, quit, quit waiting.","OK, quit, quit waiting.",impatience,anger,moderate
+1900-01-01 00:03:42.320000,1900-01-01 00:03:44.660000,"I want to change things about the place,","I want to change things about the place,",dissatisfaction,disgust,mild
+1900-01-01 00:03:44.660000,1900-01-01 00:03:47.660000,but my father shoots down every one of my ideas.,but my father shoots down every one of my ideas.,frustration,anger,moderate
+1900-01-01 00:03:47.660000,1900-01-01 00:03:48.960000,"It's ridiculous, man.","It's ridiculous, man.",frustration,anger,moderate
+1900-01-01 00:03:48.960000,1900-01-01 00:03:50.059000,This is your system.,This is your system.,neutrality,neutral,neutral
+1900-01-01 00:03:50.059000,1900-01-01 00:03:50.860000,Really?,Really?,skepticism,surprise,mild
+1900-01-01 00:03:50.860000,1900-01-01 00:03:51.759000,"Yeah, really.","Yeah, really.",annoyance,anger,mild
+1900-01-01 00:03:51.759000,1900-01-01 00:03:52.960000,Just shut up.,Just shut up.,irritation,anger,moderate
+1900-01-01 00:03:52.960000,1900-01-01 00:03:55.740000,"I feel frustrated because I want to help my parents,","I feel frustrated because I want to help my parents,",frustration,anger,moderate
+1900-01-01 00:03:55.740000,1900-01-01 00:03:58.580000,but there's only so much that I can do to help them.,but there's only so much that I can do to help them.,helplessness,sadness,moderate
+1900-01-01 00:04:04.139000,1900-01-01 00:04:06.240000,The restaurant does put a tremendous amount,The restaurant does put a tremendous amount,appreciation,happiness,mild
+1900-01-01 00:04:06.240000,1900-01-01 00:04:08.380000,of stress on our family.,of stress on our family.,strain,sadness,moderate
+1900-01-01 00:04:08.380000,1900-01-01 00:04:10.020000,We are just making ends meet.,We are just making ends meet.,struggle,sadness,moderate
+1900-01-01 00:04:10.080000,1900-01-01 00:04:12.740000,"If it keeps up like this, I could see","If it keeps up like this, I could see",apprehension,fear,mild
+1900-01-01 00:04:12.740000,1900-01-01 00:04:14.919000,us shutting down in a year or so.,us shutting down in a year or so.,apprehension,fear,moderate
+1900-01-01 00:04:14.919000,1900-01-01 00:04:16.679000,"If we don't get this restaurant going,","If we don't get this restaurant going,",worry,fear,moderate
+1900-01-01 00:04:16.679000,1900-01-01 00:04:18.720000,we're going to have to sell our home.,we're going to have to sell our home.,resignation,sadness,moderate
+1900-01-01 00:04:18.720000,1900-01-01 00:04:20.480000,We're going to have to find jobs.,We're going to have to find jobs.,apprehension,fear,moderate
+1900-01-01 00:04:20.480000,1900-01-01 00:04:23.380000,"And at our age, that is not going to be easy.","And at our age, that is not going to be easy.",resignation,sadness,mild
+1900-01-01 00:04:23.380000,1900-01-01 00:04:25.619000,"We got to make it work, or we got to get out of it.","We got to make it work, or we got to get out of it.",determination,neutral,moderate
+1900-01-01 00:04:25.619000,1900-01-01 00:04:26.820000,That's it.,That's it.,finality,neutral,neutral
+1900-01-01 00:04:26.820000,1900-01-01 00:04:30.299000,This restaurant has been my life for the last 28 years.,This restaurant has been my life for the last 28 years.,devotion,happiness,moderate
+1900-01-01 00:04:30.299000,1900-01-01 00:04:34.160000,I put everything in this place that I ever had.,I put everything in this place that I ever had.,nostalgia,sadness,moderate
+1900-01-01 00:04:34.160000,1900-01-01 00:04:37.839000,"If the restaurant fails, it will feel like my life was nothing.","If the restaurant fails, it will feel like my life was nothing.",despair,sadness,intense
+1900-01-01 00:04:40.839000,1900-01-01 00:04:41.700000,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:04:42.579000,1900-01-01 00:04:43.380000,Good luck.,Good luck.,encouragement,happiness,mild
+1900-01-01 00:04:43.380000,1900-01-01 00:04:44.119000,Appreciate it.,Appreciate it.,gratitude,happiness,mild
+1900-01-01 00:04:54.739000,1900-01-01 00:04:56.079000,"Pantiglianis, wow.","Pantiglianis, wow.",amazement,surprise,mild
+1900-01-01 00:04:56.079000,1900-01-01 00:05:00.480000,"Denver's best pizza, that is a bold statement.","Denver's best pizza, that is a bold statement.",skepticism,surprise,mild
+1900-01-01 00:05:00.480000,1900-01-01 00:05:01.359000,Hello.,Hello.,greeting,neutral,neutral
+1900-01-01 00:05:01.359000,1900-01-01 00:05:02.260000,How are you?,How are you?,curiosity,neutral,neutral
+1900-01-01 00:05:02.260000,1900-01-01 00:05:03.160000,Hello.,Hello.,greeting,neutral,neutral
+1900-01-01 00:05:03.160000,1900-01-01 00:05:04.100000,Nice to see you.,Nice to see you.,warmth,happiness,mild
+1900-01-01 00:05:04.100000,1900-01-01 00:05:05,"Hey, chef.","Hey, chef.",greeting,neutral,neutral
+1900-01-01 00:05:05,1900-01-01 00:05:05.859000,I'm excited.,I'm excited.,anticipation,happiness,moderate
+1900-01-01 00:05:05.859000,1900-01-01 00:05:07.140000,"I'm excited, too.","I'm excited, too.",excitement,happiness,moderate
+1900-01-01 00:05:07.140000,1900-01-01 00:05:08.399000,"Denver's best pizza, that's a big statement.","Denver's best pizza, that's a big statement.",skepticism,surprise,mild
+1900-01-01 00:05:08.399000,1900-01-01 00:05:09.059000,Your first name is?,Your first name is?,curiosity,neutral,mild
+1900-01-01 00:05:09.100000,1900-01-01 00:05:09.899000,Pete.,Pete.,neutrality,neutral,neutral
+1900-01-01 00:05:09.899000,1900-01-01 00:05:10.799000,There he is.,There he is.,recognition,surprise,mild
+1900-01-01 00:05:10.799000,1900-01-01 00:05:11.640000,There he is.,There he is.,recognition,surprise,mild
+1900-01-01 00:05:11.640000,1900-01-01 00:05:12.540000,"Hello, chef.","Hello, chef.",greeting,neutral,neutral
+1900-01-01 00:05:12.540000,1900-01-01 00:05:13.339000,"How are you, sir?","How are you, sir?",politeness,neutral,neutral
+1900-01-01 00:05:13.339000,1900-01-01 00:05:14.140000,Good to see you.,Good to see you.,warmth,happiness,mild
+1900-01-01 00:05:14.140000,1900-01-01 00:05:15.040000,Whereabouts in Italy are you from?,Whereabouts in Italy are you from?,curiosity,neutral,mild
+1900-01-01 00:05:15.040000,1900-01-01 00:05:15.940000,I'm not Italian.,I'm not Italian.,detachment,neutral,neutral
+1900-01-01 00:05:15.940000,1900-01-01 00:05:17.579000,Who said that I am?,Who said that I am?,confusion,surprise,mild
+1900-01-01 00:05:17.579000,1900-01-01 00:05:18.380000,Greek.,Greek.,neutrality,neutral,neutral
+1900-01-01 00:05:18.380000,1900-01-01 00:05:19.279000,"Oh, Greek.","Oh, Greek.",recognition,surprise,mild
+1900-01-01 00:05:19.279000,1900-01-01 00:05:20.239000,Got you now.,Got you now.,triumph,happiness,moderate
+1900-01-01 00:05:20.239000,1900-01-01 00:05:21.239000,Who's this?,Who's this?,curiosity,neutral,mild
+1900-01-01 00:05:21.239000,1900-01-01 00:05:22.519000,"That's my son, Josh.","That's my son, Josh.",pride,happiness,mild
+1900-01-01 00:05:22.519000,1900-01-01 00:05:23.619000,"Josh, how are you, bud?","Josh, how are you, bud?",friendliness,happiness,mild
+1900-01-01 00:05:23.619000,1900-01-01 00:05:24.920000,Good to see you.,Good to see you.,warmth,happiness,mild
+1900-01-01 00:05:24.920000,1900-01-01 00:05:28.260000,"Good, let's catch up with you and Pete, yeah?","Good, let's catch up with you and Pete, yeah?",friendliness,happiness,mild
+1900-01-01 00:05:28.260000,1900-01-01 00:05:29.160000,Where should we go?,Where should we go?,curiosity,neutral,neutral
+1900-01-01 00:05:29.160000,1900-01-01 00:05:30.519000,"Right here, sir.","Right here, sir.",readiness,neutral,neutral
+1900-01-01 00:05:30.519000,1900-01-01 00:05:31.320000,Shall we?,Shall we?,anticipation,happiness,mild
+1900-01-01 00:05:31.320000,1900-01-01 00:05:32.220000,Nice to meet you.,Nice to meet you.,politeness,neutral,neutral
+1900-01-01 00:05:32.220000,1900-01-01 00:05:33.220000,Nice to meet you.,Nice to meet you.,politeness,neutral,neutral
+1900-01-01 00:05:33.220000,1900-01-01 00:05:36.299000,Hope they don't make an ass out of themselves.,Hope they don't make an ass out of themselves.,apprehension,fear,mild
+1900-01-01 00:05:36.299000,1900-01-01 00:05:39.380000,One thing about Pete that I struggle with,One thing about Pete that I struggle with,frustration,sadness,mild
+1900-01-01 00:05:39.380000,1900-01-01 00:05:42.380000,is his inability to change.,is his inability to change.,resignation,sadness,moderate
+1900-01-01 00:05:42.380000,1900-01-01 00:05:45.339000,It has absolutely hindered things.,It has absolutely hindered things.,frustration,anger,moderate
+1900-01-01 00:05:45.339000,1900-01-01 00:05:47.079000,So you have the best pizza in Denver.,So you have the best pizza in Denver.,admiration,happiness,mild
+1900-01-01 00:05:47.079000,1900-01-01 00:05:47.980000,I do.,I do.,commitment,happiness,mild
+1900-01-01 00:05:47.980000,1900-01-01 00:05:48.880000,That's a bold statement.,That's a bold statement.,skepticism,surprise,mild
+1900-01-01 00:05:48.880000,1900-01-01 00:05:49.779000,Congratulations.,Congratulations.,pride,happiness,mild
+1900-01-01 00:05:49.779000,1900-01-01 00:05:50.820000,When did you receive that?,When did you receive that?,curiosity,neutral,neutral
+1900-01-01 00:05:50.820000,1900-01-01 00:05:52.320000,1985.,1985.,neutrality,neutral,neutral
+1900-01-01 00:05:52.320000,1900-01-01 00:05:54.959000,So you've had the best pizza in town since 1985.,So you've had the best pizza in town since 1985.,admiration,happiness,mild
+1900-01-01 00:05:54.959000,1900-01-01 00:05:55.859000,That's incredible.,That's incredible.,admiration,surprise,moderate
+1900-01-01 00:05:55.859000,1900-01-01 00:05:56.859000,I think I do.,I think I do.,uncertainty,neutral,mild
+1900-01-01 00:05:56.859000,1900-01-01 00:05:58.059000,"Well, actually, I don't think I do.","Well, actually, I don't think I do.",uncertainty,neutral,mild
+1900-01-01 00:05:58.059000,1900-01-01 00:06:00.359000,I know I do.,I know I do.,certainty,neutral,neutral
+1900-01-01 00:06:00.359000,1900-01-01 00:06:01.500000,Where did you train?,Where did you train?,curiosity,neutral,mild
+1900-01-01 00:06:01.500000,1900-01-01 00:06:02.760000,In New York.,In New York.,neutrality,neutral,neutral
+1900-01-01 00:06:02.760000,1900-01-01 00:06:04.700000,There is a city with great pizzas.,There is a city with great pizzas.,appreciation,happiness,mild
+1900-01-01 00:06:04.700000,1900-01-01 00:06:05.600000,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:06:05.600000,1900-01-01 00:06:07.739000,But mine is better.,But mine is better.,superiority,happiness,mild
+1900-01-01 00:06:07.739000,1900-01-01 00:06:08.640000,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:06:08.640000,1900-01-01 00:06:09.540000,Right.,Right.,agreement,neutral,neutral
+1900-01-01 00:06:09.540000,1900-01-01 00:06:10.440000,"OK, great.","OK, great.",satisfaction,happiness,mild
+1900-01-01 00:06:10.440000,1900-01-01 00:06:11.880000,And you opened in 1985?,And you opened in 1985?,curiosity,neutral,mild
+1900-01-01 00:06:11.880000,1900-01-01 00:06:15.239000,"March 10th of 85, it was Monday, we opened up.","March 10th of 85, it was Monday, we opened up.",reminiscence,neutral,neutral
+1900-01-01 00:06:15.239000,1900-01-01 00:06:17.579000,"You know your dates well, for an old boy.","You know your dates well, for an old boy.",teasing,happiness,mild
+1900-01-01 00:06:17.579000,1900-01-01 00:06:18.720000,An old boy?,An old boy?,confusion,surprise,mild
+1900-01-01 00:06:18.720000,1900-01-01 00:06:20.959000,"You know, an old boy isn't like a charming old man.","You know, an old boy isn't like a charming old man.",reflection,neutral,neutral
+1900-01-01 00:06:24.760000,1900-01-01 00:06:26.959000,Right.,Right.,agreement,neutral,neutral
+1900-01-01 00:06:26.959000,1900-01-01 00:06:28.700000,How hands-on is this one?,How hands-on is this one?,curiosity,neutral,mild
+1900-01-01 00:06:28.700000,1900-01-01 00:06:29.859000,Completely.,Completely.,certainty,neutral,neutral
+1900-01-01 00:06:29.859000,1900-01-01 00:06:30.760000,Completely.,Completely.,certainty,neutral,neutral
+1900-01-01 00:06:30.760000,1900-01-01 00:06:32.299000,"Still, seven days a week?","Still, seven days a week?",skepticism,surprise,mild
+1900-01-01 00:06:32.299000,1900-01-01 00:06:33.700000,"No, we're closed two days.","No, we're closed two days.",disappointment,sadness,mild
+1900-01-01 00:06:35.600000,1900-01-01 00:06:36.859000,You're closed two days a week?,You're closed two days a week?,confusion,surprise,mild
+1900-01-01 00:06:36.859000,1900-01-01 00:06:38.059000,Sunday and Monday are closed.,Sunday and Monday are closed.,indifference,neutral,neutral
+1900-01-01 00:06:38.059000,1900-01-01 00:06:39.739000,And why are you closed on Sunday?,And why are you closed on Sunday?,curiosity,neutral,mild
+1900-01-01 00:06:39.739000,1900-01-01 00:06:40.640000,Sunday?,Sunday?,curiosity,neutral,neutral
+1900-01-01 00:06:40.640000,1900-01-01 00:06:41.799000,Because I want to watch football.,Because I want to watch football.,desire,happiness,mild
+1900-01-01 00:06:45.739000,1900-01-01 00:06:47.179000,Are you nuts?,Are you nuts?,incredulity,surprise,moderate
+1900-01-01 00:06:47.179000,1900-01-01 00:06:49.420000,Do you have any idea how many pizzas,Do you have any idea how many pizzas,curiosity,neutral,neutral
+1900-01-01 00:06:49.420000,1900-01-01 00:06:52.679000,get ordered on a Sunday just in football season?,get ordered on a Sunday just in football season?,curiosity,neutral,mild
+1900-01-01 00:06:52.679000,1900-01-01 00:06:55.859000,We did open last Sunday in 86.,We did open last Sunday in 86.,reminiscence,neutral,neutral
+1900-01-01 00:06:55.859000,1900-01-01 00:06:56.760000,Congratulations.,Congratulations.,pride,happiness,mild
+1900-01-01 00:06:56.760000,1900-01-01 00:06:57.559000,86?,86?,confusion,surprise,mild
+1900-01-01 00:07:00.720000,1900-01-01 00:07:02.619000,So how has that affected the business?,So how has that affected the business?,curiosity,neutral,neutral
+1900-01-01 00:07:02.619000,1900-01-01 00:07:04.320000,"Closed two days a week, Sunday, Monday?","Closed two days a week, Sunday, Monday?",confusion,surprise,mild
+1900-01-01 00:07:04.339000,1900-01-01 00:07:06.079000,Nobody knows we're open.,Nobody knows we're open.,frustration,sadness,moderate
+1900-01-01 00:07:06.079000,1900-01-01 00:07:07.519000,"I mean, we're closed in the afternoon.","I mean, we're closed in the afternoon.",resignation,neutral,neutral
+1900-01-01 00:07:07.519000,1900-01-01 00:07:08.420000,The restaurant closes?,The restaurant closes?,uncertainty,surprise,mild
+1900-01-01 00:07:08.420000,1900-01-01 00:07:09.320000,Seriously?,Seriously?,skepticism,surprise,moderate
+1900-01-01 00:07:09.320000,1900-01-01 00:07:11.619000,Because he has to have his nap.,Because he has to have his nap.,justification,neutral,neutral
+1900-01-01 00:07:11.619000,1900-01-01 00:07:12.519000,His have his what?,His have his what?,confusion,surprise,moderate
+1900-01-01 00:07:12.519000,1900-01-01 00:07:13.420000,Nap.,Nap.,calm,neutral,neutral
+1900-01-01 00:07:13.420000,1900-01-01 00:07:14.320000,Siesta.,Siesta.,calm,neutral,neutral
+1900-01-01 00:07:14.320000,1900-01-01 00:07:15.600000,Sleep.,Sleep.,calm,neutral,neutral
+1900-01-01 00:07:15.600000,1900-01-01 00:07:17.500000,"That's kind of a European thing,","That's kind of a European thing,",dismissiveness,neutral,mild
+1900-01-01 00:07:17.500000,1900-01-01 00:07:21.299000,"that, you know, the siesta deal.","that, you know, the siesta deal.",curiosity,neutral,neutral
+1900-01-01 00:07:21.299000,1900-01-01 00:07:23.299000,Restaurant closes because Pete wants a nap?,Restaurant closes because Pete wants a nap?,confusion,surprise,moderate
+1900-01-01 00:07:23.299000,1900-01-01 00:07:24.459000,"Yeah, like they do in Greece.","Yeah, like they do in Greece.",reminiscence,neutral,mild
+1900-01-01 00:07:24.459000,1900-01-01 00:07:25.540000,"In England, too.","In England, too.",resignation,neutral,neutral
+1900-01-01 00:07:25.540000,1900-01-01 00:07:26.899000,"No, no, we don't close in the afternoon.","No, no, we don't close in the afternoon.",insistence,anger,mild
+1900-01-01 00:07:26.899000,1900-01-01 00:07:27.799000,"No, you don't do that.","No, you don't do that.",reproach,anger,mild
+1900-01-01 00:07:27.799000,1900-01-01 00:07:28.700000,No.,No.,rejection,anger,mild
+1900-01-01 00:07:28.700000,1900-01-01 00:07:30.380000,Did you do any delivery?,Did you do any delivery?,curiosity,neutral,neutral
+1900-01-01 00:07:30.380000,1900-01-01 00:07:31.279000,No.,No.,rejection,anger,mild
+1900-01-01 00:07:31.279000,1900-01-01 00:07:32.179000,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:07:32.179000,1900-01-01 00:07:33.079000,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:07:33.100000,1900-01-01 00:07:34.399000,That's another problem.,That's another problem.,resignation,sadness,mild
+1900-01-01 00:07:34.399000,1900-01-01 00:07:36.839000,"The other things, you don't listen to anyone.","The other things, you don't listen to anyone.",frustration,anger,moderate
+1900-01-01 00:07:36.839000,1900-01-01 00:07:38.540000,"I mean, you don't listen to me.","I mean, you don't listen to me.",frustration,anger,moderate
+1900-01-01 00:07:38.540000,1900-01-01 00:07:41.619000,"It's like if he starts doing something one way,","It's like if he starts doing something one way,",frustration,anger,mild
+1900-01-01 00:07:41.619000,1900-01-01 00:07:43.519000,you can't get him off of it.,you can't get him off of it.,frustration,anger,moderate
+1900-01-01 00:07:43.519000,1900-01-01 00:07:47.519000,She's a princess in controlling.,She's a princess in controlling.,criticism,disgust,moderate
+1900-01-01 00:07:47.519000,1900-01-01 00:07:48.859000,How old is Josh?,How old is Josh?,curiosity,neutral,neutral
+1900-01-01 00:07:48.859000,1900-01-01 00:07:50.059000,33.,33.,neutrality,neutral,neutral
+1900-01-01 00:07:50.059000,1900-01-01 00:07:51.820000,And he must be geared up now to take over the business when,And he must be geared up now to take over the business when,expectation,neutral,mild
+1900-01-01 00:07:51.820000,1900-01-01 00:07:54.320000,you take a back seat somewhere.,you take a back seat somewhere.,resignation,sadness,mild
+1900-01-01 00:07:54.320000,1900-01-01 00:07:56.859000,"Well, in terms of what's the plan, is he the head chef now?","Well, in terms of what's the plan, is he the head chef now?",curiosity,neutral,mild
+1900-01-01 00:07:56.859000,1900-01-01 00:07:57.660000,No.,No.,rejection,anger,mild
+1900-01-01 00:07:57.660000,1900-01-01 00:07:58.459000,No.,No.,rejection,anger,mild
+1900-01-01 00:07:58.459000,1900-01-01 00:07:59.359000,He still is.,He still is.,acceptance,neutral,neutral
+1900-01-01 00:07:59.359000,1900-01-01 00:08:00.260000,"As long as I'm in here, I am.","As long as I'm in here, I am.",resignation,sadness,mild
+1900-01-01 00:08:00.260000,1900-01-01 00:08:01.359000,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:08:01.420000,1900-01-01 00:08:04.519000,"Talking about pizzas, right?","Talking about pizzas, right?",curiosity,neutral,mild
+1900-01-01 00:08:04.519000,1900-01-01 00:08:07.220000,Denver's best pizza.,Denver's best pizza.,pride,happiness,mild
+1900-01-01 00:08:07.220000,1900-01-01 00:08:08.519000,What the heck are you laughing about?,What the heck are you laughing about?,annoyance,anger,moderate
+1900-01-01 00:08:08.519000,1900-01-01 00:08:12.959000,"Well, I'd expect Josh, by now, literally five or six","Well, I'd expect Josh, by now, literally five or six",expectation,neutral,mild
+1900-01-01 00:08:12.959000,1900-01-01 00:08:14.359000,years at the helm.,years at the helm.,reflection,neutral,neutral
+1900-01-01 00:08:14.359000,1900-01-01 00:08:16.959000,Why can't you let go?,Why can't you let go?,frustration,anger,moderate
+1900-01-01 00:08:16.959000,1900-01-01 00:08:18.059000,I don't know.,I don't know.,uncertainty,neutral,neutral
+1900-01-01 00:08:18.059000,1900-01-01 00:08:19.899000,When do you think you're going to let go?,When do you think you're going to let go?,doubt,sadness,moderate
+1900-01-01 00:08:19.899000,1900-01-01 00:08:22.239000,Who knows?,Who knows?,uncertainty,neutral,neutral
+1900-01-01 00:08:22.239000,1900-01-01 00:08:26.640000,"For the last two years, I've seen it on a downhill slide.","For the last two years, I've seen it on a downhill slide.",disappointment,sadness,moderate
+1900-01-01 00:08:26.640000,1900-01-01 00:08:30.640000,"And now, like a Tuesday night, I might have two tables.","And now, like a Tuesday night, I might have two tables.",expectation,neutral,mild
+1900-01-01 00:08:31.359000,1900-01-01 00:08:33.400000,I've seen it with no tables.,I've seen it with no tables.,observation,neutral,neutral
+1900-01-01 00:08:33.400000,1900-01-01 00:08:34.940000,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:08:34.940000,1900-01-01 00:08:36.400000,Nearly 30 years of business.,Nearly 30 years of business.,pride,happiness,mild
+1900-01-01 00:08:36.400000,1900-01-01 00:08:37.400000,Have you put money away?,Have you put money away?,curiosity,neutral,neutral
+1900-01-01 00:08:37.591995,1900-01-01 00:08:38.491995,No.,No.,rejection,anger,mild
+1900-01-01 00:08:38.491995,1900-01-01 00:08:39.391995,No.,No.,rejection,anger,mild
+1900-01-01 00:08:39.391995,1900-01-01 00:08:40.791995,"You can't retire, no.","You can't retire, no.",protest,anger,moderate
+1900-01-01 00:08:40.791995,1900-01-01 00:08:41.891995,We got into trouble.,We got into trouble.,apprehension,fear,moderate
+1900-01-01 00:08:41.891995,1900-01-01 00:08:44.791995,We refinanced our home two or three times.,We refinanced our home two or three times.,reminiscence,neutral,neutral
+1900-01-01 00:08:44.791995,1900-01-01 00:08:46.131995,This is crazy.,This is crazy.,bewilderment,surprise,moderate
+1900-01-01 00:08:46.131995,1900-01-01 00:08:47.891995,That's what I feel like.,That's what I feel like.,resignation,sadness,mild
+1900-01-01 00:08:47.891995,1900-01-01 00:08:50.091995,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:08:50.091995,1900-01-01 00:08:53.871995,So I'm going to get up to speed with the food.,So I'm going to get up to speed with the food.,readiness,neutral,neutral
+1900-01-01 00:08:53.871995,1900-01-01 00:08:55.711995,I'm dying to taste that pizza.,I'm dying to taste that pizza.,anticipation,happiness,intense
+1900-01-01 00:08:55.711995,1900-01-01 00:08:56.911995,"I know it's late in the afternoon,","I know it's late in the afternoon,",acknowledgment,neutral,neutral
+1900-01-01 00:08:56.911995,1900-01-01 00:09:00.071995,"but are you going for a nap, or are you with us?","but are you going for a nap, or are you with us?",curiosity,neutral,mild
+1900-01-01 00:09:00.071995,1900-01-01 00:09:00.970995,He's staying.,He's staying.,acceptance,neutral,neutral
+1900-01-01 00:09:00.970995,1900-01-01 00:09:01.871995,"Oh, he's staying, OK.","Oh, he's staying, OK.",acceptance,neutral,mild
+1900-01-01 00:09:01.871995,1900-01-01 00:09:02.771995,He's staying today.,He's staying today.,acceptance,neutral,neutral
+1900-01-01 00:09:02.771995,1900-01-01 00:09:03.671995,"OK, good.","OK, good.",satisfaction,happiness,mild
+1900-01-01 00:09:04.631995,1900-01-01 00:09:07.431995,Nap time.,Nap time.,calm,neutral,neutral
+1900-01-01 00:09:07.431995,1900-01-01 00:09:09.271995,Paulette always knocks me.,Paulette always knocks me.,resentment,anger,moderate
+1900-01-01 00:09:09.271995,1900-01-01 00:09:12.510995,"She thinks she knows everything, which she doesn't.","She thinks she knows everything, which she doesn't.",annoyance,anger,moderate
+1900-01-01 00:09:12.510995,1900-01-01 00:09:13.411995,How'd it go?,How'd it go?,curiosity,neutral,mild
+1900-01-01 00:09:13.411995,1900-01-01 00:09:14.951995,She didn't let me show her one word.,She didn't let me show her one word.,frustration,anger,moderate
+1900-01-01 00:09:14.951995,1900-01-01 00:09:17.071995,"Josh, come around, but let's catch up.","Josh, come around, but let's catch up.",invitation,happiness,mild
+1900-01-01 00:09:17.071995,1900-01-01 00:09:18.811995,"Because I've done it for 37 years,","Because I've done it for 37 years,",pride,happiness,mild
+1900-01-01 00:09:18.811995,1900-01-01 00:09:22.251995,I think I know what I'm doing.,I think I know what I'm doing.,confidence,happiness,mild
+1900-01-01 00:09:22.251995,1900-01-01 00:09:24.151995,I didn't realize things were that tough for Mom and Dad.,I didn't realize things were that tough for Mom and Dad.,concern,sadness,moderate
+1900-01-01 00:09:24.151995,1900-01-01 00:09:25.591995,It's actually gotten to a point where,It's actually gotten to a point where,resignation,sadness,moderate
+1900-01-01 00:09:25.591995,1900-01-01 00:09:27.151995,I'm embarrassed of the place.,I'm embarrassed of the place.,shame,sadness,moderate
+1900-01-01 00:09:27.151995,1900-01-01 00:09:28.050995,Right.,Right.,agreement,neutral,neutral
+1900-01-01 00:09:28.050995,1900-01-01 00:09:31.030995,I think change is the biggest problem.,I think change is the biggest problem.,apprehension,fear,moderate
+1900-01-01 00:09:31.030995,1900-01-01 00:09:32.890995,You're happy with the pizzas?,You're happy with the pizzas?,curiosity,neutral,mild
+1900-01-01 00:09:33.850995,1900-01-01 00:09:34.751995,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:09:34.751995,1900-01-01 00:09:35.651995,So the fat?,So the fat?,confusion,neutral,neutral
+1900-01-01 00:09:35.651995,1900-01-01 00:09:36.651995,"Oh, absolutely.","Oh, absolutely.",agreement,happiness,mild
+1900-01-01 00:09:36.651995,1900-01-01 00:09:38.751995,It sounds like a very stubborn man.,It sounds like a very stubborn man.,judgment,neutral,mild
+1900-01-01 00:09:38.751995,1900-01-01 00:09:39.651995,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:09:39.651995,1900-01-01 00:09:41.491995,I have a lot more ideas.,I have a lot more ideas.,enthusiasm,happiness,mild
+1900-01-01 00:09:41.491995,1900-01-01 00:09:43.251995,Has he started to pass the reins over on them?,Has he started to pass the reins over on them?,curiosity,neutral,neutral
+1900-01-01 00:09:43.251995,1900-01-01 00:09:44.150995,"No, seriously.","No, seriously.",insistence,anger,mild
+1900-01-01 00:09:44.150995,1900-01-01 00:09:45.430995,"No, no, absolutely not.","No, no, absolutely not.",rejection,anger,intense
+1900-01-01 00:09:45.430995,1900-01-01 00:09:46.330995,Why is that?,Why is that?,curiosity,neutral,mild
+1900-01-01 00:09:46.330995,1900-01-01 00:09:48.790995,"I don't know what's going to make him, if ever.","I don't know what's going to make him, if ever.",uncertainty,sadness,moderate
+1900-01-01 00:09:48.790995,1900-01-01 00:09:51.771995,"It's always been three more years, three more years.","It's always been three more years, three more years.",resignation,sadness,moderate
+1900-01-01 00:09:51.771995,1900-01-01 00:09:52.671995,It's crazy.,It's crazy.,astonishment,surprise,moderate
+1900-01-01 00:09:52.671995,1900-01-01 00:09:53.571995,"Yeah, it is.","Yeah, it is.",agreement,neutral,neutral
+1900-01-01 00:09:53.571995,1900-01-01 00:09:55.470995,It's been really crazy.,It's been really crazy.,overwhelm,surprise,moderate
+1900-01-01 00:09:55.470995,1900-01-01 00:09:56.370995,Coming up.,Coming up.,anticipation,surprise,mild
+1900-01-01 00:09:56.370995,1900-01-01 00:09:57.271995,Holy cow.,Holy cow.,astonishment,surprise,moderate
+1900-01-01 00:09:57.271995,1900-01-01 00:09:58.171995,Isn't that ridiculous?,Isn't that ridiculous?,incredulity,surprise,moderate
+1900-01-01 00:09:58.171995,1900-01-01 00:10:00.311995,Chef Ramsay begins his research.,Chef Ramsay begins his research.,focus,neutral,neutral
+1900-01-01 00:10:00.311995,1900-01-01 00:10:02.751995,It's like the pizza that ate Denver.,It's like the pizza that ate Denver.,amusement,happiness,mild
+1900-01-01 00:10:03.610995,1900-01-01 00:10:05.411995,And discovers the biggest portions,And discovers the biggest portions,curiosity,surprise,mild
+1900-01-01 00:10:05.411995,1900-01-01 00:10:07.110995,he has seen in a long time.,he has seen in a long time.,nostalgia,neutral,neutral
+1900-01-01 00:10:07.110995,1900-01-01 00:10:09.751995,That looks like a giant diaper.,That looks like a giant diaper.,disdain,disgust,mild
+1900-01-01 00:10:09.751995,1900-01-01 00:10:12.351995,You won't believe how stubborn Pete really is.,You won't believe how stubborn Pete really is.,exasperation,anger,moderate
+1900-01-01 00:10:12.351995,1900-01-01 00:10:15.190995,It was the worst pizza in Denver.,It was the worst pizza in Denver.,disappointment,disgust,moderate
+1900-01-01 00:10:15.190995,1900-01-01 00:10:16.251995,I disagree with you.,I disagree with you.,disagreement,anger,mild
+1900-01-01 00:10:16.251995,1900-01-01 00:10:17.150995,So stubborn.,So stubborn.,frustration,anger,mild
+1900-01-01 00:10:17.150995,1900-01-01 00:10:18.851995,I may even leave.,I may even leave.,uncertainty,fear,moderate
+1900-01-01 00:10:18.851995,1900-01-01 00:10:21.790995,That he may push his family out of the restaurant for good.,That he may push his family out of the restaurant for good.,resentment,anger,moderate
+1900-01-01 00:10:21.790995,1900-01-01 00:10:22.591995,I'm out of here.,I'm out of here.,resignation,sadness,moderate
+1900-01-01 00:10:28.131995,1900-01-01 00:10:30.230995,"Clearly, this family is divided.","Clearly, this family is divided.",discord,sadness,moderate
+1900-01-01 00:10:30.251995,1900-01-01 00:10:32.190995,Paulette and son Josh feel that the restaurant,Paulette and son Josh feel that the restaurant,anticipation,neutral,mild
+1900-01-01 00:10:32.190995,1900-01-01 00:10:33.690995,is stuck in the past.,is stuck in the past.,nostalgia,sadness,moderate
+1900-01-01 00:10:33.690995,1900-01-01 00:10:35.690995,While Pete feels there is absolutely,While Pete feels there is absolutely,uncertainty,neutral,neutral
+1900-01-01 00:10:35.690995,1900-01-01 00:10:38.230995,nothing wrong with his food.,nothing wrong with his food.,assurance,neutral,neutral
+1900-01-01 00:10:38.230995,1900-01-01 00:10:41.690995,It's time for Chef Ramsay to find out for himself.,It's time for Chef Ramsay to find out for himself.,anticipation,surprise,moderate
+1900-01-01 00:10:41.690995,1900-01-01 00:10:42.591995,"How are you, darling?","How are you, darling?",affection,happiness,mild
+1900-01-01 00:10:42.591995,1900-01-01 00:10:43.491995,"I'm good, how are you?","I'm good, how are you?",politeness,neutral,neutral
+1900-01-01 00:10:43.491995,1900-01-01 00:10:44.330995,So your first name is?,So your first name is?,curiosity,neutral,mild
+1900-01-01 00:10:44.330995,1900-01-01 00:10:45.230995,Celestina.,Celestina.,neutrality,neutral,neutral
+1900-01-01 00:10:45.230995,1900-01-01 00:10:46.430995,"Celestina, that's a beautiful name.","Celestina, that's a beautiful name.",admiration,happiness,mild
+1900-01-01 00:10:46.430995,1900-01-01 00:10:47.570995,And what do you think the problems,And what do you think the problems,curiosity,neutral,mild
+1900-01-01 00:10:47.570995,1900-01-01 00:10:48.930995,are with the restaurants?,are with the restaurants?,confusion,neutral,mild
+1900-01-01 00:10:48.930995,1900-01-01 00:10:51.010995,There's a few different problems.,There's a few different problems.,concern,fear,mild
+1900-01-01 00:10:51.010995,1900-01-01 00:10:52.171995,"When it comes to Pete and Paulette,","When it comes to Pete and Paulette,",anticipation,neutral,mild
+1900-01-01 00:10:52.171995,1900-01-01 00:10:54.710995,they butt heads a lot on how things should be run.,they butt heads a lot on how things should be run.,conflict,anger,moderate
+1900-01-01 00:10:54.710995,1900-01-01 00:10:59.111995,"She wants changes, and Pete wants things his way.","She wants changes, and Pete wants things his way.",conflict,anger,moderate
+1900-01-01 00:10:59.171995,1900-01-01 00:11:00.370995,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:11:00.370995,1900-01-01 00:11:02.171995,"Anyway, let me have a quick look at the menu.","Anyway, let me have a quick look at the menu.",curiosity,neutral,neutral
+1900-01-01 00:11:02.171995,1900-01-01 00:11:05.070995,And there's another letter here.,And there's another letter here.,curiosity,surprise,mild
+1900-01-01 00:11:05.070995,1900-01-01 00:11:06.210995,Everything is homemade.,Everything is homemade.,pride,happiness,mild
+1900-01-01 00:11:06.210995,1900-01-01 00:11:08.311995,We cook for you just like Mama did.,We cook for you just like Mama did.,nostalgia,happiness,mild
+1900-01-01 00:11:08.311995,1900-01-01 00:11:09.811995,That's nice to know.,That's nice to know.,appreciation,happiness,mild
+1900-01-01 00:11:09.811995,1900-01-01 00:11:11.811995,"Darling, this order.","Darling, this order.",curiosity,neutral,neutral
+1900-01-01 00:11:11.811995,1900-01-01 00:11:14.510995,"I want to go for a sausage pizza, please.","I want to go for a sausage pizza, please.",desire,neutral,mild
+1900-01-01 00:11:14.510995,1900-01-01 00:11:16.891995,A toasted meatball hero.,A toasted meatball hero.,desire,happiness,mild
+1900-01-01 00:11:16.891995,1900-01-01 00:11:20.111995,"And Pete's own, and then I'll go for the linguine","And Pete's own, and then I'll go for the linguine",decision,neutral,neutral
+1900-01-01 00:11:20.111995,1900-01-01 00:11:21.551995,of clam as well.,of clam as well.,neutrality,neutral,neutral
+1900-01-01 00:11:21.551995,1900-01-01 00:11:22.451995,"Thank you, my darling.","Thank you, my darling.",gratitude,happiness,mild
+1900-01-01 00:11:22.451995,1900-01-01 00:11:25.091995,No problem.,No problem.,acceptance,happiness,mild
+1900-01-01 00:11:25.091995,1900-01-01 00:11:27.891995,"My god, look at the dining room.","My god, look at the dining room.",shock,surprise,moderate
+1900-01-01 00:11:27.951995,1900-01-01 00:11:29.650995,"I mean, it's got as much atmosphere in here","I mean, it's got as much atmosphere in here",sarcasm,disgust,mild
+1900-01-01 00:11:29.650995,1900-01-01 00:11:31.051995,as it is in a hospital room.,as it is in a hospital room.,resignation,sadness,mild
+1900-01-01 00:11:31.051995,1900-01-01 00:11:34.010995,"I mean, it is sad.","I mean, it is sad.",melancholy,sadness,mild
+1900-01-01 00:11:34.010995,1900-01-01 00:11:35.391995,"Here's this, Pete.","Here's this, Pete.",neutrality,neutral,neutral
+1900-01-01 00:11:35.391995,1900-01-01 00:11:36.691995,Okey dokey.,Okey dokey.,acceptance,neutral,neutral
+1900-01-01 00:11:36.691995,1900-01-01 00:11:37.850995,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:11:37.850995,1900-01-01 00:11:41.691995,I'm not nervous for Chef Ramsay to taste my food.,I'm not nervous for Chef Ramsay to taste my food.,confidence,neutral,neutral
+1900-01-01 00:11:41.691995,1900-01-01 00:11:43.691995,"Well, let's put it this way.","Well, let's put it this way.",hesitation,neutral,mild
+1900-01-01 00:11:43.691995,1900-01-01 00:11:45.130995,It's going to go to heaven today.,It's going to go to heaven today.,acceptance,sadness,mild
+1900-01-01 00:11:47.870995,1900-01-01 00:11:48.831995,How is it?,How is it?,curiosity,neutral,mild
+1900-01-01 00:11:48.831995,1900-01-01 00:11:50.870995,"The meatball sandwich, the meatballs","The meatball sandwich, the meatballs",craving,happiness,mild
+1900-01-01 00:11:50.870995,1900-01-01 00:11:52.630995,are a bit of cat food.,are a bit of cat food.,neutrality,neutral,neutral
+1900-01-01 00:11:52.630995,1900-01-01 00:11:54.010995,"Oh, shit, really?","Oh, shit, really?",shock,surprise,moderate
+1900-01-01 00:11:54.010995,1900-01-01 00:11:56.971995,I want to know where the fuck you were eating cat food.,I want to know where the fuck you were eating cat food.,accusation,anger,intense
+1900-01-01 00:11:57.051995,1900-01-01 00:11:57.951995,Wrong story.,Wrong story.,annoyance,anger,mild
+1900-01-01 00:11:57.951995,1900-01-01 00:11:58.751995,Holy shit.,Holy shit.,shock,surprise,intense
+1900-01-01 00:12:03.790995,1900-01-01 00:12:04.691995,Paulette.,Paulette.,neutrality,neutral,neutral
+1900-01-01 00:12:04.691995,1900-01-01 00:12:05.891995,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:12:05.891995,1900-01-01 00:12:07.930995,What is that behind your head?,What is that behind your head?,curiosity,surprise,mild
+1900-01-01 00:12:07.930995,1900-01-01 00:12:10.130995,That's a hologram.,That's a hologram.,realization,surprise,mild
+1900-01-01 00:12:10.130995,1900-01-01 00:12:11.570995,Freaking me out.,Freaking me out.,anxiety,fear,moderate
+1900-01-01 00:12:11.570995,1900-01-01 00:12:13.331995,You know what a lot of people are afraid of that?,You know what a lot of people are afraid of that?,apprehension,fear,mild
+1900-01-01 00:12:13.331995,1900-01-01 00:12:15.070995,That's a clown.,That's a clown.,dismissiveness,disgust,mild
+1900-01-01 00:12:15.070995,1900-01-01 00:12:16.370995,"Oh, god.","Oh, god.",dread,fear,moderate
+1900-01-01 00:12:16.370995,1900-01-01 00:12:17.471995,How long has that been up there?,How long has that been up there?,curiosity,surprise,mild
+1900-01-01 00:12:17.471995,1900-01-01 00:12:19.671995,"Oh, probably about 15 years.","Oh, probably about 15 years.",recollection,neutral,neutral
+1900-01-01 00:12:19.671995,1900-01-01 00:12:20.570995,Whose idea was that?,Whose idea was that?,suspicion,surprise,mild
+1900-01-01 00:12:20.570995,1900-01-01 00:12:21.471995,That's spooky.,That's spooky.,unease,fear,mild
+1900-01-01 00:12:21.471995,1900-01-01 00:12:22.911995,That's mine.,That's mine.,possessiveness,anger,mild
+1900-01-01 00:12:22.911995,1900-01-01 00:12:24.811995,"Oh, my god.","Oh, my god.",shock,surprise,moderate
+1900-01-01 00:12:24.850995,1900-01-01 00:12:26.290995,Where's the calzone?,Where's the calzone?,curiosity,neutral,mild
+1900-01-01 00:12:26.290995,1900-01-01 00:12:27.790995,I lost it.,I lost it.,frustration,anger,moderate
+1900-01-01 00:12:27.790995,1900-01-01 00:12:28.790995,Really?,Really?,skepticism,surprise,mild
+1900-01-01 00:12:28.790995,1900-01-01 00:12:29.891995,"No, it's done.","No, it's done.",finality,neutral,neutral
+1900-01-01 00:12:29.891995,1900-01-01 00:12:30.790995,Get it out.,Get it out.,urgency,fear,intense
+1900-01-01 00:12:30.790995,1900-01-01 00:12:32.191995,"No, it's not. I just checked it.","No, it's not. I just checked it.",assertiveness,anger,mild
+1900-01-01 00:12:32.191995,1900-01-01 00:12:33.191995,It's done. It's done.,It's done. It's done.,relief,happiness,moderate
+1900-01-01 00:12:33.191995,1900-01-01 00:12:36.671995,"I just fucking checked it, like, two seconds ago.","I just fucking checked it, like, two seconds ago.",frustration,anger,moderate
+1900-01-01 00:12:36.671995,1900-01-01 00:12:38.671995,It's going to burn in the bottom.,It's going to burn in the bottom.,worry,fear,mild
+1900-01-01 00:12:38.671995,1900-01-01 00:12:41.730995,Get it out.,Get it out.,urgency,fear,intense
+1900-01-01 00:12:41.730995,1900-01-01 00:12:42.630995,That's pretty bad.,That's pretty bad.,disappointment,sadness,moderate
+1900-01-01 00:12:42.630995,1900-01-01 00:12:43.971995,That's disgusting.,That's disgusting.,revulsion,disgust,moderate
+1900-01-01 00:12:43.971995,1900-01-01 00:12:47.671995,"Shut up, all of you, yeah?","Shut up, all of you, yeah?",irritation,anger,moderate
+1900-01-01 00:12:47.671995,1900-01-01 00:12:48.570995,Perfect.,Perfect.,satisfaction,happiness,mild
+1900-01-01 00:12:48.570995,1900-01-01 00:12:49.671995,Let's go.,Let's go.,readiness,happiness,mild
+1900-01-01 00:12:49.671995,1900-01-01 00:12:53.751995,"Chef's calzone, yeehaw.","Chef's calzone, yeehaw.",enthusiasm,happiness,mild
+1900-01-01 00:12:53.990995,1900-01-01 00:12:55.950995,"OK, here's Pete's calzone.","OK, here's Pete's calzone.",contentment,neutral,neutral
+1900-01-01 00:12:55.950995,1900-01-01 00:12:57.330995,Jesus.,Jesus.,exasperation,surprise,mild
+1900-01-01 00:12:57.330995,1900-01-01 00:12:58.791995,Do I look like one of the Denver Broncos,Do I look like one of the Denver Broncos,confusion,surprise,mild
+1900-01-01 00:12:58.791995,1900-01-01 00:13:00.490995,that can eat this thing?,that can eat this thing?,curiosity,neutral,mild
+1900-01-01 00:13:00.490995,1900-01-01 00:13:02.490995,It looks huge.,It looks huge.,awe,surprise,moderate
+1900-01-01 00:13:02.490995,1900-01-01 00:13:03.390995,"Thank you, darling.","Thank you, darling.",gratitude,happiness,mild
+1900-01-01 00:13:08.971995,1900-01-01 00:13:10.330995,What he's doing with these portions?,What he's doing with these portions?,curiosity,neutral,mild
+1900-01-01 00:13:10.330995,1900-01-01 00:13:11.610995,"I mean, they're hideous.","I mean, they're hideous.",contempt,disgust,moderate
+1900-01-01 00:13:11.610995,1900-01-01 00:13:13.571995,How much filling does he put in there?,How much filling does he put in there?,curiosity,neutral,mild
+1900-01-01 00:13:13.571995,1900-01-01 00:13:16.571995,Jesus.,Jesus.,exclamation,surprise,mild
+1900-01-01 00:13:16.571995,1900-01-01 00:13:18.311995,Raw onion.,Raw onion.,neutrality,neutral,neutral
+1900-01-01 00:13:18.311995,1900-01-01 00:13:19.210995,Paulette.,Paulette.,neutrality,neutral,neutral
+1900-01-01 00:13:19.210995,1900-01-01 00:13:21.011995,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:13:21.011995,1900-01-01 00:13:22.110995,Jesus.,Jesus.,exclamation,surprise,mild
+1900-01-01 00:13:22.170995,1900-01-01 00:13:23.610995,How much is he putting in there?,How much is he putting in there?,curiosity,neutral,mild
+1900-01-01 00:13:23.610995,1900-01-01 00:13:25.311995,Look at all that pepperoni.,Look at all that pepperoni.,admiration,happiness,mild
+1900-01-01 00:13:25.311995,1900-01-01 00:13:27.390995,"I mean, the slices are still jammed together.","I mean, the slices are still jammed together.",frustration,anger,mild
+1900-01-01 00:13:27.390995,1900-01-01 00:13:28.390995,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:13:28.390995,1900-01-01 00:13:30.851995,I've never seen a calzone so full.,I've never seen a calzone so full.,amazement,surprise,moderate
+1900-01-01 00:13:30.851995,1900-01-01 00:13:32.490995,"I mean, the filling's cold.","I mean, the filling's cold.",disappointment,sadness,mild
+1900-01-01 00:13:32.490995,1900-01-01 00:13:33.450995,That is hideous.,That is hideous.,revulsion,disgust,intense
+1900-01-01 00:13:33.450995,1900-01-01 00:13:34.930995,I don't like that either.,I don't like that either.,displeasure,disgust,mild
+1900-01-01 00:13:34.930995,1900-01-01 00:13:37.091995,I've been wanting to take that calzone,I've been wanting to take that calzone,desire,happiness,mild
+1900-01-01 00:13:37.091995,1900-01-01 00:13:41.191995,and fling it like a Frisbee for about 20 years.,and fling it like a Frisbee for about 20 years.,playfulness,happiness,mild
+1900-01-01 00:13:41.191995,1900-01-01 00:13:44.571995,"Pete, I got some critiques for you.","Pete, I got some critiques for you.",apprehension,fear,mild
+1900-01-01 00:13:44.571995,1900-01-01 00:13:45.731995,Are you kidding me?,Are you kidding me?,incredulity,surprise,moderate
+1900-01-01 00:13:45.731995,1900-01-01 00:13:48.531995,"Listen to me, damn it.","Listen to me, damn it.",frustration,anger,intense
+1900-01-01 00:13:48.531995,1900-01-01 00:13:51.170995,"The complaint is it's so full, it's cold.","The complaint is it's so full, it's cold.",dissatisfaction,disgust,mild
+1900-01-01 00:13:51.731995,1900-01-01 00:13:52.731995,Shut up.,Shut up.,irritation,anger,moderate
+1900-01-01 00:13:52.731995,1900-01-01 00:13:55.911995,It's going to be a wake-up call from Pete.,It's going to be a wake-up call from Pete.,anticipation,surprise,mild
+1900-01-01 00:13:55.911995,1900-01-01 00:13:57.670995,"See, perfect.","See, perfect.",satisfaction,happiness,mild
+1900-01-01 00:13:57.670995,1900-01-01 00:14:01.251995,I put my pizza up against anybody in the country.,I put my pizza up against anybody in the country.,pride,happiness,moderate
+1900-01-01 00:14:01.251995,1900-01-01 00:14:04.110995,No Denver or Colorado in the country.,No Denver or Colorado in the country.,confusion,surprise,mild
+1900-01-01 00:14:04.110995,1900-01-01 00:14:06.191995,That's how confident I am about my pizza.,That's how confident I am about my pizza.,pride,happiness,moderate
+1900-01-01 00:14:06.191995,1900-01-01 00:14:08.351995,Let's go.,Let's go.,readiness,happiness,mild
+1900-01-01 00:14:08.351995,1900-01-01 00:14:09.851995,"OK, here we go.","OK, here we go.",readiness,neutral,neutral
+1900-01-01 00:14:09.851995,1900-01-01 00:14:12.050995,Here's your sausage pizza.,Here's your sausage pizza.,neutrality,neutral,neutral
+1900-01-01 00:14:12.050995,1900-01-01 00:14:13.150995,Holy crap.,Holy crap.,shock,surprise,moderate
+1900-01-01 00:14:13.150995,1900-01-01 00:14:16.930995,Isn't that ridiculous?,Isn't that ridiculous?,incredulity,surprise,moderate
+1900-01-01 00:14:16.930995,1900-01-01 00:14:19.531995,It's like the pizza that ate Denver.,It's like the pizza that ate Denver.,amusement,happiness,mild
+1900-01-01 00:14:19.531995,1900-01-01 00:14:20.531995,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:14:20.890995,1900-01-01 00:14:21.791995,Shit.,Shit.,frustration,anger,mild
+1900-01-01 00:14:21.791995,1900-01-01 00:14:22.691995,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:14:22.691995,1900-01-01 00:14:23.791995,I'll let you take that in.,I'll let you take that in.,consideration,neutral,mild
+1900-01-01 00:14:23.791995,1900-01-01 00:14:25.791995,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:14:25.791995,1900-01-01 00:14:28.270995,Man.,Man.,neutrality,neutral,neutral
+1900-01-01 00:14:28.270995,1900-01-01 00:14:31.270995,Oh my god.,Oh my god.,shock,surprise,moderate
+1900-01-01 00:14:31.270995,1900-01-01 00:14:33.731995,Dripping in grease.,Dripping in grease.,disgust,disgust,moderate
+1900-01-01 00:14:33.731995,1900-01-01 00:14:36.251995,"And the oil, the grease coming out of that.","And the oil, the grease coming out of that.",disgust,disgust,mild
+1900-01-01 00:14:39.251995,1900-01-01 00:14:41.751995,"The oil in there, the grease.","The oil in there, the grease.",observation,neutral,neutral
+1900-01-01 00:14:41.751995,1900-01-01 00:14:44.751995,That's gross.,That's gross.,revulsion,disgust,moderate
+1900-01-01 00:14:44.751995,1900-01-01 00:14:46.751995,He said it's too greasy.,He said it's too greasy.,disapproval,disgust,mild
+1900-01-01 00:14:46.751995,1900-01-01 00:14:48.751995,Just exactly what I feel.,Just exactly what I feel.,resonance,neutral,neutral
+1900-01-01 00:14:48.751995,1900-01-01 00:14:50.251995,"Oh, shut up.","Oh, shut up.",irritation,anger,moderate
+1900-01-01 00:14:50.270995,1900-01-01 00:14:54.150995,I don't want to hear it.,I don't want to hear it.,dismissal,anger,moderate
+1900-01-01 00:14:54.150995,1900-01-01 00:14:56.890995,"Honestly, the best pizza in Denver.","Honestly, the best pizza in Denver.",admiration,happiness,moderate
+1900-01-01 00:14:56.890995,1900-01-01 00:14:59.091995,"I mean, does that look like the best pizza?","I mean, does that look like the best pizza?",doubt,surprise,mild
+1900-01-01 00:14:59.091995,1900-01-01 00:15:00.150995,"Trust me, I can tell you.","Trust me, I can tell you.",assurance,happiness,mild
+1900-01-01 00:15:00.150995,1900-01-01 00:15:01.691995,It doesn't taste good.,It doesn't taste good.,disappointment,disgust,mild
+1900-01-01 00:15:01.691995,1900-01-01 00:15:04.031995,"Celestina, the dough is so thick.","Celestina, the dough is so thick.",frustration,anger,mild
+1900-01-01 00:15:04.031995,1900-01-01 00:15:05.591995,"Why, I mean, it's just like a loaf of bread.","Why, I mean, it's just like a loaf of bread.",bewilderment,surprise,mild
+1900-01-01 00:15:05.591995,1900-01-01 00:15:07.091995,It's like a baguette in there.,It's like a baguette in there.,amusement,happiness,mild
+1900-01-01 00:15:07.091995,1900-01-01 00:15:08.930995,That's our thin crust.,That's our thin crust.,pride,happiness,mild
+1900-01-01 00:15:08.930995,1900-01-01 00:15:11.330995,That's the thin crust?,That's the thin crust?,doubt,surprise,mild
+1900-01-01 00:15:11.330995,1900-01-01 00:15:12.731995,Stop.,Stop.,command,anger,mild
+1900-01-01 00:15:12.731995,1900-01-01 00:15:13.731995,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:15:13.731995,1900-01-01 00:15:15.131995,Seriously?,Seriously?,skepticism,surprise,moderate
+1900-01-01 00:15:15.131995,1900-01-01 00:15:16.571995,A lot of people get upset with me for that when they ask,A lot of people get upset with me for that when they ask,guilt,sadness,moderate
+1900-01-01 00:15:16.571995,1900-01-01 00:15:19.610995,"for the thin crust, and I bring them the thin crust.","for the thin crust, and I bring them the thin crust.",compliance,neutral,neutral
+1900-01-01 00:15:19.631995,1900-01-01 00:15:20.531995,Wow.,Wow.,astonishment,surprise,mild
+1900-01-01 00:15:20.531995,1900-01-01 00:15:21.430995,Did you touch that?,Did you touch that?,suspicion,fear,mild
+1900-01-01 00:15:21.430995,1900-01-01 00:15:22.870995,The dough is raw.,The dough is raw.,disappointment,sadness,mild
+1900-01-01 00:15:22.870995,1900-01-01 00:15:24.011995,"Oh, wow, it is.","Oh, wow, it is.",realization,surprise,mild
+1900-01-01 00:15:24.011995,1900-01-01 00:15:25.071995,Raw pastry.,Raw pastry.,neutrality,neutral,neutral
+1900-01-01 00:15:25.071995,1900-01-01 00:15:26.870995,"My god, what a mess.","My god, what a mess.",frustration,anger,moderate
+1900-01-01 00:15:26.870995,1900-01-01 00:15:27.770995,"Darling, I'm done.","Darling, I'm done.",resignation,sadness,moderate
+1900-01-01 00:15:27.770995,1900-01-01 00:15:28.670995,All righty.,All righty.,acceptance,neutral,neutral
+1900-01-01 00:15:28.670995,1900-01-01 00:15:29.571995,Add dressing.,Add dressing.,instruction,neutral,neutral
+1900-01-01 00:15:29.571995,1900-01-01 00:15:30.650995,"OK, I'll let him know.","OK, I'll let him know.",compliance,neutral,neutral
+1900-01-01 00:15:30.650995,1900-01-01 00:15:32.251995,Messy.,Messy.,displeasure,disgust,mild
+1900-01-01 00:15:32.251995,1900-01-01 00:15:34.950995,That is definitely not the best pizza in Denver.,That is definitely not the best pizza in Denver.,disappointment,disgust,moderate
+1900-01-01 00:15:34.950995,1900-01-01 00:15:36.650995,Let's get that right.,Let's get that right.,determination,neutral,mild
+1900-01-01 00:15:36.650995,1900-01-01 00:15:39.631995,"Hey, Pete, he wanted me to show you the dough.","Hey, Pete, he wanted me to show you the dough.",curiosity,neutral,mild
+1900-01-01 00:15:39.631995,1900-01-01 00:15:40.830995,What's wrong with that pizza?,What's wrong with that pizza?,concern,fear,mild
+1900-01-01 00:15:40.830995,1900-01-01 00:15:44.731995,He said the pizza was doughy on the inside and greasy.,He said the pizza was doughy on the inside and greasy.,disappointment,disgust,mild
+1900-01-01 00:15:44.731995,1900-01-01 00:15:45.731995,"It is doughy, look.","It is doughy, look.",curiosity,neutral,mild
+1900-01-01 00:15:45.731995,1900-01-01 00:15:46.631995,Really?,Really?,skepticism,surprise,mild
+1900-01-01 00:15:46.631995,1900-01-01 00:15:47.631995,"I agree with him, too.","I agree with him, too.",acceptance,happiness,mild
+1900-01-01 00:15:47.631995,1900-01-01 00:15:49.330995,Are you kidding me?,Are you kidding me?,incredulity,surprise,moderate
+1900-01-01 00:15:49.390995,1900-01-01 00:15:52.231995,"I don't know what the chef is talking about,","I don't know what the chef is talking about,",confusion,surprise,mild
+1900-01-01 00:15:52.231995,1900-01-01 00:15:53.591995,and a lot of people love it.,and a lot of people love it.,appreciation,happiness,mild
+1900-01-01 00:15:53.591995,1900-01-01 00:15:54.731995,"I do, I eat it.","I do, I eat it.",acceptance,neutral,neutral
+1900-01-01 00:15:54.731995,1900-01-01 00:15:55.890995,Why don't you guys throw this away?,Why don't you guys throw this away?,annoyance,anger,mild
+1900-01-01 00:15:55.890995,1900-01-01 00:15:57.231995,"Leave it, I'm going to eat it.","Leave it, I'm going to eat it.",assertiveness,anger,mild
+1900-01-01 00:15:57.231995,1900-01-01 00:15:58.490995,Are you kidding me?,Are you kidding me?,incredulity,surprise,moderate
+1900-01-01 00:15:58.490995,1900-01-01 00:15:59.390995,What?,What?,confusion,surprise,mild
+1900-01-01 00:15:59.390995,1900-01-01 00:16:00.471995,That's disgusting.,That's disgusting.,revulsion,disgust,moderate
+1900-01-01 00:16:00.471995,1900-01-01 00:16:02.231995,I'm hungry.,I'm hungry.,desire,neutral,mild
+1900-01-01 00:16:02.231995,1900-01-01 00:16:05.811995,I think Chef Ramsay's problem is that he hasn't tasted,I think Chef Ramsay's problem is that he hasn't tasted,criticism,anger,mild
+1900-01-01 00:16:05.811995,1900-01-01 00:16:07.830995,a classic pizza before.,a classic pizza before.,nostalgia,neutral,neutral
+1900-01-01 00:16:07.830995,1900-01-01 00:16:08.971995,Damn is good.,Damn is good.,satisfaction,happiness,mild
+1900-01-01 00:16:08.971995,1900-01-01 00:16:12.471995,"He's tasted all this fancy stuff, you know?","He's tasted all this fancy stuff, you know?",envy,sadness,mild
+1900-01-01 00:16:15.110995,1900-01-01 00:16:16.011995,"OK, here we go.","OK, here we go.",readiness,neutral,neutral
+1900-01-01 00:16:16.011995,1900-01-01 00:16:17.490995,The meatball hero.,The meatball hero.,neutrality,neutral,neutral
+1900-01-01 00:16:17.610995,1900-01-01 00:16:21.490995,"Wow, and how do you, how would you eat that?","Wow, and how do you, how would you eat that?",curiosity,surprise,mild
+1900-01-01 00:16:21.490995,1900-01-01 00:16:25.490995,"Um, I guess you approach that however you feel.","Um, I guess you approach that however you feel.",uncertainty,neutral,mild
+1900-01-01 00:16:25.490995,1900-01-01 00:16:26.890995,"Wow, thank you, my darling.","Wow, thank you, my darling.",gratitude,happiness,moderate
+1900-01-01 00:16:26.890995,1900-01-01 00:16:28.390995,No problem.,No problem.,acceptance,happiness,mild
+1900-01-01 00:16:28.390995,1900-01-01 00:16:31.691995,"Just visually, there's nothing hero-looking about that.","Just visually, there's nothing hero-looking about that.",disappointment,sadness,mild
+1900-01-01 00:16:36.490995,1900-01-01 00:16:38.830995,That's not anywhere near a hero sandwich.,That's not anywhere near a hero sandwich.,disappointment,sadness,mild
+1900-01-01 00:16:38.830995,1900-01-01 00:16:41.610995,That looks more like a sloppy joe.,That looks more like a sloppy joe.,criticism,disgust,mild
+1900-01-01 00:16:41.610995,1900-01-01 00:16:43.110995,It's bad.,It's bad.,disappointment,sadness,moderate
+1900-01-01 00:16:43.110995,1900-01-01 00:16:44.710995,It's all soggy there.,It's all soggy there.,disappointment,sadness,mild
+1900-01-01 00:16:45.091995,1900-01-01 00:16:46.490995,It's all soggy there.,It's all soggy there.,disappointment,sadness,mild
+1900-01-01 00:16:46.490995,1900-01-01 00:16:49.370995,It's like eating a patch of soaking wet grass,It's like eating a patch of soaking wet grass,disgust,disgust,moderate
+1900-01-01 00:16:49.370995,1900-01-01 00:16:51.631995,after a cow shat all over it.,after a cow shat all over it.,disgust,disgust,moderate
+1900-01-01 00:16:51.631995,1900-01-01 00:16:53.170995,You're all done with that?,You're all done with that?,doubt,surprise,mild
+1900-01-01 00:16:53.170995,1900-01-01 00:16:55.170995,"That is definitely not a hero, yeah.","That is definitely not a hero, yeah.",disapproval,disgust,moderate
+1900-01-01 00:16:55.170995,1900-01-01 00:16:56.170995,Disgusting.,Disgusting.,revulsion,disgust,intense
+1900-01-01 00:16:56.170995,1900-01-01 00:16:58.071995,There's a typo error on the menu.,There's a typo error on the menu.,annoyance,anger,mild
+1900-01-01 00:16:58.071995,1900-01-01 00:17:00.571995,"It's not hero, it's zero.","It's not hero, it's zero.",disappointment,sadness,moderate
+1900-01-01 00:17:00.571995,1900-01-01 00:17:01.610995,I'll let him know.,I'll let him know.,determination,neutral,neutral
+1900-01-01 00:17:01.610995,1900-01-01 00:17:03.550995,Please.,Please.,pleading,sadness,mild
+1900-01-01 00:17:03.550995,1900-01-01 00:17:05.311995,Do you want to hear Chef's response?,Do you want to hear Chef's response?,curiosity,neutral,mild
+1900-01-01 00:17:05.311995,1900-01-01 00:17:06.210995,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:17:06.210995,1900-01-01 00:17:09.251995,"Yes, he said it's a zero, not a hero.","Yes, he said it's a zero, not a hero.",disappointment,sadness,mild
+1900-01-01 00:17:09.251995,1900-01-01 00:17:11.991995,I don't believe this.,I don't believe this.,disbelief,surprise,moderate
+1900-01-01 00:17:11.991995,1900-01-01 00:17:15.070995,I have plenty of people that they love my meatball.,I have plenty of people that they love my meatball.,pride,happiness,mild
+1900-01-01 00:17:15.183991,1900-01-01 00:17:18.423991,"I am very proud of my meatballs, and for Chef Ramsay","I am very proud of my meatballs, and for Chef Ramsay",pride,happiness,intense
+1900-01-01 00:17:18.423991,1900-01-01 00:17:21.623991,"to say it was a zero, it's very insulting.","to say it was a zero, it's very insulting.",offense,anger,moderate
+1900-01-01 00:17:28.563991,1900-01-01 00:17:32.163991,Chef Ramsay has started sampling the menu at Pantaleon's.,Chef Ramsay has started sampling the menu at Pantaleon's.,curiosity,neutral,neutral
+1900-01-01 00:17:32.163991,1900-01-01 00:17:35.242991,"And while Pete claims his food is the best in Denver,","And while Pete claims his food is the best in Denver,",pride,happiness,mild
+1900-01-01 00:17:35.242991,1900-01-01 00:17:38.742991,Chef Ramsay has discovered it's anything,Chef Ramsay has discovered it's anything,curiosity,surprise,mild
+1900-01-01 00:17:38.742991,1900-01-01 00:17:42.703991,"but, with gigantic portions, greasy pizza,","but, with gigantic portions, greasy pizza,",disapproval,disgust,mild
+1900-01-01 00:17:42.703991,1900-01-01 00:17:43.883991,and tasteless dishes.,and tasteless dishes.,disappointment,disgust,mild
+1900-01-01 00:17:43.883991,1900-01-01 00:17:46.383991,"It's not here, it's zero.","It's not here, it's zero.",disappointment,sadness,mild
+1900-01-01 00:17:46.383991,1900-01-01 00:17:47.782991,"Josh, what are you doing, Josh?","Josh, what are you doing, Josh?",curiosity,neutral,mild
+1900-01-01 00:17:47.782991,1900-01-01 00:17:51.322991,Let the garlic roast.,Let the garlic roast.,calm,neutral,neutral
+1900-01-01 00:17:51.322991,1900-01-01 00:17:52.423991,Roast you?,Roast you?,curiosity,neutral,neutral
+1900-01-01 00:17:52.423991,1900-01-01 00:17:53.622991,Really.,Really.,skepticism,surprise,mild
+1900-01-01 00:17:53.622991,1900-01-01 00:17:56.523991,I'm going to whack you over the head with this damn thing.,I'm going to whack you over the head with this damn thing.,threat,anger,intense
+1900-01-01 00:17:56.523991,1900-01-01 00:17:58.462991,Better get really hot before you put them in.,Better get really hot before you put them in.,anticipation,neutral,mild
+1900-01-01 00:17:58.462991,1900-01-01 00:18:00.802991,Is this the first time I've done this?,Is this the first time I've done this?,uncertainty,fear,mild
+1900-01-01 00:18:00.802991,1900-01-01 00:18:03.343991,I don't agree at all with serving,I don't agree at all with serving,disapproval,anger,moderate
+1900-01-01 00:18:03.343991,1900-01-01 00:18:04.743991,anything out of a can.,anything out of a can.,disdain,disgust,mild
+1900-01-01 00:18:04.743991,1900-01-01 00:18:06.343991,It's embarrassing.,It's embarrassing.,embarrassment,sadness,moderate
+1900-01-01 00:18:06.343991,1900-01-01 00:18:08.743991,"I'll tell you, it tastes like shit.","I'll tell you, it tastes like shit.",disdain,disgust,intense
+1900-01-01 00:18:08.743991,1900-01-01 00:18:11.642991,Here.,Here.,neutrality,neutral,neutral
+1900-01-01 00:18:11.642991,1900-01-01 00:18:13.982991,"OK, here's the linguine.","OK, here's the linguine.",contentment,neutral,neutral
+1900-01-01 00:18:13.982991,1900-01-01 00:18:15.383991,"Wow, wow, wow.","Wow, wow, wow.",astonishment,surprise,intense
+1900-01-01 00:18:15.383991,1900-01-01 00:18:16.183991,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:18:16.183991,1900-01-01 00:18:16.982991,No problem.,No problem.,acceptance,neutral,neutral
+1900-01-01 00:18:22.422991,1900-01-01 00:18:25.282991,Damn.,Damn.,frustration,anger,mild
+1900-01-01 00:18:25.282991,1900-01-01 00:18:28.263991,"I mean, that is absolutely dreadful.","I mean, that is absolutely dreadful.",disapproval,disgust,intense
+1900-01-01 00:18:28.263991,1900-01-01 00:18:31.462991,"The seasoning, bland, like a plate of hospital food.","The seasoning, bland, like a plate of hospital food.",disappointment,disgust,mild
+1900-01-01 00:18:31.462991,1900-01-01 00:18:34.962991,"I mean, it's just so unappetizing.","I mean, it's just so unappetizing.",displeasure,disgust,moderate
+1900-01-01 00:18:34.962991,1900-01-01 00:18:35.863991,Look at that.,Look at that.,curiosity,surprise,mild
+1900-01-01 00:18:35.863991,1900-01-01 00:18:36.763991,Excess water.,Excess water.,concern,fear,mild
+1900-01-01 00:18:36.763991,1900-01-01 00:18:39.343991,"I mean, that is disgusting.","I mean, that is disgusting.",revulsion,disgust,moderate
+1900-01-01 00:18:39.343991,1900-01-01 00:18:40.142991,Man.,Man.,neutrality,neutral,neutral
+1900-01-01 00:18:44.083991,1900-01-01 00:18:47.483991,That's a good one.,That's a good one.,amusement,happiness,mild
+1900-01-01 00:18:47.483991,1900-01-01 00:18:50.422991,It looks like Pete's pissed in my pasta.,It looks like Pete's pissed in my pasta.,annoyance,anger,moderate
+1900-01-01 00:18:50.422991,1900-01-01 00:18:52.322991,That's bad.,That's bad.,disapproval,disgust,mild
+1900-01-01 00:18:52.322991,1900-01-01 00:18:54.583991,Jesus Christ.,Jesus Christ.,exasperation,anger,mild
+1900-01-01 00:18:54.583991,1900-01-01 00:18:57.763991,Or you can see what he was doing right now.,Or you can see what he was doing right now.,curiosity,neutral,mild
+1900-01-01 00:18:57.763991,1900-01-01 00:18:58.562991,Ugh.,Ugh.,frustration,disgust,mild
+1900-01-01 00:18:58.562991,1900-01-01 00:19:00.922991,"Oh, boy.","Oh, boy.",apprehension,fear,mild
+1900-01-01 00:19:00.922991,1900-01-01 00:19:02.102991,You all done with that?,You all done with that?,curiosity,neutral,neutral
+1900-01-01 00:19:02.102991,1900-01-01 00:19:03.602991,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:19:03.602991,1900-01-01 00:19:04.503991,"Thank you, darling.","Thank you, darling.",gratitude,happiness,mild
+1900-01-01 00:19:04.503991,1900-01-01 00:19:05.903991,No problem.,No problem.,acceptance,neutral,neutral
+1900-01-01 00:19:05.903991,1900-01-01 00:19:07.263991,That's like one of the worst urine,That's like one of the worst urine,disgust,disgust,moderate
+1900-01-01 00:19:07.263991,1900-01-01 00:19:09.022991,samples you could ever give.,samples you could ever give.,appreciation,happiness,mild
+1900-01-01 00:19:09.022991,1900-01-01 00:19:09.822991,Gross.,Gross.,revulsion,disgust,moderate
+1900-01-01 00:19:09.822991,1900-01-01 00:19:10.723991,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:19:10.723991,1900-01-01 00:19:11.522991,Horrible.,Horrible.,revulsion,disgust,intense
+1900-01-01 00:19:14.702991,1900-01-01 00:19:15.863991,"Hey, Joshua?","Hey, Joshua?",curiosity,neutral,neutral
+1900-01-01 00:19:15.863991,1900-01-01 00:19:17.102991,What'd he say?,What'd he say?,curiosity,surprise,mild
+1900-01-01 00:19:17.102991,1900-01-01 00:19:19.142991,"He was very, very not happy with that.","He was very, very not happy with that.",dissatisfaction,anger,intense
+1900-01-01 00:19:19.142991,1900-01-01 00:19:20.803991,There were a lot of comments.,There were a lot of comments.,observation,neutral,neutral
+1900-01-01 00:19:20.803991,1900-01-01 00:19:23.442991,That's ridiculous.,That's ridiculous.,dismissiveness,anger,moderate
+1900-01-01 00:19:23.442991,1900-01-01 00:19:26.742991,"Right now, the only person in here that's happy","Right now, the only person in here that's happy",resentment,sadness,moderate
+1900-01-01 00:19:26.742991,1900-01-01 00:19:28.382991,is that stupid fucking clown on the wall.,is that stupid fucking clown on the wall.,irritation,anger,moderate
+1900-01-01 00:19:32.123991,1900-01-01 00:19:33.822991,That was bad.,That was bad.,disappointment,sadness,moderate
+1900-01-01 00:19:33.822991,1900-01-01 00:19:35.183991,"You gotta take it, man.","You gotta take it, man.",insistence,anger,moderate
+1900-01-01 00:19:35.183991,1900-01-01 00:19:36.683991,You gotta have to take it.,You gotta have to take it.,resignation,sadness,moderate
+1900-01-01 00:19:36.683991,1900-01-01 00:19:39.843991,There's a reason this place isn't doing good right now.,There's a reason this place isn't doing good right now.,disappointment,sadness,moderate
+1900-01-01 00:19:39.843991,1900-01-01 00:19:40.742991,Let's come around.,Let's come around.,encouragement,happiness,mild
+1900-01-01 00:19:40.742991,1900-01-01 00:19:42.522991,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:19:42.522991,1900-01-01 00:19:45.043991,"37 years since I came in this country,","37 years since I came in this country,",nostalgia,sadness,mild
+1900-01-01 00:19:45.043991,1900-01-01 00:19:46.822991,"I've been working in the kitchens,","I've been working in the kitchens,",resignation,neutral,neutral
+1900-01-01 00:19:46.822991,1900-01-01 00:19:50.123991,and I know what I'm doing.,and I know what I'm doing.,confidence,happiness,moderate
+1900-01-01 00:19:50.123991,1900-01-01 00:19:51.462991,I don't know what to say.,I don't know what to say.,uncertainty,fear,mild
+1900-01-01 00:19:51.462991,1900-01-01 00:19:54.423991,"My first time in Denver, and quite possibly one","My first time in Denver, and quite possibly one",anticipation,surprise,mild
+1900-01-01 00:19:54.423991,1900-01-01 00:19:57.222991,of the worst experiences I've ever had.,of the worst experiences I've ever had.,misery,sadness,intense
+1900-01-01 00:19:57.222991,1900-01-01 00:20:00.102991,"First of all, the clams were dreadful.","First of all, the clams were dreadful.",disappointment,disgust,moderate
+1900-01-01 00:20:00.102991,1900-01-01 00:20:02.162991,I disagree with you.,I disagree with you.,disagreement,anger,mild
+1900-01-01 00:20:02.162991,1900-01-01 00:20:03.602991,Seriously?,Seriously?,skepticism,surprise,moderate
+1900-01-01 00:20:03.602991,1900-01-01 00:20:04.742991,Yes.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:20:04.742991,1900-01-01 00:20:06.703991,Do you have any idea how bad that tasted?,Do you have any idea how bad that tasted?,displeasure,disgust,moderate
+1900-01-01 00:20:06.703991,1900-01-01 00:20:09.143991,It's how he's made it for years and years.,It's how he's made it for years and years.,nostalgia,neutral,mild
+1900-01-01 00:20:09.143991,1900-01-01 00:20:10.143991,Were they canned?,Were they canned?,curiosity,neutral,mild
+1900-01-01 00:20:10.143991,1900-01-01 00:20:11.043991,"Yeah, they were.","Yeah, they were.",agreement,neutral,neutral
+1900-01-01 00:20:11.043991,1900-01-01 00:20:12.643991,What?,What?,confusion,surprise,mild
+1900-01-01 00:20:12.643991,1900-01-01 00:20:13.683991,Why are you lying to me?,Why are you lying to me?,betrayal,anger,moderate
+1900-01-01 00:20:13.683991,1900-01-01 00:20:14.983991,I'm not lying.,I'm not lying.,defensiveness,fear,moderate
+1900-01-01 00:20:14.983991,1900-01-01 00:20:17.382991,You mentioned on the menu that everything's fresh and homemade,You mentioned on the menu that everything's fresh and homemade,curiosity,neutral,neutral
+1900-01-01 00:20:17.382991,1900-01-01 00:20:18.483991,like mama did.,like mama did.,nostalgia,sadness,mild
+1900-01-01 00:20:18.483991,1900-01-01 00:20:19.882991,It's always fresh made.,It's always fresh made.,pride,happiness,mild
+1900-01-01 00:20:19.882991,1900-01-01 00:20:24.683991,I don't think the ingredients are quite as fresh anymore.,I don't think the ingredients are quite as fresh anymore.,disappointment,sadness,mild
+1900-01-01 00:20:24.683991,1900-01-01 00:20:29.462991,"And then the big disaster, my sausage pizza.","And then the big disaster, my sausage pizza.",disappointment,sadness,moderate
+1900-01-01 00:20:29.462991,1900-01-01 00:20:32.123991,It was dripping in grease.,It was dripping in grease.,disgust,disgust,moderate
+1900-01-01 00:20:32.123991,1900-01-01 00:20:34.302991,"The dough was so thick, parts of it","The dough was so thick, parts of it",frustration,anger,mild
+1900-01-01 00:20:34.362991,1900-01-01 00:20:35.362991,were undercooked.,were undercooked.,disappointment,disgust,mild
+1900-01-01 00:20:35.362991,1900-01-01 00:20:37.962991,I disagree with you about my dough.,I disagree with you about my dough.,defensiveness,anger,mild
+1900-01-01 00:20:37.962991,1900-01-01 00:20:39.662991,I think I have a great dough.,I think I have a great dough.,confidence,happiness,mild
+1900-01-01 00:20:39.662991,1900-01-01 00:20:40.462991,Really?,Really?,skepticism,surprise,mild
+1900-01-01 00:20:40.462991,1900-01-01 00:20:41.362991,"Yes, sir.","Yes, sir.",respect,neutral,mild
+1900-01-01 00:20:41.362991,1900-01-01 00:20:42.903991,This was a thin crust.,This was a thin crust.,observation,neutral,neutral
+1900-01-01 00:20:42.903991,1900-01-01 00:20:44.242991,"Yes, sir.","Yes, sir.",respect,neutral,neutral
+1900-01-01 00:20:44.242991,1900-01-01 00:20:46.242991,"I mean, you need to go and get your eyes tested,","I mean, you need to go and get your eyes tested,",concern,fear,mild
+1900-01-01 00:20:46.242991,1900-01-01 00:20:49.483991,but that was not a thin crust.,but that was not a thin crust.,disappointment,sadness,mild
+1900-01-01 00:20:49.483991,1900-01-01 00:20:50.942991,I am disagreeing with you.,I am disagreeing with you.,disagreement,anger,mild
+1900-01-01 00:20:50.942991,1900-01-01 00:20:51.843991,I have great pizza.,I have great pizza.,satisfaction,happiness,mild
+1900-01-01 00:20:51.843991,1900-01-01 00:20:55.923991,"We are not in 1985, Pete.","We are not in 1985, Pete.",assertion,neutral,neutral
+1900-01-01 00:20:55.923991,1900-01-01 00:20:58.423991,Do you think that your father is serving,Do you think that your father is serving,curiosity,neutral,neutral
+1900-01-01 00:20:58.423991,1900-01-01 00:21:00.423991,the best pizza in Denver?,the best pizza in Denver?,curiosity,neutral,neutral
+1900-01-01 00:21:00.423991,1900-01-01 00:21:03.222991,Not anymore.,Not anymore.,resignation,sadness,mild
+1900-01-01 00:21:03.242991,1900-01-01 00:21:04.742991,And do you think your husband is,And do you think your husband is,curiosity,neutral,mild
+1900-01-01 00:21:04.742991,1900-01-01 00:21:06.983991,selling the best pizza in Denver?,selling the best pizza in Denver?,curiosity,neutral,mild
+1900-01-01 00:21:06.983991,1900-01-01 00:21:09.082991,"No, I don't.","No, I don't.",dismissal,neutral,neutral
+1900-01-01 00:21:09.082991,1900-01-01 00:21:12.662991,"You know, there's a huge mistake on the awning.","You know, there's a huge mistake on the awning.",annoyance,anger,moderate
+1900-01-01 00:21:12.662991,1900-01-01 00:21:18.322991,Because I think you just cooked me the worst pizza in Denver.,Because I think you just cooked me the worst pizza in Denver.,disappointment,disgust,moderate
+1900-01-01 00:21:18.322991,1900-01-01 00:21:21.063991,I disagree with you.,I disagree with you.,disagreement,anger,mild
+1900-01-01 00:21:21.063991,1900-01-01 00:21:23.003991,Can I have two minutes on my own?,Can I have two minutes on my own?,desire,neutral,mild
+1900-01-01 00:21:23.003991,1900-01-01 00:21:23.903991,Would you mind?,Would you mind?,uncertainty,neutral,mild
+1900-01-01 00:21:23.903991,1900-01-01 00:21:25.703991,Not at all.,Not at all.,dismissal,neutral,neutral
+1900-01-01 00:21:25.703991,1900-01-01 00:21:28.143991,"Pete is extremely set in his ways,","Pete is extremely set in his ways,",rigidity,neutral,moderate
+1900-01-01 00:21:28.143991,1900-01-01 00:21:30.302991,but he's got to listen to somebody,but he's got to listen to somebody,frustration,anger,moderate
+1900-01-01 00:21:30.302991,1900-01-01 00:21:31.642991,or we're not going to make it.,or we're not going to make it.,desperation,fear,intense
+1900-01-01 00:21:31.663991,1900-01-01 00:21:32.462991,You know what?,You know what?,curiosity,neutral,neutral
+1900-01-01 00:21:32.462991,1900-01-01 00:21:33.702991,He needs this.,He needs this.,determination,neutral,neutral
+1900-01-01 00:21:33.702991,1900-01-01 00:21:35.302991,He's right on every damn thing he's saying.,He's right on every damn thing he's saying.,validation,happiness,moderate
+1900-01-01 00:21:35.302991,1900-01-01 00:21:37.843991,He is right.,He is right.,agreement,neutral,neutral
+1900-01-01 00:21:37.843991,1900-01-01 00:21:39.542991,"Pete, you're in denial.","Pete, you're in denial.",defensiveness,anger,moderate
+1900-01-01 00:21:39.542991,1900-01-01 00:21:40.802991,That's the problem.,That's the problem.,frustration,anger,mild
+1900-01-01 00:21:40.802991,1900-01-01 00:21:43.982991,You cannot just continue going through this system of failure,You cannot just continue going through this system of failure,frustration,anger,moderate
+1900-01-01 00:21:43.982991,1900-01-01 00:21:46.242991,"that you're just, you're not getting anywhere.","that you're just, you're not getting anywhere.",frustration,sadness,moderate
+1900-01-01 00:21:46.242991,1900-01-01 00:21:49.623991,You're just going further and further backwards.,You're just going further and further backwards.,frustration,anger,moderate
+1900-01-01 00:21:49.623991,1900-01-01 00:21:51.843991,And it's not making anybody happy.,And it's not making anybody happy.,discontent,sadness,moderate
+1900-01-01 00:21:51.843991,1900-01-01 00:21:55.982991,It's not giving your wife and your family a bit of freedom.,It's not giving your wife and your family a bit of freedom.,resentment,anger,moderate
+1900-01-01 00:21:55.982991,1900-01-01 00:21:57.183991,It's just feeding your ego.,It's just feeding your ego.,resentment,anger,moderate
+1900-01-01 00:21:57.242991,1900-01-01 00:21:59.242991,I don't know what to say.,I don't know what to say.,uncertainty,fear,mild
+1900-01-01 00:21:59.242991,1900-01-01 00:22:02.142991,You're sinking.,You're sinking.,alarm,fear,moderate
+1900-01-01 00:22:02.142991,1900-01-01 00:22:04.742991,You're taking everybody else on the boat with you.,You're taking everybody else on the boat with you.,concern,fear,moderate
+1900-01-01 00:22:04.742991,1900-01-01 00:22:05.542991,"No, I'm not.","No, I'm not.",denial,neutral,neutral
+1900-01-01 00:22:09.922991,1900-01-01 00:22:13.922991,The pizza is not good.,The pizza is not good.,disappointment,disgust,mild
+1900-01-01 00:22:13.922991,1900-01-01 00:22:16.823991,I'm still going to disagree with you.,I'm still going to disagree with you.,defiance,anger,mild
+1900-01-01 00:22:16.823991,1900-01-01 00:22:19.123991,I really will.,I really will.,determination,happiness,mild
+1900-01-01 00:22:19.123991,1900-01-01 00:22:20.123991,"I'm sorry, but I am.","I'm sorry, but I am.",regret,sadness,mild
+1900-01-01 00:22:23.163991,1900-01-01 00:22:24.063991,I need some fresh air.,I need some fresh air.,restlessness,sadness,mild
+1900-01-01 00:22:28.003991,1900-01-01 00:22:29.403991,"OK, son.","OK, son.",acceptance,neutral,neutral
+1900-01-01 00:22:29.403991,1900-01-01 00:22:30.202991,Fuck me.,Fuck me.,frustration,anger,moderate
+1900-01-01 00:22:33.843991,1900-01-01 00:22:35.542991,Man.,Man.,neutrality,neutral,neutral
+1900-01-01 00:22:35.542991,1900-01-01 00:22:37.642991,I don't think I'm doing anything wrong.,I don't think I'm doing anything wrong.,defensiveness,neutral,mild
+1900-01-01 00:22:37.642991,1900-01-01 00:22:39.883991,Stubborn.,Stubborn.,defiance,anger,mild
+1900-01-01 00:22:39.883991,1900-01-01 00:22:41.783991,I've been doing this for 37 years.,I've been doing this for 37 years.,pride,happiness,mild
+1900-01-01 00:22:41.783991,1900-01-01 00:22:44.482991,Chef Ramsay was a kid when I first started cooking.,Chef Ramsay was a kid when I first started cooking.,nostalgia,neutral,mild
+1900-01-01 00:22:44.482991,1900-01-01 00:22:46.663991,I should know a little bit more than he does.,I should know a little bit more than he does.,superiority,happiness,mild
+1900-01-01 00:22:52.922991,1900-01-01 00:22:54.663991,He's right on everything he said.,He's right on everything he said.,agreement,neutral,mild
+1900-01-01 00:22:54.663991,1900-01-01 00:22:56.802991,Every fucking thing he said is right.,Every fucking thing he said is right.,frustration,anger,moderate
+1900-01-01 00:22:57.762991,1900-01-01 00:23:00.362991,"The pizza, I've been telling you everything that he told you,","The pizza, I've been telling you everything that he told you,",frustration,anger,moderate
+1900-01-01 00:23:00.362991,1900-01-01 00:23:02.623991,"I've been saying the same shit, though.","I've been saying the same shit, though.",frustration,anger,moderate
+1900-01-01 00:23:02.623991,1900-01-01 00:23:04.262991,"I said, pipe the crust down.","I said, pipe the crust down.",annoyance,anger,mild
+1900-01-01 00:23:04.262991,1900-01-01 00:23:05.262991,It's too fucking much.,It's too fucking much.,frustration,anger,intense
+1900-01-01 00:23:05.262991,1900-01-01 00:23:06.262991,Come here.,Come here.,command,neutral,neutral
+1900-01-01 00:23:06.262991,1900-01-01 00:23:07.742991,"Oh, fuck.","Oh, fuck.",frustration,anger,moderate
+1900-01-01 00:23:07.742991,1900-01-01 00:23:09.762991,"Does it take him to tell you that, to actually listen,","Does it take him to tell you that, to actually listen,",frustration,anger,moderate
+1900-01-01 00:23:09.762991,1900-01-01 00:23:10.563991,or what?,or what?,suspicion,surprise,mild
+1900-01-01 00:23:14.943991,1900-01-01 00:23:17.883991,It's ridiculous.,It's ridiculous.,frustration,anger,moderate
+1900-01-01 00:23:17.883991,1900-01-01 00:23:20.783991,The food is shit.,The food is shit.,disappointment,disgust,intense
+1900-01-01 00:23:20.783991,1900-01-01 00:23:23.183991,It really is.,It really is.,affirmation,neutral,neutral
+1900-01-01 00:23:23.183991,1900-01-01 00:23:24.723991,Why are you crying?,Why are you crying?,concern,sadness,mild
+1900-01-01 00:23:25.702991,1900-01-01 00:23:28.142991,It's fucking frustrating.,It's fucking frustrating.,frustration,anger,intense
+1900-01-01 00:23:28.142991,1900-01-01 00:23:32.883991,I did the best I could over the years.,I did the best I could over the years.,resignation,sadness,mild
+1900-01-01 00:23:32.883991,1900-01-01 00:23:34.383991,It's not good enough anymore.,It's not good enough anymore.,disappointment,sadness,moderate
+1900-01-01 00:23:38.022991,1900-01-01 00:23:41.383991,I'm coming out for a minute.,I'm coming out for a minute.,announcement,neutral,neutral
+1900-01-01 00:23:41.383991,1900-01-01 00:23:42.183991,I don't know.,I don't know.,uncertainty,neutral,neutral
+1900-01-01 00:23:42.183991,1900-01-01 00:23:43.422991,You know what?,You know what?,curiosity,neutral,neutral
+1900-01-01 00:23:43.422991,1900-01-01 00:23:46.603991,"I've realized that it was like this for many, many years.","I've realized that it was like this for many, many years.",resignation,sadness,moderate
+1900-01-01 00:23:46.603991,1900-01-01 00:23:50.702991,And I've been nagging and screaming and carrying on.,And I've been nagging and screaming and carrying on.,frustration,anger,moderate
+1900-01-01 00:23:50.702991,1900-01-01 00:23:52.663991,This place either changes or you're,This place either changes or you're,frustration,anger,moderate
+1900-01-01 00:23:52.702991,1900-01-01 00:23:54.082991,"Oh, I'm done.","Oh, I'm done.",resignation,sadness,mild
+1900-01-01 00:23:54.082991,1900-01-01 00:23:55.982991,"If you don't change, I'll do what he says.","If you don't change, I'll do what he says.",threat,anger,moderate
+1900-01-01 00:23:55.982991,1900-01-01 00:23:57.582991,You'll never see me in this place again.,You'll never see me in this place again.,finality,anger,moderate
+1900-01-01 00:23:57.582991,1900-01-01 00:23:59.082991,And I don't give two fly.,And I don't give two fly.,indifference,neutral,moderate
+1900-01-01 00:23:59.082991,1900-01-01 00:24:02.623991,And you know what happens to everything I own.,And you know what happens to everything I own.,resignation,sadness,moderate
+1900-01-01 00:24:02.623991,1900-01-01 00:24:04.823991,You'll be here by yourself.,You'll be here by yourself.,loneliness,sadness,mild
+1900-01-01 00:24:04.823991,1900-01-01 00:24:06.223991,Everybody calm down.,Everybody calm down.,reassurance,neutral,mild
+1900-01-01 00:24:06.223991,1900-01-01 00:24:08.663991,"Yeah, yeah, calm down, right?","Yeah, yeah, calm down, right?",impatience,anger,mild
+1900-01-01 00:24:08.663991,1900-01-01 00:24:10.663991,I don't think that I need to change.,I don't think that I need to change.,defensiveness,neutral,mild
+1900-01-01 00:24:10.663991,1900-01-01 00:24:12.462991,And I know what I'm doing.,And I know what I'm doing.,confidence,happiness,moderate
+1900-01-01 00:24:12.462991,1900-01-01 00:24:15.462991,Joshua and Paulette do not understand,Joshua and Paulette do not understand,confusion,sadness,mild
+1900-01-01 00:24:15.462991,1900-01-01 00:24:17.462991,about running this place.,about running this place.,concern,neutral,neutral
+1900-01-01 00:24:17.462991,1900-01-01 00:24:20.503991,I got more experience than they both of them put in.,I got more experience than they both of them put in.,pride,happiness,moderate
+1900-01-01 00:24:20.542991,1900-01-01 00:24:24.823991,I got more experience than they both of them put together.,I got more experience than they both of them put together.,pride,happiness,moderate
+1900-01-01 00:24:24.823991,1900-01-01 00:24:27.823991,So there you have it.,So there you have it.,finality,neutral,neutral
+1900-01-01 00:24:37.302991,1900-01-01 00:24:40.103991,After seeing how stubborn Pete was about his food.,After seeing how stubborn Pete was about his food.,frustration,anger,mild
+1900-01-01 00:24:40.103991,1900-01-01 00:24:42.462991,The pizza is not good.,The pizza is not good.,disappointment,disgust,mild
+1900-01-01 00:24:42.462991,1900-01-01 00:24:44.142991,I'm still going to disagree with you.,I'm still going to disagree with you.,defiance,anger,mild
+1900-01-01 00:24:44.142991,1900-01-01 00:24:47.042991,"And his claim that he has the best pizza in the city,","And his claim that he has the best pizza in the city,",skepticism,neutral,mild
+1900-01-01 00:24:47.042991,1900-01-01 00:24:49.343991,Chef Ramsay knew he had to do something,Chef Ramsay knew he had to do something,determination,neutral,mild
+1900-01-01 00:24:49.343991,1900-01-01 00:24:50.723991,to finally get through to him.,to finally get through to him.,relief,happiness,mild
+1900-01-01 00:24:50.723991,1900-01-01 00:24:53.422991,We're going to be tasting three Margherita pizzas.,We're going to be tasting three Margherita pizzas.,anticipation,happiness,mild
+1900-01-01 00:24:53.422991,1900-01-01 00:24:54.623991,So he headed downtown.,So he headed downtown.,determination,neutral,neutral
+1900-01-01 00:24:54.623991,1900-01-01 00:24:55.922991,It was kind of a little mushy.,It was kind of a little mushy.,disappointment,sadness,mild
+1900-01-01 00:24:55.922991,1900-01-01 00:24:57.123991,Too much cheese.,Too much cheese.,displeasure,disgust,mild
+1900-01-01 00:24:57.123991,1900-01-01 00:24:58.762991,To do a little organized research.,To do a little organized research.,focus,neutral,neutral
+1900-01-01 00:24:58.762991,1900-01-01 00:24:59.663991,"Thank you, guys.","Thank you, guys.",gratitude,happiness,mild
+1900-01-01 00:24:59.663991,1900-01-01 00:25:02.623991,I appreciate it.,I appreciate it.,gratitude,happiness,mild
+1900-01-01 00:25:02.623991,1900-01-01 00:25:04.903991,Now armed with the findings from the taste test.,Now armed with the findings from the taste test.,readiness,neutral,neutral
+1900-01-01 00:25:04.903991,1900-01-01 00:25:05.802991,Morning.,Morning.,calm,neutral,neutral
+1900-01-01 00:25:05.802991,1900-01-01 00:25:07.003991,Good morning.,Good morning.,politeness,neutral,neutral
+1900-01-01 00:25:07.003991,1900-01-01 00:25:09.343991,Chef Ramsay returns to Pantaleon's,Chef Ramsay returns to Pantaleon's,anticipation,neutral,mild
+1900-01-01 00:25:09.343991,1900-01-01 00:25:12.843991,to confront Pete with the results.,to confront Pete with the results.,apprehension,fear,mild
+1900-01-01 00:25:12.843991,1900-01-01 00:25:15.683991,"One thing that is very clear, I think","One thing that is very clear, I think",certainty,neutral,mild
+1900-01-01 00:25:15.783991,1900-01-01 00:25:21.022991,"Pete, you have overestimated how good your pizza is.","Pete, you have overestimated how good your pizza is.",criticism,disgust,moderate
+1900-01-01 00:25:21.022991,1900-01-01 00:25:23.623991,I don't think you've ever compared it to what's,I don't think you've ever compared it to what's,doubt,neutral,mild
+1900-01-01 00:25:23.623991,1900-01-01 00:25:25.302991,happening in Denver right now.,happening in Denver right now.,curiosity,neutral,neutral
+1900-01-01 00:25:25.302991,1900-01-01 00:25:29.462991,"So after my disappointing lunch yesterday,","So after my disappointing lunch yesterday,",disappointment,sadness,mild
+1900-01-01 00:25:29.462991,1900-01-01 00:25:33.702991,I did a little research in Denver.,I did a little research in Denver.,curiosity,neutral,mild
+1900-01-01 00:25:33.702991,1900-01-01 00:25:35.042991,How about all of you stand up and come,How about all of you stand up and come,invitation,neutral,neutral
+1900-01-01 00:25:35.042991,1900-01-01 00:25:36.603991,"and stand over here, please.","and stand over here, please.",politeness,neutral,neutral
+1900-01-01 00:25:36.603991,1900-01-01 00:25:37.603991,Yep.,Yep.,agreement,neutral,neutral
+1900-01-01 00:25:37.603991,1900-01-01 00:25:39.742991,And here it comes.,And here it comes.,anticipation,surprise,mild
+1900-01-01 00:25:39.742991,1900-01-01 00:25:41.843991,"Pete, it's now time to really find","Pete, it's now time to really find",anticipation,surprise,mild
+1900-01-01 00:25:41.843991,1900-01-01 00:25:44.783991,out how good your pizzas are.,out how good your pizzas are.,curiosity,neutral,neutral
+1900-01-01 00:25:44.783991,1900-01-01 00:25:45.823991,Three pizzas in front of me.,Three pizzas in front of me.,anticipation,happiness,mild
+1900-01-01 00:25:45.823991,1900-01-01 00:25:49.963991,"A, B, C. A is from one of the best restaurants in town.","A, B, C. A is from one of the best restaurants in town.",pride,happiness,mild
+1900-01-01 00:25:49.963991,1900-01-01 00:25:52.023991,B is your pizzas.,B is your pizzas.,neutrality,neutral,neutral
+1900-01-01 00:25:52.023991,1900-01-01 00:25:52.862991,And C.,And C.,neutrality,neutral,neutral
+1900-01-01 00:25:52.775986,1900-01-01 00:25:56.175986,is a store-bought local frozen pizza.,is a store-bought local frozen pizza.,neutrality,neutral,neutral
+1900-01-01 00:25:56.175986,1900-01-01 00:25:58.475986,Time to put your pizza to the test.,Time to put your pizza to the test.,anticipation,surprise,mild
+1900-01-01 00:25:58.475986,1900-01-01 00:26:01.015986,"That's right, your pizza's B. Which was your favorite?","That's right, your pizza's B. Which was your favorite?",curiosity,neutral,mild
+1900-01-01 00:26:01.015986,1900-01-01 00:26:01.915986,I liked A.,I liked A.,fondness,happiness,mild
+1900-01-01 00:26:01.915986,1900-01-01 00:26:02.815986,I'd say A.,I'd say A.,certainty,neutral,neutral
+1900-01-01 00:26:02.815986,1900-01-01 00:26:04.955986,I liked the A because it was thin.,I liked the A because it was thin.,preference,happiness,mild
+1900-01-01 00:26:04.955986,1900-01-01 00:26:05.855986,And your least favorite?,And your least favorite?,curiosity,neutral,neutral
+1900-01-01 00:26:05.855986,1900-01-01 00:26:06.755986,B. B.,B. B.,neutrality,neutral,neutral
+1900-01-01 00:26:06.755986,1900-01-01 00:26:07.755986,B.,B.,neutrality,neutral,neutral
+1900-01-01 00:26:07.755986,1900-01-01 00:26:08.655986,Why B?,Why B?,confusion,surprise,mild
+1900-01-01 00:26:08.655986,1900-01-01 00:26:09.855986,Soggy on the crust.,Soggy on the crust.,disappointment,sadness,mild
+1900-01-01 00:26:09.855986,1900-01-01 00:26:11.595986,"Way too much cheese, it overwhelmed everything else.","Way too much cheese, it overwhelmed everything else.",disappointment,disgust,moderate
+1900-01-01 00:26:11.595986,1900-01-01 00:26:12.494986,Felt my heart stop.,Felt my heart stop.,shock,surprise,intense
+1900-01-01 00:26:12.494986,1900-01-01 00:26:13.494986,It was too much.,It was too much.,overwhelm,sadness,intense
+1900-01-01 00:26:13.494986,1900-01-01 00:26:16.494986,"Too much on the crust, the crust was soggy.","Too much on the crust, the crust was soggy.",disappointment,sadness,moderate
+1900-01-01 00:26:16.494986,1900-01-01 00:26:20.295986,It's just not very good.,It's just not very good.,disappointment,sadness,mild
+1900-01-01 00:26:20.295986,1900-01-01 00:26:22.675986,"OK, Pete, here's the results in a nutshell.","OK, Pete, here's the results in a nutshell.",calmness,neutral,neutral
+1900-01-01 00:26:22.675986,1900-01-01 00:26:25.275986,75% of our taste testers preferred,75% of our taste testers preferred,confidence,happiness,mild
+1900-01-01 00:26:25.275986,1900-01-01 00:26:28.175986,Pizzeria from the top local Italian restaurant.,Pizzeria from the top local Italian restaurant.,pride,happiness,mild
+1900-01-01 00:26:28.175986,1900-01-01 00:26:30.355986,"In second place, with 15% of the votes,","In second place, with 15% of the votes,",anticipation,neutral,mild
+1900-01-01 00:26:30.355986,1900-01-01 00:26:32.554986,was a store-bought frozen pizza.,was a store-bought frozen pizza.,indifference,neutral,neutral
+1900-01-01 00:26:32.554986,1900-01-01 00:26:35.015986,"And in third and last position was yours,","And in third and last position was yours,",resignation,sadness,mild
+1900-01-01 00:26:35.015986,1900-01-01 00:26:38.255986,with 10% only of the votes.,with 10% only of the votes.,disappointment,sadness,mild
+1900-01-01 00:26:38.255986,1900-01-01 00:26:40.095986,Yours was the least favorite.,Yours was the least favorite.,disappointment,sadness,mild
+1900-01-01 00:26:40.095986,1900-01-01 00:26:42.135986,You're actually beaten by a store-bought,You're actually beaten by a store-bought,mockery,disgust,moderate
+1900-01-01 00:26:42.135986,1900-01-01 00:26:43.894986,fucking frozen pizza.,fucking frozen pizza.,frustration,anger,moderate
+1900-01-01 00:26:43.894986,1900-01-01 00:26:44.694986,Get the message?,Get the message?,curiosity,neutral,mild
+1900-01-01 00:26:47.694986,1900-01-01 00:26:48.595986,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:26:48.595986,1900-01-01 00:26:50.635986,"Yeah, wow.","Yeah, wow.",astonishment,surprise,mild
+1900-01-01 00:26:50.635986,1900-01-01 00:26:52.234986,"How does that make you feel, Paulette?","How does that make you feel, Paulette?",curiosity,neutral,mild
+1900-01-01 00:26:52.234986,1900-01-01 00:26:54.374986,"Bad, but I'm not surprised.","Bad, but I'm not surprised.",resignation,sadness,mild
+1900-01-01 00:26:54.374986,1900-01-01 00:26:55.734986,Because I've been saying the same thing.,Because I've been saying the same thing.,frustration,anger,moderate
+1900-01-01 00:26:55.734986,1900-01-01 00:26:59.614986,"Too much cheese, too much crust, too much everything.","Too much cheese, too much crust, too much everything.",frustration,disgust,moderate
+1900-01-01 00:26:59.614986,1900-01-01 00:27:02.614986,I've talked and talked and talked about the same things.,I've talked and talked and talked about the same things.,frustration,anger,moderate
+1900-01-01 00:27:02.614986,1900-01-01 00:27:06.414986,And I don't see it changing.,And I don't see it changing.,resignation,sadness,moderate
+1900-01-01 00:27:06.414986,1900-01-01 00:27:07.315986,It's really bad.,It's really bad.,disappointment,sadness,moderate
+1900-01-01 00:27:07.315986,1900-01-01 00:27:09.874986,It needs to change.,It needs to change.,dissatisfaction,disgust,mild
+1900-01-01 00:27:09.874986,1900-01-01 00:27:13.654986,"I think that in his mind, it's always more is better.","I think that in his mind, it's always more is better.",judgment,neutral,mild
+1900-01-01 00:27:13.654986,1900-01-01 00:27:15.495986,I do put a lot of ingredients on.,I do put a lot of ingredients on.,pride,happiness,mild
+1900-01-01 00:27:15.495986,1900-01-01 00:27:16.294986,"Yeah, you do.","Yeah, you do.",affirmation,neutral,neutral
+1900-01-01 00:27:16.294986,1900-01-01 00:27:17.194986,I do.,I do.,commitment,happiness,mild
+1900-01-01 00:27:17.194986,1900-01-01 00:27:19.895986,Your pizzas are dated.,Your pizzas are dated.,criticism,disgust,moderate
+1900-01-01 00:27:19.955986,1900-01-01 00:27:22.834986,I am very surprised at the results of the video.,I am very surprised at the results of the video.,astonishment,surprise,intense
+1900-01-01 00:27:22.834986,1900-01-01 00:27:24.755986,I never thought in my wildest dreams,I never thought in my wildest dreams,amazement,surprise,moderate
+1900-01-01 00:27:24.755986,1900-01-01 00:27:26.395986,that the people of Denver would pick,that the people of Denver would pick,curiosity,neutral,neutral
+1900-01-01 00:27:26.395986,1900-01-01 00:27:29.395986,a frozen pizza over my pizza.,a frozen pizza over my pizza.,confusion,surprise,mild
+1900-01-01 00:27:29.395986,1900-01-01 00:27:31.675986,You have got to understand.,You have got to understand.,insistence,anger,moderate
+1900-01-01 00:27:31.675986,1900-01-01 00:27:37.914986,You are miles away from serving Denver's best pizza.,You are miles away from serving Denver's best pizza.,criticism,disgust,moderate
+1900-01-01 00:27:37.914986,1900-01-01 00:27:42.514986,That 1991 review behind me is no longer valid.,That 1991 review behind me is no longer valid.,dismissal,neutral,neutral
+1900-01-01 00:27:42.514986,1900-01-01 00:27:44.315986,We're in a different era.,We're in a different era.,reflection,neutral,neutral
+1900-01-01 00:27:44.315986,1900-01-01 00:27:47.914986,You've taken the praise of a local critic.,You've taken the praise of a local critic.,validation,happiness,mild
+1900-01-01 00:27:47.935986,1900-01-01 00:27:49.035986,It's gone to your head.,It's gone to your head.,condescension,disgust,moderate
+1900-01-01 00:27:49.035986,1900-01-01 00:27:52.815986,And you have locked in what they said was good.,And you have locked in what they said was good.,acceptance,neutral,neutral
+1900-01-01 00:27:52.815986,1900-01-01 00:27:58.715986,And you've kept doing it for nearly 30 fucking years.,And you've kept doing it for nearly 30 fucking years.,resentment,anger,intense
+1900-01-01 00:27:58.715986,1900-01-01 00:28:00.154986,Can you three just give me two minutes,Can you three just give me two minutes,impatience,anger,mild
+1900-01-01 00:28:00.154986,1900-01-01 00:28:02.554986,and get some fresh air outside?,and get some fresh air outside?,hope,happiness,mild
+1900-01-01 00:28:02.554986,1900-01-01 00:28:04.795986,Because this is important.,Because this is important.,determination,neutral,moderate
+1900-01-01 00:28:04.795986,1900-01-01 00:28:06.995986,I've got one very important question for you.,I've got one very important question for you.,curiosity,neutral,mild
+1900-01-01 00:28:06.995986,1900-01-01 00:28:08.954986,Am I willing to change?,Am I willing to change?,uncertainty,fear,mild
+1900-01-01 00:28:08.954986,1900-01-01 00:28:11.334986,That's the one.,That's the one.,certainty,neutral,neutral
+1900-01-01 00:28:11.334986,1900-01-01 00:28:12.034986,No.,No.,rejection,anger,mild
+1900-01-01 00:28:18.674986,1900-01-01 00:28:20.334986,"You realize, like, how embarrassing","You realize, like, how embarrassing",embarrassment,sadness,moderate
+1900-01-01 00:28:20.334986,1900-01-01 00:28:23.674986,it's been the last three years to work for other people,it's been the last three years to work for other people,resignation,sadness,mild
+1900-01-01 00:28:23.674986,1900-01-01 00:28:25.914986,while we have a restaurant?,while we have a restaurant?,curiosity,neutral,mild
+1900-01-01 00:28:25.914986,1900-01-01 00:28:28.914986,That's all because of this bullshit.,That's all because of this bullshit.,frustration,anger,moderate
+1900-01-01 00:28:28.914986,1900-01-01 00:28:32.015986,"I've been in here waiting tables, and my knees are shot.","I've been in here waiting tables, and my knees are shot.",exhaustion,sadness,moderate
+1900-01-01 00:28:32.015986,1900-01-01 00:28:34.614986,"I'm not going to do it anymore, and I'm serious with you.","I'm not going to do it anymore, and I'm serious with you.",determination,anger,moderate
+1900-01-01 00:28:34.614986,1900-01-01 00:28:37.254986,"I mean, I may even leave.","I mean, I may even leave.",uncertainty,fear,mild
+1900-01-01 00:28:37.254986,1900-01-01 00:28:38.655986,I am out of here.,I am out of here.,resignation,sadness,moderate
+1900-01-01 00:28:38.655986,1900-01-01 00:28:42.034986,"I'm actually ready to head to Texas, because I'm done.","I'm actually ready to head to Texas, because I'm done.",resignation,sadness,moderate
+1900-01-01 00:28:48.894986,1900-01-01 00:28:49.795986,I've pulled with you.,I've pulled with you.,camaraderie,happiness,mild
+1900-01-01 00:28:49.795986,1900-01-01 00:28:51.174986,I've been your partner.,I've been your partner.,reminder,neutral,neutral
+1900-01-01 00:28:51.174986,1900-01-01 00:28:53.974986,"You haven't always been mine, but I have been yours.","You haven't always been mine, but I have been yours.",longing,sadness,moderate
+1900-01-01 00:28:53.974986,1900-01-01 00:28:58.375986,"And I want you now to step up, because I","And I want you now to step up, because I",expectation,neutral,mild
+1900-01-01 00:28:58.375986,1900-01-01 00:29:01.215986,don't want to lose my home and the few little things,don't want to lose my home and the few little things,anxiety,fear,moderate
+1900-01-01 00:29:01.215986,1900-01-01 00:29:04.015986,that I have.,that I have.,neutrality,neutral,neutral
+1900-01-01 00:29:04.015986,1900-01-01 00:29:05.015986,I don't want you to.,I don't want you to.,resistance,anger,mild
+1900-01-01 00:29:07.614986,1900-01-01 00:29:11.095986,"Pete, are you committed?","Pete, are you committed?",doubt,neutral,mild
+1900-01-01 00:29:18.894986,1900-01-01 00:29:19.894986,I am.,I am.,neutrality,neutral,neutral
+1900-01-01 00:29:19.894986,1900-01-01 00:29:20.694986,You are?,You are?,curiosity,neutral,neutral
+1900-01-01 00:29:20.694986,1900-01-01 00:29:21.735986,I am.,I am.,neutrality,neutral,neutral
+1900-01-01 00:29:21.735986,1900-01-01 00:29:22.935986,100%?,100%?,doubt,surprise,mild
+1900-01-01 00:29:22.935986,1900-01-01 00:29:23.735986,"Yes, sir.","Yes, sir.",respect,neutral,neutral
+1900-01-01 00:29:23.735986,1900-01-01 00:29:25.375986,I am ready to change.,I am ready to change.,determination,happiness,moderate
+1900-01-01 00:29:25.375986,1900-01-01 00:29:26.174986,I am.,I am.,neutrality,neutral,neutral
+1900-01-01 00:29:26.174986,1900-01-01 00:29:26.974986,Can you?,Can you?,curiosity,neutral,neutral
+1900-01-01 00:29:26.974986,1900-01-01 00:29:28.575986,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:29:28.575986,1900-01-01 00:29:29.775986,"Well, I hope so.","Well, I hope so.",hope,happiness,mild
+1900-01-01 00:29:35.114986,1900-01-01 00:29:37.454986,"Pete is a creature of habit, and it's","Pete is a creature of habit, and it's",expectation,neutral,neutral
+1900-01-01 00:29:37.454986,1900-01-01 00:29:40.254986,going to be hard for him to change and break habits.,going to be hard for him to change and break habits.,resignation,sadness,moderate
+1900-01-01 00:29:40.254986,1900-01-01 00:29:42.254986,I want to see it.,I want to see it.,curiosity,happiness,mild
+1900-01-01 00:29:48.894986,1900-01-01 00:29:51.894986,The combination of Chef Ramsay's taste test.,The combination of Chef Ramsay's taste test.,curiosity,neutral,neutral
+1900-01-01 00:29:51.894986,1900-01-01 00:29:53.435986,Yours was the least favorite.,Yours was the least favorite.,disappointment,sadness,mild
+1900-01-01 00:29:53.435986,1900-01-01 00:29:55.495986,You're actually beaten by a store-bought,You're actually beaten by a store-bought,mockery,disgust,moderate
+1900-01-01 00:29:55.495986,1900-01-01 00:29:57.135986,fucking frozen pizza.,fucking frozen pizza.,frustration,anger,moderate
+1900-01-01 00:29:57.135986,1900-01-01 00:29:59.034986,And ultimatums from his family.,And ultimatums from his family.,pressure,anger,moderate
+1900-01-01 00:29:59.034986,1900-01-01 00:30:01.375986,I may even leave.,I may even leave.,uncertainty,fear,moderate
+1900-01-01 00:30:01.375986,1900-01-01 00:30:03.375986,Has resulted in a commitment from Pete.,Has resulted in a commitment from Pete.,resolution,neutral,neutral
+1900-01-01 00:30:03.375986,1900-01-01 00:30:04.974986,I am ready to change.,I am ready to change.,determination,happiness,moderate
+1900-01-01 00:30:04.974986,1900-01-01 00:30:06.674986,To accept change.,To accept change.,acceptance,neutral,neutral
+1900-01-01 00:30:06.674986,1900-01-01 00:30:09.775986,But before any physical changes are made to the restaurant,But before any physical changes are made to the restaurant,anticipation,neutral,mild
+1900-01-01 00:30:09.775986,1900-01-01 00:30:12.054986,"or to the food, Chef Ramsay wants","or to the food, Chef Ramsay wants",expectation,neutral,neutral
+1900-01-01 00:30:12.054986,1900-01-01 00:30:16.255986,to bridge the gap between a father and a son.,to bridge the gap between a father and a son.,hope,happiness,mild
+1900-01-01 00:30:16.294986,1900-01-01 00:30:20.794986,"Here we are with one, two, three generations","Here we are with one, two, three generations",pride,happiness,mild
+1900-01-01 00:30:20.794986,1900-01-01 00:30:22.595986,working in this business.,working in this business.,resignation,neutral,neutral
+1900-01-01 00:30:22.595986,1900-01-01 00:30:24.294986,How important is that for you?,How important is that for you?,curiosity,neutral,neutral
+1900-01-01 00:30:24.294986,1900-01-01 00:30:25.674986,"Very, very.","Very, very.",neutrality,neutral,neutral
+1900-01-01 00:30:25.674986,1900-01-01 00:30:28.435986,So let me tell you something about,So let me tell you something about,anticipation,neutral,mild
+1900-01-01 00:30:28.435986,1900-01-01 00:30:31.174986,a unique Italian restaurant.,a unique Italian restaurant.,interest,neutral,mild
+1900-01-01 00:30:31.174986,1900-01-01 00:30:33.334986,It's in New York.,It's in New York.,certainty,neutral,neutral
+1900-01-01 00:30:33.334986,1900-01-01 00:30:35.275986,It's called Rao's.,It's called Rao's.,matter-of-factness,neutral,neutral
+1900-01-01 00:30:35.275986,1900-01-01 00:30:39.755986,They have been serving quality food since 1896.,They have been serving quality food since 1896.,pride,happiness,mild
+1900-01-01 00:30:39.755986,1900-01-01 00:30:40.554986,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:30:40.554986,1900-01-01 00:30:41.554986,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:30:41.554986,1900-01-01 00:30:44.114986,"And every single night, it is packed.","And every single night, it is packed.",impression,neutral,neutral
+1900-01-01 00:30:44.114986,1900-01-01 00:30:45.815986,You cannot get in there.,You cannot get in there.,exclusion,anger,moderate
+1900-01-01 00:30:45.875986,1900-01-01 00:30:47.514986,"Josh, how does that sound?","Josh, how does that sound?",curiosity,neutral,neutral
+1900-01-01 00:30:47.514986,1900-01-01 00:30:48.415986,That's my dream.,That's my dream.,aspiration,happiness,mild
+1900-01-01 00:30:48.415986,1900-01-01 00:30:50.215986,Do you know what?,Do you know what?,curiosity,neutral,neutral
+1900-01-01 00:30:50.215986,1900-01-01 00:30:52.614986,I'd love to take you to Rao's.,I'd love to take you to Rao's.,affection,happiness,mild
+1900-01-01 00:30:52.614986,1900-01-01 00:30:55.995986,"Unfortunately, it's a little far from here.","Unfortunately, it's a little far from here.",disappointment,sadness,mild
+1900-01-01 00:30:55.995986,1900-01-01 00:30:59.794986,"But in 2006, they opened up in Vegas.","But in 2006, they opened up in Vegas.",reminiscence,neutral,neutral
+1900-01-01 00:30:59.794986,1900-01-01 00:31:06.074986,And I can take you both to Vegas.,And I can take you both to Vegas.,excitement,happiness,mild
+1900-01-01 00:31:06.074986,1900-01-01 00:31:06.975986,Oh.,Oh.,disappointment,sadness,mild
+1900-01-01 00:31:06.975986,1900-01-01 00:31:08.435986,"Are you kidding me, Chef?","Are you kidding me, Chef?",incredulity,surprise,moderate
+1900-01-01 00:31:08.435986,1900-01-01 00:31:12.275986,That is exactly what all three of us are doing tonight.,That is exactly what all three of us are doing tonight.,agreement,neutral,neutral
+1900-01-01 00:31:12.275986,1900-01-01 00:31:16.275986,"Rao's is at Caesar's, and my good friends at Caesar's","Rao's is at Caesar's, and my good friends at Caesar's",affection,happiness,mild
+1900-01-01 00:31:16.275986,1900-01-01 00:31:18.975986,have sent their private plane.,have sent their private plane.,anticipation,happiness,mild
+1900-01-01 00:31:18.975986,1900-01-01 00:31:22.415986,"Now, wheels up in half an hour.","Now, wheels up in half an hour.",anticipation,surprise,mild
+1900-01-01 00:31:22.415986,1900-01-01 00:31:23.915986,"What the fuck is going on, Chef?","What the fuck is going on, Chef?",confusion,anger,intense
+1900-01-01 00:31:27.294986,1900-01-01 00:31:30.255986,What are you doing to me?,What are you doing to me?,confusion,fear,moderate
+1900-01-01 00:31:30.255986,1900-01-01 00:31:32.954986,I want to take you for dinner.,I want to take you for dinner.,affection,happiness,mild
+1900-01-01 00:31:32.954986,1900-01-01 00:31:33.995986,It's unbelievable.,It's unbelievable.,disbelief,surprise,moderate
+1900-01-01 00:31:33.995986,1900-01-01 00:31:35.595986,I can't even think right now.,I can't even think right now.,overwhelm,sadness,intense
+1900-01-01 00:31:35.595986,1900-01-01 00:31:36.834986,This is going to be a blast.,This is going to be a blast.,excitement,happiness,moderate
+1900-01-01 00:31:36.834986,1900-01-01 00:31:38.234986,Are you kidding?,Are you kidding?,incredulity,surprise,moderate
+1900-01-01 00:31:38.234986,1900-01-01 00:31:41.394986,I'm ready to go to Vegas with Chef Ramsay and my son.,I'm ready to go to Vegas with Chef Ramsay and my son.,anticipation,happiness,moderate
+1900-01-01 00:31:41.394986,1900-01-01 00:31:42.294986,Of course.,Of course.,assent,neutral,neutral
+1900-01-01 00:31:42.294986,1900-01-01 00:31:43.755986,"Come on, come on, come on, come on.","Come on, come on, come on, come on.",impatience,anger,moderate
+1900-01-01 00:31:43.755986,1900-01-01 00:31:44.655986,Bye.,Bye.,farewell,neutral,neutral
+1900-01-01 00:31:44.655986,1900-01-01 00:31:45.454986,See you.,See you.,farewell,neutral,neutral
+1900-01-01 00:31:50.495986,1900-01-01 00:31:52.695986,How nice is that to get out of that restaurant?,How nice is that to get out of that restaurant?,relief,happiness,moderate
+1900-01-01 00:31:52.695986,1900-01-01 00:31:53.595986,How are you feeling?,How are you feeling?,curiosity,neutral,neutral
+1900-01-01 00:31:53.595986,1900-01-01 00:31:55.435986,It's great to be out of that restaurant.,It's great to be out of that restaurant.,relief,happiness,moderate
+1900-01-01 00:31:55.435986,1900-01-01 00:31:56.334986,Excellent.,Excellent.,satisfaction,happiness,mild
+1900-01-01 00:31:56.334986,1900-01-01 00:31:58.035986,Tonight is about you two.,Tonight is about you two.,appreciation,happiness,mild
+1900-01-01 00:31:58.035986,1900-01-01 00:31:59.935986,Catch up with each other and spend a bit,Catch up with each other and spend a bit,connection,happiness,mild
+1900-01-01 00:31:59.935986,1900-01-01 00:32:01.915986,of quality time together.,of quality time together.,longing,sadness,mild
+1900-01-01 00:32:01.915986,1900-01-01 00:32:02.815986,Here's to you both.,Here's to you both.,appreciation,happiness,mild
+1900-01-01 00:32:02.815986,1900-01-01 00:32:03.715986,"Thank you, Chef.","Thank you, Chef.",gratitude,happiness,mild
+1900-01-01 00:32:03.715986,1900-01-01 00:32:04.514986,"Cheers, father and son.","Cheers, father and son.",camaraderie,happiness,mild
+1900-01-01 00:32:11.394986,1900-01-01 00:32:12.294986,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:32:22.294986,1900-01-01 00:32:24.294986,"Frankie, how are you, sir?","Frankie, how are you, sir?",curiosity,neutral,neutral
+1900-01-01 00:32:24.294986,1900-01-01 00:32:25.394986,"Gordon, how are you, brother?","Gordon, how are you, brother?",friendliness,happiness,mild
+1900-01-01 00:32:25.394986,1900-01-01 00:32:26.294986,Good to see you.,Good to see you.,warmth,happiness,mild
+1900-01-01 00:32:26.294986,1900-01-01 00:32:27.394986,Welcome back.,Welcome back.,warmth,happiness,mild
+1900-01-01 00:32:27.394986,1900-01-01 00:32:28.375986,"Thank you so much, guys.","Thank you so much, guys.",gratitude,happiness,mild
+1900-01-01 00:32:28.375986,1900-01-01 00:32:29.275986,Absolutely.,Absolutely.,agreement,happiness,mild
+1900-01-01 00:32:29.275986,1900-01-01 00:32:30.174986,This is Pete.,This is Pete.,neutrality,neutral,neutral
+1900-01-01 00:32:30.174986,1900-01-01 00:32:31.074986,"Hi, Pete.","Hi, Pete.",greeting,neutral,neutral
+1900-01-01 00:32:31.074986,1900-01-01 00:32:32.014986,Welcome to Rao's.,Welcome to Rao's.,warmth,happiness,mild
+1900-01-01 00:32:32.014986,1900-01-01 00:32:33.275986,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:32:33.275986,1900-01-01 00:32:34.614986,"Come on, let's go into our dining room.","Come on, let's go into our dining room.",invitation,neutral,neutral
+1900-01-01 00:32:34.614986,1900-01-01 00:32:35.415986,Let's go.,Let's go.,readiness,happiness,mild
+1900-01-01 00:32:38.054986,1900-01-01 00:32:39.375986,Four generations in your family?,Four generations in your family?,curiosity,neutral,mild
+1900-01-01 00:32:39.375986,1900-01-01 00:32:40.815986,I'm the fourth generation.,I'm the fourth generation.,pride,happiness,mild
+1900-01-01 00:32:41.475986,1900-01-01 00:32:42.674986,How this happened?,How this happened?,confusion,surprise,moderate
+1900-01-01 00:32:42.674986,1900-01-01 00:32:45.634986,I grew up under the tutelage of my father.,I grew up under the tutelage of my father.,reminiscence,neutral,neutral
+1900-01-01 00:32:45.634986,1900-01-01 00:32:50.014986,And I had to learn how to really become,And I had to learn how to really become,reflection,neutral,mild
+1900-01-01 00:32:50.014986,1900-01-01 00:32:53.614986,open-minded and willing to communicate,open-minded and willing to communicate,openness,happiness,mild
+1900-01-01 00:32:53.614986,1900-01-01 00:32:55.755986,in a constructive way.,in a constructive way.,optimism,happiness,mild
+1900-01-01 00:32:55.755986,1900-01-01 00:32:58.155986,And if you have that strong relationship,And if you have that strong relationship,hope,happiness,mild
+1900-01-01 00:32:58.155986,1900-01-01 00:33:00.354986,"and care for one another, that will","and care for one another, that will",hope,happiness,mild
+1900-01-01 00:33:00.354986,1900-01-01 00:33:02.454986,only reflect in your business.,only reflect in your business.,detachment,neutral,neutral
+1900-01-01 00:33:02.454986,1900-01-01 00:33:05.454986,And who's really going to pick up on that are your guests.,And who's really going to pick up on that are your guests.,doubt,fear,mild
+1900-01-01 00:33:05.454986,1900-01-01 00:33:07.794986,"If there was a strong, key message to Josh,","If there was a strong, key message to Josh,",curiosity,neutral,neutral
+1900-01-01 00:33:07.794986,1900-01-01 00:33:10.375986,"stepping up to the plate, what would it be?","stepping up to the plate, what would it be?",curiosity,neutral,mild
+1900-01-01 00:33:10.394986,1900-01-01 00:33:12.755986,"Truthfully, the most important thing","Truthfully, the most important thing",sincerity,neutral,mild
+1900-01-01 00:33:12.755986,1900-01-01 00:33:15.655986,is the relationship you have with your dad.,is the relationship you have with your dad.,curiosity,neutral,neutral
+1900-01-01 00:33:15.655986,1900-01-01 00:33:18.334986,I agree with Frank that the most important relationship,I agree with Frank that the most important relationship,agreement,neutral,mild
+1900-01-01 00:33:18.334986,1900-01-01 00:33:19.535986,is with my father.,is with my father.,neutrality,neutral,neutral
+1900-01-01 00:33:19.535986,1900-01-01 00:33:22.495986,"And I hope my father can see, with working together,","And I hope my father can see, with working together,",hope,happiness,mild
+1900-01-01 00:33:22.495986,1900-01-01 00:33:24.634986,how successful we can become.,how successful we can become.,hope,happiness,mild
+1900-01-01 00:33:24.634986,1900-01-01 00:33:26.074986,Are you ready to try some stunning food?,Are you ready to try some stunning food?,anticipation,happiness,mild
+1900-01-01 00:33:26.074986,1900-01-01 00:33:26.875986,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:33:26.875986,1900-01-01 00:33:28.074986,We are.,We are.,neutrality,neutral,neutral
+1900-01-01 00:33:28.074986,1900-01-01 00:33:30.074986,I am so thankful to Chef Ramsay to bring me over here,I am so thankful to Chef Ramsay to bring me over here,gratitude,happiness,moderate
+1900-01-01 00:33:30.074986,1900-01-01 00:33:33.415986,and open my eyes and my mind.,and open my eyes and my mind.,hope,happiness,mild
+1900-01-01 00:33:33.415986,1900-01-01 00:33:36.475986,I can see why they've been in business for over 100 years.,I can see why they've been in business for over 100 years.,admiration,happiness,mild
+1900-01-01 00:33:36.475986,1900-01-01 00:33:37.475986,Absolutely.,Absolutely.,agreement,neutral,neutral
+1900-01-01 00:33:37.475986,1900-01-01 00:33:38.915986,They know what they're doing.,They know what they're doing.,confidence,happiness,mild
+1900-01-01 00:33:38.954986,1900-01-01 00:33:41.454986,Let's take a lesson from it.,Let's take a lesson from it.,reflection,neutral,mild
+1900-01-01 00:33:41.454986,1900-01-01 00:33:44.854986,I'm going to remember this night for the rest of my life.,I'm going to remember this night for the rest of my life.,reverence,happiness,moderate
+1900-01-01 00:33:49.195986,1900-01-01 00:33:51.734986,One night together in Vegas has clearly brought,One night together in Vegas has clearly brought,anticipation,happiness,mild
+1900-01-01 00:33:51.734986,1900-01-01 00:33:53.995986,Josh and Pete together again.,Josh and Pete together again.,reunion,happiness,mild
+1900-01-01 00:33:53.995986,1900-01-01 00:33:56.234986,"And while they have been away, Chef Ramsay","And while they have been away, Chef Ramsay",anticipation,neutral,mild
+1900-01-01 00:33:56.234986,1900-01-01 00:33:59.315986,gave the green light to his team to overhaul the decor,gave the green light to his team to overhaul the decor,approval,happiness,mild
+1900-01-01 00:33:59.315986,1900-01-01 00:34:01.915986,of this outdated restaurant.,of this outdated restaurant.,disapproval,disgust,mild
+1900-01-01 00:34:01.915986,1900-01-01 00:34:05.475986,So are you all ready to see the next chapter of Pantaleon?,So are you all ready to see the next chapter of Pantaleon?,anticipation,happiness,mild
+1900-01-01 00:34:05.475986,1900-01-01 00:34:06.375986,"Yes, Chef.","Yes, Chef.",respect,neutral,neutral
+1900-01-01 00:34:06.375986,1900-01-01 00:34:07.275986,"Yes, Chef.","Yes, Chef.",respect,neutral,neutral
+1900-01-01 00:34:07.334986,1900-01-01 00:34:08.234986,"OK, great.","OK, great.",satisfaction,happiness,mild
+1900-01-01 00:34:08.234986,1900-01-01 00:34:10.114986,Remove your blindfolds.,Remove your blindfolds.,anticipation,surprise,mild
+1900-01-01 00:34:10.114986,1900-01-01 00:34:11.014986,Oh.,Oh.,disappointment,sadness,mild
+1900-01-01 00:34:11.014986,1900-01-01 00:34:11.815986,Oh.,Oh.,disappointment,sadness,mild
+1900-01-01 00:34:14.514986,1900-01-01 00:34:15.415986,Beautiful.,Beautiful.,admiration,happiness,mild
+1900-01-01 00:34:15.415986,1900-01-01 00:34:16.755986,Oh my god.,Oh my god.,shock,surprise,moderate
+1900-01-01 00:34:16.755986,1900-01-01 00:34:18.114986,"Wow, this is gorgeous.","Wow, this is gorgeous.",admiration,happiness,moderate
+1900-01-01 00:34:18.114986,1900-01-01 00:34:19.514986,This is amazing.,This is amazing.,admiration,happiness,moderate
+1900-01-01 00:34:19.514986,1900-01-01 00:34:22.394986,"Gone is that depressing, tacky look of the 80s.","Gone is that depressing, tacky look of the 80s.",relief,happiness,mild
+1900-01-01 00:34:22.394986,1900-01-01 00:34:25.934986,We have completely transformed this gorgeous little room.,We have completely transformed this gorgeous little room.,pride,happiness,moderate
+1900-01-01 00:34:25.934986,1900-01-01 00:34:27.155986,It's the restaurant of today.,It's the restaurant of today.,interest,neutral,neutral
+1900-01-01 00:34:27.155986,1900-01-01 00:34:29.595986,"It's got that fresh, contemporary feel.","It's got that fresh, contemporary feel.",appreciation,happiness,mild
+1900-01-01 00:34:29.595986,1900-01-01 00:34:30.394986,Wow.,Wow.,amazement,surprise,mild
+1900-01-01 00:34:30.367982,1900-01-01 00:34:31.267982,You OK?,You OK?,concern,fear,mild
+1900-01-01 00:34:31.267982,1900-01-01 00:34:32.167982,Look.,Look.,command,neutral,neutral
+1900-01-01 00:34:32.167982,1900-01-01 00:34:33.067982,Is it amazing?,Is it amazing?,curiosity,surprise,mild
+1900-01-01 00:34:33.067982,1900-01-01 00:34:34.307982,It is amazing.,It is amazing.,admiration,happiness,moderate
+1900-01-01 00:34:34.307982,1900-01-01 00:34:37.807982,"We tore down that dated handling, which was hideous.","We tore down that dated handling, which was hideous.",disdain,disgust,moderate
+1900-01-01 00:34:37.807982,1900-01-01 00:34:40.847982,"We added fresh coats of paint, black and white,","We added fresh coats of paint, black and white,",satisfaction,happiness,mild
+1900-01-01 00:34:40.847982,1900-01-01 00:34:42.847982,to give that really nice contemporary vibe.,to give that really nice contemporary vibe.,appreciation,happiness,mild
+1900-01-01 00:34:42.847982,1900-01-01 00:34:44.187982,"Oh, my lord.","Oh, my lord.",astonishment,surprise,moderate
+1900-01-01 00:34:44.187982,1900-01-01 00:34:47.287982,"We've added new cool signs to create that nice,","We've added new cool signs to create that nice,",enthusiasm,happiness,mild
+1900-01-01 00:34:47.287982,1900-01-01 00:34:49.727982,"fun, modern, hip vibe.","fun, modern, hip vibe.",excitement,happiness,mild
+1900-01-01 00:34:49.727982,1900-01-01 00:34:55.127982,Gone are those 25-year-old reviews and that scary clown,Gone are those 25-year-old reviews and that scary clown,relief,happiness,mild
+1900-01-01 00:34:55.127982,1900-01-01 00:34:57.387982,everybody hated.,everybody hated.,rejection,disgust,moderate
+1900-01-01 00:34:57.387982,1900-01-01 00:34:59.567982,We have pictures of Italy.,We have pictures of Italy.,nostalgia,happiness,mild
+1900-01-01 00:34:59.567982,1900-01-01 00:35:00.707982,Amen.,Amen.,serenity,neutral,neutral
+1900-01-01 00:35:00.707982,1900-01-01 00:35:02.907982,Stunning family pictures on the wall.,Stunning family pictures on the wall.,admiration,happiness,mild
+1900-01-01 00:35:02.907982,1900-01-01 00:35:04.466982,"Oh, I love this.","Oh, I love this.",affection,happiness,moderate
+1900-01-01 00:35:04.466982,1900-01-01 00:35:07.407982,It lets everybody know that this is a family-run restaurant.,It lets everybody know that this is a family-run restaurant.,pride,happiness,mild
+1900-01-01 00:35:07.407982,1900-01-01 00:35:08.407982,This is just unbelievable.,This is just unbelievable.,astonishment,surprise,intense
+1900-01-01 00:35:08.407982,1900-01-01 00:35:10.306982,"Oh, it's my very favorite.","Oh, it's my very favorite.",fondness,happiness,moderate
+1900-01-01 00:35:10.306982,1900-01-01 00:35:11.607982,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:35:11.607982,1900-01-01 00:35:14.006982,Our new restaurant looks amazing.,Our new restaurant looks amazing.,pride,happiness,moderate
+1900-01-01 00:35:14.006982,1900-01-01 00:35:18.347982,To have a hip New York vibe here in Denver is really cool.,To have a hip New York vibe here in Denver is really cool.,appreciation,happiness,mild
+1900-01-01 00:35:18.347982,1900-01-01 00:35:21.687982,"And it's new, but the history's still here.","And it's new, but the history's still here.",nostalgia,sadness,mild
+1900-01-01 00:35:21.687982,1900-01-01 00:35:22.727982,"Come here, you, man.","Come here, you, man.",command,neutral,neutral
+1900-01-01 00:35:25.587982,1900-01-01 00:35:26.486982,Hey.,Hey.,greeting,neutral,neutral
+1900-01-01 00:35:26.486982,1900-01-01 00:35:27.826982,You OK?,You OK?,concern,fear,mild
+1900-01-01 00:35:27.826982,1900-01-01 00:35:28.727982,Don't.,Don't.,resistance,anger,mild
+1900-01-01 00:35:28.786982,1900-01-01 00:35:31.126982,I'm ecstatic about my new restaurant.,I'm ecstatic about my new restaurant.,excitement,happiness,intense
+1900-01-01 00:35:31.126982,1900-01-01 00:35:33.466982,I'm overwhelmed.,I'm overwhelmed.,overwhelm,sadness,overwhelming
+1900-01-01 00:35:33.466982,1900-01-01 00:35:34.926982,Is this awesome or what?,Is this awesome or what?,enthusiasm,happiness,moderate
+1900-01-01 00:35:34.926982,1900-01-01 00:35:36.227982,This is sweet.,This is sweet.,affection,happiness,mild
+1900-01-01 00:35:36.227982,1900-01-01 00:35:38.627982,"It is the best day in the history of Panteleons,","It is the best day in the history of Panteleons,",elation,happiness,intense
+1900-01-01 00:35:38.627982,1900-01-01 00:35:40.127982,hands down.,hands down.,certainty,neutral,neutral
+1900-01-01 00:35:40.127982,1900-01-01 00:35:41.767982,"Please, take a menu and pass them along.","Please, take a menu and pass them along.",politeness,neutral,neutral
+1900-01-01 00:35:41.767982,1900-01-01 00:35:43.807982,To go along with the drastic changes that have,To go along with the drastic changes that have,uncertainty,fear,mild
+1900-01-01 00:35:43.807982,1900-01-01 00:35:45.146982,been made to the interior.,been made to the interior.,indifference,neutral,neutral
+1900-01-01 00:35:45.146982,1900-01-01 00:35:46.767982,I want you all to dive in.,I want you all to dive in.,encouragement,happiness,moderate
+1900-01-01 00:35:46.767982,1900-01-01 00:35:49.987982,Chef Ramsay has reduced the menu and the portion sizes.,Chef Ramsay has reduced the menu and the portion sizes.,disappointment,sadness,mild
+1900-01-01 00:35:49.987982,1900-01-01 00:35:50.886982,Look at that Caesar.,Look at that Caesar.,curiosity,neutral,neutral
+1900-01-01 00:35:50.886982,1900-01-01 00:35:51.786982,How cool.,How cool.,admiration,happiness,mild
+1900-01-01 00:35:51.786982,1900-01-01 00:35:53.847982,"Oh, it's just uneasy.","Oh, it's just uneasy.",uneasiness,fear,mild
+1900-01-01 00:35:53.847982,1900-01-01 00:35:56.386982,He's designed a fun contemporary menu that has,He's designed a fun contemporary menu that has,enthusiasm,happiness,mild
+1900-01-01 00:35:56.386982,1900-01-01 00:35:58.687982,a modern take on Italian classics.,a modern take on Italian classics.,interest,neutral,neutral
+1900-01-01 00:35:58.687982,1900-01-01 00:36:01.826982,I think Denver is going to love this place.,I think Denver is going to love this place.,anticipation,happiness,mild
+1900-01-01 00:36:01.826982,1900-01-01 00:36:02.627982,Awesome.,Awesome.,admiration,happiness,mild
+1900-01-01 00:36:05.527982,1900-01-01 00:36:08.286982,I just want a quick word with all four of you outside.,I just want a quick word with all four of you outside.,assertiveness,neutral,mild
+1900-01-01 00:36:08.286982,1900-01-01 00:36:10.167982,Let's go.,Let's go.,readiness,happiness,mild
+1900-01-01 00:36:10.167982,1900-01-01 00:36:12.667982,It has been a day of surprises for the family.,It has been a day of surprises for the family.,curiosity,surprise,moderate
+1900-01-01 00:36:12.667982,1900-01-01 00:36:14.407982,And Chef Ramsay has one more.,And Chef Ramsay has one more.,anticipation,surprise,mild
+1900-01-01 00:36:14.407982,1900-01-01 00:36:15.727982,"Just stay there two seconds, OK?","Just stay there two seconds, OK?",impatience,anger,mild
+1900-01-01 00:36:15.727982,1900-01-01 00:36:16.627982,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:36:16.627982,1900-01-01 00:36:19.206982,That is sure to increase profits.,That is sure to increase profits.,optimism,happiness,mild
+1900-01-01 00:36:19.206982,1900-01-01 00:36:20.006982,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:36:26.506982,1900-01-01 00:36:27.407982,"Oh, my god.","Oh, my god.",shock,surprise,moderate
+1900-01-01 00:36:30.847982,1900-01-01 00:36:32.087982,"OK, we're committed.","OK, we're committed.",determination,happiness,moderate
+1900-01-01 00:36:32.087982,1900-01-01 00:36:33.246982,We're committed.,We're committed.,dedication,happiness,moderate
+1900-01-01 00:36:33.246982,1900-01-01 00:36:37.627982,"That is your new delivery van, donated by my friends","That is your new delivery van, donated by my friends",generosity,happiness,mild
+1900-01-01 00:36:37.627982,1900-01-01 00:36:40.227982,at 1-800-Charity-Cars.,at 1-800-Charity-Cars.,neutrality,neutral,neutral
+1900-01-01 00:36:40.227982,1900-01-01 00:36:42.066982,"It's going to let everybody know,","It's going to let everybody know,",apprehension,fear,mild
+1900-01-01 00:36:42.066982,1900-01-01 00:36:43.867982,"not just in the neighborhood, but in the city,","not just in the neighborhood, but in the city,",emphasis,neutral,neutral
+1900-01-01 00:36:43.867982,1900-01-01 00:36:45.527982,that you have the best pizza.,that you have the best pizza.,admiration,happiness,mild
+1900-01-01 00:36:45.527982,1900-01-01 00:36:46.426982,And you.,And you.,neutrality,neutral,neutral
+1900-01-01 00:36:46.426982,1900-01-01 00:36:47.327982,Deliver.,Deliver.,determination,neutral,neutral
+1900-01-01 00:36:47.327982,1900-01-01 00:36:49.766982,Deliver.,Deliver.,determination,neutral,neutral
+1900-01-01 00:36:49.766982,1900-01-01 00:36:50.667982,Look at that.,Look at that.,curiosity,surprise,mild
+1900-01-01 00:36:50.667982,1900-01-01 00:36:51.566982,Huh?,Huh?,confusion,surprise,mild
+1900-01-01 00:36:51.566982,1900-01-01 00:36:52.467982,How gorgeous is that?,How gorgeous is that?,admiration,happiness,moderate
+1900-01-01 00:36:52.467982,1900-01-01 00:36:53.367982,It's awesome.,It's awesome.,enthusiasm,happiness,intense
+1900-01-01 00:36:53.367982,1900-01-01 00:36:54.447982,Isn't it?,Isn't it?,curiosity,neutral,mild
+1900-01-01 00:36:54.447982,1900-01-01 00:36:56.046982,I have a beautiful restaurant now.,I have a beautiful restaurant now.,pride,happiness,moderate
+1900-01-01 00:36:56.706982,1900-01-01 00:36:57.906982,I have a beautiful menu.,I have a beautiful menu.,pride,happiness,mild
+1900-01-01 00:36:57.906982,1900-01-01 00:36:59.846982,And I have a delivery.,And I have a delivery.,expectation,neutral,neutral
+1900-01-01 00:36:59.846982,1900-01-01 00:37:00.646982,I'm out of here.,I'm out of here.,resignation,sadness,moderate
+1900-01-01 00:37:03.406982,1900-01-01 00:37:04.887982,Coming up.,Coming up.,anticipation,surprise,mild
+1900-01-01 00:37:04.887982,1900-01-01 00:37:06.107982,I want to give up.,I want to give up.,despair,sadness,intense
+1900-01-01 00:37:06.107982,1900-01-01 00:37:08.947982,"It's relaunch night, and everything is on the line.","It's relaunch night, and everything is on the line.",anticipation,fear,moderate
+1900-01-01 00:37:08.947982,1900-01-01 00:37:10.947982,What the hell are you guys doing?,What the hell are you guys doing?,frustration,anger,moderate
+1900-01-01 00:37:10.947982,1900-01-01 00:37:13.146982,Will Pete and Josh get their act together?,Will Pete and Josh get their act together?,uncertainty,fear,mild
+1900-01-01 00:37:13.146982,1900-01-01 00:37:15.227982,We are going so far backwards.,We are going so far backwards.,frustration,sadness,moderate
+1900-01-01 00:37:15.227982,1900-01-01 00:37:18.187982,Or will all of Chef Ramsay's hard work be for naught?,Or will all of Chef Ramsay's hard work be for naught?,apprehension,fear,moderate
+1900-01-01 00:37:18.187982,1900-01-01 00:37:18.986982,Stop.,Stop.,command,anger,mild
+1900-01-01 00:37:26.667982,1900-01-01 00:37:30.206982,With everyone anxious to reveal the completely new restaurant.,With everyone anxious to reveal the completely new restaurant.,anticipation,fear,moderate
+1900-01-01 00:37:30.206982,1900-01-01 00:37:32.846982,"If they cut the same, they cook the same.","If they cut the same, they cook the same.",certainty,neutral,neutral
+1900-01-01 00:37:32.846982,1900-01-01 00:37:34.447982,Chef Ramsay gives some last minute,Chef Ramsay gives some last minute,anticipation,neutral,mild
+1900-01-01 00:37:34.447982,1900-01-01 00:37:36.247982,pointers to Pete and Josh.,pointers to Pete and Josh.,neutrality,neutral,neutral
+1900-01-01 00:37:36.247982,1900-01-01 00:37:37.947982,"One delicious portion of lasagna,","One delicious portion of lasagna,",desire,happiness,mild
+1900-01-01 00:37:37.947982,1900-01-01 00:37:40.646982,and one delicious portion of eggplant palm.,and one delicious portion of eggplant palm.,desire,happiness,mild
+1900-01-01 00:37:40.646982,1900-01-01 00:37:41.447982,This is awesome.,This is awesome.,admiration,happiness,moderate
+1900-01-01 00:37:47.327982,1900-01-01 00:37:48.227982,Good evening.,Good evening.,politeness,neutral,neutral
+1900-01-01 00:37:48.227982,1900-01-01 00:37:49.327982,Welcome to Pantoliani's.,Welcome to Pantoliani's.,warmth,happiness,mild
+1900-01-01 00:37:49.327982,1900-01-01 00:37:50.227982,How are you?,How are you?,curiosity,neutral,neutral
+1900-01-01 00:37:50.227982,1900-01-01 00:37:51.126982,"Good, how are you?","Good, how are you?",politeness,neutral,neutral
+1900-01-01 00:37:51.126982,1900-01-01 00:37:52.766982,"They did a lot of changes, which is so cool.","They did a lot of changes, which is so cool.",admiration,happiness,moderate
+1900-01-01 00:37:52.766982,1900-01-01 00:37:53.926982,We love the pictures over there.,We love the pictures over there.,affection,happiness,mild
+1900-01-01 00:37:53.926982,1900-01-01 00:37:54.827982,"Oh, that's wonderful.","Oh, that's wonderful.",delight,happiness,moderate
+1900-01-01 00:37:54.827982,1900-01-01 00:37:55.727982,That's so great.,That's so great.,enthusiasm,happiness,moderate
+1900-01-01 00:37:55.786982,1900-01-01 00:37:58.187982,"Pete, when the order comes on, nice loud, clear.","Pete, when the order comes on, nice loud, clear.",instruction,neutral,neutral
+1900-01-01 00:37:58.187982,1900-01-01 00:37:59.087982,Pick it up.,Pick it up.,command,neutral,neutral
+1900-01-01 00:37:59.087982,1900-01-01 00:38:00.426982,"Josh, you follow sync.","Josh, you follow sync.",instruction,neutral,neutral
+1900-01-01 00:38:00.426982,1900-01-01 00:38:03.387982,"For tonight, Chef Ramsay has divided up the work","For tonight, Chef Ramsay has divided up the work",organization,neutral,neutral
+1900-01-01 00:38:03.387982,1900-01-01 00:38:04.587982,for the father and son team.,for the father and son team.,support,happiness,mild
+1900-01-01 00:38:04.587982,1900-01-01 00:38:05.486982,You ready?,You ready?,anticipation,surprise,mild
+1900-01-01 00:38:05.486982,1900-01-01 00:38:06.827982,"Yes, ready.","Yes, ready.",readiness,neutral,neutral
+1900-01-01 00:38:06.827982,1900-01-01 00:38:09.286982,Josh will be working the saute line.,Josh will be working the saute line.,expectation,neutral,neutral
+1900-01-01 00:38:09.286982,1900-01-01 00:38:10.766982,"All right, let's do this.","All right, let's do this.",readiness,neutral,mild
+1900-01-01 00:38:10.766982,1900-01-01 00:38:13.367982,"While Pete, in addition to making the pizzas,","While Pete, in addition to making the pizzas,",anticipation,neutral,neutral
+1900-01-01 00:38:13.367982,1900-01-01 00:38:14.967982,will be expediting.,will be expediting.,anticipation,neutral,mild
+1900-01-01 00:38:14.967982,1900-01-01 00:38:16.307982,Here's our new menu.,Here's our new menu.,anticipation,happiness,mild
+1900-01-01 00:38:16.307982,1900-01-01 00:38:18.107982,I'm going to have the wild mushroom pizza.,I'm going to have the wild mushroom pizza.,anticipation,happiness,mild
+1900-01-01 00:38:18.107982,1900-01-01 00:38:19.506982,"Three lasagna, please.","Three lasagna, please.",politeness,neutral,neutral
+1900-01-01 00:38:19.506982,1900-01-01 00:38:20.406982,Wonderful.,Wonderful.,admiration,happiness,mild
+1900-01-01 00:38:20.406982,1900-01-01 00:38:21.607982,"All right, ladies.","All right, ladies.",anticipation,neutral,neutral
+1900-01-01 00:38:21.607982,1900-01-01 00:38:22.807982,Did I give you enough time to decide?,Did I give you enough time to decide?,uncertainty,fear,mild
+1900-01-01 00:38:22.807982,1900-01-01 00:38:24.506982,I'm going to get the bruschetta.,I'm going to get the bruschetta.,anticipation,happiness,mild
+1900-01-01 00:38:24.506982,1900-01-01 00:38:25.406982,The bruschetta.,The bruschetta.,neutrality,neutral,neutral
+1900-01-01 00:38:26.066982,1900-01-01 00:38:26.967982,"You're very welcome, ladies.","You're very welcome, ladies.",politeness,happiness,mild
+1900-01-01 00:38:26.967982,1900-01-01 00:38:28.367982,"Order on, please, Pete.","Order on, please, Pete.",request,neutral,neutral
+1900-01-01 00:38:28.367982,1900-01-01 00:38:29.266982,Let's go.,Let's go.,readiness,happiness,mild
+1900-01-01 00:38:29.266982,1900-01-01 00:38:31.066982,"Eggplant, parm, lasagna.","Eggplant, parm, lasagna.",craving,happiness,mild
+1900-01-01 00:38:31.066982,1900-01-01 00:38:31.967982,Just stay there.,Just stay there.,command,neutral,neutral
+1900-01-01 00:38:31.967982,1900-01-01 00:38:34.706982,Just stay there and talk right there.,Just stay there and talk right there.,insistence,neutral,mild
+1900-01-01 00:38:34.706982,1900-01-01 00:38:35.607982,"Come on, Josh.","Come on, Josh.",encouragement,happiness,mild
+1900-01-01 00:38:35.607982,1900-01-01 00:38:36.807982,Get him ready and fire him up.,Get him ready and fire him up.,motivation,happiness,moderate
+1900-01-01 00:38:36.807982,1900-01-01 00:38:37.706982,Shut up.,Shut up.,irritation,anger,moderate
+1900-01-01 00:38:37.706982,1900-01-01 00:38:38.807982,"Let me do the, I got my thing.","Let me do the, I got my thing.",assertiveness,neutral,mild
+1900-01-01 00:38:38.807982,1900-01-01 00:38:39.906982,Stop.,Stop.,command,anger,mild
+1900-01-01 00:38:39.906982,1900-01-01 00:38:41.107982,What else is on that ticket?,What else is on that ticket?,curiosity,surprise,mild
+1900-01-01 00:38:41.107982,1900-01-01 00:38:42.346982,Don't just start throwing pizzas in now.,Don't just start throwing pizzas in now.,impatience,anger,mild
+1900-01-01 00:38:42.346982,1900-01-01 00:38:44.747982,"You don't think I know what I'm doing, do you?","You don't think I know what I'm doing, do you?",insecurity,sadness,moderate
+1900-01-01 00:38:44.747982,1900-01-01 00:38:46.646982,"Hey, Pete, how long for 16?","Hey, Pete, how long for 16?",curiosity,neutral,neutral
+1900-01-01 00:38:46.646982,1900-01-01 00:38:47.687982,What 16?,What 16?,confusion,surprise,mild
+1900-01-01 00:38:47.687982,1900-01-01 00:38:49.326982,16 is already gone.,16 is already gone.,resignation,sadness,mild
+1900-01-01 00:38:49.326982,1900-01-01 00:38:51.127982,"Josh, is this done or what?","Josh, is this done or what?",impatience,anger,mild
+1900-01-01 00:38:51.127982,1900-01-01 00:38:52.027982,I don't know.,I don't know.,uncertainty,neutral,neutral
+1900-01-01 00:38:52.027982,1900-01-01 00:38:53.287982,I don't know what happened.,I don't know what happened.,confusion,fear,mild
+1900-01-01 00:38:53.347982,1900-01-01 00:38:55.446982,"Although dinner service has just begun,","Although dinner service has just begun,",anticipation,neutral,mild
+1900-01-01 00:38:55.446982,1900-01-01 00:38:58.046982,Pete is already overwhelmed with orders.,Pete is already overwhelmed with orders.,stress,fear,intense
+1900-01-01 00:38:58.046982,1900-01-01 00:38:59.687982,"Where's the 16, damn it?","Where's the 16, damn it?",frustration,anger,moderate
+1900-01-01 00:38:59.687982,1900-01-01 00:39:00.986982,"Bubba, you're not talking to me, man,","Bubba, you're not talking to me, man,",rejection,sadness,mild
+1900-01-01 00:39:00.986982,1900-01-01 00:39:02.426982,and we're missing times here.,and we're missing times here.,frustration,anger,mild
+1900-01-01 00:39:02.426982,1900-01-01 00:39:05.187982,And is not communicating effectively with Josh.,And is not communicating effectively with Josh.,frustration,anger,moderate
+1900-01-01 00:39:05.187982,1900-01-01 00:39:06.587982,I don't even know where the fuck we are.,I don't even know where the fuck we are.,confusion,fear,moderate
+1900-01-01 00:39:06.587982,1900-01-01 00:39:08.687982,"Listen, I want some harmony in here a little bit, yeah?","Listen, I want some harmony in here a little bit, yeah?",desire,neutral,mild
+1900-01-01 00:39:08.687982,1900-01-01 00:39:11.687982,"The father and son team are confusing each other,","The father and son team are confusing each other,",confusion,neutral,mild
+1900-01-01 00:39:11.687982,1900-01-01 00:39:14.666982,and almost no food has left the kitchen.,and almost no food has left the kitchen.,disappointment,sadness,moderate
+1900-01-01 00:39:14.666982,1900-01-01 00:39:15.567982,Where's this going?,Where's this going?,uncertainty,fear,mild
+1900-01-01 00:39:15.567982,1900-01-01 00:39:17.127982,I need a table number on this.,I need a table number on this.,request,neutral,neutral
+1900-01-01 00:39:17.127982,1900-01-01 00:39:20.307982,"OK, lasagna, the linguine alla vodka, right?","OK, lasagna, the linguine alla vodka, right?",curiosity,neutral,mild
+1900-01-01 00:39:20.307982,1900-01-01 00:39:21.847982,Where's the linguine alla vodka?,Where's the linguine alla vodka?,curiosity,neutral,mild
+1900-01-01 00:39:21.847982,1900-01-01 00:39:22.847982,I don't have that.,I don't have that.,lack,sadness,mild
+1900-01-01 00:39:22.907982,1900-01-01 00:39:24.407982,Where's the linguine alla vodka?,Where's the linguine alla vodka?,curiosity,neutral,mild
+1900-01-01 00:39:24.407982,1900-01-01 00:39:26.307982,"Uh, not even started.","Uh, not even started.",reluctance,sadness,mild
+1900-01-01 00:39:26.307982,1900-01-01 00:39:27.206982,Really?,Really?,skepticism,surprise,mild
+1900-01-01 00:39:27.206982,1900-01-01 00:39:29.247982,What the hell are you guys doing?,What the hell are you guys doing?,irritation,anger,moderate
+1900-01-01 00:39:29.247982,1900-01-01 00:39:30.546982,Put the fucking thing out.,Put the fucking thing out.,frustration,anger,intense
+1900-01-01 00:39:30.546982,1900-01-01 00:39:31.446982,"Whatever, man.","Whatever, man.",dismissiveness,anger,mild
+1900-01-01 00:39:31.446982,1900-01-01 00:39:33.747982,Stop!,Stop!,alarm,fear,intense
+1900-01-01 00:39:33.747982,1900-01-01 00:39:35.787982,"You, you, come here.","You, you, come here.",command,anger,moderate
+1900-01-01 00:39:35.787982,1900-01-01 00:39:37.687982,"Urgently, now.","Urgently, now.",urgency,fear,intense
+1900-01-01 00:39:37.687982,1900-01-01 00:39:40.627982,"I fucking, I want to give up.","I fucking, I want to give up.",despair,sadness,intense
+1900-01-01 00:39:40.627982,1900-01-01 00:39:44.687982,We are now just going so far backwards.,We are now just going so far backwards.,frustration,sadness,moderate
+1900-01-01 00:39:44.687982,1900-01-01 00:39:46.367982,Have we come this far now to give up?,Have we come this far now to give up?,doubt,sadness,moderate
+1900-01-01 00:39:46.367982,1900-01-01 00:39:47.266982,No.,No.,rejection,anger,mild
+1900-01-01 00:39:47.266982,1900-01-01 00:39:49.467982,"Table 16, this hasn't gone.","Table 16, this hasn't gone.",frustration,anger,mild
+1900-01-01 00:39:49.467982,1900-01-01 00:39:51.926982,"When a ticket's gone, it gets fucking spiked.","When a ticket's gone, it gets fucking spiked.",frustration,anger,moderate
+1900-01-01 00:39:52.587982,1900-01-01 00:39:54.986982,"Let's regroup, and then we focus on 16.","Let's regroup, and then we focus on 16.",determination,neutral,mild
+1900-01-01 00:39:54.986982,1900-01-01 00:39:55.886982,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:39:55.886982,1900-01-01 00:39:56.787982,Let's go.,Let's go.,motivation,happiness,mild
+1900-01-01 00:39:56.787982,1900-01-01 00:39:57.687982,In.,In.,neutrality,neutral,neutral
+1900-01-01 00:39:57.687982,1900-01-01 00:39:58.826982,Chef is absolutely right.,Chef is absolutely right.,agreement,happiness,mild
+1900-01-01 00:39:58.826982,1900-01-01 00:40:00.726982,I have to take a breath and start,I have to take a breath and start,apprehension,fear,mild
+1900-01-01 00:40:00.726982,1900-01-01 00:40:02.226982,doing a ticket at a time.,doing a ticket at a time.,focus,neutral,neutral
+1900-01-01 00:40:02.226982,1900-01-01 00:40:06.266982,"Table 16, lasagna, linguine, vodka, Josh.","Table 16, lasagna, linguine, vodka, Josh.",neutrality,neutral,neutral
+1900-01-01 00:40:06.266982,1900-01-01 00:40:07.166982,Coming up right now.,Coming up right now.,anticipation,surprise,mild
+1900-01-01 00:40:07.166982,1900-01-01 00:40:08.606982,"All right, take your time.","All right, take your time.",patience,neutral,mild
+1900-01-01 00:40:08.606982,1900-01-01 00:40:09.606982,What's going next?,What's going next?,curiosity,neutral,mild
+1900-01-01 00:40:09.606982,1900-01-01 00:40:11.666982,Then I need an eggplant parmesan,Then I need an eggplant parmesan,desire,neutral,mild
+1900-01-01 00:40:11.666982,1900-01-01 00:40:12.946982,and a small meatlovers.,and a small meatlovers.,desire,neutral,neutral
+1900-01-01 00:40:12.946982,1900-01-01 00:40:13.847982,OK.,OK.,acceptance,neutral,neutral
+1900-01-01 00:40:13.847982,1900-01-01 00:40:14.747982,Get your systems going.,Get your systems going.,command,neutral,neutral
+1900-01-01 00:40:14.747982,1900-01-01 00:40:16.106982,"Come on, you can do it.","Come on, you can do it.",encouragement,happiness,moderate
+1900-01-01 00:40:16.106982,1900-01-01 00:40:17.847982,It appears as though Chef Ramsay's pep talk,It appears as though Chef Ramsay's pep talk,expectation,neutral,mild
+1900-01-01 00:40:17.847982,1900-01-01 00:40:19.106982,has done the trick.,has done the trick.,satisfaction,happiness,mild
+1900-01-01 00:40:19.166982,1900-01-01 00:40:21.967982,Both Pete and Josh are clearly more focused.,Both Pete and Josh are clearly more focused.,concentration,neutral,mild
+1900-01-01 00:40:21.967982,1900-01-01 00:40:23.307982,Table 16.,Table 16.,neutrality,neutral,neutral
+1900-01-01 00:40:23.307982,1900-01-01 00:40:25.407982,They are now able to control the orders,They are now able to control the orders,confidence,happiness,mild
+1900-01-01 00:40:25.407982,1900-01-01 00:40:29.546982,"and get delicious, quality food out in a more organized manner.","and get delicious, quality food out in a more organized manner.",hopefulness,happiness,mild
+1900-01-01 00:40:29.546982,1900-01-01 00:40:31.046982,I love that extra pizza.,I love that extra pizza.,affection,happiness,moderate
+1900-01-01 00:40:31.046982,1900-01-01 00:40:31.946982,I know.,I know.,certainty,neutral,neutral
+1900-01-01 00:40:36.347982,1900-01-01 00:40:39.287982,"Table three, capellini, eggplant parmesan.","Table three, capellini, eggplant parmesan.",routine,neutral,neutral
+1900-01-01 00:40:39.287982,1900-01-01 00:40:40.986982,"Eggplant parm, capellini, heard.","Eggplant parm, capellini, heard.",anticipation,neutral,neutral
+1900-01-01 00:40:40.986982,1900-01-01 00:40:42.687982,"All right, that's my boy.","All right, that's my boy.",pride,happiness,mild
+1900-01-01 00:40:42.687982,1900-01-01 00:40:44.787982,"You got that small Bianca, and then we're done.","You got that small Bianca, and then we're done.",expectation,neutral,mild
+1900-01-01 00:40:44.787982,1900-01-01 00:40:46.226982,"Small Bianca, and we're done.","Small Bianca, and we're done.",relief,happiness,mild
+1900-01-01 00:40:46.226982,1900-01-01 00:40:48.567982,I never thought I'd see Pete change.,I never thought I'd see Pete change.,astonishment,surprise,moderate
+1900-01-01 00:40:48.567982,1900-01-01 00:40:50.826982,I think he's more open to listening,I think he's more open to listening,hope,happiness,mild
+1900-01-01 00:40:50.826982,1900-01-01 00:40:52.567982,and working with his family.,and working with his family.,contentment,happiness,mild
+1900-01-01 00:40:52.567982,1900-01-01 00:40:54.926982,"I'm very proud of him, very much so.","I'm very proud of him, very much so.",pride,happiness,intense
+1900-01-01 00:40:54.926982,1900-01-01 00:40:55.826982,High five.,High five.,encouragement,happiness,mild
+1900-01-01 00:40:55.826982,1900-01-01 00:40:57.726982,We whooped ass tonight.,We whooped ass tonight.,triumph,happiness,intense
+1900-01-01 00:40:57.726982,1900-01-01 00:40:58.627982,Woo!,Woo!,excitement,happiness,intense
+1900-01-01 00:40:58.627982,1900-01-01 00:40:59.527982,I'm 61.,I'm 61.,acceptance,neutral,neutral
+1900-01-01 00:40:59.527982,1900-01-01 00:41:02.666982,"I can still do it, baby.","I can still do it, baby.",confidence,happiness,moderate
+1900-01-01 00:41:02.666982,1900-01-01 00:41:05.907982,"Tonight, we had a rocky time in the kitchen,","Tonight, we had a rocky time in the kitchen,",frustration,sadness,moderate
+1900-01-01 00:41:05.907982,1900-01-01 00:41:09.146982,but we dealt with it.,but we dealt with it.,acceptance,neutral,neutral
+1900-01-01 00:41:09.146982,1900-01-01 00:41:10.747982,You now have a plan.,You now have a plan.,confidence,happiness,mild
+1900-01-01 00:41:10.747982,1900-01-01 00:41:12.886982,Pick up the reins and run with it.,Pick up the reins and run with it.,motivation,happiness,moderate
+1900-01-01 00:41:12.886982,1900-01-01 00:41:14.287982,"All right, look after yourself.","All right, look after yourself.",concern,happiness,mild
+1900-01-01 00:41:14.287982,1900-01-01 00:41:15.187982,Yeah?,Yeah?,curiosity,surprise,mild
+1900-01-01 00:41:15.187982,1900-01-01 00:41:16.847982,Absolutely.,Absolutely.,agreement,happiness,mild
+1900-01-01 00:41:16.847982,1900-01-01 00:41:17.747982,Dig in there.,Dig in there.,encouragement,happiness,mild
+1900-01-01 00:41:17.967982,1900-01-01 00:41:18.867982,"Bye, darling.","Bye, darling.",affection,happiness,mild
+1900-01-01 00:41:18.867982,1900-01-01 00:41:19.766982,"I love you, Chef.","I love you, Chef.",affection,happiness,moderate
+1900-01-01 00:41:19.766982,1900-01-01 00:41:20.907982,Thank you so much.,Thank you so much.,gratitude,happiness,mild
+1900-01-01 00:41:20.907982,1900-01-01 00:41:23.546982,Chef Ramsay really inspired us.,Chef Ramsay really inspired us.,inspiration,happiness,moderate
+1900-01-01 00:41:23.546982,1900-01-01 00:41:24.446982,Look after your boys.,Look after your boys.,concern,fear,mild
+1900-01-01 00:41:24.446982,1900-01-01 00:41:25.606982,I will.,I will.,determination,happiness,mild
+1900-01-01 00:41:25.606982,1900-01-01 00:41:27.847982,"And hopefully, Pete and Josh can do even better","And hopefully, Pete and Josh can do even better",hope,happiness,mild
+1900-01-01 00:41:27.847982,1900-01-01 00:41:29.287982,and take it to the next level.,and take it to the next level.,ambition,happiness,moderate
+1900-01-01 00:41:29.287982,1900-01-01 00:41:30.187982,I've got to go.,I've got to go.,resignation,sadness,mild
+1900-01-01 00:41:30.187982,1900-01-01 00:41:31.747982,So long.,So long.,farewell,sadness,mild
+1900-01-01 00:41:31.747982,1900-01-01 00:41:35.046982,"Chef Ramsay is a remarkable, remarkable man.","Chef Ramsay is a remarkable, remarkable man.",admiration,happiness,moderate
+1900-01-01 00:41:35.046982,1900-01-01 00:41:37.886982,I am grateful and thankful to him for coming,I am grateful and thankful to him for coming,gratitude,happiness,moderate
+1900-01-01 00:41:37.886982,1900-01-01 00:41:39.766982,here and opening my eyes.,here and opening my eyes.,curiosity,surprise,mild
+1900-01-01 00:41:39.766982,1900-01-01 00:41:40.766982,Take care of you.,Take care of you.,concern,happiness,mild
+1900-01-01 00:41:40.766982,1900-01-01 00:41:41.986982,"I love you, you old bread.","I love you, you old bread.",affection,happiness,mild
+1900-01-01 00:41:42.067982,1900-01-01 00:41:42.967982,That's good.,That's good.,satisfaction,happiness,mild
+1900-01-01 00:41:47.646982,1900-01-01 00:41:49.206982,"In all my years of doing Kitchen Nightmares,","In all my years of doing Kitchen Nightmares,",reflection,neutral,neutral
+1900-01-01 00:41:49.206982,1900-01-01 00:41:50.587982,I don't think I've ever met a more,I don't think I've ever met a more,uncertainty,neutral,mild
+1900-01-01 00:41:50.587982,1900-01-01 00:41:52.687982,lovable character than Pete.,lovable character than Pete.,affection,happiness,mild
+1900-01-01 00:41:52.687982,1900-01-01 00:41:54.486982,"Unfortunately, when I first arrived,","Unfortunately, when I first arrived,",regret,sadness,mild
+1900-01-01 00:41:54.486982,1900-01-01 00:41:56.787982,"his heart may have been in the right place,","his heart may have been in the right place,",doubt,neutral,mild
+1900-01-01 00:41:56.787982,1900-01-01 00:41:58.027982,but his head certainly wasn't.,but his head certainly wasn't.,doubt,neutral,mild
+1900-01-01 00:41:58.027982,1900-01-01 00:42:01.467982,"And for almost 30 years, the guy was doing the same thing","And for almost 30 years, the guy was doing the same thing",resignation,sadness,mild
+1900-01-01 00:42:01.467982,1900-01-01 00:42:05.467982,"every day, despite his business going downhill.","every day, despite his business going downhill.",resignation,sadness,moderate
+1900-01-01 00:42:05.467982,1900-01-01 00:42:07.426982,But I am truly honored to have helped,But I am truly honored to have helped,gratitude,happiness,moderate
+1900-01-01 00:42:07.446982,1900-01-01 00:42:11.247982,"a beautiful, appreciative man to finally see the light.","a beautiful, appreciative man to finally see the light.",gratitude,happiness,mild
+1900-01-01 00:42:11.247982,1900-01-01 00:42:14.226982,"For Pete's sake, I sincerely hope","For Pete's sake, I sincerely hope",hope,happiness,moderate
+1900-01-01 00:42:14.226982,1900-01-01 00:42:18.386982,that the Pantelloni's continues to be successful,that the Pantelloni's continues to be successful,hope,happiness,mild
+1900-01-01 00:42:18.386982,1900-01-01 00:42:19.567982,for generations to come.,for generations to come.,hope,happiness,mild
+1900-01-01 00:42:26.527982,1900-01-01 00:42:29.226982,"In the weeks that followed, Pete remained committed","In the weeks that followed, Pete remained committed",dedication,neutral,mild
+1900-01-01 00:42:29.226982,1900-01-01 00:42:31.367982,to the standards set by Chef Ramsay.,to the standards set by Chef Ramsay.,expectation,neutral,neutral
+1900-01-01 00:42:31.367982,1900-01-01 00:42:33.467982,"Josh, you got linguine a la vodka","Josh, you got linguine a la vodka",contentment,happiness,mild
+1900-01-01 00:42:33.467982,1900-01-01 00:42:35.206982,and a spaghetti meatball coming up?,and a spaghetti meatball coming up?,expectation,neutral,neutral
+1900-01-01 00:42:35.206982,1900-01-01 00:42:36.106982,"Yes, Chef.","Yes, Chef.",respect,neutral,neutral
+1900-01-01 00:42:36.106982,1900-01-01 00:42:37.007982,I'm ready whenever you are.,I'm ready whenever you are.,readiness,neutral,neutral
+1900-01-01 00:42:37.486982,1900-01-01 00:42:39.567982,And the new menu has already received,And the new menu has already received,anticipation,happiness,mild
+1900-01-01 00:42:39.567982,1900-01-01 00:42:42.027982,positive reviews from not only customers,positive reviews from not only customers,appreciation,happiness,mild
+1900-01-01 00:42:42.027982,1900-01-01 00:42:45.567982,"inside the restaurant, but outside as well.","inside the restaurant, but outside as well.",observation,neutral,neutral
+1900-01-01 00:42:45.567982,1900-01-01 00:42:47.166982,Here you go. Keep the change.,Here you go. Keep the change.,generosity,happiness,mild
+1900-01-01 00:42:47.166982,1900-01-01 00:42:48.206982,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:42:48.206982,1900-01-01 00:42:50.007982,Have a nice day.,Have a nice day.,goodwill,happiness,mild

@@ -1,0 +1,1046 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+00:00:00,00:00:03,"Profesional, riguroso, implacable.","Professional, rigorous, relentless.",determination,neutral,mild
+00:00:03,00:00:07,"El chef Alberto Chicote no es solo uno de los mejores cocineros del país,","Chef Alberto Chicote is not only one of the best chefs in the country,",admiration,happiness,mild
+00:00:07,00:00:10,es sobre todo uno de los más duros y exigentes.,it is above all one of the toughest and most demanding.,respect,neutral,mild
+00:00:10,00:00:13,"Su carácter y su talento le han valido multitud de premios,","His character and his talent have earned him many awards,",admiration,happiness,mild
+00:00:13,00:00:16,"como los de Mejor Cocinero del Año en el 2005 y el 2006,","like those of Best Chef of the Year in 2005 and 2006,",nostalgia,happiness,mild
+00:00:16,00:00:19,o Mejor Restaurante del Año 2010.,or Best Restaurant of the Year 2010.,pride,happiness,mild
+00:00:19,00:00:22,"Soy Alberto Chicote, y esto es...","I am Alberto Chicote, and this is...",anticipation,surprise,mild
+00:00:22,00:00:24,Pesadilla en la Cocina.,Nightmare in the Kitchen.,anticipation,neutral,neutral
+00:00:31,00:00:34,PESADILLA EN LA COCINA,NIGHTMARE IN THE KITCHEN,dread,fear,moderate
+00:00:44,00:00:47,"Bilbao es una de las ciudades más pujantes del norte,","Bilbao is one of the most thriving cities in the north,",admiration,happiness,mild
+00:00:47,00:00:50,un referente arquitectónico y gastronómico,an architectural and gastronomic reference,admiration,happiness,mild
+00:00:50,00:00:54,capaz de combinar de forma natural tradición y modernidad.,capable of naturally combining tradition and modernity.,admiration,happiness,mild
+00:00:55,00:00:57,"En pleno casco viejo, junto a la ría,","In the heart of the old town, next to the river,",serenity,neutral,neutral
+00:00:57,00:01:00,"encontramos el Opila y la Reina del Arenal,","we found the Opila and the Queen of the Sand,",curiosity,surprise,mild
+00:01:00,00:01:04,el restaurante y la taberna que llevan juntos Alex y Armand.,the restaurant and the tavern that Alex and Armand run together.,companionship,happiness,mild
+00:01:04,00:01:07,"Hola, soy Alex y soy el propietario, junto con Armando,","Hello, I am Alex and I am the owner, together with Armando,",introduction,neutral,neutral
+00:01:07,00:01:09,de Opila y la Reina del Arenal.,of Opila and the Queen of the Sand.,neutrality,neutral,neutral
+00:01:09,00:01:11,"Soy Armand, soy el copropietario","I am Armand, I am the co-owner",self-assurance,neutral,neutral
+00:01:11,00:01:15,y me dedico a la gestión económica de los dos locales.,and I am dedicated to the economic management of both establishments.,responsibility,neutral,neutral
+00:01:15,00:01:19,"Entre los dos locales, la pareja lleva gastados más de un millón de euros,","Between the two establishments, the couple has already spent more than a million euros,",astonishment,surprise,moderate
+00:01:19,00:01:21,una inversión desproporcionada,a disproportionate investment,disapproval,disgust,moderate
+00:01:21,00:01:25,que les ha colocado en una situación financiera verdaderamente dramática,which has put them in a truly dramatic financial situation,desperation,sadness,intense
+00:01:25,00:01:28,y que pronto arrastrará también a amigos y familiares.,and that soon it will also drag friends and family.,foreboding,fear,moderate
+00:01:29,00:01:32,"¿Actualmente qué es lo que debemos? No sé, yo sé que mucho.","What do we currently owe? I don't know, I know it's a lot.",uncertainty,fear,moderate
+00:01:33,00:01:36,"Hay amigos que están hipotecados, una amiga de encima mía,","There are friends who are mortgaged, a friend above me,",concern,sadness,mild
+00:01:36,00:01:40,"pues nos creyó en nosotros, hipotecó su piso para poder hacer el crédito.","Well, he believed in us, he mortgaged his apartment to be able to get the loan.",gratitude,happiness,moderate
+00:01:40,00:01:43,"Están también familiares, los padres reales,","There are also relatives, the real parents,",acknowledgment,neutral,neutral
+00:01:43,00:01:46,"está mi piso, está todo, o sea,","it's my apartment, it's everything, I mean,",confusion,neutral,mild
+00:01:46,00:01:49,todo está hipotecado y está invertido en este negocio.,Everything is mortgaged and is invested in this business.,anxiety,fear,moderate
+00:01:49,00:01:52,Pero el chef Alberto Chicote viaja hasta Bilbao,But chef Alberto Chicote travels to Bilbao,anticipation,neutral,mild
+00:01:52,00:01:55,para enfrentarse con algo más que un negocio en ruinas.,to face something more than a business in ruins.,apprehension,fear,moderate
+00:01:55,00:01:58,Tendrá que hacer frente a una cocinera desafiante,He/She will have to face a challenging cook,anticipation,fear,mild
+00:01:58,00:02:00,e incapaz de encajar las críticas.,is unable to take criticism.,defensiveness,sadness,moderate
+00:02:00,00:02:02,"¡Hombre, mierda!","Man, shit!",frustration,anger,moderate
+00:02:02,00:02:04,"¡Hombre, que no vamos! ¡No me jodas, hombre!","Man, we're not going! Don't mess with me, man!",frustration,anger,intense
+00:02:04,00:02:08,A la apatía de un dueño sin carácter y sin ganas de demostrar que lo tiene.,To the apathy of an owner without character and without the desire to prove that he has it.,resignation,sadness,moderate
+00:02:10,00:02:12,"Esto me lo vais a pagar, ¿eh?","You are going to pay for this, huh?",resentment,anger,moderate
+00:02:13,00:02:15,Y a la actitud dispersa de un socio,And to the scattered attitude of a partner,frustration,anger,mild
+00:02:15,00:02:18,que se niega a asumir la realidad de su fracaso.,who refuses to accept the reality of his failure.,denial,sadness,moderate
+00:02:18,00:02:21,¿Tú de qué te encargas durante un servicio?,What are you in charge of during a service?,curiosity,neutral,mild
+00:02:22,00:02:24,Yo no trabajo aquí.,I don't work here.,detachment,neutral,neutral
+00:02:24,00:02:26,"Yo soy decorador y no soy cocinero,","I am a decorator and I am not a cook,",assertion,neutral,neutral
+00:02:26,00:02:28,con lo cual no pinto nada en una cocina.,so I have no place in a kitchen.,exclusion,sadness,mild
+00:02:28,00:02:30,"Me lo pones superdifícil, tío.","You make it super difficult for me, man.",frustration,anger,moderate
+00:02:30,00:02:33,"Hostia, Armand, este tío sabría llevar vuestro negocio,","Damn, Armand, this guy would know how to run your business,",admiration,happiness,moderate
+00:02:33,00:02:35,pero no lo hace.,but he doesn't do it.,disappointment,sadness,mild
+00:02:35,00:02:37,Tienes el enemigo en casa.,You have the enemy at home.,suspicion,fear,moderate
+00:02:40,00:02:43,"Vamos a ver, ¿cómo pretendes decir...?","Let's see, how do you intend to say...?",skepticism,surprise,mild
+00:02:43,00:02:45,¿Puedes mover un poquito?,Can you move a little bit?,request,neutral,neutral
+00:02:45,00:02:47,"Estoy hablando contigo, ¿me puedes escuchar?","I'm talking to you, can you hear me?",uncertainty,neutral,mild
+00:02:47,00:02:49,"No, no me sale.","No, I can't do it.",frustration,sadness,moderate
+00:02:49,00:02:51,Si la persona que está cocinando no está dispuesta a escucharme,If the person who is cooking is not willing to listen to me,frustration,anger,moderate
+00:02:51,00:02:54,"y lo único que se le ocurre es mandarme a tomar por culo,","and the only thing he can think of is to tell me to fuck off,",resentment,anger,moderate
+00:02:54,00:02:57,"pues me parece que tenemos un problema, y es de los gordos, ¿o no?","Well, it seems to me that we have a problem, and it's a big one, isn't it?",apprehension,fear,moderate
+00:02:57,00:03:00,"Vuelvo a preguntar, ¿qué es lo que tú haces aquí?","I ask again, what are you doing here?",suspicion,anger,moderate
+00:03:00,00:03:02,Es que no me lo cuentas.,It's just that you don't tell me about it.,frustration,anger,mild
+00:03:02,00:03:04,¿No sabes lo que has hecho en el último año?,Don't you know what you have done in the last year?,accusation,anger,moderate
+00:03:04,00:03:06,"Hostia, tío, estaba a pedo.","Damn, dude, I was drunk.",confession,neutral,mild
+00:03:06,00:03:09,"Hoy, en Pesadilla en la cocina,","Today, on Kitchen Nightmares,",anticipation,surprise,mild
+00:03:09,00:03:11,Elopila y la reina del arenal,Elopila and the queen of the sandbank,curiosity,neutral,neutral
+00:03:11,00:03:15,llevan al chef Alberto Chicote al límite de su paciencia.,They push chef Alberto Chicote to the limit of his patience.,frustration,anger,intense
+00:03:15,00:03:17,"Toma por culo, hombre.","Screw you, man.",contempt,anger,moderate
+00:03:17,00:03:19,"Te siento, una pregunta sencilla.","I feel you, a simple question.",curiosity,neutral,mild
+00:03:19,00:03:21,"Toma por culo, ya.","Screw it, already.",frustration,anger,intense
+00:03:22,00:03:24,¿Me estáis jodiendo?,Are you screwing with me?,irritation,anger,moderate
+00:03:24,00:03:26,¿Eh? ¿Me estáis jodiendo?,Huh? Are you kidding me?,incredulity,surprise,moderate
+00:03:26,00:03:28,"Ilumíname, virgencita.","Enlighten me, little Virgin.",hope,happiness,mild
+00:03:28,00:03:30,Esto está como una zapatilla.,This is like a slipper.,confusion,surprise,mild
+00:03:30,00:03:31,¿Cómo va a estar como una zapatilla?,How is it going to be like a slipper?,confusion,surprise,mild
+00:03:31,00:03:33,"Vamos a ver, comida recalentada.","Let's see, reheated food.",resignation,sadness,mild
+00:03:33,00:03:35,"¿Qué haces, tía?","What are you doing, aunt?",curiosity,neutral,mild
+00:03:35,00:03:37,"Está como una zapatilla, eso.","It's like a slipper, that.",confusion,surprise,mild
+00:03:37,00:03:40,"No sé por dónde vais, pero esto no va a acabar bien, ¿eh?","I don't know where you all are going, but this isn't going to end well, huh?",apprehension,fear,moderate
+00:03:48,00:03:50,"Estamos en Bilbao,","We are in Bilbao,",location,neutral,neutral
+00:03:50,00:03:53,una de las ciudades de la península donde mejor se come.,one of the cities on the peninsula where you eat best.,appreciation,happiness,mild
+00:03:53,00:03:55,Hay que ser muy bueno para abrir un restaurante,You have to be very good to open a restaurant,admiration,neutral,mild
+00:03:55,00:03:58,justo al lado de la ría y mantener la competencia.,right next to the estuary and maintain the competition.,determination,neutral,mild
+00:03:59,00:04:01,Lo curioso de este caso es que los dueños,The curious thing about this case is that the owners,curiosity,surprise,mild
+00:04:01,00:04:04,tienen dos establecimientos uno a diez metros de otro.,they have two establishments one ten meters from the other.,curiosity,neutral,neutral
+00:04:04,00:04:06,"La reina del arenal, que es un bar de pinchos,","The queen of the sandbank, which is a tapas bar,",description,neutral,neutral
+00:04:06,00:04:08,"y Elopila, que es una panadería con restaurante.","and Elopila, which is a bakery with a restaurant.",description,neutral,neutral
+00:04:08,00:04:10,"Una oportunidad buenísima de negocio,","An excellent business opportunity,",hope,happiness,moderate
+00:04:10,00:04:12,"pero, sin embargo, parece que estos tíos","but, however, it seems that these guys",skepticism,neutral,mild
+00:04:12,00:04:14,no lo saben aprovechar.,they don't know how to take advantage of it.,frustration,anger,moderate
+00:04:14,00:04:16,Hola. Hola.,Hello. Hello.,neutrality,neutral,neutral
+00:04:16,00:04:18,"Álex, ¿eres tú? Yo mismo.","Alex, is that you? Myself.",recognition,surprise,mild
+00:04:18,00:04:20,"Hola, yo soy Alberto. ¿Qué tal? Bienvenido.","Hello, I am Alberto. How are you? Welcome.",friendliness,happiness,mild
+00:04:20,00:04:22,"Bien, esperándote.","Good, waiting for you.",expectation,happiness,mild
+00:04:22,00:04:24,"Tienes dos negocios, este y uno más, ¿no?","You have two businesses, this one and another one, right?",curiosity,neutral,mild
+00:04:24,00:04:27,¿Cómo lo tienes esto organizado?,How do you have this organized?,curiosity,neutral,mild
+00:04:27,00:04:29,"Tenemos la parte de barra,","We have the bar section,",expectation,neutral,neutral
+00:04:29,00:04:31,"que es la de un bar propiamente dicho,","which is that of a bar properly speaking,",curiosity,neutral,neutral
+00:04:31,00:04:33,"sobre todo, como aquí se lleva mucho el tema de pinchos.","Above all, since the topic of pinchos is very popular here.",interest,neutral,mild
+00:04:33,00:04:35,"Luego tenemos la parte del fondo,","Then we have the background part,",anticipation,neutral,mild
+00:04:35,00:04:37,"que sería más la parte del comedor,","which would be more the dining area,",description,neutral,neutral
+00:04:37,00:04:39,que hasta hace poquito hemos estado dando un servicio,that until very recently we have been providing a service,nostalgia,sadness,mild
+00:04:39,00:04:40,que hemos interrumpido.,that we have interrupted.,regret,sadness,mild
+00:04:40,00:04:42,El otro lo tenemos aquí al lado. ¿Vamos?,The other one is right here next to us. Shall we go?,readiness,neutral,mild
+00:04:42,00:04:44,"Sí, por favor.","Yes, please.",willingness,neutral,mild
+00:04:47,00:04:49,"Tienes muy bonito esto, ¿eh?","You have this very nice, huh?",admiration,happiness,mild
+00:04:49,00:04:51,¿Lo has puesto tú? Sí.,Did you put it? Yes.,curiosity,neutral,mild
+00:04:51,00:04:54,"Realmente lo que me dedico es un poco a eso, a decoración.","Actually, what I do is a bit of that, decoration.",self-description,neutral,neutral
+00:04:54,00:04:56,"¿Has puesto una pasta, no? Bueno...","You've put in a lot of money, right? Well...",doubt,neutral,mild
+00:04:56,00:04:58,Algo. Hacemos una cosa.,Something. We do one thing.,determination,neutral,mild
+00:04:58,00:05:00,"El restaurante está arriba, ¿verdad?","The restaurant is upstairs, right?",curiosity,neutral,neutral
+00:05:00,00:05:02,¿Me acompañas bien? Vamos allá.,Are you accompanying me well? Let's go.,readiness,neutral,mild
+00:05:10,00:05:12,"Tienes aquí el menú,","Here is the menu,",politeness,neutral,neutral
+00:05:12,00:05:14,y enseguida nuestros compañeros te atienden.,and our colleagues will assist you right away.,reassurance,happiness,mild
+00:05:14,00:05:16,"Venga, qué maravilla. Nos volvemos después, ¿vale?","Come on, how wonderful. We'll come back later, okay?",appreciation,happiness,mild
+00:05:16,00:05:18,"Venga. Venga, va. Gracias.","Come on. Come on, go. Thank you.",encouragement,happiness,mild
+00:05:18,00:05:20,"Para empezar, llama la atención","To begin with, it draws attention",curiosity,surprise,mild
+00:05:20,00:05:23,que un sitio tan bonito y tan bien situado,that such a beautiful and well-located place,admiration,happiness,mild
+00:05:23,00:05:25,tenga...,here you go...,reluctance,neutral,mild
+00:05:25,00:05:27,"Gracias, reina.","Thank you, queen.",gratitude,happiness,mild
+00:05:27,00:05:29,"...este mantel, la carta...","...this tablecloth, the menu...",nostalgia,sadness,mild
+00:05:29,00:05:31,Es como una carta urbana de colegio.,It's like an urban school letter.,comparison,neutral,neutral
+00:05:31,00:05:33,Con lo que cuida este tío los detalles.,The way this guy takes care of the details.,admiration,happiness,mild
+00:05:33,00:05:35,Muchas gracias. De nada.,Thank you very much. You're welcome.,gratitude,happiness,mild
+00:05:35,00:05:37,¿Es posible probar alguna cosa de la Hedda East,Is it possible to try something from the Hedda East,curiosity,neutral,mild
+00:05:37,00:05:39,"allí en el otro lado, en la Reina del General?","there on the other side, in the Queen of the General?",curiosity,neutral,mild
+00:05:39,00:05:41,Ahí solo tengo los pinchos.,There I only have the skewers.,resignation,sadness,mild
+00:05:41,00:05:43,"¿Cuál es el guay, la estrella de allí?","Which one is the cool one, the star over there?",curiosity,neutral,mild
+00:05:44,00:05:46,"El típico chipirón, o bien acebollado,","The typical baby squid, either with onions,",anticipation,happiness,mild
+00:05:46,00:05:48,o bien con tinta de calamar...,or else with squid ink...,contemplation,neutral,neutral
+00:05:48,00:05:50,"Vale, pues uno de esos. Venga.","Okay, then one of those. Come on.",readiness,neutral,mild
+00:05:50,00:05:52,Uno de esos para empezar.,One of those to start.,expectation,neutral,neutral
+00:05:52,00:05:54,Y después me voy a tirar al arroz caldoso.,And then I'm going to dive into the soupy rice.,anticipation,happiness,mild
+00:05:54,00:05:56,Venga. Y después a la lubina de la plancha.,Come on. And then to the grilled sea bass.,anticipation,happiness,mild
+00:05:56,00:05:58,"Vale, de acuerdo.","Okay, agreed.",acceptance,neutral,neutral
+00:05:58,00:06:00,Con crema de ajo y patata confitada. Vale.,With garlic cream and confit potato. Okay.,acceptance,neutral,neutral
+00:06:00,00:06:02,¿Vale? De acuerdo.,Okay? Agreed.,acceptance,neutral,neutral
+00:06:02,00:06:04,"Muy bien, de maravilla.","Very well, wonderful.",contentment,happiness,mild
+00:06:04,00:06:06,Y de postre me voy a tirar a la sopa de fresas.,And for dessert I'm going to dive into the strawberry soup.,enthusiasm,happiness,moderate
+00:06:06,00:06:08,"Vale, de acuerdo. Sí que tiene buena pinta.","Okay, agreed. It does look good.",agreement,happiness,mild
+00:06:08,00:06:10,Muchas gracias.,Thank you very much.,gratitude,happiness,mild
+00:06:14,00:06:16,"A ver, estrella, quiero para uno.","Let's see, star, I want for one.",desire,happiness,mild
+00:06:16,00:06:18,Una de arroz y luego una de lubina.,One order of rice and then one of sea bass.,expectation,neutral,neutral
+00:06:18,00:06:20,"Y voy a por un pincho a la reina, que me ha pedido un pincho.","And I'm going to get a snack for the queen, who has asked me for a snack.",obligation,neutral,neutral
+00:06:20,00:06:22,¿Vale? Vale.,Okay? Okay.,agreement,neutral,neutral
+00:06:22,00:06:24,Vale.,Okay.,acceptance,neutral,neutral
+00:06:26,00:06:28,Aprovecho.,Enjoy your meal.,courtesy,happiness,mild
+00:06:28,00:06:30,"Este es el pinchito de chipirón acebollado, ¿verdad?","This is the skewer of baby squid with onions, right?",curiosity,neutral,mild
+00:06:30,00:06:32,Sí. Muy bien.,Yes. Very well.,satisfaction,happiness,mild
+00:06:36,00:06:38,Joder.,Fuck.,frustration,anger,mild
+00:06:38,00:06:40,Con tan buena pinta...,With such a good look...,admiration,happiness,mild
+00:06:40,00:06:42,No me lo puedo creer.,I can't believe it.,astonishment,surprise,intense
+00:06:43,00:06:45,No tiene sido goma.,It hasn't been rubber.,confusion,neutral,neutral
+00:06:45,00:06:47,El pan está seco y duro.,The bread is dry and hard.,disappointment,sadness,mild
+00:06:47,00:06:49,Y el chipirón es de goma.,And the squid is made of rubber.,amusement,happiness,mild
+00:06:51,00:06:53,¿Te ha gustado o no? No.,Did you like it or not? No.,disappointment,sadness,mild
+00:06:53,00:06:55,¿No te ha gustado?,Didn't you like it?,doubt,surprise,mild
+00:06:55,00:06:57,El pan está duro y el chipirón está...,The bread is hard and the squid is...,disappointment,sadness,mild
+00:06:57,00:06:59,"Oye, lo siento, que no te había gustado.","Hey, I'm sorry that you didn't like it.",remorse,sadness,mild
+00:07:02,00:07:04,No sabe a nada.,It doesn't taste like anything.,disappointment,sadness,mild
+00:07:04,00:07:06,Es como una sopa mala con mucho arroz.,It's like a bad soup with a lot of rice.,disappointment,disgust,mild
+00:07:06,00:07:08,Entonces le llaman arroz caldoso.,So they call it soupy rice.,curiosity,neutral,mild
+00:07:08,00:07:10,Joder.,Fuck.,frustration,anger,mild
+00:07:10,00:07:12,Es que está muy soso.,It's just very bland.,disappointment,sadness,mild
+00:07:12,00:07:14,¿Quieres que te traiga otra cosa de la carta?,Do you want me to bring you something else from the menu?,consideration,neutral,neutral
+00:07:14,00:07:16,"No, tráeme la lubina, por favor. ¿Seguro?","No, bring me the sea bass, please. Are you sure?",doubt,surprise,mild
+00:07:16,00:07:18,"Sí, ya tiemblo.","Yes, I'm already trembling.",anxiety,fear,mild
+00:07:18,00:07:20,"Que no le gusta el arroz, me ha dicho que está soso.","He doesn't like rice, he told me it's bland.",disappointment,disgust,mild
+00:07:20,00:07:22,¿Está qué?,Is it what?,confusion,surprise,mild
+00:07:22,00:07:24,Que está soso.,That it's bland.,disappointment,sadness,mild
+00:07:24,00:07:26,"Pues me lo como yo otra, ¿eh?","Well, I'll eat another one myself, huh?",impatience,anger,mild
+00:07:26,00:07:28,"Mira, ya tengo.","Look, I already have it.",satisfaction,happiness,mild
+00:07:28,00:07:30,Tengo más miedo que el día de Halloween.,I'm more scared than on Halloween.,dread,fear,intense
+00:07:34,00:07:36,"Pues sí, está un poco soso, hay que reconocer.","Well yes, it's a bit bland, you have to admit.",disappointment,sadness,mild
+00:07:37,00:07:39,Pues la próxima vez le ponemos un chorrito...,"Well, next time we'll add a little splash...",suggestion,neutral,mild
+00:07:39,00:07:41,De aceite de oliva.,Of olive oil.,neutrality,neutral,neutral
+00:07:41,00:07:43,De aceite de oliva.,Of olive oil.,neutrality,neutral,neutral
+00:07:43,00:07:45,"Ya sabes, cari, con aceite todo entra mejor.","You know, honey, with oil everything goes in better.",playfulness,happiness,mild
+00:07:47,00:07:49,"Un sitio tan bonito, tan chulo, la decoración está muy bien.","Such a beautiful place, so cool, the decoration is very nice.",admiration,happiness,moderate
+00:07:51,00:07:53,Pero sin embargo se come de pena.,"But nevertheless, the food is terribly bad.",disappointment,sadness,moderate
+00:07:55,00:07:57,"Así que este tío va a cuestionar todo lo que salga de la cocina, ¿no?","So this guy is going to question everything that comes out of the kitchen, right?",skepticism,anger,mild
+00:08:01,00:08:03,Y la crema de ajo tendrá mucho ajo también.,And the garlic cream will have a lot of garlic too.,expectation,neutral,mild
+00:08:06,00:08:08,A ver si te gusta.,Let's see if you like it.,anticipation,surprise,mild
+00:08:08,00:08:10,"La lubinita, ¿verdad?","The little sea bass, right?",curiosity,neutral,mild
+00:08:10,00:08:12,"Muy bien, joder.","Very good, damn it.",satisfaction,happiness,moderate
+00:08:12,00:08:14,"Es de ajo, sí, ¿eh?","It's made of garlic, yes, huh?",curiosity,neutral,mild
+00:08:14,00:08:16,Joder.,Fuck.,frustration,anger,mild
+00:08:16,00:08:18,"La lubina está pasada, de cocción.",The sea bass is overcooked.,disappointment,sadness,mild
+00:08:18,00:08:20,¿Qué tal? ¿Se deja comer o no se deja comer?,How are you? Does it let itself be eaten or not?,curiosity,neutral,mild
+00:08:20,00:08:22,"Sí, hombre, dejarse sí, porque está muerta.","Yes, man, let go, yes, because she is dead.",resignation,sadness,moderate
+00:08:22,00:08:24,Pero mejor...,But better...,hesitation,neutral,mild
+00:08:24,00:08:26,"Mejor bájatelo, por favor.","You'd better download it, please.",request,neutral,mild
+00:08:26,00:08:28,"Pruébatelo, Cristina, por favor.","Try it on, Cristina, please.",request,neutral,mild
+00:08:28,00:08:30,"Sí, ¿me lo llevo?","Yes, should I take it?",uncertainty,neutral,mild
+00:08:30,00:08:32,"Sí, llévatelo, muchas gracias.","Yes, take it, thank you very much.",gratitude,happiness,mild
+00:08:32,00:08:34,¿Te traigo el postre?,Shall I bring you dessert?,consideration,neutral,neutral
+00:08:35,00:08:37,"A ver, Estrella, que tampoco le ha gustado la lubina.","Let's see, Estrella, she didn't like the sea bass either.",disappointment,sadness,mild
+00:08:37,00:08:39,¿Qué novedad?,What's new?,curiosity,neutral,neutral
+00:08:39,00:08:41,"A ver, dame la sopa de fresas, por fa.","Let's see, give me the strawberry soup, please.",request,neutral,neutral
+00:08:44,00:08:46,"Ah, bien.","Ah, good.",acceptance,neutral,mild
+00:08:46,00:08:48,Si puedes meter la cuchara así que se te salga.,If you can put the spoon in so that it comes out.,curiosity,neutral,neutral
+00:08:50,00:08:52,No sabe a nada.,It doesn't taste like anything.,disappointment,sadness,mild
+00:08:52,00:08:54,No sabe a nada.,It doesn't taste like anything.,disappointment,sadness,mild
+00:08:54,00:08:56,¿Álex?,Alex?,curiosity,neutral,neutral
+00:08:56,00:08:58,Hola.,Hello.,greeting,neutral,neutral
+00:08:58,00:09:00,Buenas.,Hello.,calm,neutral,neutral
+00:09:00,00:09:02,¿Te estás comiendo mi arroz?,Are you eating my rice?,suspicion,anger,mild
+00:09:02,00:09:04,¿Qué compones tienes?,What do you have composed?,curiosity,neutral,mild
+00:09:04,00:09:06,"Porque para comerse eso hay que estar bien armado, ¿eh?","Because to eat that you have to be well prepared, huh?",apprehension,fear,mild
+00:09:06,00:09:08,"A tela, ¿eh?","The screen, huh?",curiosity,neutral,mild
+00:09:08,00:09:10,"Cuéntame, ¿quién manda aquí?","Tell me, who is in charge here?",curiosity,neutral,mild
+00:09:10,00:09:12,Pues ahora mismo nadie.,"Well, right now no one.",resignation,sadness,mild
+00:09:12,00:09:14,"Ah, bien, tiene que mandar a una cocina.","Ah, fine, he has to send to a kitchen.",acceptance,neutral,neutral
+00:09:14,00:09:16,"Es decir, las cosas no andan solas.","That is to say, things don't happen on their own.",resignation,neutral,mild
+00:09:16,00:09:18,"Sí, pero el que manda no está, está de baja.","Yes, but the one in charge isn't here, he's on leave.",resignation,sadness,mild
+00:09:18,00:09:20,¿Quién ha hecho la comida que me he comido yo?,Who made the food that I ate?,curiosity,neutral,mild
+00:09:20,00:09:22,Estrella.,Star.,neutrality,neutral,neutral
+00:09:22,00:09:24,"Hola, yo soy Alberto.","Hello, I am Alberto.",neutrality,neutral,neutral
+00:09:24,00:09:26,¿Tú eres Estrella?,Are you Estrella?,curiosity,neutral,mild
+00:09:26,00:09:28,¿Es quien ha hecho toda la comida?,Is it who has made all the food?,curiosity,neutral,mild
+00:09:28,00:09:30,"Sí, lo he hecho yo. ¿Cuál es el problema?","Yes, I did it. What's the problem?",defensiveness,anger,moderate
+00:09:30,00:09:32,La comida era una auténtica basura.,The food was absolute garbage.,contempt,disgust,intense
+00:09:32.073991,00:09:34.073991,"¡Hombre, yo no he utilizado...","Man, I haven't used...",defensiveness,fear,mild
+00:09:34.153991,00:09:36.153991,"Yo no he utilizado, se termina, pero vamos.","I haven't used it, it's running out, but let's go.",resignation,sadness,mild
+00:09:36.233991,00:09:38.673991,"Si a ti te gusta, pues nada, pues lo utilizamos.","If you like it, then fine, we'll use it.",acceptance,neutral,mild
+00:09:38.753991,00:09:40.753991,"Bueno, pues te pones aquí y lo haces.","Well, then you stand here and do it.",impatience,anger,mild
+00:09:40.833991,00:09:42.833991,"No, yo no me voy a ponerme...","No, I'm not going to put it on...",resistance,anger,mild
+00:09:42.913991,00:09:45.833991,"Lo que quiero es ayudarte a hacerlo bien, no hacerlo mal.","What I want is to help you do it right, not do it wrong.",support,happiness,mild
+00:09:45.913991,00:09:48.833991,"Vamos a ver, ¿cómo pretendes... cómo pretendes decir...","Let's see, how do you intend... how do you intend to say...",impatience,anger,mild
+00:09:48.913991,00:09:52.073991,"Cuando me has dado un chipirón duro, un arroz de pena,","When you gave me a tough squid, a pitiful rice,",disappointment,sadness,moderate
+00:09:52.153991,00:09:53.632991,"una lumina pasada,","a fleeting light,",nostalgia,sadness,mild
+00:09:53.712991,00:09:56.233991,ni siquiera te ha molestado en alinearla en salada...,you didn't even bother to align it in the salad...,disappointment,sadness,moderate
+00:09:56.313991,00:09:57.833991,¿Te puedes mover un poquito?,Can you move a little bit?,politeness,neutral,neutral
+00:09:57.913991,00:09:59.913991,"Estoy hablando contigo, ¿me puedes escuchar?","I'm talking to you, can you hear me?",uncertainty,neutral,mild
+00:09:59.913991,00:10:02.913991,"No, no me sale. ¿Y qué es lo que te sale, Estrella?","No, I can't do it. And what can you do, Estrella?",frustration,sadness,moderate
+00:10:02.993991,00:10:04.992991,Esto no lo voy a aguantar.,I am not going to put up with this.,frustration,anger,moderate
+00:10:06.712991,00:10:08.313991,"¿Me haces caso, por favor?","Will you pay attention to me, please?",longing,sadness,mild
+00:10:08.393991,00:10:10.393991,"Oye, estoy trabajando, ¿qué quieres que haga?","Hey, I'm working, what do you want me to do?",impatience,anger,mild
+00:10:10.473991,00:10:12.473991,"Si me quedo aquí parada, la gente tiene que comer.","If I stay standing here, people have to eat.",obligation,neutral,neutral
+00:10:12.553991,00:10:15.073991,La gente que está ahí arriba tiene que comer esa mierda.,The people up there have to eat that shit.,contempt,disgust,moderate
+00:10:15.153991,00:10:17.153991,¿Qué gente? ¿Qué gente? Si no hay ni Dios.,What people? What people? There's not even a soul here.,frustration,anger,moderate
+00:10:19.753991,00:10:21.872991,"Armand, si la persona que está cocinando","Armand, if the person who is cooking",curiosity,neutral,neutral
+00:10:21.953991,00:10:23.473991,"no está dispuesta a escucharme,","she is not willing to listen to me,",rejection,sadness,moderate
+00:10:23.553991,00:10:26.073991,"y lo único que se le ocurre es mandarme a tomar por culo,","and the only thing he can think of is to tell me to fuck off,",resentment,anger,moderate
+00:10:26.153991,00:10:28.553991,pues me parece que te voy a dar un chipirón duro.,"Well, it seems to me that I'm going to give you a tough squid.",teasing,anger,mild
+00:10:28.593991,00:10:30.073991,¿Mandarme a tomar por culo?,Send me to hell?,offense,anger,moderate
+00:10:30.153991,00:10:33.153991,"Me parece que tenemos un problema, y es de los gordos, ¿o no?","It seems to me that we have a problem, and it's a big one, isn't it?",apprehension,fear,moderate
+00:10:33.233991,00:10:36.233991,"Aquí el cocinero no está. No lo sé yo, acabo de llegar.","The cook is not here. I don't know, I just arrived.",uncertainty,neutral,neutral
+00:10:36.312991,00:10:38.312991,"¿Qué coño me estás diciendo, tío?","What the hell are you telling me, dude?",irritation,anger,moderate
+00:10:38.393991,00:10:41.393991,"Yo no soy cocinera, soy ayudante de cocina.","I am not a cook, I am a kitchen assistant.",assertiveness,neutral,moderate
+00:10:41.473991,00:10:42.992991,¿Qué más quieres que te diga?,What else do you want me to say?,frustration,anger,moderate
+00:10:43.073991,00:10:44.873991,"¿Y cuando está el cocinero, qué haces?","And when the cook is there, what do you do?",curiosity,neutral,mild
+00:10:44.952991,00:10:45.952991,Normalmente limpio.,I usually clean.,routine,neutral,neutral
+00:10:46.032991,00:10:48.032991,Lo de limpiarme tampoco se te va muy bien.,Cleaning me is not something you do very well either.,criticism,anger,mild
+00:10:49.753991,00:10:51.753991,"Vamos a ver, ¿podemos quitar esto de aquí","Let's see, can we remove this from here",impatience,anger,mild
+00:10:51.833991,00:10:54.352991,"y echamos una ojada a lo que tenéis en la cocina, por favor?","and can we take a look at what you have in the kitchen, please?",curiosity,neutral,mild
+00:10:54.433991,00:10:56.433991,Esto tendría que estar en un almacén,This should be in a warehouse,disapproval,disgust,mild
+00:10:56.433991,00:10:58.433991,por cosas de las cámaras.,because of things related to the cameras.,resignation,neutral,neutral
+00:10:58.513991,00:11:00.513991,"Esto es el pack, ¿no?","This is the pack, right?",curiosity,neutral,mild
+00:11:00.592991,00:11:03.592991,¿A ti te parece que esto es una manera de almacenar productos?,Do you think this is a way to store products?,disapproval,disgust,moderate
+00:11:03.672991,00:11:05.672991,¿De verdad? ¿A ti te parece que esto es manera,Really? Do you think this is the way,irritation,anger,moderate
+00:11:05.753991,00:11:09.753991,de tratar un espacio donde metes cosas que la gente se mete...,about dealing with a space where you put things that people put into themselves...,curiosity,neutral,mild
+00:11:13.473991,00:11:15.473991,por la boca?,through the mouth?,curiosity,neutral,mild
+00:11:15.553991,00:11:17.553991,¿Tú te metes por la boca con cualquier cosa?,Do you put anything in your mouth?,judgment,disgust,moderate
+00:11:19.113991,00:11:22.113991,"En mi pueblo, la gente que tiene un negocio, lo vigila.","In my town, people who have a business watch over it.",vigilance,neutral,neutral
+00:11:22.193991,00:11:24.193991,"Para mí, esto no es normal.","For me, this is not normal.",unease,surprise,mild
+00:11:24.272991,00:11:26.272991,¿Tú crees que se puede tener así las cosas?,Do you think things can be like this?,doubt,surprise,mild
+00:11:26.272991,00:11:28.272991,Esto es la base del arroz que te he comido yo.,This is the base of the rice that I have eaten from you.,reminiscence,neutral,neutral
+00:11:28.352991,00:11:30.352991,Con el bacalao ahí ya recocido.,With the cod already overcooked there.,disappointment,disgust,moderate
+00:11:31.632991,00:11:33.632991,"Como tú decías, tenemos un problema grave.","As you said, we have a serious problem.",concern,fear,moderate
+00:11:33.712991,00:11:35.712991,Esto es una porquería.,This is garbage.,contempt,disgust,intense
+00:11:35.793991,00:11:37.793991,Y esto así no puede ser.,And this can't be like this.,frustration,anger,moderate
+00:11:43.513991,00:11:45.513991,Ay...,Ay...,resignation,sadness,mild
+00:11:45.593991,00:11:47.593991,"Al final me haré su amiga, ya verás.","In the end I'll become her friend, you'll see.",hope,happiness,mild
+00:11:47.673991,00:11:49.673991,"¡Ja, ja, ja!","Ha, ha, ha!",amusement,happiness,moderate
+00:11:49.752991,00:11:51.752991,No creo que Chico te haya sido objetivo.,I don't think Chico has been objective with you.,skepticism,surprise,mild
+00:11:51.832991,00:11:54.632991,"¿Me das el arroz, por favor, que voy a seguir comiendo?","Can you give me the rice, please, I'm going to keep eating?",politeness,neutral,mild
+00:11:54.673991,00:11:58.673991,Chico te me ha dado la impresión de ser una persona muy exigente.,"Boy, you have given me the impression of being a very demanding person.",judgment,neutral,mild
+00:12:00.752991,00:12:04.192991,"Sabe lo que hace y sabe a dónde va y dónde duele, ¿no?","He knows what he's doing and he knows where he's going and where it hurts, right?",awareness,neutral,mild
+00:12:06.272991,00:12:08.272991,Creo que nos ha ido justo con el trato.,I think we barely made it with the deal.,relief,happiness,mild
+00:12:08.352991,00:12:10.352991,Y con la colaboración.,And with the collaboration.,acknowledgment,neutral,neutral
+00:12:10.433991,00:12:12.433991,"Yo confío en Chico,","I trust Chico,",trust,happiness,mild
+00:12:12.513991,00:12:15.513991,"porque, si no, no hubiese llamado al programa para hacerlo.","because, otherwise, I wouldn't have called the program to do it.",justification,neutral,neutral
+00:12:18.233991,00:12:21.233991,"Como tú decías, Alex, es cierto que tenéis un problema en la cocina.","As you were saying, Alex, it's true that you have a problem in the kitchen.",acknowledgment,neutral,neutral
+00:12:21.313991,00:12:23.313991,Y nosotros los pequeños.,"And we, the little ones.",identification,neutral,neutral
+00:12:23.352991,00:12:25.352991,Me dais un servicio de comidas.,You give me a food service.,statement,neutral,neutral
+00:12:25.433991,00:12:27.433991,¿Vale? Voy para adentro.,Okay? I'm going inside.,readiness,neutral,neutral
+00:12:28.352991,00:12:30.352991,Chico te vuelve a la cocina,"Chico, go back to the kitchen",command,neutral,neutral
+00:12:30.433991,00:12:33.433991,para observar al detalle el trabajo de Estrella durante un servicio.,to observe in detail Estrella's work during a service.,curiosity,neutral,mild
+00:12:33.513991,00:12:37.112991,Una visita que no agrada particularmente a la cocinera.,A visit that does not particularly please the cook.,displeasure,disgust,mild
+00:12:37.192991,00:12:39.192991,Buenas tardes.,Good afternoon.,politeness,neutral,neutral
+00:12:39.272991,00:12:41.272991,Hola.,Hello.,neutrality,neutral,neutral
+00:12:42.992991,00:12:44.992991,¿Las salsas las tienes todas en el baño?,Do you have all the sauces in the bathroom?,confusion,surprise,mild
+00:12:45.073991,00:12:47.073991,Sí.,Yes.,acceptance,neutral,neutral
+00:12:47.153991,00:12:50.153991,"¿Y cómo hacerlas, levantas por la mañana o cómo haces?","And how do you do them, do you get up in the morning or how do you do it?",curiosity,neutral,mild
+00:12:50.233991,00:12:52.233991,"¿Qué? Por ejemplo, está aquí.","What? For example, it's here.",confusion,surprise,mild
+00:12:52.233991,00:12:55.233991,"La coges, la haces, y una vez que la tienes hecha, ¿qué haces con ella?","You take it, you make it, and once you have it done, what do you do with it?",curiosity,neutral,mild
+00:12:55.313991,00:12:57.313991,Servirlas.,Serve them.,duty,neutral,neutral
+00:12:57.393991,00:13:00.393991,"¿Y cuando se acabe el servicio, qué haces con ello?","And when the service is over, what do you do with it?",curiosity,neutral,mild
+00:13:00.472991,00:13:02.472991,Pues tirarlo.,"Well, throw it away.",resignation,neutral,neutral
+00:13:04.272991,00:13:07.272991,¿Lo tiras y luego lo haces nuevo cada día?,Do you throw it away and then make it new every day?,curiosity,neutral,mild
+00:13:07.352991,00:13:09.352991,Claro.,Of course.,agreement,neutral,neutral
+00:13:09.433991,00:13:11.433991,"Las tiras, ¿no? Sí.","You throw them away, right? Yes.",resignation,neutral,neutral
+00:13:11.513991,00:13:14.513991,"Me cuesta quererlo, pero bueno, si tú lo dices.","It's hard for me to love him, but well, if you say so.",reluctance,sadness,moderate
+00:13:14.593991,00:13:17.593991,¿Y la plancha la arrastras o la limpias o algo?,And do you drag the iron or clean it or something?,curiosity,neutral,mild
+00:13:17.673991,00:13:20.673991,"Sí, la limpio. ¿Está sucia, la plancha?","Yes, I clean it. Is the iron dirty?",curiosity,neutral,neutral
+00:13:20.673991,00:13:22.673991,No sé. Dímelo tú.,I don't know. You tell me.,uncertainty,neutral,mild
+00:13:22.752991,00:13:25.752991,"Es que, hombre, por Dios, tampoco te pases.","Come on, man, for God's sake, don't go too far either.",exasperation,anger,moderate
+00:13:28.192991,00:13:30.192991,"Hola, chicos.","Hello, guys.",greeting,neutral,neutral
+00:13:30.272991,00:13:32.272991,Buenas.,Hello.,politeness,neutral,neutral
+00:13:32.352991,00:13:34.352991,"A ver, chicos.","Let's see, guys.",attention,neutral,neutral
+00:13:34.433991,00:13:36.433991,"¿Y para beber, chicos?","And to drink, guys?",curiosity,neutral,neutral
+00:13:36.513991,00:13:38.513991,Agua.,Water.,neutrality,neutral,neutral
+00:13:38.593991,00:13:40.593991,Gracias.,Thank you.,gratitude,happiness,mild
+00:13:40.673991,00:13:42.673991,"Para dos, dos menú express.","For two, two express menus.",request,neutral,neutral
+00:13:42.752991,00:13:44.752991,Hamburguesa y ensalada.,Hamburger and salad.,neutrality,neutral,neutral
+00:13:44.832991,00:13:46.832991,Vale.,Okay.,acceptance,neutral,neutral
+00:13:46.912991,00:13:48.912991,"¿El arroz, chicos?","The rice, guys?",curiosity,neutral,neutral
+00:13:49.872991,00:13:52.872991,"Me extraña que pongas el pescado y la carne así,","It surprises me that you put the fish and the meat like that,",bewilderment,surprise,mild
+00:13:52.953991,00:13:55.953991,que toda la grasa del pescado viene...,that all the fat from the fish comes...,curiosity,neutral,mild
+00:13:56.032991,00:13:59.032991,"y te bañan las hamburguesas, ¿sabes?","and they bathe you in hamburgers, you know?",confusion,surprise,mild
+00:13:59.113991,00:14:02.113991,"Y al final, pues el resultado no es bueno.","And in the end, well, the result is not good.",disappointment,sadness,moderate
+00:14:02.192991,00:14:04.192991,"Ay, mi madre.","Oh, my mother.",alarm,fear,moderate
+00:14:04.273991,00:14:06.273991,"Qué paciencia, ¿eh?","What patience, huh?",resignation,neutral,mild
+00:14:06.352991,00:14:08.352991,"Hombre, paciencia tampoco tienes mucha,","Man, you don't have much patience either,",criticism,anger,mild
+00:14:08.432991,00:14:10.432991,porque entonces harías el arroz al momento.,because then you would make the rice on the spot.,practicality,neutral,neutral
+00:14:10.513991,00:14:12.513991,"Si tuvieses paciencia, lo harías bien.","If you had patience, you would do it well.",frustration,anger,mild
+00:14:12.592991,00:14:15.592991,Tengo que tomar un balión cuando llegue a mi casa.,I have to take a pill when I get home.,resignation,neutral,neutral
+00:14:15.673991,00:14:18.673991,La tensión va en aumento en la cocina.,The tension is rising in the kitchen.,anxiety,fear,moderate
+00:14:18.752991,00:14:20.752991,"Y mientras tanto, Álex y Armán...","And meanwhile, Álex and Armán...",anticipation,neutral,mild
+00:14:20.833991,00:14:24.833991,parecen completamente ajenos a su responsabilidad en el restaurante.,they seem completely oblivious to their responsibility in the restaurant.,frustration,anger,moderate
+00:14:24.912991,00:14:26.912991,¿No vamos a ir a la cocina?,Aren't we going to the kitchen?,uncertainty,surprise,mild
+00:14:26.993991,00:14:28.993991,"Ah, no sé, ¿dónde tengo que ir ahora?","Ah, I don't know, where do I have to go now?",confusion,fear,moderate
+00:14:31.553991,00:14:33.553991,Quiero preguntarte una cosa.,I want to ask you something.,curiosity,neutral,mild
+00:14:33.632991,00:14:35.632991,"Cuando estáis dando tu servicio, como ahora,","When you are giving your service, like now,",expectation,neutral,neutral
+00:14:35.713991,00:14:37.713991,¿vosotros qué es lo que hacéis?,What is it that you all do?,curiosity,neutral,mild
+00:14:37.793991,00:14:39.793991,¿A qué te dedicáis? ¿A qué se dedicais?,What do you do? What do you do?,curiosity,neutral,neutral
+00:14:39.872991,00:14:41.872991,Aquí no estamos. ¿Aquí no estáis?,We are not here. Are you not here?,confusion,surprise,mild
+00:14:41.953991,00:14:43.953991,Nadie está vigilando...,No one is watching...,suspicion,fear,mild
+00:14:44.032991,00:14:46.032991,Confiamos en que nos lo hacen bien y...,We trust that they do it well for us and...,trust,happiness,mild
+00:14:46.113991,00:14:48.113991,"Y ya estáis, y punto.","And that's it, period.",finality,anger,moderate
+00:14:48.113991,00:14:50.113991,"Muy buena idea. Sí, muy buena.","Very good idea. Yes, very good.",approval,happiness,mild
+00:14:50.192991,00:14:52.192991,Somos conscientes de ello.,We are aware of it.,awareness,neutral,neutral
+00:14:52.273991,00:14:54.273991,La pasta fría.,The pasta is cold.,disappointment,sadness,mild
+00:14:54.352991,00:14:57.352991,"Si quieres, te llevo el plato, te traigo otro y...","If you want, I'll take your plate, bring you another one and...",helpfulness,happiness,mild
+00:14:57.432991,00:14:59.432991,"Sí, por favor.","Yes, please.",politeness,neutral,neutral
+00:14:59.513991,00:15:01.513991,"Y ya lo siento, ¿vale?","And I'm sorry already, okay?",remorse,sadness,mild
+00:15:04.073991,00:15:08.073991,He visto un plato de hamburguesa que venía a más de la mitad.,I saw a plate of hamburger that was more than half eaten.,curiosity,surprise,mild
+00:15:08.152991,00:15:10.152991,He visto una pasta que venía a más de la mitad.,I saw a pasta that was more than half gone.,disappointment,sadness,mild
+00:15:10.233991,00:15:12.233991,"Y digo, joder, claro, aquí nadie...","And I say, damn, of course, here nobody...",frustration,anger,moderate
+00:15:12.312991,00:15:14.312991,¿Por qué se ha tirado para atrás? Está algo tan sencillo.,Why did he back out? It's something so simple.,frustration,anger,moderate
+00:15:14.393991,00:15:16.393991,"Mira, mira.","Look, look.",alertness,surprise,mild
+00:15:18.192991,00:15:20.192991,"A ver, Estrella, cuando llega un plato lleno de comida,","Let's see, Estrella, when a plate full of food arrives,",expectation,neutral,mild
+00:15:20.273991,00:15:22.273991,"sea espagueti, sea lo que sea,","be it spaghetti, be it whatever,",indifference,neutral,neutral
+00:15:22.352991,00:15:24.352991,"se pregunta al camarero, ¿le preguntáis?","one asks the waiter, do you ask him?",curiosity,neutral,mild
+00:15:24.432991,00:15:26.432991,"¿Qué ha pasado, si está mal, si está bien?","What has happened, if it's bad, if it's good?",confusion,surprise,moderate
+00:15:26.513991,00:15:29.513991,¿No te preocupa lo que la gente piensa de la comida que haces?,Doesn't it worry you what people think of the food you make?,insecurity,fear,moderate
+00:15:29.592991,00:15:31.592991,¿Y el camarero ha dicho algo?,And did the waiter say anything?,curiosity,neutral,mild
+00:15:31.673991,00:15:33.673991,"Estamos preguntando al profesor. A mí no, a mí no.","We are asking the teacher. Not me, not me.",exclusion,sadness,mild
+00:15:33.752991,00:15:36.752991,"A ver, que igual tú no ves, porque veo que va directo a la basura.","Let's see, maybe you don't see it, because I see it's going straight to the trash.",frustration,anger,moderate
+00:15:36.833991,00:15:39.833991,Tampoco igual lo ves. Pero te comentan por qué se deja.,You might not see it the same way. But they tell you why it's left behind.,resignation,sadness,mild
+00:15:43.073991,00:15:45.073991,Madre mía.,Oh my goodness.,astonishment,surprise,mild
+00:15:45.152991,00:15:47.152991,"A ver, Estrella... ¿La pasta cómo la haces?","Let's see, Estrella... How do you make the pasta?",curiosity,neutral,mild
+00:15:47.273991,00:15:50.273991,¿La haces recién hecha o la calientas ahí en el micro y listo?,Do you make it fresh or just heat it up in the microwave and that's it?,curiosity,neutral,mild
+00:15:55.352991,00:15:57.352991,"Estrella, te están preguntando.","Estrella, they're asking you.",expectation,neutral,neutral
+00:15:57.432991,00:15:59.432991,"Me estáis poniendo al límite, ¿eh?","You are pushing me to the limit, huh?",frustration,anger,moderate
+00:15:59.513991,00:16:01.513991,"¿Por qué no llamas a Alex, por favor?","Why don't you call Alex, please?",request,neutral,neutral
+00:16:01.592991,00:16:03.592991,Sí. Gracias.,Yes. Thank you.,gratitude,happiness,mild
+00:16:06.673991,00:16:08.673991,Vamos.,Let's go.,readiness,neutral,neutral
+00:16:08.752991,00:16:10.752991,"No, me quiero hablar, Chicote, contigo.","No, I want to talk, Chicote, with you.",reluctance,sadness,mild
+00:16:10.833991,00:16:12.833991,La actitud de dueños y empleados,The attitude of owners and employees,judgment,neutral,neutral
+00:16:12.912991,00:16:15.912991,obliga al chef Chicote a convocar una reunión de urgencia.,forces chef Chicote to call an emergency meeting.,urgency,fear,moderate
+00:16:16.312991,00:16:18.312991,"Está que Alex ya, ¿vale?","That's enough of Alex already, okay?",impatience,anger,mild
+00:16:18.393991,00:16:20.393991,"Ah, Alex. Dime.","Ah, Alex. Tell me.",curiosity,neutral,neutral
+00:16:20.472991,00:16:22.472991,Estaba hablando con Armand.,I was talking to Armand.,calm,neutral,neutral
+00:16:22.553991,00:16:25.553991,Me gustaría saber de qué te encargas durante un servicio.,I would like to know what you are responsible for during a service.,curiosity,neutral,mild
+00:16:25.632991,00:16:27.632991,Yo no trabajo aquí.,I don't work here.,detachment,neutral,neutral
+00:16:27.713991,00:16:30.713991,"Tú no trabajas aquí, es decir, que no te encargas de nada.","You don't work here, that is, you are not in charge of anything.",dismissal,disgust,moderate
+00:16:30.793991,00:16:32.793991,"Sí, me encargo de gestionar externamente.","Yes, I am in charge of managing externally.",confidence,neutral,mild
+00:16:32.872991,00:16:35.872991,"Entonces, durante un servicio yo no cumplo un rol.","So, during a service I do not fulfill a role.",uncertainty,sadness,mild
+00:16:35.953991,00:16:37.953991,"Yo soy decorador y no soy cocinero,","I am a decorator and I am not a cook,",assertiveness,neutral,mild
+00:16:38.032991,00:16:40.032991,con lo cual no pinto nada en una cocina.,so I have no place in a kitchen.,exclusion,sadness,mild
+00:16:40.113991,00:16:42.113991,"Si este garito es tuyo,","If this joint is yours,",curiosity,neutral,neutral
+00:16:42.192991,00:16:44.192991,"tú ya no eres solamente el decorador,","you are no longer just the decorator,",acknowledgment,neutral,neutral
+00:16:44.273991,00:16:47.953991,tú ya eres empresario y responsable de lo que ocurre en esta casa.,You are already a businessman and responsible for what happens in this house.,expectation,neutral,neutral
+00:16:48.032991,00:16:50.032991,¿O no?,Or not?,uncertainty,neutral,mild
+00:16:50.113991,00:16:52.113991,"Sí, sí.Sí, ¿no?","Yes, yes. Yes, no?",confusion,surprise,mild
+00:16:52.192991,00:16:55.192991,"Vuelvo a preguntar, ¿qué es lo que tú haces aquí?","I ask again, what are you doing here?",suspicion,fear,moderate
+00:16:55.273991,00:16:58.273991,Es que no me lo cuentan. ¿No sabe lo que has hecho en el último año?,It's just that they don't tell me. Don't you know what you've done in the last year?,frustration,anger,moderate
+00:16:58.352991,00:17:00.352991,"Hostia, tío, estaba a pedo.","Damn, dude, I was drunk.",confession,neutral,mild
+00:17:04.432991,00:17:06.432991,"Así no vamos a ningún sitio, Alex, ¿eh?","This way we're not getting anywhere, Alex, huh?",frustration,anger,moderate
+00:17:06.513991,00:17:08.513991,"Me lo pones superdifícil, tío.","You make it super difficult for me, dude.",frustration,anger,moderate
+00:17:08.592991,00:17:11.592991,Me lo pones muy difícil. Me entran ganas de pirarme a casa.,You make it very difficult for me. I feel like going home.,frustration,sadness,moderate
+00:17:11.713991,00:17:13.713991,"Me entran todas las ganas de pirarme a casa,","I really feel like going home,",weariness,sadness,moderate
+00:17:13.793991,00:17:16.793991,porque no tengo ninguna colaboración por vuestra parte.,because I have no collaboration from your side.,frustration,anger,moderate
+00:17:18.793991,00:17:21.592991,Ha llegado un punto en el que no termino de entender,It has reached a point where I no longer fully understand,confusion,sadness,moderate
+00:17:21.673991,00:17:24.673991,"muy bien qué es lo que está ocurriendo, ¿sabes?","Very well, what is happening, you know?",curiosity,neutral,mild
+00:17:24.752991,00:17:26.752991,Me he quedado yo solo en la cocina,I'm left alone in the kitchen,loneliness,sadness,mild
+00:17:26.833991,00:17:29.833991,"con una mujer que no es que no me hable, sino que encima me insulta.","with a woman who not only doesn't talk to me, but also insults me.",resentment,anger,moderate
+00:17:29.912991,00:17:32.192991,Yo vengo aquí a levantar un negocio.,I come here to start a business.,determination,neutral,moderate
+00:17:32.273991,00:17:35.953991,"Si vosotros queréis, yo empujo.","If you want, I'll push.",willingness,neutral,mild
+00:17:36.032991,00:17:38.032991,Y arribo el hombro.,And the shoulder arrives.,anticipation,surprise,mild
+00:17:38.113991,00:17:40.113991,"Pero yo arribo, no empujo yo solo.","But I arrive, I don't push alone.",assertion,neutral,neutral
+00:17:40.432991,00:17:45.432991,"Y si no, lo dejamos y aquí todos están contentos.","And if not, we leave it and everyone here is happy.",resignation,neutral,mild
+00:17:45.513991,00:17:47.513991,¿Queréis eso?,Do you want that?,curiosity,neutral,neutral
+00:17:47.592991,00:17:49.592991,Creo que estamos aquí sentados por ello.,I think we are sitting here because of it.,resignation,sadness,mild
+00:17:49.673991,00:17:54.673991,"Pues entonces lo que yo reclamo de vosotros es esto, ¿vale?","Well then what I demand from you is this, okay?",assertiveness,anger,mild
+00:17:54.752991,00:17:56.752991,Nos vemos mañana.,See you tomorrow.,expectation,neutral,neutral
+00:17:56.833991,00:17:58.833991,Bien.,Good.,contentment,happiness,mild
+00:18:03.912991,00:18:06.913991,"A pesar de los problemas observados el primer día,","Despite the problems observed on the first day,",resilience,neutral,mild
+00:18:06.992991,00:18:09.992991,Chicote amanece convencido de poder sacar adelante el Opila,Chicote wakes up convinced that he can move Opila forward,confidence,happiness,moderate
+00:18:10.073991,00:18:12.073991,y la reina del Arenal.,and the queen of Arenal.,pride,happiness,mild
+00:18:12.153991,00:18:15.153991,Por eso organiza una reunión con dos experimentados gestores,That's why he organizes a meeting with two experienced managers,determination,neutral,neutral
+00:18:15.232991,00:18:17.232991,que revisarán sus cuentas.,that they will review their accounts.,apprehension,fear,mild
+00:18:17.312991,00:18:20.312991,"Una reunión que arranca con retraso, con mucho retraso.","A meeting that starts late, very late.",frustration,anger,moderate
+00:18:20.393991,00:18:22.393991,Hola. Buenos días.,Hello. Good morning.,politeness,neutral,neutral
+00:18:22.473991,00:18:25.473991,Yo cuando espero a alguien durante dos horas digo tardes.,"When I wait for someone for two hours, I say 'good afternoon'.",impatience,anger,mild
+00:18:25.552991,00:18:27.552991,¿Tú no?,You don't?,doubt,surprise,mild
+00:18:29.273991,00:18:31.273991,"Hola, Armand, ¿qué tal? Bien, aquí estamos.","Hello, Armand, how are you? Fine, here we are.",cordiality,neutral,neutral
+00:18:31.353991,00:18:33.353991,"¿Cómo se ha descansado? Bien, sí.","How did you rest? Well, yes.",contentment,happiness,mild
+00:18:33.432991,00:18:35.432991,"Me imagino, ¿no? Mejor.","I imagine, right? Better.",resignation,neutral,mild
+00:18:35.513991,00:18:37.513991,No sabía.,I didn't know.,confusion,surprise,mild
+00:18:37.593991,00:18:40.593991,"Es muy fácil de saber la hora de entrar, cuando abres.","It is very easy to know the time to enter, when you open.",certainty,neutral,neutral
+00:18:40.672991,00:18:42.672991,Tienes razón.,You are right.,agreement,neutral,neutral
+00:18:42.752991,00:18:46.752991,¿Cuál es la situación financiera o económica real?,What is the real financial or economic situation?,uncertainty,fear,mild
+00:18:46.833991,00:18:48.833991,¿Tenéis una deuda de...?,Do you have a debt of...?,uncertainty,neutral,mild
+00:18:48.913991,00:18:50.913991,600.000 euros.,"600,000 euros.",neutrality,neutral,neutral
+00:18:50.992991,00:18:52.992991,600.000.,"600,000.",neutrality,neutral,neutral
+00:18:53.073991,00:18:56.073991,¿Tenéis algún tipo de préstamo personal?,Do you have any kind of personal loan?,curiosity,neutral,neutral
+00:18:56.153991,00:18:59.153991,"Bueno, la gente que ha hipotecado su vivienda...","Well, the people who have mortgaged their home...",concern,fear,mild
+00:18:59.232991,00:19:02.232991,¿Hay gente que ha hipotecado su vivienda para apoyaros?,Are there people who have mortgaged their homes to support you?,concern,fear,moderate
+00:19:02.312991,00:19:04.312991,"Sí, concretamente.","Yes, specifically.",certainty,neutral,neutral
+00:19:04.147982,00:19:06.707982,"Todavía hay una amiga nuestra, confía en nosotros,","There is still a friend of ours, she trusts us,",trust,happiness,mild
+00:19:06.787982,00:19:11.227982,"le he hipotecado su vivienda, así como familiares de Álex.","I have mortgaged his home, as well as those of Álex's relatives.",remorse,sadness,moderate
+00:19:11.307982,00:19:13.427982,"Con lo cual, si supuestos que esto fuera malo,","Therefore, if we assume that this were bad,",doubt,neutral,mild
+00:19:13.507982,00:19:16.147982,tendrían que responder ellos.,They should be the ones to answer.,expectation,neutral,neutral
+00:19:16.227982,00:19:18.147982,¿Sois conscientes de la responsabilidad?,Are you aware of the responsibility?,concern,fear,moderate
+00:19:20.347982,00:19:23.307982,"Tú me decías ayer que eras el gestor, ¿verdad?","You told me yesterday that you were the manager, right?",curiosity,neutral,mild
+00:19:23.387982,00:19:25.547982,"Vale, entonces te pregunto a ti cómo gestor.","Okay, then I ask you as a manager.",curiosity,neutral,neutral
+00:19:25.627982,00:19:30.026982,Tienes un stock declarado aquí de 22.500 euros en producto.,"You have a declared stock here of 22,500 euros in product.",assertion,neutral,neutral
+00:19:30.106982,00:19:31.907982,"O sea, se compró demasiado.","I mean, too much was bought.",disapproval,disgust,moderate
+00:19:31.987982,00:19:33.427982,Eso es muchísimo.,That's a lot.,astonishment,surprise,moderate
+00:19:33.547982,00:19:35.347982,¿Tienes un presupuesto hecho?,Do you have a budget made?,curiosity,neutral,neutral
+00:19:35.427982,00:19:38.387982,"Sí, yo hice una tabla de... a cinco años.","Yes, I made a table of... for five years.",reflection,neutral,neutral
+00:19:38.467982,00:19:39.827982,Hay que actualizarla.,It needs to be updated.,determination,neutral,mild
+00:19:40.627982,00:19:44.066982,"¿Y lo has hecho? No, por falta de tiempo.","And have you done it? No, for lack of time.",regret,sadness,mild
+00:19:44.147982,00:19:46.707982,Pues no será porque estés muy ocupado aquí.,"Well, it won't be because you're very busy here.",sarcasm,anger,mild
+00:19:46.786982,00:19:48.867982,Lo único que haces es pajarea por todo el restaurante.,The only thing you do is wander around the restaurant.,criticism,anger,moderate
+00:19:50.946982,00:19:55.106982,Ayer flipé con una cosa que me ocurrió en la cocina.,Yesterday I freaked out about something that happened to me in the kitchen.,astonishment,surprise,moderate
+00:19:55.187982,00:19:57.307982,"Estrella me mandó a tomar por culo,","Estrella told me to fuck off,",offense,anger,moderate
+00:19:57.387982,00:20:00.786982,"literalmente, por lo menos tres veces.","literally, at least three times.",resentment,anger,mild
+00:20:00.786982,00:20:02.786982,Os podéis imaginar que no estoy acostumbrado a esto.,You can imagine that I'm not used to this.,unease,fear,mild
+00:20:02.867982,00:20:05.066982,Pero a lo que menos estoy acostumbrado,But what I'm least used to,unease,sadness,mild
+00:20:05.147982,00:20:07.066982,"es a que los dueños del restaurante,","is that the owners of the restaurant,",disappointment,sadness,mild
+00:20:07.147982,00:20:08.786982,"que me han llamado a mí,","who called me,",confusion,surprise,mild
+00:20:08.867982,00:20:13.907982,estén delante y se callen y no digan ni mu.,are there and stay silent and don't say a word.,frustration,anger,moderate
+00:20:16.307982,00:20:18.786982,"Siempre que te digo algo que no te gusta, pones cara de niño bueno.","Whenever I tell you something you don't like, you put on an innocent face.",annoyance,anger,mild
+00:20:21.786982,00:20:23.986982,"¿Qué cojones estamos hablando, tío?","What the hell are we talking about, man?",exasperation,anger,moderate
+00:20:24.066982,00:20:25.867982,"Vamos a ver, tú me has llamado a mí aquí...","Let's see, you called me here...",impatience,anger,mild
+00:20:25.947982,00:20:27.706982,para solucionar un puto restaurante.,to fix a fucking restaurant.,irritation,anger,moderate
+00:20:27.786982,00:20:29.706982,"Creci, ya no tienes cinco años.","Grow up, you're not five years old anymore.",reproach,anger,moderate
+00:20:29.706982,00:20:32.786982,Ya no vale. Tienes una mierda encima como un avión.,It's not worth it anymore. You have crap on you like a plane.,contempt,disgust,intense
+00:20:32.867982,00:20:36.187982,"Estás tú, con tu pareja, con familia, con amigos,","You are there, with your partner, with family, with friends,",reflection,neutral,neutral
+00:20:36.267982,00:20:39.267982,"metido en un hoyo, en un hoyo de un montón de pasta,","stuck in a hole, in a hole of a lot of money,",desperation,sadness,moderate
+00:20:39.346982,00:20:42.267982,que a todos les hace un montón de falta.,that everyone really needs.,urgency,fear,moderate
+00:20:42.346982,00:20:44.666982,Despierta de una puta vez.,Wake the fuck up already.,impatience,anger,intense
+00:20:44.746982,00:20:48.066982,La actitud es tengo un restaurante,The attitude is I have a restaurant,pride,happiness,mild
+00:20:48.147982,00:20:50.386982,y por mis cojones que esto lo saco adelante.,and by my balls I will get this done.,determination,anger,intense
+00:20:50.467982,00:20:52.267982,Eso es una actitud positiva.,That is a positive attitude.,approval,happiness,mild
+00:20:52.346982,00:20:55.786982,Lo otro es una actitud de una niña de dos años.,The other thing is the attitude of a two-year-old girl.,dismissiveness,disgust,mild
+00:20:55.867982,00:20:56.947982,Eso es.,That's it.,certainty,neutral,neutral
+00:20:57.026982,00:20:58.666982,Ya veo que tardas un poquito en procesar.,I see that you take a little while to process.,impatience,anger,mild
+00:20:58.706982,00:21:00.746982,"Pero, aunque tardes, te espero.","But, even if you take a long time, I will wait for you.",longing,sadness,mild
+00:21:00.827982,00:21:02.346982,"No, no, yo lo proceso muy rápido,","No, no, I process it very quickly,",confidence,happiness,mild
+00:21:02.426982,00:21:04.346982,porque lo tengo que interrogar y me lo digas tú.,because I have to interrogate him and you tell me.,irritation,anger,mild
+00:21:04.426982,00:21:05.947982,"Ah, ya lo sabías.","Ah, you already knew it.",resignation,neutral,mild
+00:21:06.026982,00:21:08.187982,"Sí, tengo una formación empresarial.","Yes, I have a business background.",confidence,neutral,neutral
+00:21:10.547982,00:21:13.826982,"Hostia, Armand, este tío sabría llevar vuestro negocio,","Damn, Armand, this guy would know how to run your business,",admiration,happiness,moderate
+00:21:13.906982,00:21:15.107982,pero no lo hace.,but he doesn't do it.,disappointment,sadness,mild
+00:21:15.186982,00:21:17.426982,Tienes el enemigo en casa.,You have the enemy at home.,suspicion,fear,moderate
+00:21:22.507982,00:21:24.906982,"Yo, cada vez que hablo contigo, tengo unas cuantas sorpresitas.","Me, every time I talk to you, I get a few little surprises.",curiosity,surprise,mild
+00:21:24.986982,00:21:26.507982,Me enteré ayer de qué era el gestor.,I found out yesterday what the manager was.,realization,surprise,mild
+00:21:26.587982,00:21:30.546982,"Ahora me entero que no solo sabes gestionar un negocio,","Now I find out that you not only know how to run a business,",curiosity,surprise,mild
+00:21:30.626982,00:21:32.626982,"entiendo que un restaurante es el tuyo,","I understand that a restaurant is yours,",acknowledgment,neutral,neutral
+00:21:32.706982,00:21:34.706982,y resulta que no quieres.,and it turns out you don't want to.,disappointment,sadness,moderate
+00:21:36.786982,00:21:39.507982,Lo tengo que pensar.,I have to think about it.,hesitation,neutral,mild
+00:21:41.947982,00:21:44.307982,"Después de poner los problemas sobre la mesa,","After putting the problems on the table,",apprehension,fear,mild
+00:21:44.387982,00:21:45.867982,el chef Chicote se marcha,Chef Chicote is leaving,departure,sadness,mild
+00:21:45.947982,00:21:48.147982,para empezar a trabajar en las soluciones.,to start working on the solutions.,readiness,neutral,neutral
+00:21:53.546982,00:21:56.227982,La primera medida para que ambos negocios funcionen,The first measure for both businesses to work,planning,neutral,neutral
+00:21:56.266982,00:21:59.027982,es reasignar tareas y responsabilidades.,it is to reassign tasks and responsibilities.,resignation,neutral,neutral
+00:21:59.107982,00:22:01.107982,"Bueno, chicos, continuamos con los cambios.","Well, guys, we continue with the changes.",acceptance,neutral,neutral
+00:22:01.186982,00:22:03.186982,El primero es que vamos a empezar a trabajar,The first is that we are going to start working,expectation,neutral,neutral
+00:22:03.266982,00:22:05.266982,como si fuese esto de verdad un restaurante.,as if this were really a restaurant.,skepticism,neutral,mild
+00:22:05.346982,00:22:07.346982,Así que tú te vas a quedar conmigo aquí en la cocina,So you're going to stay with me here in the kitchen,companionship,happiness,mild
+00:22:07.426982,00:22:09.426982,y vas a vigilar todo lo que sale.,and you are going to watch everything that comes out.,suspicion,fear,moderate
+00:22:09.507982,00:22:11.507982,"Me vas a decir si lo que sale es lo que tú quieres, ¿vale?","You are going to tell me if what comes out is what you want, okay?",expectation,neutral,mild
+00:22:11.587982,00:22:13.587982,Y a ver qué decisiones tomas.,And let's see what decisions you make.,curiosity,neutral,mild
+00:22:13.667982,00:22:15.667982,"Y tú, Armand, te vas a encargar de trabajar arriba.","And you, Armand, you are going to be in charge of working upstairs.",expectation,neutral,neutral
+00:22:15.747982,00:22:18.227982,"Quiero que atiendas a los clientes, que te digan lo que les gusta,","I want you to attend to the customers, let them tell you what they like,",expectation,neutral,mild
+00:22:18.307982,00:22:20.826982,"lo que no les gusta, lo que piden, lo que no piden, ¿de acuerdo?","what they don't like, what they ask for, what they don't ask for, okay?",curiosity,neutral,neutral
+00:22:20.906982,00:22:23.706982,"Así que cada uno, el servicio de hoy, en un sitio.","So each one, today's service, in a place.",resignation,neutral,neutral
+00:22:23.706982,00:22:25.706982,"Me gustaría presentar a Valeria, ¿vale?","I would like to introduce Valeria, okay?",politeness,neutral,neutral
+00:22:25.786982,00:22:27.786982,Creo que es una persona que puede encajar muy bien,I think he/she is a person who can fit in very well,optimism,happiness,mild
+00:22:27.867982,00:22:29.867982,en vuestro equipo de cocina.,in your kitchen team.,anticipation,happiness,mild
+00:22:29.947982,00:22:31.947982,Son tus nuevos jefes.,They are your new bosses.,acceptance,neutral,neutral
+00:22:32.027982,00:22:34.027982,Este día quiero que te encargues de explicarle,Today I want you to take care of explaining to him/her,expectation,neutral,mild
+00:22:34.107982,00:22:36.107982,"las cosas como las estáis haciendo, ¿de acuerdo?","the things as you are doing them, okay?",acceptance,neutral,neutral
+00:22:36.186982,00:22:38.186982,Pues hala.,Well then.,resignation,neutral,mild
+00:22:38.266982,00:22:40.266982,Empiezan a llegar los primeros comensales.,The first diners are starting to arrive.,expectation,surprise,mild
+00:22:41.626982,00:22:43.626982,Son dos de pollo y una hamburguesa...,They are two chicken (orders) and a hamburger...,expectation,neutral,neutral
+00:22:43.706982,00:22:45.706982,Y una alubina. Y una alubina.,And a sea bass. And a sea bass.,insistence,neutral,neutral
+00:22:45.786982,00:22:47.786982,¿Recuerdas lo que dijimos de las salsas de ayer?,Do you remember what we said about the sauces yesterday?,curiosity,neutral,mild
+00:22:47.867982,00:22:49.867982,Sí. ¿Recuerdas que te dije...,Yes. Do you remember that I told you...,expectation,neutral,mild
+00:22:49.947982,00:22:51.947982,"Sí, sí, sí, lo cambio todos los días, no sé qué?","Yes, yes, yes, I change it every day, I don't know what?",impatience,anger,mild
+00:22:51.947982,00:22:53.947982,No lo has hecho.,You haven't done it.,disappointment,sadness,moderate
+00:22:54.027982,00:22:57.546982,"Las salsas, si no las levantas, te fermentan.","The sauces, if you don't stir them, they ferment.",warning,fear,mild
+00:22:57.626982,00:22:59.626982,¿Y eso sabe lo que quiere decir?,And do you know what that means?,curiosity,neutral,mild
+00:22:59.706982,00:23:01.706982,Se estropean.,They break down.,frustration,anger,mild
+00:23:01.786982,00:23:03.786982,"Si alguien se come una cosa estropeada, ¿qué pasa?","If someone eats something spoiled, what happens?",curiosity,neutral,neutral
+00:23:03.867982,00:23:05.867982,"Pues que se pone enferma, ¿no?","Well, she gets sick, doesn't she?",concern,fear,mild
+00:23:05.947982,00:23:07.947982,"Es decir, que no las haces cada día.","That is to say, you don't do them every day.",doubt,neutral,mild
+00:23:08.027982,00:23:10.027982,"Es decir, que me engañaste. Sí.","That is to say, you lied to me. Yes.",betrayal,sadness,moderate
+00:23:10.107982,00:23:12.107982,¡Qué guay!,How cool!,excitement,happiness,moderate
+00:23:13.387982,00:23:15.387982,"Puedes cogerlo, ponerlo en unos cazos, levantarlo,","You can take it, put it in some saucepans, lift it,",instruction,neutral,neutral
+00:23:15.467982,00:23:18.467982,"quitar la espuma que te va a tirar, que va a ser bastante,","remove the foam that it's going to throw at you, which will be quite a lot,",anticipation,surprise,mild
+00:23:18.546982,00:23:20.546982,y ponerlo en cacharros limpios.,and put it in clean containers.,routine,neutral,neutral
+00:23:20.546982,00:23:22.546982,¿Voy yendo primero al cliente o te hago caso a ti?,Should I go to the client first or do what you say?,uncertainty,fear,mild
+00:23:22.627982,00:23:24.627982,¿No sabes hacer dos cosas a la vez? No.,Don't you know how to do two things at once? No.,frustration,anger,mild
+00:23:24.706982,00:23:26.706982,Pues deberías.,"Well, you should.",insistence,anger,mild
+00:23:26.787982,00:23:28.787982,¿Eh?,Huh?,confusion,surprise,mild
+00:23:28.867982,00:23:30.867982,Esto es producto de la fermentación.,This is a product of fermentation.,matter-of-factness,neutral,neutral
+00:23:30.946982,00:23:32.946982,Es cuestión de tener la posibilidad,It's a matter of having the possibility,hope,happiness,mild
+00:23:33.027982,00:23:35.027982,de que alguien se ponga malo.,that someone gets sick.,worry,fear,mild
+00:23:45.106982,00:23:47.106982,"No podemos trabajar, no podemos movernos.","We can't work, we can't move.",frustration,sadness,moderate
+00:23:47.187982,00:23:49.187982,"¿Puedes ponerse, por favor, por esta parte de aquí?","Can you stand here, please, on this part right here?",politeness,neutral,neutral
+00:23:49.187982,00:23:51.187982,Sí.,Yes.,acceptance,neutral,neutral
+00:23:51.266982,00:23:53.266982,Necesito trabajar.,I need to work.,urgency,neutral,mild
+00:23:55.826982,00:23:57.826982,"¿No tienes unas pinzas, Estrella?","Don't you have some tweezers, Estrella?",expectation,neutral,neutral
+00:23:57.907982,00:23:59.907982,"Sí, tengo pinzas. ¿Y no las usas?","Yes, I have tweezers. And you don't use them?",curiosity,surprise,mild
+00:23:59.986982,00:24:01.986982,No.,No.,rejection,anger,mild
+00:24:02.067982,00:24:04.067982,"No puedes andar cogiendo eso con la mano,","You can't go around grabbing that with your hand,",warning,fear,moderate
+00:24:04.147982,00:24:06.147982,estás manipulando un montón de cosas.,you are manipulating a lot of things.,accusation,anger,moderate
+00:24:06.226982,00:24:08.226982,No puede ser. Hay que mejorar esto.,It can't be. We have to improve this.,frustration,anger,moderate
+00:24:08.307982,00:24:10.307982,¿Y no estás dispuesta?,And are you not willing?,doubt,surprise,mild
+00:24:10.386982,00:24:12.386982,¿Cómo que no estoy dispuesta? ¡Si no me escuchas!,What do you mean I'm not willing? You don't even listen to me!,frustration,anger,intense
+00:24:12.467982,00:24:14.467982,¿Y qué coño quiere que le diga yo?,And what the hell do you want me to say?,frustration,anger,moderate
+00:24:14.546982,00:24:16.546982,"¡No te estoy escuchando, joder!","I'm not listening to you, damn it!",frustration,anger,intense
+00:24:16.627982,00:24:18.627982,"La situación es que,","The situation is that,",uncertainty,neutral,neutral
+00:24:18.627982,00:24:20.627982,la situación en la cocina ya es insostenible,the situation in the kitchen is already unsustainable,frustration,anger,moderate
+00:24:20.706982,00:24:22.706982,y el servicio acaba de arrancar.,and the service has just started.,expectation,neutral,neutral
+00:24:22.787982,00:24:24.787982,"Fuera, Armand empieza a tomar comandas.","Outside, Armand starts taking orders.",focus,neutral,neutral
+00:24:24.867982,00:24:26.867982,Un arroz caldoso con bacalao,A soupy rice with cod,desire,happiness,mild
+00:24:26.946982,00:24:28.946982,y hamburguesa también.,and hamburger too.,desire,happiness,mild
+00:24:32.147982,00:24:34.147982,Este bacalao ya está cocido.,This cod is already cooked.,certainty,neutral,neutral
+00:24:34.226982,00:24:36.226982,Lo vas a recocer.,You are going to overcook it again.,annoyance,anger,mild
+00:24:36.307982,00:24:38.307982,Esto está como una zapatilla.,This is like a slipper.,confusion,surprise,mild
+00:24:38.386982,00:24:40.386982,¿Cómo va a estar como una zapatilla?,How is it going to be like a slipper?,confusion,surprise,mild
+00:24:40.467982,00:24:42.467982,"Vamos a ver, comida recalentada.","Let's see, reheated food.",resignation,disgust,mild
+00:24:42.546982,00:24:44.546982,"¿Qué haces, tía? ¿Qué haces?","What are you doing, aunt? What are you doing?",curiosity,neutral,mild
+00:24:44.627982,00:24:46.627982,"Está como una zapatilla, eso.","It's like a slipper, that.",confusion,surprise,mild
+00:24:49.506982,00:24:51.506982,¿Con quién te crees tú que estás jugando?,Who do you think you're playing with?,confrontation,anger,moderate
+00:24:51.587982,00:24:53.587982,Está como una zapatilla.,He/She is like a slipper.,confusion,neutral,neutral
+00:24:53.666982,00:24:55.666982,"Sí, por supuesto.","Yes, of course.",agreement,neutral,neutral
+00:24:55.747982,00:24:57.747982,"No, hombre, si me busca me va a encontrar.","No, man, if he looks for me, he'll find me.",defiance,anger,moderate
+00:24:57.826982,00:24:59.826982,"Hombre, yo creo que la actitud","Man, I think that the attitude",contemplation,neutral,mild
+00:24:59.907982,00:25:01.907982,que está teniendo Estrella ahora,what Estrella is having now,curiosity,neutral,neutral
+00:25:01.986982,00:25:03.986982,no la he visto jamás porque no la habría consentido.,I have never seen her because I would not have allowed it.,disapproval,disgust,moderate
+00:25:04.067982,00:25:06.546982,"Estrella, vamos a quedarnos con lo mejor de cada uno y ya está.","Estrella, let's keep the best of each of us and that's it.",acceptance,neutral,mild
+00:25:06.627982,00:25:08.627982,Pues que me trate con respeto.,"Well, that she treats me with respect.",demand,anger,moderate
+00:25:08.706982,00:25:10.706982,Te trato con todo el respeto.,I treat you with all the respect.,defensiveness,neutral,mild
+00:25:10.787982,00:25:12.787982,"A ti sí, a lo que no trato con respeto es a tu comida.","You, yes, what I don't treat with respect is your food.",contempt,disgust,moderate
+00:25:12.867982,00:25:14.867982,Te estoy diciendo que no vale nada.,I'm telling you that he's worth nothing.,disdain,disgust,intense
+00:25:14.946982,00:25:16.946982,Y tú no haces más que defenderlo.,And you do nothing but defend him.,frustration,anger,moderate
+00:25:17.826982,00:25:19.826982,¿Perdóname?,Excuse me?,offense,anger,moderate
+00:25:19.907982,00:25:21.907982,¿Me vais a permitir esto?,Are you going to allow me this?,indignation,anger,moderate
+00:25:21.986982,00:25:25.986982,"Estrella, la falta de respeto es lo último.","Estrella, lack of respect is the last straw.",disapproval,anger,moderate
+00:25:26.067982,00:25:28.067982,"Ya, pues no.","Yeah, well, no.",rejection,anger,mild
+00:25:28.147982,00:25:30.147982,Ya le estoy aguantando bastante.,I'm already putting up with him a lot.,resentment,anger,moderate
+00:25:30.226982,00:25:32.226982,"Oye, que estoy tragando, pero ya está bien.","Hey, I'm swallowing it, but that's enough.",exasperation,anger,intense
+00:25:32.307982,00:25:34.307982,"Tienes que tragar, Estrella. No, no más.","You have to swallow it, Estrella. No, no more.",resistance,anger,intense
+00:25:37.666982,00:25:39.666982,Esto es absolutamente increíble.,This is absolutely incredible.,outrage,anger,intense
+00:25:39.747982,00:25:43.747982,Esta tía me ha metido un trozo de bacalao seco en la boca.,This woman shoved a piece of dried cod in my mouth.,disgust,disgust,moderate
+00:25:43.826982,00:25:45.826982,Y su jefe no dice nada.,And her boss says nothing.,disapproval,anger,mild
+00:25:45.826982,00:25:47.826982,Se la va a tomar por culo y no dice nada.,She can go to hell and he says nothing.,contempt,disgust,intense
+00:25:47.907982,00:25:49.907982,Álex no toma las riendas de este negocio,Álex doesn't take the reins of this business,disappointment,sadness,moderate
+00:25:49.986982,00:25:51.986982,y parece que todo está en manos de no sé quién.,and it seems that everything is in the hands of I don't know who.,uncertainty,fear,moderate
+00:25:56.226982,00:26:00.226982,"Tres de pimientos, dos de pasta, una de samorejos y una de arroz.","Three of peppers, two of pasta, one of samorejos and one of rice.",listing,neutral,neutral
+00:26:00.307982,00:26:02.307982,Vale.,Okay.,acceptance,neutral,neutral
+00:26:02.386982,00:26:04.386982,"En el comedor, los clientes prueban el bacalao.","In the dining room, the customers taste the cod.",curiosity,neutral,neutral
+00:26:04.467982,00:26:06.467982,"Y por mucho que le pese a Estrella,","And no matter how much it bothers Estrella,",resentment,anger,mild
+00:26:06.546982,00:26:08.546982,todos dan la razón al chef Chicote.,Everyone agrees with chef Chicote.,validation,happiness,mild
+00:26:10.307982,00:26:12.307982,El bacalao está un poquito seco.,The cod is a little bit dry.,disappointment,sadness,mild
+00:26:12.386982,00:26:14.386982,Está un poquito seco.,It's a little bit dry.,disappointment,sadness,mild
+00:26:14.386982,00:26:16.386982,"Sí, sí, te lo pido.","Yes, yes, I ask you for it.",pleading,sadness,moderate
+00:26:21.747982,00:26:23.747982,"A ver, me dicen que el bacalao está seco.","Let's see, they tell me that the cod is dry.",annoyance,anger,mild
+00:26:23.826982,00:26:25.826982,Que el bacalao está seco.,That the cod is dry.,disappointment,sadness,mild
+00:26:25.907982,00:26:27.907982,Vale.,Okay.,acceptance,neutral,neutral
+00:26:27.986982,00:26:29.986982,"Vamos a ver, Armand. Sí.","Let's see, Armand. Yes.",expectation,neutral,mild
+00:26:30.067982,00:26:32.067982,"Un bacalao, cuando se pasa, ¿cómo se queda?","A codfish, when it goes bad, how does it end up?",curiosity,neutral,neutral
+00:26:32.147982,00:26:34.147982,Fieso. ¿Sí o no?,Ugly. Yes or no?,confrontation,anger,mild
+00:26:34.226982,00:26:36.226982,"Ya está. Sí, sencillo. No hay que ser ingeniero.","That's it. Yes, simple. You don't have to be an engineer.",dismissiveness,disgust,mild
+00:26:36.307982,00:26:38.307982,Es muy fácil.,It's very easy.,confidence,happiness,mild
+00:26:38.386982,00:26:40.386982,Un arroz con bacalao es un plato cojorudo.,Rice with cod is an awesome dish.,admiration,happiness,moderate
+00:26:40.467982,00:26:42.467982,Este arroz con bacalao es una mierda.,This rice with cod is crap.,disappointment,disgust,intense
+00:26:44.546982,00:26:47.546982,Pero yo te cuento cómo se hace. Y le cuento a Estrella cómo se hace.,But I'll tell you how it's done. And I'll tell Estrella how it's done.,assurance,neutral,mild
+00:26:47.627982,00:26:49.627982,Pero alguien me tiene que escuchar.,But someone has to listen to me.,frustration,anger,moderate
+00:26:49.706982,00:26:52.706982,"Porque, sinceramente, cada vez que me manda a tomar por culo,","Because, honestly, every time he tells me to go to hell,",resentment,anger,moderate
+00:26:52.787982,00:26:54.787982,me entran ganas de salir zumbando.,I feel like running away fast.,escape,fear,moderate
+00:26:55.867982,00:26:58.867982,A pesar de las continuas faltas de respeto de la cocinera,Despite the cook's continuous disrespect,resentment,anger,moderate
+00:26:58.946982,00:27:01.946982,"y la poca implicación de Armand y Álex durante el servicio,","and the little involvement of Armand and Álex during the service,",disappointment,sadness,mild
+00:27:02.027982,00:27:05.027982,el chef Chicote decide darles una última oportunidad,Chef Chicote decides to give them one last chance,hope,happiness,mild
+00:27:05.106982,00:27:07.106982,antes de tirar la toalla.,before throwing in the towel.,resignation,sadness,mild
+00:27:08.907982,00:27:10.907982,"Bueno, vamos a ver, chicos.","Well, let's see, guys.",anticipation,surprise,mild
+00:27:11.067982,00:27:16.067982,El servicio ha sido un auténtico desastre.,The service has been an absolute disaster.,frustration,anger,intense
+00:27:16.147982,00:27:19.147982,Y que aquí cada uno haga lo que le sale de los huevos.,And here everyone does whatever the hell they want.,resentment,anger,moderate
+00:27:19.226982,00:27:21.226982,"No me ha pasado en la vida, esto.",This has never happened to me in my life.,bewilderment,surprise,moderate
+00:27:21.307982,00:27:23.986982,Y lo de las salsas me parece algo terrible.,And the thing about the sauces seems terrible to me.,dismay,disgust,moderate
+00:27:24.067982,00:27:27.347982,"Ayer estuve viendo, viendo algunas cosas.","Yesterday I was watching, watching some things.",reflection,neutral,neutral
+00:27:27.426982,00:27:32.706982,Hoy no podía dejar que las salsas que ayer estaban en un baño María,Today I couldn't leave the sauces that yesterday were in a bain-marie,concern,fear,mild
+00:27:32.787982,00:27:35.266982,estuviesen en un baño María hoy.,they were in a double boiler today.,confusion,neutral,mild
+00:27:35.347982,00:27:37.347982,"Hoy, sin haberse levantado antes.","Today, without having gotten up before.",lethargy,sadness,mild
+00:27:37.427982,00:27:40.427982,Es que no quiero que nadie te llame para decirte que está enfermo.,It's just that I don't want anyone to call you to tell you that they're sick.,concern,fear,moderate
+00:27:40.506982,00:27:43.506982,No quiero. Y tú tampoco deberías de querer.,I don't want to. And you shouldn't want to either.,reluctance,disgust,moderate
+00:27:43.587982,00:27:46.587982,Pero da igual. No pasa nada.,But it doesn't matter. It's okay.,resignation,sadness,mild
+00:27:46.667982,00:27:50.227982,Y no entiendo que no pase nada. No lo entiendo.,And I don't understand that nothing is happening. I don't understand it.,confusion,sadness,moderate
+00:27:50.306982,00:27:52.306982,Quizá hemos confiado,Maybe we have trusted,doubt,fear,mild
+00:27:52.386982,00:27:54.987982,de que esas cosas se sabían hacer en la cocina.,that those things were known how to be done in the kitchen.,reminiscence,neutral,neutral
+00:27:55.066982,00:27:58.066982,Me alegro mucho de escuchar tu voz. Me había olvidado ya.,I'm very glad to hear your voice. I had already forgotten.,reminiscence,happiness,moderate
+00:27:58.147982,00:28:01.506982,Tenemos que hacer un nuevo restaurante.,We have to make a new restaurant.,determination,neutral,mild
+00:28:01.587982,00:28:04.107982,Y mañana es el día.,And tomorrow is the day.,anticipation,happiness,moderate
+00:28:04.186982,00:28:07.186982,"Además, tenéis una incorporación nueva.","Also, you have a new addition.",curiosity,neutral,neutral
+00:28:07.266982,00:28:10.266982,Y creo que puede ser muy positiva.,And I think it can be very positive.,optimism,happiness,mild
+00:28:10.266982,00:28:13.266982,"Así que, si os importa, me gustaría quedarme con Estrella ahora.","So, if you don't mind, I would like to stay with Estrella now.",desire,happiness,mild
+00:28:13.347982,00:28:15.347982,¿Vale?,Okay?,uncertainty,neutral,mild
+00:28:22.746982,00:28:24.746982,"Vamos a ver, Estrella.","Let's see, Estrella.",expectation,neutral,neutral
+00:28:24.826982,00:28:26.826982,¿Qué demonios pasa?,What the hell is going on?,confusion,anger,moderate
+00:28:26.907982,00:28:30.626982,Nunca me he sentido tan maltratado como hoy.,I have never felt so mistreated as today.,resentment,sadness,intense
+00:28:30.706982,00:28:32.706982,"Hombre, estaba nerviosa.","Man, I was nervous.",nervousness,fear,moderate
+00:28:32.787982,00:28:36.147982,Nunca han venido a estar así encima de mí.,They have never come to be on top of me like this.,discomfort,fear,moderate
+00:28:36.221995,00:28:39.261995,"No puede ser, yo no estoy aquí para joderte.","It can't be, I'm not here to mess with you.",defensiveness,anger,moderate
+00:28:39.341995,00:28:43.221995,"Es que, cuando te quiero enseñar cosas, me encuentro con un muro.","It's just that, when I want to teach you things, I run into a wall.",frustration,anger,moderate
+00:28:43.301995,00:28:46.901995,"Si no me dejas que te ayude, no llegamos a ningún sitio, ¿entiendes?","If you don't let me help you, we won't get anywhere, do you understand?",frustration,anger,moderate
+00:28:46.981995,00:28:48.741995,"Sí, lo entiendo perfectamente.","Yes, I understand it perfectly.",assurance,neutral,neutral
+00:28:48.821995,00:28:51.621995,Yo puedo hacer de ti una cocinera cojonuda.,I can make you an awesome cook.,confidence,happiness,moderate
+00:28:53.141995,00:28:55.180995,"Porque lo llevas dentro, ¿entiendes?","Because you carry it inside, you understand?",resignation,sadness,mild
+00:28:55.261995,00:28:57.061995,Pero me tienes que dejar.,But you have to let me go.,resignation,sadness,moderate
+00:28:57.141995,00:28:59.020995,"Si no me dejas, no voy a poder.","If you don't let me, I won't be able to.",helplessness,sadness,moderate
+00:28:59.100995,00:29:00.901995,Me dejaré.,I will let myself go.,acceptance,neutral,mild
+00:29:02.621995,00:29:04.541995,Pensábamos que lo hacíamos bien,We thought we were doing it well,misjudgment,surprise,mild
+00:29:05.501995,00:29:06.981995,y estábamos equivocados.,and we were wrong.,regret,sadness,moderate
+00:29:08.541995,00:29:10.421995,Ahora nos hemos dado cuenta que...,Now we have realized that...,realization,surprise,mild
+00:29:11.340995,00:29:14.541995,el 90% de las cosas que hacíamos estaban muy mal hechas.,90% of the things we did were done very badly.,regret,sadness,moderate
+00:29:15.381995,00:29:17.741995,"Si te das cuenta, ya hemos avanzado algo.","If you realize, we have already made some progress.",hope,happiness,mild
+00:29:17.820995,00:29:19.541995,Doy el trabajo por bueno.,I consider the work good.,satisfaction,happiness,mild
+00:29:20.221995,00:29:22.541995,Siento muchísimo como le he tratado.,I am very sorry for how I have treated you.,remorse,sadness,intense
+00:29:23.101995,00:29:24.421995,"Lo siento, de verdad.",I'm really sorry.,apology,sadness,intense
+00:29:24.500995,00:29:26.941995,"Venga, descansa y mañana nos vemos, ¿de acuerdo?","Come on, rest and we'll see each other tomorrow, okay?",reassurance,happiness,mild
+00:29:27.020995,00:29:28.901995,"Vale. Venga, adelante.","Okay. Come on, go ahead.",encouragement,happiness,mild
+00:29:28.980995,00:29:32.541995,"Parece que, al fin, todos empiezan a asumir sus errores","It seems that, at last, everyone is starting to admit their mistakes",relief,happiness,mild
+00:29:32.621995,00:29:35.860995,y a entender que necesitan un cambio drástico de actitud.,and to understand that they need a drastic change of attitude.,realization,surprise,moderate
+00:29:36.421995,00:29:39.221995,Tienen que empezar a trabajar como un equipo.,They have to start working as a team.,determination,happiness,mild
+00:29:49.301995,00:29:52.261995,"Bueno, chicos, os estaréis preguntando de qué va esto, ¿no?","Well, guys, you must be wondering what this is about, right?",curiosity,neutral,mild
+00:29:52.341995,00:29:55.740995,La sensación que tengo es que cada uno va a su aire.,The feeling I have is that everyone is doing their own thing.,alienation,sadness,moderate
+00:29:55.820995,00:29:57.341995,Y esto se ha acabado.,And this is over.,finality,sadness,moderate
+00:29:57.860995,00:30:01.460995,Ahora vamos a empezar a remar juntos.,Now we are going to start rowing together.,hope,happiness,moderate
+00:30:01.460995,00:30:06.460995,"Es decir, a lograr un único objetivo trabajando en equipo.","That is, to achieve a single objective by working as a team.",cooperation,neutral,neutral
+00:30:06.541995,00:30:10.341995,No se puede avanzar si todos no pegamos a la vez.,We can't move forward if we don't all hit at the same time.,frustration,anger,moderate
+00:30:10.420995,00:30:14.221995,Y esto es algo que tenéis que aprender de una vez por todas.,And this is something you all have to learn once and for all.,impatience,anger,moderate
+00:30:14.301995,00:30:15.740995,¿Qué te parece?,What do you think?,curiosity,neutral,mild
+00:30:16.581995,00:30:19.140995,¿No puedes hablar? ¿Pero puedes remar?,Can't you talk? But can you row?,confusion,surprise,mild
+00:30:19.221995,00:30:21.941995,"No sé si podré. Sí, sí puedes.","I don't know if I can. Yes, yes you can.",doubt,fear,moderate
+00:30:22.021995,00:30:23.780995,"Hombre, los brazos te funcionan.","Man, your arms work.",sarcasm,neutral,mild
+00:30:23.860995,00:30:26.420995,"De eso tengo yo constancia, así que...","I have proof of that, so...",certainty,neutral,mild
+00:30:28.500995,00:30:30.740995,"¿Vale? Ahora, vamos para afuera.","Okay? Now, let's go outside.",readiness,neutral,mild
+00:30:32.420995,00:30:34.021995,¿Pregunta?,Question?,curiosity,neutral,neutral
+00:30:41.420995,00:30:43.460995,"Todos a la vez, mismo ritmo, ¿eh?","All at once, same rhythm, huh?",anticipation,neutral,mild
+00:30:43.541995,00:30:45.140995,"Venga, Estrella, dale ahí.","Come on, Estrella, go for it.",encouragement,happiness,mild
+00:30:45.221995,00:30:47.700995,"Chop, va.","Chop, go.",impatience,anger,mild
+00:30:47.780995,00:30:49.780995,"Chop, va.","Chop, go.",impatience,anger,mild
+00:30:49.860995,00:30:51.860995,"Chop, Álex.","Chop, Álex.",command,neutral,neutral
+00:30:51.941995,00:30:53.941995,"¿Qué decía, que no tienes un restaurante?","What did it say, that you don't have a restaurant?",confusion,surprise,mild
+00:30:54.021995,00:30:57.021995,"Sí, tengo un restaurante. ¿Tienes uno o tienes dos?","Yes, I have a restaurant. Do you have one or do you have two?",curiosity,neutral,mild
+00:30:57.101995,00:31:00.541995,Tengo dos y tengo un equipo. Y un equipo cojonudo.,I have two and I have a team. And an awesome team.,pride,happiness,moderate
+00:31:00.700995,00:31:02.700995,"Chop, va.","Chop, go.",impatience,anger,mild
+00:31:02.780995,00:31:05.301995,La primera vez que voy a hacer una cosa a la vez.,The first time I'm going to do one thing at a time.,determination,neutral,mild
+00:31:05.381995,00:31:09.821995,"Va, va, va, va, va.","Go, go, go, go, go.",encouragement,happiness,moderate
+00:31:09.900995,00:31:11.900995,"Venga, vamos de puta madre.","Come on, we're doing fucking great.",enthusiasm,happiness,intense
+00:31:11.980995,00:31:13.581995,Mírame.,Look at me.,insistence,neutral,mild
+00:31:13.661995,00:31:16.661995,"¿Se te ha quitado la cara, mala hostia, ese que tenías ya?","Has that bad mood, that face you had, gone away already?",irritation,anger,moderate
+00:31:16.741995,00:31:18.741995,¡Sí! ¡Bien! ¡Me alegro!,Yes! Good! I'm glad!,joy,happiness,intense
+00:31:20.221995,00:31:22.221995,"Chop, va.","Chop, go.",command,neutral,neutral
+00:31:22.301995,00:31:24.301995,"Chop, va.","Chop, go.",impatience,anger,mild
+00:31:24.381995,00:31:26.381995,"Chop, va.","Chop, go.",command,neutral,neutral
+00:31:26.461995,00:31:28.461995,Va.,Go.,command,neutral,neutral
+00:31:28.500995,00:31:31.500995,El equipo de decoración y diseño de Alberto Chicote,The decoration and design team of Alberto Chicote,neutrality,neutral,neutral
+00:31:31.581995,00:31:34.581995,tiene menos de 24 horas para trabajar en la transformación,he/she has less than 24 hours to work on the transformation,pressure,fear,moderate
+00:31:34.661995,00:31:36.661995,"de La Reina del Arenal,","from The Queen of the Sandbank,",neutrality,neutral,neutral
+00:31:36.741995,00:31:39.741995,el local más antiguo y deteriorado de los dos.,the oldest and most deteriorated place of the two.,contempt,disgust,mild
+00:31:42.461995,00:31:44.461995,Estamos aquí en El Opila.,We are here in El Opila.,presence,neutral,neutral
+00:31:44.541995,00:31:47.541995,"El Opila era un local muy bonito, muy bonito.","El Opila was a very beautiful place, very beautiful.",fondness,happiness,mild
+00:31:47.620995,00:31:49.620995,"Ha sido un trabajo fantástico aquí, Álex.","It has been fantastic work here, Álex.",appreciation,happiness,moderate
+00:31:49.700995,00:31:52.700995,"Los cambios más importantes vienen en La Reina del Arenal,","The most important changes are coming in La Reina del Arenal,",anticipation,surprise,mild
+00:31:52.780995,00:31:54.780995,"que ahí sí que había que hacer algo,","that there, something really had to be done,",urgency,fear,moderate
+00:31:54.860995,00:31:56.860995,porque el local estaba bastante abandonado.,because the place was quite abandoned.,neglect,sadness,moderate
+00:31:57.021995,00:32:00.021995,"Así que vamos para allá, que os lo quiero enseñar.","So let's go there, because I want to show it to you.",eagerness,happiness,mild
+00:32:00.101995,00:32:02.101995,Lo primero que quiero que veáis es...,The first thing I want you to see is...,anticipation,neutral,mild
+00:32:02.181995,00:32:05.181995,"Igual, otra nueva imagen gráfica para La Reina del Arenal,","Anyway, another new graphic image for La Reina del Arenal,",resignation,neutral,mild
+00:32:05.260995,00:32:07.260995,que no tiene nada que ver con El Opila.,that has nothing to do with El Opila.,detachment,neutral,neutral
+00:32:07.340995,00:32:10.340995,"Esto es un negocio, este es otro, tienen que ser diferentes.","This is a business, this is another, they have to be different.",assertiveness,neutral,neutral
+00:32:10.420995,00:32:12.420995,"Venga, vamos para adentro.","Come on, let's go inside.",encouragement,neutral,neutral
+00:32:12.500995,00:32:14.500995,Adelante.,Go ahead.,encouragement,happiness,mild
+00:32:14.581995,00:32:16.581995,"Aquí tenéis La Reina del Arenal, ¿eh?","Here you have the Queen of Arenal, huh?",pride,happiness,mild
+00:32:16.661995,00:32:18.661995,Qué flipada.,What a trip.,amazement,surprise,moderate
+00:32:20.381995,00:32:22.381995,Qué pasada. ¿Qué os parece?,How amazing. What do you think?,curiosity,surprise,mild
+00:32:22.461995,00:32:24.461995,Impresionante. ¿Qué os parece?,Impressive. What do you think?,admiration,happiness,moderate
+00:32:24.541995,00:32:26.541995,Impresionante. Súper guapo.,Impressive. Super handsome.,admiration,happiness,moderate
+00:32:26.620995,00:32:28.620995,La verdad es que es la protagonista de este espacio.,The truth is that she is the protagonist of this space.,acknowledgment,neutral,neutral
+00:32:28.700995,00:32:30.700995,La hemos hecho mucho más ancha,We have made it much wider,satisfaction,happiness,mild
+00:32:30.780995,00:32:33.780995,"para provocar que te apetezca sentarte aquí, a pinchar,","to make you want to sit here, to DJ,",temptation,happiness,mild
+00:32:33.860995,00:32:36.860995,"a comer algo, no solamente tomarte una Coca-Cola, ¿sabes?","to eat something, not just have a Coca-Cola, you know?",suggestion,neutral,neutral
+00:32:36.941995,00:32:38.941995,Una barra grande.,A big bar.,neutrality,neutral,neutral
+00:32:39.021995,00:32:42.021995,"Las paredes, que era todo oscuro, ese color chocolate...","The walls, it was all dark, that chocolate color...",nostalgia,sadness,mild
+00:32:42.101995,00:32:44.101995,¿Me habéis quitado los círculos?,Have you taken away my circles?,confusion,surprise,moderate
+00:32:44.181995,00:32:47.181995,"Con los círculos de lo que parecías tú, un paz de barrio malo.","With the circles of what you seemed to be, a peace from a bad neighborhood.",nostalgia,sadness,mild
+00:32:47.260995,00:32:49.260995,¿Eh? ¿Verdad? Se acabó.,Huh? Really? It's over.,resignation,sadness,moderate
+00:32:49.340995,00:32:51.340995,Lo mismo que he dicho yo siempre.,The same thing I've always said.,validation,neutral,neutral
+00:32:51.420995,00:32:53.421995,Alguien que me hace caso.,Someone who pays attention to me.,longing,sadness,mild
+00:32:53.500995,00:32:55.500995,"He coincidido contigo en una cosa, mi vida.","I have agreed with you on one thing, my love.",affection,happiness,mild
+00:32:56.541995,00:32:58.541995,A ver.,Let's see.,curiosity,neutral,neutral
+00:33:09.900995,00:33:11.900995,"Ahora, los dos sitios son complementarios.","Now, the two sites are complementary.",acceptance,neutral,neutral
+00:33:11.981995,00:33:14.981995,"El pincho, la comida rápida aquí,","The pincho, the fast food here,",curiosity,neutral,neutral
+00:33:15.060995,00:33:17.060995,"allí la panadería, el restaurante...","there the bakery, the restaurant...",recollection,neutral,neutral
+00:33:17.141995,00:33:19.141995,"Se complementan, esa es la idea.","They complement each other, that's the idea.",contentment,happiness,mild
+00:33:19.221995,00:33:21.221995,"Y encima, lo estás viendo,","And on top of that, you're watching it,",resentment,anger,moderate
+00:33:21.300995,00:33:23.300995,porque ahora tienes ese ventanal que se ve.,because now you have that window that can be seen.,curiosity,neutral,mild
+00:33:23.381995,00:33:26.381995,"Es decir, ves quién está cocinando, ves cómo lo está haciendo,","That is, you see who is cooking, you see how they are doing it,",curiosity,neutral,mild
+00:33:26.421995,00:33:28.421995,y esa cocina vuelve a estar operativa de nuevo.,and that kitchen is operational again.,relief,happiness,mild
+00:33:28.500995,00:33:30.500995,Se acabaron los paseos.,The walks are over.,resignation,sadness,moderate
+00:33:30.580995,00:33:34.580995,"Tú, que eres diseñador de espacios que incitan al consumo, ¿vale?","You, who are a designer of spaces that encourage consumption, right?",accusation,anger,mild
+00:33:34.661995,00:33:37.661995,Esto sí es un espacio que incita al consumo.,This really is a space that encourages consumption.,judgment,disgust,moderate
+00:33:37.740995,00:33:40.740995,Lo otro no incita más que al suicidio.,The other thing only incites suicide.,despair,sadness,intense
+00:33:40.821995,00:33:43.821995,Me parece que es ideal y que va a romper.,It seems to me that it's ideal and that it's going to be a hit.,optimism,happiness,moderate
+00:33:43.900995,00:33:47.900995,"Pues, chico, me haces feliz. Me haces muy feliz.","Well, boy, you make me happy. You make me very happy.",gratitude,happiness,intense
+00:33:47.981995,00:33:50.981995,Te emociona porque es volver a empezar una cosa.,It excites you because it's starting something over again.,excitement,happiness,mild
+00:33:51.060995,00:33:53.060995,Hemos acabado con una etapa,We have finished a stage,closure,neutral,neutral
+00:33:53.141995,00:33:56.141995,y ahora empezamos otra mejorada y nueva.,and now we start another improved and new one.,hope,happiness,mild
+00:33:56.141995,00:33:59.141995,Pues hemos puesto encima de la mesa,"Well, we have put it on the table",assertion,neutral,neutral
+00:33:59.221995,00:34:02.221995,"todo lo que supone el nuevo menú,","everything that the new menu entails,",curiosity,neutral,neutral
+00:34:02.300995,00:34:05.300995,tanto de Opila como de la reina del Arenal.,both from Opila and from the queen of Arenal.,reference,neutral,neutral
+00:34:05.381995,00:34:09.381995,"Fuera, cocina sin gusto, sin vibrar, sin nada de nada.","Out, cooking without flavor, without excitement, with nothing at all.",disappointment,sadness,moderate
+00:34:09.460995,00:34:13.460995,Estamos buscando un cliente que come todos los días fuera de casa.,We are looking for a customer who eats out every day.,curiosity,neutral,neutral
+00:34:13.541995,00:34:17.541995,"Para eso necesitamos cocina fresca, sana, saludable y vibrante.","For that we need fresh, healthy, wholesome, and vibrant cuisine.",hope,happiness,mild
+00:34:17.620995,00:34:20.620995,"Probadlo todo, por favor, y decidme qué os parece.","Try everything, please, and tell me what you think.",curiosity,neutral,mild
+00:34:21.221995,00:34:24.221995,"¿Está bueno, Estrella? El bonito que está, ¿crudo?","Is it good, Estrella? The bonito, is it raw?",curiosity,neutral,mild
+00:34:24.300995,00:34:27.300995,Sí. ¿Nunca habías comido bonito crudo?,Yes. Have you never eaten raw bonito?,curiosity,surprise,mild
+00:34:27.381995,00:34:30.381995,"Pues mira, otra cosa nueva hoy. Está muy rico.","Well look, something new today. It's very tasty.",satisfaction,happiness,mild
+00:34:30.460995,00:34:32.460995,¿Está muy rico? ¿Y qué tiene la salsa?,Is it very tasty? And what does the sauce have?,curiosity,neutral,mild
+00:34:32.541995,00:34:35.541995,¿Y eso qué tal está? ¿Está más rico que el batido de fresa?,And how is that? Is it tastier than the strawberry milkshake?,curiosity,neutral,mild
+00:34:35.620995,00:34:37.620995,Si es que vendisteis a mí el primer día.,If you sold to me on the first day.,resentment,anger,mild
+00:34:37.701995,00:34:40.701995,¿Eh? ¿Por qué hago? Si me dices que no...,Huh? Why do I do it? If you tell me no...,confusion,surprise,mild
+00:34:40.821995,00:34:43.821995,Me está deteniendo la cara de hacer una cosa con el bacalao.,My face is stopping me from doing something with the cod.,frustration,sadness,mild
+00:34:43.900995,00:34:45.900995,Voy a probar el bacalao.,I'm going to try the cod.,curiosity,neutral,mild
+00:34:45.981995,00:34:47.981995,Me voy a sujetar.,I'm going to hold on.,determination,neutral,neutral
+00:34:48.060995,00:34:50.060995,"Está jugoso, Estrella, el bacalao.","It's juicy, Estrella, the cod.",satisfaction,happiness,mild
+00:34:50.141995,00:34:52.141995,Jugosísimo. Está jugosísimo.,Very juicy. It's very juicy.,satisfaction,happiness,moderate
+00:34:52.221995,00:34:54.221995,No necesita que te lo de yo. No.,You don't need me to give it to you. No.,rejection,anger,mild
+00:34:54.300995,00:34:55.300995,No.,No.,rejection,anger,mild
+00:34:55.381995,00:34:57.381995,¿Qué tal el bacalao?,How is the cod?,curiosity,neutral,mild
+00:34:57.460995,00:34:59.460995,¿Qué tal el bacalao?,How's the cod?,curiosity,neutral,neutral
+00:34:59.541995,00:35:01.541995,¿Qué tal el bacalao?,How's the cod?,curiosity,neutral,mild
+00:35:01.620995,00:35:03.620995,¿Qué tal el bacalao?,How is the cod?,curiosity,neutral,neutral
+00:35:03.701995,00:35:05.701995,¿Qué tal el bacalao?,How is the cod?,curiosity,neutral,neutral
+00:35:05.780995,00:35:07.780995,¿Qué tal el bacalao?,How's the cod?,curiosity,neutral,neutral
+00:35:07.861995,00:35:09.861995,No necesita que te lo de yo. No.,You don't need me to give it to you. No.,rejection,anger,mild
+00:35:09.941995,00:35:11.941995,No.,No.,rejection,anger,mild
+00:35:12.020995,00:35:14.020995,"Esto ya parece un restaurante, ¿no?","This already looks like a restaurant, doesn't it?",amusement,happiness,mild
+00:35:14.101995,00:35:16.101995,"Parecen dos, parecen dos.","They look like two, they look like two.",confusion,surprise,mild
+00:35:16.180995,00:35:19.180995,"Pero sí, claro, es verdad, tenemos la oferta de dos.","But yes, of course, it's true, we have the offer of two.",acceptance,neutral,mild
+00:35:19.261995,00:35:21.780995,"Creo que ya podremos empezar a disfrutar un poco, ¿no?","I think we can start to enjoy ourselves a little now, right?",hope,happiness,mild
+00:35:21.861995,00:35:23.861995,"Mucho, ¿eh? De dar a...","A lot, huh? To give to...",hesitation,neutral,mild
+00:35:23.941995,00:35:26.941995,Es superimportante que tú disfrutes con lo que haces.,It is super important that you enjoy what you do.,encouragement,happiness,moderate
+00:35:27.020995,00:35:29.020995,Así que esta noche empezamos con todo esto.,So tonight we start with all of this.,anticipation,happiness,mild
+00:35:29.101995,00:35:32.101995,"Va a ser la bomba, pero hay que currar mogollón.","It's going to be awesome, but we have to work a ton.",anticipation,happiness,moderate
+00:35:32.180995,00:35:35.180995,"Así que prepararos que vamos a romper Bilbao, ¿vale?","So get ready because we're going to rock Bilbao, okay?",excitement,happiness,moderate
+00:35:35.261995,00:35:37.261995,"Venga, hasta luego, chicos. Hasta luego.","Come on, see you later, guys. See you later.",farewell,neutral,neutral
+00:35:38.780995,00:35:41.780995,"La reforma y el cambio de menú son un primer paso,","The reform and the menu change are a first step,",hope,happiness,mild
+00:35:41.861995,00:35:44.861995,pero el chef sabe que el verdadero problema,but the chef knows that the real problem,apprehension,fear,mild
+00:35:44.941995,00:35:47.941995,"sigue siendo la capacidad de trabajo del equipo,","it is still the team's capacity for work,",appreciation,neutral,neutral
+00:35:48.020995,00:35:50.020995,empezando por Estrella.,starting with Estrella.,anticipation,neutral,neutral
+00:35:50.101995,00:35:53.101995,"Yo creo que tú llevas dentro el cocinar bien,","I think you have cooking well inside you,",encouragement,happiness,mild
+00:35:53.180995,00:35:55.180995,"que tienes gusto por las cosas, ¿sabes?","that you have a taste for things, you know?",appreciation,happiness,mild
+00:35:55.261995,00:35:58.261995,"Y lo que quiero es enseñarte personalmente algo,","And what I want is to personally show you something,",anticipation,happiness,mild
+00:35:58.340995,00:36:01.340995,"estar contigo y transmitirte esa esencia de las cosas, ¿no?","to be with you and transmit to you that essence of things, right?",affection,happiness,mild
+00:36:01.421995,00:36:04.421995,Como uno de los problemas que tuvimos otro día,Like one of the problems we had the other day,reminiscence,neutral,neutral
+00:36:04.500995,00:36:06.500995,fue el arroz que me diste de comer.,It was the rice you gave me to eat.,recollection,neutral,neutral
+00:36:06.541995,00:36:09.541995,Esto está como una zapatilla. ¿Cómo va a estar como una zapatilla?,This is like a slipper. How is it going to be like a slipper?,confusion,surprise,moderate
+00:36:09.620995,00:36:12.620995,"Vamos a ver, comida recalentada. ¿Qué haces, tía?","Let's see, reheated food. What are you doing, aunt?",annoyance,anger,mild
+00:36:12.701995,00:36:14.701995,"¿Qué haces? Está como una zapatilla, eso.",What are you doing? That's like a slipper.,confusion,surprise,mild
+00:36:14.780995,00:36:16.780995,Lo que quiero es hacer un arroz contigo.,What I want is to make rice with you.,affection,happiness,mild
+00:36:16.861995,00:36:19.861995,"A mí un arroz me parece algo relativamente complejo,","To me, a rice dish seems relatively complex,",apprehension,fear,mild
+00:36:19.941995,00:36:22.941995,"pero es algo en lo que puedes transmitir un montón,","but it's something in which you can convey a lot,",appreciation,happiness,mild
+00:36:23.020995,00:36:26.020995,"la sensibilidad, ¿sabes? Porque lleva muchos elementos","the sensitivity, you know? Because it carries many elements",thoughtfulness,neutral,mild
+00:36:26.101995,00:36:29.101995,que cuando se juntan convierten eso en algo mágico.,that when they come together they turn it into something magical.,wonder,happiness,mild
+00:36:29.180995,00:36:31.180995,"Y si no, pues no.","And if not, then not.",resignation,sadness,mild
+00:36:31.261995,00:36:34.261995,Quiero que hagamos juntos el arroz que vamos a hacer,I want us to make together the rice that we are going to make,connection,happiness,mild
+00:36:34.261995,00:36:36.261995,porque es algo que me gusta mucho.,because it is something that I like a lot.,fondness,happiness,mild
+00:36:36.340995,00:36:38.340995,Tenemos aquí los elementos.,We have the elements here.,readiness,neutral,neutral
+00:36:38.421995,00:36:41.421995,"Cebollino, un poco de perejil, un poco de tomillo,","Chives, a little parsley, a little thyme,",calm,neutral,neutral
+00:36:41.500995,00:36:44.500995,"un arroz que tenemos casi terminado de cocer en pilaz,","a rice that we have almost finished cooking in pilaz,",focus,neutral,neutral
+00:36:44.580995,00:36:47.580995,"como un horno, y después un poquito de queso","like an oven, and then a little bit of cheese",anticipation,neutral,mild
+00:36:47.661995,00:36:49.661995,y el cacharrito donde vamos a servir.,and the little pot where we are going to serve.,anticipation,neutral,neutral
+00:36:49.740995,00:36:52.740995,Vamos a poner cantidad suficiente de arroz para uno.,Let's put enough rice for one person.,practicality,neutral,neutral
+00:36:52.821995,00:36:54.821995,Vamos al fuego y de cuando como termina.,Let's go to the fire and see how it ends.,curiosity,neutral,mild
+00:36:54.900995,00:36:56.900995,"Vale, le damos calor a esto.","Okay, let's give this some energy.",readiness,happiness,mild
+00:36:56.981995,00:36:59.981995,Y esto lo vamos a terminar con este caldo que tenemos hecho.,And we're going to finish this with this broth that we have made.,anticipation,neutral,mild
+00:37:00.060995,00:37:03.060995,Le añadimos una cucharada generosa,We add a generous spoonful,anticipation,neutral,neutral
+00:37:03.060995,00:37:06.060995,porque tenemos de aceituna y tocineta.,because we have olive and bacon.,matter-of-factness,neutral,neutral
+00:37:06.141995,00:37:08.141995,¿Ves cómo ya tenemos cremosidad ahí?,Do you see how we already have creaminess there?,curiosity,neutral,mild
+00:37:08.221995,00:37:10.221995,Ahí. Prueba a ver.,There. Try and see.,curiosity,neutral,mild
+00:37:10.301995,00:37:12.301995,Le falta un minutito.,He/She/It is missing just a minute.,impatience,neutral,mild
+00:37:12.380995,00:37:14.380995,"Todavía un minutito más, ¿verdad?","Still one more minute, right?",hope,happiness,mild
+00:37:14.460995,00:37:16.460995,Tú mandas sobre la comida.,You are in charge of the food.,resignation,neutral,neutral
+00:37:16.541995,00:37:19.541995,"No puedes permitir que la comida te mande a ti, ¿sabes?","You can't let food control you, you know?",concern,fear,moderate
+00:37:19.621995,00:37:21.621995,Porque tú estás perdida.,Because you are lost.,confusion,sadness,moderate
+00:37:21.700995,00:37:24.700995,Retiramos del fuego. Una cucharadita del queso rallado.,We remove from the heat. A teaspoon of grated cheese.,calm,neutral,neutral
+00:37:24.780995,00:37:27.780995,Le metemos un poco de cebollino.,We add a bit of chives.,engagement,neutral,neutral
+00:37:27.861995,00:37:29.861995,"Muévelo, anda. Perejil picado.","Move it, come on. Chopped parsley.",encouragement,happiness,mild
+00:37:29.940995,00:37:31.940995,"El aspecto ya está cambiando, ¿verdad?","The appearance is already changing, isn't it?",curiosity,surprise,mild
+00:37:31.940995,00:37:34.940995,"Un poco de pimienta, que no tenía nada.","A little pepper, which had nothing.",indifference,neutral,neutral
+00:37:35.020995,00:37:38.020995,Algo menos de una cucharada de aceite de oliva virgen extra.,A little less than a tablespoon of extra virgin olive oil.,neutrality,neutral,neutral
+00:37:38.101995,00:37:40.101995,¿Ves el brillo? ¿Ves cómo está creciendo?,Do you see the glow? Do you see how it's growing?,wonder,surprise,mild
+00:37:40.181995,00:37:42.181995,"Huele, mete en la nariz.","Smell, put it in your nose.",curiosity,neutral,neutral
+00:37:43.621995,00:37:45.621995,"Cómo sube, ¿eh?","How it rises, huh?",curiosity,surprise,mild
+00:37:45.700995,00:37:48.700995,El aceite... El aceite es la pera.,The oil... The oil is amazing.,admiration,happiness,mild
+00:37:48.780995,00:37:51.780995,"Si se va abajo y se te queda como una sopa, ya no tiene gracia.","If it goes down and ends up like a soup, it's no longer funny.",disappointment,sadness,mild
+00:37:51.861995,00:37:53.861995,"Es una maravilla la cocina, ¿eh?","The kitchen is wonderful, isn't it?",admiration,happiness,mild
+00:37:53.940995,00:37:56.940995,Es algo que tú lo estabas haciendo bien porque no te lo había enseñado.,It's something that you were doing well because I hadn't taught you.,appreciation,happiness,mild
+00:37:57.020995,00:37:59.020995,Es que no sabía nada de cocina.,It's just that I didn't know anything about cooking.,insecurity,sadness,mild
+00:37:59.101995,00:38:01.101995,"Pero así es, hacerlo, hacerlo, hacerlo.","But that's how it is, do it, do it, do it.",resignation,neutral,mild
+00:38:01.101995,00:38:03.101995,¿Cómo vas a hacerte cargo de una cosa de estas?,How are you going to take care of something like this?,doubt,fear,moderate
+00:38:03.181995,00:38:05.181995,¿Puedes llevar una cocina como esta o como aquella?,Can you handle a kitchen like this one or like that one?,curiosity,neutral,mild
+00:38:05.260995,00:38:07.260995,¿Con la gorra? Sí.,With the cap? Yes.,agreement,neutral,neutral
+00:38:07.340995,00:38:09.340995,No me digas que no te va a gustar.,Don't tell me you won't like it.,insistence,anger,mild
+00:38:08.295986,00:38:10.295986,"¿Cómo vas a llegar a casa y decir, yo puedo hacer esto?","How are you going to get home and say, I can do this?",doubt,fear,moderate
+00:38:10.375986,00:38:12.775986,"Hombre, qué satisfacción.","Man, what satisfaction.",satisfaction,happiness,moderate
+00:38:12.855986,00:38:15.375986,"Eso, eso, eso es lo que quiero ver en tu cara.","That's, that's, that's what I want to see on your face.",expectation,happiness,moderate
+00:38:15.455986,00:38:17.455986,La satisfacción por hacer las cosas bien.,The satisfaction of doing things well.,satisfaction,happiness,mild
+00:38:17.535986,00:38:18.895986,Muchas gracias.,Thank you very much.,gratitude,happiness,mild
+00:38:18.975986,00:38:20.175986,Sí!,Yes!,enthusiasm,happiness,mild
+00:38:26.895986,00:38:28.895986,"Me parece mentira, pero ya ha llegado el momento.","It seems unbelievable to me, but the moment has already arrived.",disbelief,surprise,moderate
+00:38:28.975986,00:38:34.295986,"Es decir, vamos a volver a abrir la reina del lateral y el Opila.","That is to say, we are going to reopen the queen on the side and the Opila.",expectation,happiness,mild
+00:38:34.375986,00:38:37.775986,"Así que vosotras dos, en la cocina, por favor,","So you two, in the kitchen, please,",command,neutral,neutral
+00:38:37.775986,00:38:40.455986,"mucha concentración, mucha atención,","a lot of concentration, a lot of attention,",focus,neutral,moderate
+00:38:40.535986,00:38:42.815986,tiene que salir todo de cine.,Everything has to turn out perfectly.,expectation,happiness,moderate
+00:38:42.894986,00:38:44.734986,"Vosotros vais a estar aquí fuera,","You are going to be out here,",expectation,neutral,neutral
+00:38:44.815986,00:38:48.015986,"pero tú te vas a encargar de recibir a la gente,","but you are going to be in charge of welcoming the people,",expectation,neutral,neutral
+00:38:48.094986,00:38:52.214986,"de decirle, hola, estamos aquí, este es el nuevo reino del lateral.","to tell him, hello, we are here, this is the new kingdom of the side.",announcement,neutral,neutral
+00:38:52.295986,00:38:55.254986,"Alex, te quiero ver de arriba a abajo, de arriba a abajo,","Alex, I want to look you up and down, up and down,",desire,happiness,moderate
+00:38:55.335986,00:38:58.015986,"vigilando lo que sale de allí, controlando lo que hay aquí,","watching what comes out of there, controlling what is here,",alertness,fear,moderate
+00:38:58.094986,00:39:01.375986,"la barra, las sillas, todo, ¿de acuerdo?","the bar, the chairs, everything, okay?",expectation,neutral,mild
+00:39:01.455986,00:39:04.054986,Quiero que seas el factotum de esta noche.,I want you to be the factotum of tonight.,expectation,neutral,mild
+00:39:04.135986,00:39:07.094986,"Y vamos a por todas, ¿de acuerdo?","And let's go all out, okay?",determination,happiness,moderate
+00:39:07.094986,00:39:09.375986,"Pues venga, avanti, vamos allá.","Well then, avanti, let's go.",readiness,happiness,mild
+00:39:13.455986,00:39:15.735986,Buenas. Hola.,Hello. Hi.,greeting,neutral,neutral
+00:39:15.814986,00:39:17.415986,¿Qué tal?,How are you?,curiosity,neutral,neutral
+00:39:17.494986,00:39:20.415986,"Cuidado, que se desmonta bastante esto.","Careful, this is coming apart quite a bit.",apprehension,fear,moderate
+00:39:27.655986,00:39:30.775986,"Falta algo más en la barra, servilletas he visto que hay...","Something else is missing at the bar, I've seen there are napkins...",doubt,neutral,mild
+00:39:30.854986,00:39:33.375986,Vino y todo esto tenéis bien.,Wine and all this you have well.,reassurance,happiness,mild
+00:39:33.455986,00:39:35.335986,"Vamos, chicas, que vamos de puta madre.","Come on, girls, we're doing fucking great.",encouragement,happiness,moderate
+00:39:35.335986,00:39:37.735986,"Venga, vamos, no perdamos el nervio, ¿eh?","Come on, let's go, let's not lose our nerve, okay?",encouragement,happiness,moderate
+00:39:37.814986,00:39:40.295986,"Están ahí esperando todo el mundo y quieren flipar, ¿eh?","Everyone is there waiting and they want to be amazed, right?",expectation,surprise,moderate
+00:39:40.375986,00:39:42.814986,Los clientes reaccionan muy positivamente,The clients react very positively,approval,happiness,moderate
+00:39:42.894986,00:39:45.615986,a la nueva oferta de pinchos de la Reina del Arenal.,to the new offer of pinchos from the Queen of Arenal.,curiosity,neutral,neutral
+00:39:46.695986,00:39:49.455986,Hacía mucho tiempo que no veíamos la Reina del Arenal,It had been a long time since we had seen the Queen of the Arenal,nostalgia,sadness,mild
+00:39:49.534986,00:39:54.095986,"con este ambiente de fiesta y de... no sé, de participar en algo nuevo.","with this festive atmosphere and... I don't know, of participating in something new.",curiosity,happiness,mild
+00:39:54.174986,00:39:57.055986,"Alex, vete diciendo a la gente que salgan para el otro lado,","Alex, start telling people to go out the other way,",urgency,fear,moderate
+00:39:57.134986,00:39:59.335986,"que aquí hemos acabado todo lo que teníamos, ¿vale?","that here we have finished everything we had, okay?",closure,neutral,neutral
+00:39:59.415986,00:40:00.415986,Vale.,Okay.,acceptance,neutral,neutral
+00:40:01.894986,00:40:03.934986,"La primera parte, la de la Reina del Arenal,","The first part, the one about the Queen of the Sandbank,",curiosity,neutral,mild
+00:40:03.975986,00:40:06.534986,"era la más sencilla y parece que ha salido todo bien,","It was the simplest one and it seems that everything went well,",relief,happiness,mild
+00:40:06.615986,00:40:09.615986,"pero ahora falta lo más difícil, el Opila, el restaurante.","but now the most difficult part is missing, the Opila, the restaurant.",apprehension,fear,moderate
+00:40:09.695986,00:40:11.695986,Veremos si están a la altura.,We'll see if they are up to the task.,doubt,neutral,mild
+00:40:15.975986,00:40:18.375986,Los comensales pasan al Opila para la cena,The diners move to Opila for dinner,expectation,neutral,neutral
+00:40:18.455986,00:40:22.535986,y Alex se asegura de que todos estén preparados y en sus puestos.,And Alex makes sure that everyone is prepared and in their positions.,responsibility,neutral,neutral
+00:40:22.974986,00:40:26.895986,"Hola, chicos, ya he cerrado allí, ya ha quedado todo solucionado.","Hi, guys, I've already closed there, everything has been resolved.",relief,happiness,mild
+00:40:26.974986,00:40:29.255986,"Van a empezar a tomar comandos arriba, ¿vale, chicos?","They are going to start taking commands upstairs, okay guys?",anticipation,surprise,mild
+00:40:29.334986,00:40:31.334986,"Perfecto. Venga, vamos a por ellos.","Perfect. Come on, let's go get them.",determination,happiness,moderate
+00:40:32.334986,00:40:34.334986,Dos de lomo y dos de merluza.,Two of loin and two of hake.,neutrality,neutral,neutral
+00:40:34.414986,00:40:36.934986,"El tartar está muy bueno, el risotto también.","The tartare is very good, the risotto too.",satisfaction,happiness,mild
+00:40:37.015986,00:40:40.535986,"Para cuatro, dos de merluza y dos de entrecote.","For four, two hake and two entrecote.",orderliness,neutral,neutral
+00:40:40.615986,00:40:42.615986,"La merluza, ahora tengo el aceite.","The hake, now I have the oil.",readiness,neutral,neutral
+00:40:42.694986,00:40:46.134986,"Sazonamos la merluza y venga, a rebozar.","We season the hake and come on, let's coat it.",motivation,happiness,mild
+00:40:46.214986,00:40:47.214986,¿Una ensalada?,A salad?,curiosity,surprise,mild
+00:40:47.295986,00:40:48.295986,Sí.,Yes.,acceptance,neutral,neutral
+00:40:48.375986,00:40:49.375986,Vale.,Okay.,acceptance,neutral,neutral
+00:40:50.295986,00:40:52.015986,"Vamos, chicas, se van a usar zapatillas,","Come on, girls, you're going to wear sneakers,",encouragement,happiness,mild
+00:40:52.095986,00:40:53.615986,que esto ya no son los pinchitos.,that these are no longer the skewers.,confusion,surprise,mild
+00:40:53.694986,00:40:55.694986,La gente está sentada y tiene que esperar.,People are sitting and have to wait.,resignation,sadness,mild
+00:40:56.895986,00:40:59.214986,"Dos ensaladas, dos entrecote,","Two salads, two entrecote,",anticipation,neutral,neutral
+00:41:00.015986,00:41:04.375986,"uno de ellos muy, muy, muy hecho y una merluza.","one of them very, very, very well done and a hake.",preference,neutral,neutral
+00:41:05.214986,00:41:06.214986,¿Oído?,Heard?,curiosity,neutral,neutral
+00:41:06.295986,00:41:07.295986,Oído.,Heard.,acceptance,neutral,neutral
+00:41:07.375986,00:41:08.774986,"Cantad los oídos, chicas.","Sing your ears, girls.",encouragement,happiness,mild
+00:41:08.854986,00:41:11.255986,El chef detecta nerviosismo en la cocina.,The chef detects nervousness in the kitchen.,nervousness,fear,moderate
+00:41:11.334986,00:41:15.735986,"Si no se centran rápido, el servicio se les puede ir de las manos.","If they don't focus quickly, the service could get out of hand for them.",apprehension,fear,moderate
+00:41:15.815986,00:41:18.455986,"Venga, no te requieres tanto, vamos a dar un poco de zapatilla.","Come on, don't take yourself so seriously, let's get moving a bit.",encouragement,happiness,mild
+00:41:21.535986,00:41:25.134986,"No, eso es de postre, cariño, tienes que elegir un plato de los de...","No, that's for dessert, darling, you have to choose a dish from the...",guidance,neutral,mild
+00:41:25.214986,00:41:27.974986,"Esta mesa falta entera, estrella, merluza, chipirón,","This table is missing entera, estrella, hake, squid,",frustration,anger,mild
+00:41:27.974986,00:41:30.095986,"guisantes, entrecote, y vamos tarde, ¿eh?","peas, entrecote, and we're running late, huh?",impatience,anger,mild
+00:41:30.175986,00:41:32.774986,"Cuidado, cuidado.","Careful, careful.",apprehension,fear,moderate
+00:41:32.854986,00:41:36.175986,"La gracia de la ensalada es que no se caiga, ¿vale?","The point of the salad is that it doesn't fall, okay?",instruction,neutral,neutral
+00:41:36.255986,00:41:37.255986,Vale.,Okay.,acceptance,neutral,neutral
+00:41:37.334986,00:41:39.134986,"Los platos empiezan a salir,","The dishes start to come out,",expectation,surprise,mild
+00:41:39.214986,00:41:42.414986,"pero llegan a las mesas de forma caótica y desordenada,","but they arrive at the tables in a chaotic and disorganized way,",frustration,anger,moderate
+00:41:42.494986,00:41:45.334986,provocando el enfado de algunos clientes.,provoking the anger of some customers.,irritation,anger,moderate
+00:41:45.414986,00:41:47.054986,¿Van a terminar ellos?,Are they going to break up?,uncertainty,fear,mild
+00:41:47.134986,00:41:48.854986,Nosotros aquí hemos empezado.,We have started here.,beginning,neutral,neutral
+00:41:48.934986,00:41:50.134986,¿Y el nuestro?,And ours?,curiosity,neutral,mild
+00:41:51.375986,00:41:53.334986,"Me están liando, una riva tremenda.","They're confusing me, a tremendous mess.",confusion,surprise,moderate
+00:41:53.414986,00:41:56.535986,"Falta algún plato por salir, podemos darle más caña, por favor.","There are still some dishes to come out, we can speed it up, please.",impatience,anger,mild
+00:41:56.574986,00:41:58.574986,Los nervios y la falta de preparación,Nerves and lack of preparation,anxiety,fear,moderate
+00:41:58.655986,00:42:00.854986,están pasando factura a las cocineras,they are taking a toll on the cooks,weariness,sadness,moderate
+00:42:00.934986,00:42:04.535986,y el chef Chicote se ve obligado a intervenir más de lo previsto,and chef Chicote is forced to intervene more than expected,concern,fear,moderate
+00:42:04.615986,00:42:06.815986,para intentar salvar la reapertura.,to try to save the reopening.,hope,happiness,mild
+00:42:06.895986,00:42:09.535986,"Ahora, el pimiento, comprueba que esté caliente, por favor.","Now, the pepper, check that it is hot, please.",request,neutral,neutral
+00:42:09.615986,00:42:10.615986,La cebolla.,The onion.,neutrality,neutral,neutral
+00:42:10.694986,00:42:12.774986,"La cebolla, al plato.","The onion, on the plate.",neutrality,neutral,neutral
+00:42:12.854986,00:42:14.455986,"Una cuchara, ¿dónde vas?","A spoon, where are you going?",curiosity,surprise,mild
+00:42:16.535986,00:42:18.095986,"A ver, trae.","Let's see, bring it.",curiosity,neutral,mild
+00:42:18.175986,00:42:20.694986,"Mis en place, chicas, mis en place, ¿eh?","Mis en place, girls, mis en place, eh?",encouragement,neutral,mild
+00:42:20.774986,00:42:23.574986,Habéis empezado el servicio sin el material,You have started the service without the material,disapproval,anger,moderate
+00:42:23.655986,00:42:25.335986,y las cosas necesarias para darlo.,and the necessary things to give it.,expectation,neutral,neutral
+00:42:25.495986,00:42:28.015986,"Vale, no hacéis más que dar vueltas como...","Okay, you do nothing but go around in circles like...",frustration,anger,moderate
+00:42:29.094986,00:42:30.495986,como pollo sin cabeza.,like a chicken without a head.,confusion,fear,moderate
+00:42:31.335986,00:42:33.455986,"Están impacientes, esperándonos.","They are impatient, waiting for us.",impatience,anger,moderate
+00:42:33.534986,00:42:35.615986,"Vamos, chicas, que la gente espera.","Come on, girls, people are waiting.",urgency,fear,moderate
+00:42:35.694986,00:42:37.895986,"A ver si... Espera, espera, espera.","Let's see if... Wait, wait, wait.",hesitation,surprise,mild
+00:42:37.974986,00:42:40.495986,"A ver si podemos ir un poquito más rápido, por favor.","Let's see if we can go a little faster, please.",impatience,anger,mild
+00:42:40.574986,00:42:41.775986,Diles que ya vamos.,Tell them we're on our way.,readiness,neutral,neutral
+00:42:41.854986,00:42:43.254986,"Oye, ¿cuál es el muy hecho?","Hey, which one is the very done one?",curiosity,neutral,mild
+00:42:43.335986,00:42:46.414986,"A ver, a ver, ¿están de coña cuál es el muy hecho?","Let's see, let's see, are you kidding, which one is the well-done one?",confusion,surprise,moderate
+00:42:46.495986,00:42:49.414986,"Pero ¿cómo puedes decir que es el muy hecho, Valeria?","But how can you say that he is the one who did it, Valeria?",incredulity,surprise,moderate
+00:42:49.495986,00:42:50.495986,No me jodas.,Don't mess with me.,irritation,anger,moderate
+00:42:51.654986,00:42:53.455986,Los platos tienen que estar...,The dishes have to be...,expectation,neutral,mild
+00:42:53.574986,00:42:54.895986,Claro. ...muy seguidos.,Of course. ...very often.,acceptance,neutral,neutral
+00:42:54.974986,00:42:57.694986,"Y aunque uno pida, la carne más hecha no significa","And even if one asks, the meat more well-done doesn't mean",resignation,sadness,mild
+00:42:57.775986,00:42:59.374986,que tenga que ser más fino.,that it has to be finer.,frustration,anger,mild
+00:42:59.455986,00:43:01.895986,"A ver, chicos, estos chipirones...","Let's see, guys, these baby squids...",expectation,neutral,mild
+00:43:01.974986,00:43:03.854986,"Uy, guisantes, perdón, están fríos.","Oops, peas, sorry, they're cold.",embarrassment,sadness,mild
+00:43:03.935986,00:43:06.974986,"Sí, ha habido un momento de caos, han devuelto algunos platos,","Yes, there was a moment of chaos, some dishes were returned,",frustration,anger,moderate
+00:43:07.055986,00:43:09.134986,se quejaban sobre todo de que estaban fríos.,They mainly complained that they were cold.,dissatisfaction,disgust,mild
+00:43:09.215986,00:43:12.215986,Todo el mundo dice que están frías las cosas.,Everyone says that things are cold.,disappointment,sadness,mild
+00:43:12.295986,00:43:13.615986,¿Están frías las cosas?,Are things cold?,curiosity,neutral,neutral
+00:43:15.814986,00:43:18.414986,"Las chicas han empezado con mucha ilusión y muchas ganas,","The girls have started with a lot of excitement and eagerness,",enthusiasm,happiness,moderate
+00:43:18.495986,00:43:21.455986,"pero luego, con solamente seis platos, se aturullan.","but then, with only six dishes, they get flustered.",confusion,fear,mild
+00:43:21.534986,00:43:24.094986,"Se aturullan y empiezan a perderse, no saben si merluza,","They get flustered and start to get lost, they don't know if it's hake,",confusion,fear,moderate
+00:43:24.175986,00:43:26.254986,"si entrecoche, si tengo tres, si tengo cinco...","if I overlap, if I have three, if I have five...",uncertainty,neutral,mild
+00:43:26.335986,00:43:28.814986,"Si lo quieren más caliente, damos un golpe.","If they want it hotter, we strike.",defiance,anger,moderate
+00:43:28.895986,00:43:32.254986,"Ponlo en un cacharrito, venga, le damos un golpe de calor y listo.","Put it in a little container, come on, we'll give it a blast of heat and that's it.",encouragement,happiness,mild
+00:43:32.335986,00:43:35.974986,"Chicas, los ponemos de acuerdo, menos hablar y más solucionar.","Girls, let's agree, less talking and more solving.",impatience,anger,moderate
+00:43:36.055986,00:43:37.055986,"Esto, ahí.","This, there.",confusion,neutral,neutral
+00:43:38.694986,00:43:40.735986,"¡Venga, vamos, vamos, vamos!","Come on, let's go, let's go, let's go!",encouragement,happiness,intense
+00:43:40.814986,00:43:41.814986,¡Muévete!,Move!,impatience,anger,moderate
+00:43:44.134986,00:43:45.775986,"Toma, a ver si así están bien.","Here, let's see if they're okay like this.",uncertainty,neutral,mild
+00:43:46.574986,00:43:47.574986,Vale.,Okay.,acceptance,neutral,neutral
+00:43:51.215986,00:43:53.935986,Ahora están que me los podía soplar un poco.,Now they're saying I could blow on them a little.,annoyance,anger,mild
+00:43:54.015986,00:43:55.495986,"¡Ja, ja, ja!","Ha, ha, ha!",amusement,happiness,moderate
+00:43:55.574986,00:43:57.374986,"Hay uno muy hecho, ¿cuál es el muy hecho?","There is one very well done, which one is the very well done?",curiosity,neutral,mild
+00:43:57.455986,00:43:58.455986,Ese. ¿Ese de ahí?,That one. That one over there?,curiosity,neutral,mild
+00:43:58.534986,00:44:00.175986,"Estos están hechos, fuera, listo.","These are done, out, ready.",completion,happiness,mild
+00:44:01.254986,00:44:02.574986,"Listo, se van dando.","Ready, they are going.",readiness,neutral,neutral
+00:44:02.654986,00:44:04.814986,"Muy bien, muy bien. Ya estamos, ya estamos.","Very good, very good. We're here, we're here.",reassurance,happiness,mild
+00:44:05.414986,00:44:07.134986,"Buen provecho, a cambio, ¿eh?","Enjoy your meal, in exchange, eh?",expectation,neutral,mild
+00:44:07.215986,00:44:09.374986,"Muy bien. ¡Vamos, vamos!","Very good. Let's go, let's go!",enthusiasm,happiness,moderate
+00:44:09.455986,00:44:11.974986,"¡Me cago en la puta, tienen menos sangre que una zanahoria!","Damn it, they have less blood than a carrot!",frustration,anger,intense
+00:44:12.055986,00:44:13.414986,"¡Venga, Pabila, ahí, ya está!","Come on, hurry up, there, that's it!",impatience,anger,mild
+00:44:13.814986,00:44:16.694986,"Uno de esos entre cuantos me estás poniendo, Valeria, es muy hecho.","One of those among how many are you putting me, Valeria, is very much done.",confusion,surprise,mild
+00:44:16.775986,00:44:19.895986,"Si está la plancha, mientras en plato se hace más, ¿vale?","If the grill is ready, meanwhile more is made on the plate, okay?",expectation,neutral,neutral
+00:44:19.974986,00:44:22.215986,"Ese aceite está. Vamos a freír ya la merluza, por favor.","That oil is ready. Let's fry the hake now, please.",readiness,neutral,mild
+00:44:22.295986,00:44:24.455986,"¿Estás, Estela? Venga, vamos a montar ya esto.","Are you there, Estela? Come on, let's set this up already.",impatience,anger,mild
+00:44:24.534986,00:44:26.175986,"Venga, sácalo, ya, volando.","Come on, get it out, now, quickly.",impatience,anger,moderate
+00:44:26.254986,00:44:28.935986,"La merluza, vamos con ella. Estrella, vete la freír,","The hake, let's go with it. Estrella, go fry it,",direction,neutral,neutral
+00:44:29.015986,00:44:30.374986,que ya está el aceite caliente.,that the oil is already hot.,readiness,neutral,neutral
+00:44:34.295986,00:44:35.414986,"Estrella, eso es.","Star, that's it.",recognition,neutral,neutral
+00:44:35.495986,00:44:36.775986,"Esta patata, ¿qué pinta aquí?","This potato, what is it doing here?",confusion,surprise,mild
+00:44:36.854986,00:44:39.335986,"¿La tenemos ahí conocido mundo o algo? Ah, vale, bien.","Do we have it there, known world or something? Ah, okay, good.",uncertainty,neutral,mild
+00:44:39.414986,00:44:40.974986,Está riquísima esta patata.,This potato is delicious.,satisfaction,happiness,moderate
+00:44:41.974986,00:44:43.974986,Un plato no se termina de hacer,A dish is not finished cooking,frustration,anger,mild
+00:44:44.055986,00:44:46.295986,hasta que la mesa no estaba absolutamente igual,until the table was not absolutely the same,dissatisfaction,sadness,mild
+00:44:46.374986,00:44:47.534986,que cuando empezaste.,than when you started.,comparison,neutral,neutral
+00:44:47.615986,00:44:50.495986,¿Esto está ahí? Fuera. ¿Esto de aquí? Vale.,Is this there? Out. This one here? Okay.,evaluation,neutral,neutral
+00:44:50.574986,00:44:52.335986,¿Estás fijada aquí en el palo? Fuera.,Are you stuck here on the stick? Out.,dismissal,anger,moderate
+00:44:52.414986,00:44:54.134986,"Cuidado con el cuchillo, te voy a cortar.","Be careful with the knife, I'm going to cut you.",threat,anger,intense
+00:44:54.215986,00:44:55.895986,"Bueno, sí ha merguido la espera.","Well, yes, the wait has been worth it.",satisfaction,happiness,mild
+00:44:55.974986,00:44:57.895986,¿Cuál quieres que haga?,Which one do you want me to do?,curiosity,neutral,neutral
+00:44:57.974986,00:44:59.534986,"Ahora llega lo vuestro, ¿vale?","Now it's your turn, okay?",anticipation,surprise,mild
+00:44:59.615986,00:45:02.295986,"La merluza freíendo, ¿verdad? ¡Cojonudo!","The hake frying, right? Awesome!",enthusiasm,happiness,moderate
+00:45:02.374986,00:45:04.414986,"Venga, oye, ¿y esos platos están ya para salir?","Come on, hey, are those dishes ready to go out yet?",impatience,anger,moderate
+00:45:04.495986,00:45:05.495986,Al pase.,To the pass.,neutrality,neutral,neutral
+00:45:06.495986,00:45:09.254986,La chica del entrecote que ha montado el pollo está encantada.,The girl with the entrecote who made a scene is delighted.,delight,happiness,moderate
+00:45:09.335986,00:45:11.215986,Ha dicho que ha merecido la pena la espera.,He/She said that the wait was worth it.,satisfaction,happiness,mild
+00:45:11.295986,00:45:12.295986,¡Cojonudo!,Awesome!,enthusiasm,happiness,intense
+00:45:12.374986,00:45:14.254986,"Así que enhorabuena, chicas, muy bien.","So congratulations, girls, very well done.",pride,happiness,mild
+00:45:14.335986,00:45:16.374986,¿Qué? ¿Estás más seria?,What? Are you more serious?,concern,surprise,mild
+00:45:16.455986,00:45:18.254986,"Parece mentira, ¿no te diviertes?","It seems unbelievable, aren't you having fun?",disappointment,sadness,mild
+00:45:18.335986,00:45:19.694986,Estoy concentrada.,I am focused.,focus,neutral,neutral
+00:45:21.775986,00:45:24.254986,Ha sido positiva la experiencia.,The experience has been positive.,satisfaction,happiness,mild
+00:45:24.335986,00:45:26.615986,Yo pensaba que iba a ser todo negativo.,I thought it was all going to be negative.,apprehension,fear,mild
+00:45:26.694986,00:45:28.175986,No ha estado nada mal.,It hasn't been bad at all.,relief,happiness,mild
+00:45:30.455986,00:45:32.574986,"Bueno, chicos, han sido muy buenas las pruebas.","Well, guys, the tests have been very good.",approval,happiness,moderate
+00:45:33.574986,00:45:38.775986,"Bueno, chicos, han sido unos días muy, muy intensos para todos.","Well, guys, it's been a very, very intense few days for everyone.",stress,sadness,moderate
+00:45:38.854986,00:45:41.495986,"El servicio de esta noche no ha sido el mejor de mi vida,","The service tonight has not been the best of my life,",disappointment,sadness,mild
+00:45:41.574986,00:45:43.094986,"pero, desde luego,","but, of course,",hesitation,neutral,neutral
+00:45:43.175986,00:45:47.175986,nada que ver con lo que yo vi aquí hace 4 o 5 días.,Nothing to do with what I saw here 4 or 5 days ago.,disappointment,sadness,mild
+00:45:47.254986,00:45:50.295986,"Arman, te he visto ahí fuera, pendiente de los clientes,","Arman, I saw you out there, attentive to the customers,",appreciation,happiness,mild
+00:45:50.374986,00:45:51.654986,pendiente de lo que pasaba.,watching what was happening.,attentiveness,neutral,neutral
+00:45:51.735986,00:45:53.935986,A ti te he visto aquí pendiente de las cosas que salen.,I've seen you here keeping an eye on the things that come out.,attentiveness,neutral,mild
+00:45:54.015986,00:45:56.495986,"Si eran como tú, les habías visto que querías que saliesen.","If they were like you, you had seen them and wanted them to leave.",rejection,disgust,moderate
+00:45:56.574986,00:45:58.335986,Eso me importa mucho.,That matters a lot to me.,caring,happiness,moderate
+00:45:58.414986,00:46:02.094986,Me importa que haya alguien de vosotros dos pendiente de todo esto.,It matters to me that one of you two is keeping an eye on all this.,concern,fear,moderate
+00:46:02.175986,00:46:04.374986,"Y, Estrella, ¿qué decirte?","And, Estrella, what can I say to you?",affection,happiness,mild
+00:46:04.455986,00:46:06.414986,¿Te acuerdas que te dije que no venía a joderte?,Do you remember I told you I wasn't coming to mess with you?,reassurance,happiness,mild
+00:46:06.495986,00:46:08.254986,Ya. ¿Vale?,Yeah. Okay?,acceptance,neutral,neutral
+00:46:08.335986,00:46:11.015986,Mi recomendación es que deberías de ser tú,My recommendation is that it should be you,suggestion,neutral,neutral
+00:46:11.094986,00:46:13.374986,quien se hiciese cargo de la cocina de la reina.,who should take charge of the queen's kitchen.,trust,happiness,mild
+00:46:13.455986,00:46:16.134986,¿Sabes? Creo que te sobran capacidades.,You know? I think you have more than enough abilities.,admiration,happiness,mild
+00:46:16.215986,00:46:19.215986,"Tienes mucho interés, capacidad de aprendizaje","You have a lot of interest, learning ability",admiration,happiness,mild
+00:46:19.295986,00:46:22.374986,"y eso, bien dirigido, es oro molido.","and that, well directed, is pure gold.",appreciation,happiness,mild
+00:46:22.455986,00:46:23.974986,No estoy preparada.,I'm not prepared.,insecurity,fear,moderate
+00:46:24.055986,00:46:27.295986,"No he ido a la escuela de cocina ni nada,","I haven't gone to cooking school or anything,",insecurity,neutral,mild
+00:46:27.374986,00:46:30.974986,pero aprendiendo puedo hacer muchas cosas.,but by learning I can do many things.,hopefulness,happiness,mild
+00:46:30.974986,00:46:32.974986,Tú te lo mereces.,You deserve it.,validation,happiness,mild
+00:46:33.055986,00:46:34.335986,Muchas gracias.,Thank you very much.,gratitude,happiness,mild
+00:46:34.414986,00:46:36.414986,"Sigue así. Bueno, pero así, no...","Keep it up. Well, but not like that...",doubt,neutral,mild
+00:46:36.495986,00:46:39.495986,"Ha sido una experiencia positiva, de verdad, ¿eh?","It has been a positive experience, really, huh?",satisfaction,happiness,mild
+00:46:39.574986,00:46:41.575986,No me lo esperaba.,I didn't expect it.,astonishment,surprise,moderate
+00:46:48.654986,00:46:51.454986,Veo que tenemos clara la idea de que somos un equipo,I see that we are clear on the idea that we are a team,camaraderie,happiness,mild
+00:46:51.534986,00:46:54.255986,y que entre todos nos tenemos que ayudar y apoyar.,and that we all have to help and support each other.,solidarity,happiness,mild
+00:46:54.334986,00:46:56.654986,"Ya hemos pegado el primer chop, ahora ya es...","We have already made the first cut, now it is...",anticipation,happiness,mild
+00:46:56.735986,00:46:58.334986,"¡Epa, epa, epa, adelante!","Hey, hey, hey, go ahead!",encouragement,happiness,mild
+00:46:58.414986,00:46:59.615986,¿De acuerdo?,Agreed?,uncertainty,neutral,neutral
+00:46:59.615986,00:47:01.735986,"Chicos, muchísimas gracias. Hasta otra.","Guys, thank you very much. Until next time.",gratitude,happiness,mild
+00:47:06.175986,00:47:09.735986,Creo que esto se trata de estar hombro con hombro y tirar para delante.,I think this is about standing shoulder to shoulder and moving forward.,solidarity,happiness,moderate
+00:47:09.815986,00:47:10.815986,¡Sí!,Yes!,enthusiasm,happiness,mild
+00:47:13.375986,00:47:15.695986,Esta semana he crecido gracias al Chicote.,This week I have grown thanks to Chicote.,gratitude,happiness,mild
+00:47:15.774986,00:47:18.774986,¿Me he dado cuenta que valgo más de lo que pensaba?,Have I realized that I am worth more than I thought?,self-worth,happiness,moderate
+00:47:18.854986,00:47:21.935986,Sí. La verdad que sí.,Yes. The truth is yes.,agreement,neutral,neutral
+00:47:22.014986,00:47:25.014986,Ahora que se han dado cuenta de que el secreto para sacar a Elo Pilar,Now that they have realized that the secret to getting Elo Pilar out,realization,surprise,mild
+00:47:25.094986,00:47:27.615986,"y la reina de la arena al adelante están ellos mismos,","and the queen of the sand ahead are themselves,",confusion,neutral,neutral
+00:47:27.615986,00:47:29.695986,seguro que pueden hacerlo.,I'm sure they can do it.,confidence,happiness,moderate

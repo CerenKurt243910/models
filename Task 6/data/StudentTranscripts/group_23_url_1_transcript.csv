@@ -1,0 +1,666 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+1900-01-01 00:00:00,1900-01-01 00:00:08.400000,"Previously on Australian Survivor, Tara and Lockie have been close allies since day one.","Previously on Australian Survivor, Tara and Lockie have been close allies since day one.",camaraderie,happiness,mild
+1900-01-01 00:00:08.400000,1900-01-01 00:00:11.440000,I'm trusting you with this because I'm sitting on the outs on this one.,I'm trusting you with this because I'm sitting on the outs on this one.,vulnerability,fear,moderate
+1900-01-01 00:00:11.440000,1900-01-01 00:00:15,But Tara decided it was time for a breakup.,But Tara decided it was time for a breakup.,resignation,sadness,moderate
+1900-01-01 00:00:15,1900-01-01 00:00:20.459000,"It breaks my heart, but he's got to go.","It breaks my heart, but he's got to go.",grief,sadness,intense
+1900-01-01 00:00:20.459000,1900-01-01 00:00:24.840000,It wasn't the only moral dilemma Tara faced.,It wasn't the only moral dilemma Tara faced.,contemplation,neutral,neutral
+1900-01-01 00:00:24.840000,1900-01-01 00:00:27.040000,My eyes just popped out of my head.,My eyes just popped out of my head.,astonishment,surprise,intense
+1900-01-01 00:00:27.040000,1900-01-01 00:00:29.320000,I don't even feel bad.,I don't even feel bad.,indifference,neutral,neutral
+1900-01-01 00:00:29.320000,1900-01-01 00:00:33.720000,Tara sweet-talked the tribe into voting with her against Lockie.,Tara sweet-talked the tribe into voting with her against Lockie.,manipulation,neutral,mild
+1900-01-01 00:00:33.720000,1900-01-01 00:00:36.080000,I want to go inside.,I want to go inside.,desire,neutral,mild
+1900-01-01 00:00:36.080000,1900-01-01 00:00:37.080000,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:00:37.080000,1900-01-01 00:00:38.080000,Right?,Right?,uncertainty,neutral,mild
+1900-01-01 00:00:38.080000,1900-01-01 00:00:41,Lockie really thinks that he's still got her in his pocket.,Lockie really thinks that he's still got her in his pocket.,confidence,happiness,moderate
+1900-01-01 00:00:41,1900-01-01 00:00:43.040000,That's going to be his downfall.,That's going to be his downfall.,foreboding,fear,moderate
+1900-01-01 00:00:43.040000,1900-01-01 00:00:44.040000,Survivors ready?,Survivors ready?,anticipation,surprise,moderate
+1900-01-01 00:00:44.040000,1900-01-01 00:00:45.040000,Go!,Go!,urgency,anger,moderate
+1900-01-01 00:00:45.040000,1900-01-01 00:00:46.599000,But come the immunity challenge...,But come the immunity challenge...,anticipation,surprise,mild
+1900-01-01 00:00:46.599000,1900-01-01 00:00:48.959000,You've got the wrong one.,You've got the wrong one.,frustration,anger,mild
+1900-01-01 00:00:48.959000,1900-01-01 00:00:52.439000,"There was just one problem, and he wins immunity!","There was just one problem, and he wins immunity!",excitement,surprise,moderate
+1900-01-01 00:00:52.439000,1900-01-01 00:00:55.959000,It was Lockie's second straight challenge win.,It was Lockie's second straight challenge win.,pride,happiness,mild
+1900-01-01 00:00:55.959000,1900-01-01 00:00:57.639000,Everyone is gutted.,Everyone is gutted.,disappointment,sadness,intense
+1900-01-01 00:00:57.680000,1900-01-01 00:00:59.959000,We haven't even talked about a plan B at this point.,We haven't even talked about a plan B at this point.,uncertainty,fear,mild
+1900-01-01 00:00:59.959000,1900-01-01 00:01:03.560000,And it left the tribe scrambling for an alternative.,And it left the tribe scrambling for an alternative.,uncertainty,fear,moderate
+1900-01-01 00:01:03.560000,1900-01-01 00:01:07.440000,We're thinking to get rid of Michelle.,We're thinking to get rid of Michelle.,contemplation,neutral,neutral
+1900-01-01 00:01:07.440000,1900-01-01 00:01:10.040000,"Nah, Luke's too dangerous.","Nah, Luke's too dangerous.",apprehension,fear,moderate
+1900-01-01 00:01:10.040000,1900-01-01 00:01:12.879000,"And all of a sudden, my name's getting thrown around.","And all of a sudden, my name's getting thrown around.",unease,surprise,moderate
+1900-01-01 00:01:12.879000,1900-01-01 00:01:17.080000,"Damn, now I've got to scramble.","Damn, now I've got to scramble.",frustration,anger,moderate
+1900-01-01 00:01:17.080000,1900-01-01 00:01:22.680000,"Come tribal council, it was between physical threat Ziggy and loose cannon Luke.","Come tribal council, it was between physical threat Ziggy and loose cannon Luke.",anticipation,surprise,moderate
+1900-01-01 00:01:22.680000,1900-01-01 00:01:25.639000,Eighteenth person voted out from Australian Survivor.,Eighteenth person voted out from Australian Survivor.,resignation,sadness,mild
+1900-01-01 00:01:25.639000,1900-01-01 00:01:29.400000,"Member of our jury, Luke.","Member of our jury, Luke.",neutrality,neutral,neutral
+1900-01-01 00:01:29.400000,1900-01-01 00:01:31.800000,"Ah, he's got me!","Ah, he's got me!",alarm,fear,moderate
+1900-01-01 00:01:33.959000,1900-01-01 00:01:35.559000,The tribe has spoken.,The tribe has spoken.,finality,neutral,neutral
+1900-01-01 00:01:35.559000,1900-01-01 00:01:38.760000,And Luke had fired his last shot.,And Luke had fired his last shot.,finality,sadness,moderate
+1900-01-01 00:01:38.760000,1900-01-01 00:01:40.519000,God damn it!,God damn it!,frustration,anger,intense
+1900-01-01 00:01:40.519000,1900-01-01 00:01:41.519000,Six are left.,Six are left.,anticipation,neutral,neutral
+1900-01-01 00:01:41.519000,1900-01-01 00:01:43.720000,Who will be voted out tonight?,Who will be voted out tonight?,curiosity,neutral,neutral
+1900-01-01 00:01:56.639000,1900-01-01 00:01:57.639000,"Farewell, Lukey.","Farewell, Lukey.",parting,sadness,mild
+1900-01-01 00:01:57.639000,1900-01-01 00:01:58.639000,Nice to meet you.,Nice to meet you.,politeness,happiness,mild
+1900-01-01 00:01:58.639000,1900-01-01 00:01:59.639000,Have a nice day.,Have a nice day.,goodwill,happiness,mild
+1900-01-01 00:01:59.639000,1900-01-01 00:02:00.639000,Thanks.,Thanks.,gratitude,happiness,mild
+1900-01-01 00:02:00.639000,1900-01-01 00:02:04.639000,"Yeah, I'm pretty devastated.","Yeah, I'm pretty devastated.",devastation,sadness,intense
+1900-01-01 00:02:04.639000,1900-01-01 00:02:07.480000,Luke went home tonight.,Luke went home tonight.,neutrality,neutral,neutral
+1900-01-01 00:02:07.480000,1900-01-01 00:02:10.960000,"I fought a lot of battles with this guy, side by side.","I fought a lot of battles with this guy, side by side.",camaraderie,happiness,moderate
+1900-01-01 00:02:10.960000,1900-01-01 00:02:20.160000,"And having an older brother gone, I am pretty gutted.","And having an older brother gone, I am pretty gutted.",grief,sadness,intense
+1900-01-01 00:02:20.160000,1900-01-01 00:02:29,I think I definitely am a big target to go home now because it's just easy Jericho.,I think I definitely am a big target to go home now because it's just easy Jericho.,resignation,sadness,moderate
+1900-01-01 00:02:29,1900-01-01 00:02:34.240000,And so I'm going to play my game now.,And so I'm going to play my game now.,determination,neutral,mild
+1900-01-01 00:02:34.240000,1900-01-01 00:02:36.919000,I'm going to create chaos.,I'm going to create chaos.,mischief,anger,moderate
+1900-01-01 00:02:36.919000,1900-01-01 00:02:41.839000,It was Tara who spilled the beans to me.,It was Tara who spilled the beans to me.,revelation,surprise,mild
+1900-01-01 00:02:41.839000,1900-01-01 00:02:42.839000,"Oh, really?","Oh, really?",skepticism,surprise,mild
+1900-01-01 00:02:42.839000,1900-01-01 00:02:44.839000,"Yeah, she said you were going for me and Luke.","Yeah, she said you were going for me and Luke.",suspicion,surprise,mild
+1900-01-01 00:02:44.839000,1900-01-01 00:02:45.839000,Tara said that?,Tara said that?,incredulity,surprise,mild
+1900-01-01 00:02:45.839000,1900-01-01 00:02:46.839000,"Yeah, to me.","Yeah, to me.",affirmation,neutral,neutral
+1900-01-01 00:02:46.839000,1900-01-01 00:02:49.839000,Because she was wanting to play both sides.,Because she was wanting to play both sides.,suspicion,disgust,moderate
+1900-01-01 00:02:50.520000,1900-01-01 00:02:51.520000,Really?,Really?,skepticism,surprise,mild
+1900-01-01 00:02:51.520000,1900-01-01 00:02:52.520000,Tara said that?,Tara said that?,incredulity,surprise,mild
+1900-01-01 00:02:52.520000,1900-01-01 00:02:57.520000,"Yeah, she's been spilling the beans for the last couple of days, too, with what you say.","Yeah, she's been spilling the beans for the last couple of days, too, with what you say.",disclosure,surprise,mild
+1900-01-01 00:02:57.520000,1900-01-01 00:02:58.520000,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:02:58.520000,1900-01-01 00:03:03.520000,So that's why I knew it was going to be Luke or me.,So that's why I knew it was going to be Luke or me.,resignation,sadness,mild
+1900-01-01 00:03:05.520000,1900-01-01 00:03:12.520000,I'll tell Lucky everything Tara has been telling me about Lucky's plans and telling Lucky that,I'll tell Lucky everything Tara has been telling me about Lucky's plans and telling Lucky that,determination,anger,moderate
+1900-01-01 00:03:12.520000,1900-01-01 00:03:15.520000,you don't know this Tara.,you don't know this Tara.,defensiveness,anger,mild
+1900-01-01 00:03:16.199000,1900-01-01 00:03:19.199000,I can't believe she spilled the beans.,I can't believe she spilled the beans.,shock,surprise,moderate
+1900-01-01 00:03:19.199000,1900-01-01 00:03:20.199000,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:03:20.199000,1900-01-01 00:03:21.199000,When did she do that?,When did she do that?,curiosity,surprise,mild
+1900-01-01 00:03:21.199000,1900-01-01 00:03:25.199000,"She spilled the beans to me, like, around the afternoon when people started doing their","She spilled the beans to me, like, around the afternoon when people started doing their",revelation,surprise,mild
+1900-01-01 00:03:25.199000,1900-01-01 00:03:26.199000,thing.,thing.,neutrality,neutral,neutral
+1900-01-01 00:03:26.199000,1900-01-01 00:03:27.199000,You must have had a chat with her.,You must have had a chat with her.,curiosity,neutral,mild
+1900-01-01 00:03:27.199000,1900-01-01 00:03:28.199000,"So, yeah.","So, yeah.",uncertainty,neutral,neutral
+1900-01-01 00:03:28.199000,1900-01-01 00:03:29.199000,So she definitely...,So she definitely...,anticipation,neutral,mild
+1900-01-01 00:03:29.199000,1900-01-01 00:03:34.199000,"Because it sucks because I really thought you, me, and her, but...","Because it sucks because I really thought you, me, and her, but...",disappointment,sadness,moderate
+1900-01-01 00:03:34.199000,1900-01-01 00:03:35.199000,"No, that's what I wanted.","No, that's what I wanted.",satisfaction,happiness,mild
+1900-01-01 00:03:35.199000,1900-01-01 00:03:37.199000,"I wanted me, you, and her.","I wanted me, you, and her.",longing,sadness,moderate
+1900-01-01 00:03:39.199000,1900-01-01 00:03:41.199000,I need to talk to Tara.,I need to talk to Tara.,yearning,neutral,mild
+1900-01-01 00:03:43.199000,1900-01-01 00:03:44.199000,Okay.,Okay.,acceptance,neutral,neutral
+1900-01-01 00:03:44.880000,1900-01-01 00:03:47.880000,Everything Jericho said kind of lined up and makes sense.,Everything Jericho said kind of lined up and makes sense.,validation,happiness,mild
+1900-01-01 00:03:47.880000,1900-01-01 00:03:51.880000,That kind of hit me on the chin and hit me for six.,That kind of hit me on the chin and hit me for six.,shock,surprise,moderate
+1900-01-01 00:03:51.880000,1900-01-01 00:03:52.880000,He told me on the bus.,He told me on the bus.,recollection,neutral,neutral
+1900-01-01 00:03:52.880000,1900-01-01 00:03:53.880000,When?,When?,curiosity,neutral,neutral
+1900-01-01 00:03:53.880000,1900-01-01 00:03:54.880000,Yesterday.,Yesterday.,nostalgia,neutral,neutral
+1900-01-01 00:03:54.880000,1900-01-01 00:03:55.880000,Why?,Why?,confusion,surprise,mild
+1900-01-01 00:03:55.880000,1900-01-01 00:03:58.880000,He told Jerry that I was against him trying to get him out.,He told Jerry that I was against him trying to get him out.,resentment,anger,moderate
+1900-01-01 00:03:58.880000,1900-01-01 00:04:00.880000,"So, you're believing one person.","So, you're believing one person.",skepticism,anger,mild
+1900-01-01 00:04:00.880000,1900-01-01 00:04:02.880000,Have you gone and told anyone else?,Have you gone and told anyone else?,suspicion,fear,moderate
+1900-01-01 00:04:02.880000,1900-01-01 00:04:04.880000,"No, I'm just talking to you.","No, I'm just talking to you.",assurance,neutral,neutral
+1900-01-01 00:04:04.880000,1900-01-01 00:04:06.880000,I'm not going to come clean to something I didn't say or do.,I'm not going to come clean to something I didn't say or do.,defensiveness,anger,moderate
+1900-01-01 00:04:06.880000,1900-01-01 00:04:10.880000,Jerry's talking to Lucky about all the big moves I'm trying to get on him.,Jerry's talking to Lucky about all the big moves I'm trying to get on him.,suspicion,fear,mild
+1900-01-01 00:04:10.880000,1900-01-01 00:04:12.880000,Don't get angry at me.,Don't get angry at me.,apprehension,fear,mild
+1900-01-01 00:04:13.559000,1900-01-01 00:04:15.559000,I guess Jerry's hurting.,I guess Jerry's hurting.,empathy,sadness,mild
+1900-01-01 00:04:15.559000,1900-01-01 00:04:16.559000,He's lost his mate.,He's lost his mate.,grief,sadness,intense
+1900-01-01 00:04:16.559000,1900-01-01 00:04:19.559000,He's lost his only person he said he could talk to.,He's lost his only person he said he could talk to.,loneliness,sadness,intense
+1900-01-01 00:04:19.559000,1900-01-01 00:04:22.559000,"So, I can completely see why he's a bit upset.","So, I can completely see why he's a bit upset.",empathy,sadness,mild
+1900-01-01 00:04:22.559000,1900-01-01 00:04:25.559000,But now I'm going to have to think quick and think strong.,But now I'm going to have to think quick and think strong.,determination,fear,moderate
+1900-01-01 00:04:27.559000,1900-01-01 00:04:28.559000,Great.,Great.,satisfaction,happiness,mild
+1900-01-01 00:05:13.559000,1900-01-01 00:05:17.559000,I'm going to be able to wake up and then the rice is cooking.,I'm going to be able to wake up and then the rice is cooking.,contentment,happiness,mild
+1900-01-01 00:05:20.559000,1900-01-01 00:05:21.559000,It's lovely.,It's lovely.,appreciation,happiness,mild
+1900-01-01 00:05:22.559000,1900-01-01 00:05:23.559000,Like Mother's Day.,Like Mother's Day.,nostalgia,happiness,mild
+1900-01-01 00:05:23.559000,1900-01-01 00:05:24.559000,Mother's Day.,Mother's Day.,appreciation,happiness,mild
+1900-01-01 00:05:32.559000,1900-01-01 00:05:37.559000,"It's crazy how after 47 days now with like very limited sugar,","It's crazy how after 47 days now with like very limited sugar,",amazement,surprise,moderate
+1900-01-01 00:05:37.559000,1900-01-01 00:05:40.559000,how quickly you become like an adult.,how quickly you become like an adult.,nostalgia,sadness,mild
+1900-01-01 00:05:41.239000,1900-01-01 00:05:44.239000,How quickly you become like addicted to the sugar fix.,How quickly you become like addicted to the sugar fix.,craving,happiness,moderate
+1900-01-01 00:05:47.239000,1900-01-01 00:05:51.239000,"With Tara choosing me to be her little sneaky secret lolly buddy,","With Tara choosing me to be her little sneaky secret lolly buddy,",flattery,happiness,mild
+1900-01-01 00:05:52.239000,1900-01-01 00:05:56.239000,this jar of lollies is constantly on my mind now.,this jar of lollies is constantly on my mind now.,craving,happiness,moderate
+1900-01-01 00:05:57.239000,1900-01-01 00:05:59.239000,It's really fun actually.,It's really fun actually.,enjoyment,happiness,moderate
+1900-01-01 00:06:00.239000,1900-01-01 00:06:04.239000,I'll go and get my little stash and then I'll see Tara come around the corner.,I'll go and get my little stash and then I'll see Tara come around the corner.,expectation,happiness,mild
+1900-01-01 00:06:05.239000,1900-01-01 00:06:07.239000,We both know what each other are thinking.,We both know what each other are thinking.,understanding,neutral,mild
+1900-01-01 00:06:07.920000,1900-01-01 00:06:09.920000,You've eaten so much.,You've eaten so much.,judgment,disgust,mild
+1900-01-01 00:06:09.920000,1900-01-01 00:06:11.920000,It's like a little bonding moment and it's hilarious.,It's like a little bonding moment and it's hilarious.,amusement,happiness,moderate
+1900-01-01 00:06:12.920000,1900-01-01 00:06:15.920000,We're so close now and it's just so funny how relationships change,We're so close now and it's just so funny how relationships change,amusement,happiness,mild
+1900-01-01 00:06:15.920000,1900-01-01 00:06:18.920000,and move and develop in Survivor.,and move and develop in Survivor.,determination,happiness,mild
+1900-01-01 00:06:18.920000,1900-01-01 00:06:19.920000,I don't know.,I don't know.,uncertainty,neutral,neutral
+1900-01-01 00:06:19.920000,1900-01-01 00:06:21.920000,I feel like someone might be coming.,I feel like someone might be coming.,apprehension,fear,moderate
+1900-01-01 00:06:22.920000,1900-01-01 00:06:23.920000,No.,No.,rejection,anger,mild
+1900-01-01 00:06:23.920000,1900-01-01 00:06:25.920000,I'm going to get someone.,I'm going to get someone.,determination,anger,moderate
+1900-01-01 00:06:25.920000,1900-01-01 00:06:29.920000,I got Ziggy on board with the lollies because if I can show her,I got Ziggy on board with the lollies because if I can show her,hope,happiness,mild
+1900-01-01 00:06:29.920000,1900-01-01 00:06:32.920000,"that I trust her with this huge secret of mine which is having these lollies,","that I trust her with this huge secret of mine which is having these lollies,",trust,happiness,mild
+1900-01-01 00:06:32.920000,1900-01-01 00:06:35.920000,then maybe she might trust me later on down the track.,then maybe she might trust me later on down the track.,hope,happiness,mild
+1900-01-01 00:06:36.600000,1900-01-01 00:06:38.600000,I need some sugar.,I need some sugar.,desire,neutral,mild
+1900-01-01 00:06:40.600000,1900-01-01 00:06:42.600000,I'll do whatever it takes.,I'll do whatever it takes.,determination,happiness,intense
+1900-01-01 00:06:48.600000,1900-01-01 00:06:53.600000,Yesterday I had this beautiful plan to get Lachie out.,Yesterday I had this beautiful plan to get Lachie out.,anticipation,happiness,mild
+1900-01-01 00:06:54.600000,1900-01-01 00:06:57.600000,"It was going to be my big move to get rid of my bestie,","It was going to be my big move to get rid of my bestie,",scheming,anger,moderate
+1900-01-01 00:06:57.600000,1900-01-01 00:06:59.600000,but Lachie won the immunity necklace.,but Lachie won the immunity necklace.,disappointment,sadness,mild
+1900-01-01 00:07:01.600000,1900-01-01 00:07:04.600000,Today I need to make sure that we all stick together,Today I need to make sure that we all stick together,determination,neutral,mild
+1900-01-01 00:07:05.279000,1900-01-01 00:07:07.279000,because I want Lachie gone.,because I want Lachie gone.,resentment,anger,moderate
+1900-01-01 00:07:07.279000,1900-01-01 00:07:08.279000,"Michelle, your thoughts?","Michelle, your thoughts?",curiosity,neutral,neutral
+1900-01-01 00:07:08.279000,1900-01-01 00:07:09.279000,Same.,Same.,agreement,neutral,neutral
+1900-01-01 00:07:09.279000,1900-01-01 00:07:10.279000,You sure?,You sure?,doubt,surprise,mild
+1900-01-01 00:07:10.279000,1900-01-01 00:07:11.279000,"Oh, yeah.","Oh, yeah.",agreement,happiness,mild
+1900-01-01 00:07:11.279000,1900-01-01 00:07:12.279000,I'm sure.,I'm sure.,certainty,neutral,mild
+1900-01-01 00:07:12.279000,1900-01-01 00:07:15.279000,"In terms of Lachie, if he wins today, but...","In terms of Lachie, if he wins today, but...",uncertainty,fear,mild
+1900-01-01 00:07:15.279000,1900-01-01 00:07:17.279000,I guess we have to close our ears.,I guess we have to close our ears.,resignation,sadness,mild
+1900-01-01 00:07:18.279000,1900-01-01 00:07:23.279000,"I just need to really watch people, what they say.","I just need to really watch people, what they say.",vigilance,fear,moderate
+1900-01-01 00:07:23.959000,1900-01-01 00:07:27.959000,"It's a game, and I verted Luke, but I still feel bad.","It's a game, and I verted Luke, but I still feel bad.",guilt,sadness,mild
+1900-01-01 00:07:27.959000,1900-01-01 00:07:31.959000,"Like, not bad in terms of the game strategy, but I like Luke.","Like, not bad in terms of the game strategy, but I like Luke.",fondness,happiness,mild
+1900-01-01 00:07:31.959000,1900-01-01 00:07:32.959000,You know what I mean?,You know what I mean?,uncertainty,neutral,mild
+1900-01-01 00:07:32.959000,1900-01-01 00:07:35.959000,"Like, it gets harder as the game goes on.","Like, it gets harder as the game goes on.",frustration,sadness,mild
+1900-01-01 00:07:36.959000,1900-01-01 00:07:38.959000,Luke went home last night.,Luke went home last night.,neutrality,neutral,neutral
+1900-01-01 00:07:39.959000,1900-01-01 00:07:40.959000,He was good around camp.,He was good around camp.,appreciation,happiness,mild
+1900-01-01 00:07:40.959000,1900-01-01 00:07:41.959000,He was good in challenges.,He was good in challenges.,admiration,happiness,mild
+1900-01-01 00:07:41.959000,1900-01-01 00:07:45.959000,"He was good at strategic play, and that's my resume as well.","He was good at strategic play, and that's my resume as well.",pride,happiness,mild
+1900-01-01 00:07:45.959000,1900-01-01 00:07:47.959000,So I had to get him out of there.,So I had to get him out of there.,concern,fear,moderate
+1900-01-01 00:07:47.959000,1900-01-01 00:07:49.959000,I had to get him out of there.,I had to get him out of there.,urgency,fear,moderate
+1900-01-01 00:07:50.640000,1900-01-01 00:07:53.640000,"My resume as well, so I had to get him out.","My resume as well, so I had to get him out.",obligation,neutral,mild
+1900-01-01 00:07:53.640000,1900-01-01 00:07:55.640000,"I liked him, and that's why he had to go.","I liked him, and that's why he had to go.",conflict,sadness,moderate
+1900-01-01 00:07:55.640000,1900-01-01 00:07:56.640000,Mm.,Mm.,contemplation,neutral,neutral
+1900-01-01 00:07:56.640000,1900-01-01 00:07:57.640000,"Yeah, exactly.","Yeah, exactly.",agreement,neutral,neutral
+1900-01-01 00:07:59.640000,1900-01-01 00:08:02.640000,"With Luke gone, I moved one rung higher.","With Luke gone, I moved one rung higher.",ambivalence,neutral,mild
+1900-01-01 00:08:03.640000,1900-01-01 00:08:07.640000,"But right now, I mean, it's pretty scary.","But right now, I mean, it's pretty scary.",anxiety,fear,moderate
+1900-01-01 00:08:10.640000,1900-01-01 00:08:11.640000,We're down to six.,We're down to six.,resignation,sadness,mild
+1900-01-01 00:08:11.640000,1900-01-01 00:08:13.640000,Everyone knows I've been making big moves.,Everyone knows I've been making big moves.,pride,happiness,moderate
+1900-01-01 00:08:13.640000,1900-01-01 00:08:14.640000,Everyone knows I'm a challenge thrower.,Everyone knows I'm a challenge thrower.,confidence,happiness,mild
+1900-01-01 00:08:14.640000,1900-01-01 00:08:16.640000,Everyone knows I'm good around camp.,Everyone knows I'm good around camp.,confidence,happiness,mild
+1900-01-01 00:08:16.640000,1900-01-01 00:08:17.640000,"Everyone knows I tick all the boxes,","Everyone knows I tick all the boxes,",confidence,happiness,mild
+1900-01-01 00:08:17.640000,1900-01-01 00:08:19.640000,and no one wants to sit near me at the end.,and no one wants to sit near me at the end.,rejection,sadness,moderate
+1900-01-01 00:08:20.320000,1900-01-01 00:08:22.320000,"So as soon as I lose immunity,","So as soon as I lose immunity,",apprehension,fear,moderate
+1900-01-01 00:08:24.320000,1900-01-01 00:08:26.320000,I'm probably going home.,I'm probably going home.,resignation,sadness,mild
+1900-01-01 00:08:29.320000,1900-01-01 00:08:32.320000,"At this point, myself, Ziggy, and Tara are three,","At this point, myself, Ziggy, and Tara are three,",reflection,neutral,neutral
+1900-01-01 00:08:32.320000,1900-01-01 00:08:35.320000,"and Jericho, Mish, and Pete are three.","and Jericho, Mish, and Pete are three.",neutrality,neutral,neutral
+1900-01-01 00:08:36.320000,1900-01-01 00:08:39.320000,I can't have Ziggy or Tara flip.,I can't have Ziggy or Tara flip.,apprehension,fear,moderate
+1900-01-01 00:08:39.320000,1900-01-01 00:08:42.320000,"If one of them goes down, I'm on the chopping block even more.","If one of them goes down, I'm on the chopping block even more.",anxiety,fear,moderate
+1900-01-01 00:08:43.320000,1900-01-01 00:08:45.320000,"But last night, Jericho was like,","But last night, Jericho was like,",curiosity,neutral,neutral
+1900-01-01 00:08:46,1900-01-01 00:08:49,"Tara gave away your plan, like, Tara's out to get ya.","Tara gave away your plan, like, Tara's out to get ya.",betrayal,anger,moderate
+1900-01-01 00:08:50,1900-01-01 00:08:51,"I think I can still trust Tara,","I think I can still trust Tara,",hope,happiness,mild
+1900-01-01 00:08:51,1900-01-01 00:08:53,"but I'm doing pretty well up till now,","but I'm doing pretty well up till now,",contentment,happiness,mild
+1900-01-01 00:08:53,1900-01-01 00:08:56,"and to take me out, that would be a massive move for anyone's book.","and to take me out, that would be a massive move for anyone's book.",apprehension,fear,moderate
+1900-01-01 00:09:10,1900-01-01 00:09:12,"What Jericho said last night that time,","What Jericho said last night that time,",curiosity,neutral,mild
+1900-01-01 00:09:12.679000,1900-01-01 00:09:15.679000,"giving my plan away, kind of makes sense.","giving my plan away, kind of makes sense.",resignation,sadness,mild
+1900-01-01 00:09:16.679000,1900-01-01 00:09:17.679000,So I don't mind.,So I don't mind.,indifference,neutral,neutral
+1900-01-01 00:09:17.730000,1900-01-01 00:09:23.370000,Do you trust her cuz it's kind of like a big weird. I don't know. I do trust her like,Do you trust her cuz it's kind of like a big weird. I don't know. I do trust her like,uncertainty,fear,moderate
+1900-01-01 00:09:24.450000,1900-01-01 00:09:29.290000,"That was the first time I've heard betrayal, but it is that it is about time for her to stand up","That was the first time I've heard betrayal, but it is that it is about time for her to stand up",resignation,sadness,moderate
+1900-01-01 00:09:29.290000,1900-01-01 00:09:32.570000,"She hasn't said anything to me about that. Yeah, so I","She hasn't said anything to me about that. Yeah, so I",uncertainty,neutral,mild
+1900-01-01 00:09:33.490000,1900-01-01 00:09:35.490000,Would feel that she would tell me that,Would feel that she would tell me that,expectation,neutral,mild
+1900-01-01 00:09:35.850000,1900-01-01 00:09:39.689000,Like that's why I don't believe it. Well. I think she wants to go to the end with Michelle,Like that's why I don't believe it. Well. I think she wants to go to the end with Michelle,skepticism,disgust,mild
+1900-01-01 00:09:40.650000,1900-01-01 00:09:42.650000,That's the only way she's gonna win,That's the only way she's gonna win,resignation,sadness,mild
+1900-01-01 00:09:47.970000,1900-01-01 00:09:49.970000,Losing is not a factor,Losing is not a factor,determination,happiness,moderate
+1900-01-01 00:09:52.489000,1900-01-01 00:09:58.250000,I have to do what I have to do and keep Lockie calm. I might need a shrink after this,I have to do what I have to do and keep Lockie calm. I might need a shrink after this,resignation,sadness,moderate
+1900-01-01 00:10:02.570000,1900-01-01 00:10:04.570000,Jerry,Jerry,neutrality,neutral,neutral
+1900-01-01 00:10:06.130000,1900-01-01 00:10:11.730000,About what he said about obviously good because that freaked me out yesterday. I was like there there,About what he said about obviously good because that freaked me out yesterday. I was like there there,unease,fear,moderate
+1900-01-01 00:10:11.730000,1900-01-01 00:10:16.189000,"I know, but how quickly did you just believe him? That's why I saw","I know, but how quickly did you just believe him? That's why I saw",skepticism,surprise,moderate
+1900-01-01 00:10:18.730000,1900-01-01 00:10:21.349000,They're gonna try to get one of yous to flip on me,They're gonna try to get one of yous to flip on me,suspicion,fear,moderate
+1900-01-01 00:10:22.009000,1900-01-01 00:10:24.649000,I'm trusting is just to get through this next vote together,I'm trusting is just to get through this next vote together,hope,happiness,mild
+1900-01-01 00:10:24.649000,1900-01-01 00:10:29.210000,We can do this if we stick together and I think it's best for all our resumes,We can do this if we stick together and I think it's best for all our resumes,optimism,happiness,moderate
+1900-01-01 00:10:29.289000,1900-01-01 00:10:32.170000,If we're talking resume if we sit together at the end,If we're talking resume if we sit together at the end,uncertainty,neutral,mild
+1900-01-01 00:10:34.390000,1900-01-01 00:10:36.050000,Lucky not see each other as mates,Lucky not see each other as mates,relief,happiness,mild
+1900-01-01 00:10:36.050000,1900-01-01 00:10:40.210000,You know and I don't want to let the emotions get involved and he won't either,You know and I don't want to let the emotions get involved and he won't either,detachment,neutral,mild
+1900-01-01 00:10:40.649000,1900-01-01 00:10:44.929000,But it is gonna be hard. So what do you reckon? I don't know now,But it is gonna be hard. So what do you reckon? I don't know now,uncertainty,fear,moderate
+1900-01-01 00:10:45.649000,1900-01-01 00:10:48.289000,We can't go to the final three,We can't go to the final three,disappointment,sadness,moderate
+1900-01-01 00:10:51.210000,1900-01-01 00:10:53.210000,I've got to watch what I say,I've got to watch what I say,caution,fear,moderate
+1900-01-01 00:10:53.530000,1900-01-01 00:10:58.410000,"Trust you, but if he finds out again, I can't okay. What if he wins?","Trust you, but if he finds out again, I can't okay. What if he wins?",apprehension,fear,moderate
+1900-01-01 00:10:58.410000,1900-01-01 00:11:01.569000,I think we should just stick to the plan about his plan at the end of the day,I think we should just stick to the plan about his plan at the end of the day,resignation,neutral,mild
+1900-01-01 00:11:01.569000,1900-01-01 00:11:07.170000,This is the one person I wake up to every day and go sweet. Lucky's lucky still here. I feel safe,This is the one person I wake up to every day and go sweet. Lucky's lucky still here. I feel safe,gratitude,happiness,moderate
+1900-01-01 00:11:07.170000,1900-01-01 00:11:11.210000,"So for me personally, it's it's gonna be tough. I just got to be calm with him","So for me personally, it's it's gonna be tough. I just got to be calm with him",apprehension,fear,moderate
+1900-01-01 00:11:11.890000,1900-01-01 00:11:13.890000,Hopefully Jerry just keeps his,Hopefully Jerry just keeps his,hope,happiness,mild
+1900-01-01 00:11:15.609000,1900-01-01 00:11:21.050000,But I'll do whatever it takes to be in the top three and if that means voting lucky out I'll do it,But I'll do whatever it takes to be in the top three and if that means voting lucky out I'll do it,determination,anger,intense
+1900-01-01 00:11:42.090000,1900-01-01 00:11:44.090000,You,You,neutrality,neutral,neutral
+1900-01-01 00:11:52.250000,1900-01-01 00:11:54.330000,At this stage of the game the tribe is,At this stage of the game the tribe is,anticipation,neutral,mild
+1900-01-01 00:11:55.009000,1900-01-01 00:12:01.090000,Divided myself Ziggy and Tara are three and Jericho Mish and Pete are three,Divided myself Ziggy and Tara are three and Jericho Mish and Pete are three,calculation,neutral,neutral
+1900-01-01 00:12:01.090000,1900-01-01 00:12:03.849000,So I need a float up to make it through the next tribal,So I need a float up to make it through the next tribal,anxiety,fear,moderate
+1900-01-01 00:12:04.849000,1900-01-01 00:12:06.849000,I,I,neutrality,neutral,neutral
+1900-01-01 00:12:08.009000,1900-01-01 00:12:12.450000,"Flee Michelle or Pete or Jericho will flip to us in trouble. I'm sorry, man","Flee Michelle or Pete or Jericho will flip to us in trouble. I'm sorry, man",regret,sadness,moderate
+1900-01-01 00:12:13.810000,1900-01-01 00:12:15.810000,I'm gonna keep everything,I'm gonna keep everything,determination,neutral,mild
+1900-01-01 00:12:15.970000,1900-01-01 00:12:20.009000,"As a new option. Yeah, because dude, like I said, you're in a good position","As a new option. Yeah, because dude, like I said, you're in a good position",encouragement,happiness,mild
+1900-01-01 00:12:20.769000,1900-01-01 00:12:27.209000,People need you. I've been on the bottom a lot and I ain't gone home. So it depends how you use it,People need you. I've been on the bottom a lot and I ain't gone home. So it depends how you use it,resilience,sadness,moderate
+1900-01-01 00:12:28.170000,1900-01-01 00:12:30.769000,Lucky is really really worried. And you know what?,Lucky is really really worried. And you know what?,anxiety,fear,intense
+1900-01-01 00:12:31.769000,1900-01-01 00:12:33.769000,That's hilarious,That's hilarious,amusement,happiness,moderate
+1900-01-01 00:12:34.250000,1900-01-01 00:12:36.250000,Coming from the bottom you have to make big moves,Coming from the bottom you have to make big moves,determination,happiness,moderate
+1900-01-01 00:12:36.250000,1900-01-01 00:12:42.209000,"Yeah, that's exactly it Lockheed sent my best friend and my ally and Luke home last night","Yeah, that's exactly it Lockheed sent my best friend and my ally and Luke home last night",resignation,sadness,moderate
+1900-01-01 00:12:42.209000,1900-01-01 00:12:44.209000,Why are you giving me a motivation? Don't you?,Why are you giving me a motivation? Don't you?,confusion,surprise,moderate
+1900-01-01 00:12:46.849000,1900-01-01 00:12:51.250000,Mess with me Lockheed and I'll just mess with your head. You're just amping me up,Mess with me Lockheed and I'll just mess with your head. You're just amping me up,defiance,anger,moderate
+1900-01-01 00:12:53.250000,1900-01-01 00:12:59.090000,Someone that deserves to win win and I do deserve to win. Oh my goodness. Wow. I feel so special,Someone that deserves to win win and I do deserve to win. Oh my goodness. Wow. I feel so special,pride,happiness,intense
+1900-01-01 00:12:59.209000,1900-01-01 00:13:01.810000,I think lucky thinks I'm stupid,I think lucky thinks I'm stupid,insecurity,sadness,moderate
+1900-01-01 00:13:03.769000,1900-01-01 00:13:10.289000,"Have they approached you already Michelle and yeah, yeah, and I'm listening to every single man","Have they approached you already Michelle and yeah, yeah, and I'm listening to every single man",curiosity,neutral,mild
+1900-01-01 00:13:10.289000,1900-01-01 00:13:16.670000,I don't blame you. I am going to do what I think should be a big move. Like your big move isn't to get out me,I don't blame you. I am going to do what I think should be a big move. Like your big move isn't to get out me,determination,neutral,moderate
+1900-01-01 00:13:19.890000,1900-01-01 00:13:21.890000,That's a big move on everyone,That's a big move on everyone,anticipation,surprise,moderate
+1900-01-01 00:13:22.730000,1900-01-01 00:13:25.830000,"My options are endless, but really","My options are endless, but really",doubt,sadness,mild
+1900-01-01 00:13:26.489000,1900-01-01 00:13:28.489000,There's only one,There's only one,resignation,sadness,mild
+1900-01-01 00:13:28.649000,1900-01-01 00:13:30.649000,Option and that's to get rid of him,Option and that's to get rid of him,determination,anger,moderate
+1900-01-01 00:13:32.769000,1900-01-01 00:13:34.770000,If it goes with my plan,If it goes with my plan,anticipation,happiness,mild
+1900-01-01 00:13:34.969000,1900-01-01 00:13:36.969000,"I'm not writing, you know, damn it","I'm not writing, you know, damn it",frustration,anger,moderate
+1900-01-01 00:13:37.210000,1900-01-01 00:13:43.990000,So that's my plan and my plan is ABCD. That's my plan and I'm gonna pick one,So that's my plan and my plan is ABCD. That's my plan and I'm gonna pick one,determination,happiness,moderate
+1900-01-01 00:13:44.689000,1900-01-01 00:13:46.689000,That's how I'm gonna do it,That's how I'm gonna do it,determination,happiness,moderate
+1900-01-01 00:13:46.730000,1900-01-01 00:13:52.409000,"Like talk to everyone and then if you want to come back to me and then yeah, we can get the right people","Like talk to everyone and then if you want to come back to me and then yeah, we can get the right people",openness,neutral,mild
+1900-01-01 00:13:52.730000,1900-01-01 00:13:54.730000,Lucky is scrambling,Lucky is scrambling,anxiety,fear,moderate
+1900-01-01 00:13:55.529000,1900-01-01 00:13:57.529000,And so it's great,And so it's great,satisfaction,happiness,mild
+1900-01-01 00:13:59.490000,1900-01-01 00:14:01.490000,"Okay, this is the way I","Okay, this is the way I",acceptance,neutral,neutral
+1900-01-01 00:14:01.930000,1900-01-01 00:14:05.809000,"Want to work with Jericho, but I got straight away from him. They didn't want to work with me","Want to work with Jericho, but I got straight away from him. They didn't want to work with me",rejection,sadness,moderate
+1900-01-01 00:14:05.809000,1900-01-01 00:14:09.529000,I'm sure I haven't once gone against you or anything,I'm sure I haven't once gone against you or anything,defensiveness,fear,mild
+1900-01-01 00:14:09.529000,1900-01-01 00:14:15.730000,I've wanted to work with but you can say like why would I join up with you Tara and Ziggy who vote together?,I've wanted to work with but you can say like why would I join up with you Tara and Ziggy who vote together?,skepticism,fear,moderate
+1900-01-01 00:14:16.289000,1900-01-01 00:14:18.289000,I'm happy sitting where I'm sitting,I'm happy sitting where I'm sitting,contentment,happiness,mild
+1900-01-01 00:14:18.689000,1900-01-01 00:14:21.430000,Michelle frustrates the hell out of me,Michelle frustrates the hell out of me,frustration,anger,intense
+1900-01-01 00:14:22.430000,1900-01-01 00:14:26.629000,But right now I need her as a number you sure I'm gonna work,But right now I need her as a number you sure I'm gonna work,uncertainty,fear,moderate
+1900-01-01 00:14:26.710000,1900-01-01 00:14:31.430000,"Then come over outside there if you want to work with us. No, I want to work with you","Then come over outside there if you want to work with us. No, I want to work with you",desire,happiness,moderate
+1900-01-01 00:14:31.509000,1900-01-01 00:14:36.830000,"Yeah, then then come and vote with us tonight. There's no way why then I'm on the bottom of you guys","Yeah, then then come and vote with us tonight. There's no way why then I'm on the bottom of you guys",confusion,sadness,moderate
+1900-01-01 00:14:36.830000,1900-01-01 00:14:39.589000,"But then so if I come and work with you, I'll be on the boat","But then so if I come and work with you, I'll be on the boat",curiosity,neutral,mild
+1900-01-01 00:14:39.589000,1900-01-01 00:14:42.309000,"No, because I need we need to get rid of people that are on this one","No, because I need we need to get rid of people that are on this one",resentment,anger,moderate
+1900-01-01 00:14:42.309000,1900-01-01 00:14:47.430000,I can't get rid of them now or I'll be on the bottom. I need you to trust me and come over,I can't get rid of them now or I'll be on the bottom. I need you to trust me and come over,urgency,fear,intense
+1900-01-01 00:14:47.430000,1900-01-01 00:14:49.430000,I,I,neutrality,neutral,neutral
+1900-01-01 00:14:50.550000,1900-01-01 00:14:57.589000,"Think he needs me to work with him, but he still actually wants everything his way. I mean, that's laughable","Think he needs me to work with him, but he still actually wants everything his way. I mean, that's laughable",derision,disgust,moderate
+1900-01-01 00:14:59.430000,1900-01-01 00:15:01.430000,I'm on the bottom,I'm on the bottom,defeat,sadness,moderate
+1900-01-01 00:15:03.469000,1900-01-01 00:15:09.150000,I'm saying you won't be well come and vote with us tonight. Then I'm on the bottom. You keep contradicting yourself next time,I'm saying you won't be welcome and vote with us tonight. Then I'm on the bottom. You keep contradicting yourself next time,frustration,anger,moderate
+1900-01-01 00:15:10.189000,1900-01-01 00:15:15.189000,You're saying I wouldn't be on the bottom because what you want to get rid of Ziggy or Tara,You're saying I wouldn't be on the bottom because what you want to get rid of Ziggy or Tara,suspicion,fear,moderate
+1900-01-01 00:15:16.150000,1900-01-01 00:15:19.289000,"Yeah, then create your opportunity tonight","Yeah, then create your opportunity tonight",encouragement,happiness,mild
+1900-01-01 00:15:26.509000,1900-01-01 00:15:28.770000,Just explain that no you did it,Just explain that no you did it,defensiveness,anger,mild
+1900-01-01 00:15:29.349000,1900-01-01 00:15:36.469000,He thinks everyone is his puppy dog in this game that he can just walk up tell them what to do. I'm not bugging,He thinks everyone is his puppy dog in this game that he can just walk up tell them what to do. I'm not bugging,resentment,anger,moderate
+1900-01-01 00:15:37.430000,1900-01-01 00:15:40.950000,Thank you. Just hit a stalemate. That's how confident he is,Thank you. Just hit a stalemate. That's how confident he is,admiration,happiness,mild
+1900-01-01 00:15:41.950000,1900-01-01 00:15:45.469000,I'm gonna bring him down a few pegs tonight,I'm gonna bring him down a few pegs tonight,contempt,anger,moderate
+1900-01-01 00:15:50.950000,1900-01-01 00:15:52.950000,Yeah,Yeah,agreement,neutral,neutral
+1900-01-01 00:15:54.749000,1900-01-01 00:15:56.749000,"Look he knows everyone's running for him, right?","Look he knows everyone's running for him, right?",suspicion,fear,moderate
+1900-01-01 00:15:58.390000,1900-01-01 00:16:00.390000,That's fine,That's fine,acceptance,neutral,neutral
+1900-01-01 00:16:00.589000,1900-01-01 00:16:02.990000,What you can do I can't hide it anymore,What you can do I can't hide it anymore,confession,sadness,moderate
+1900-01-01 00:16:02.990000,1900-01-01 00:16:04.990000,I,I,neutrality,neutral,neutral
+1900-01-01 00:16:06.589000,1900-01-01 00:16:08.589000,Don't know why the head,Don't know why the head,confusion,neutral,mild
+1900-01-01 00:16:09.950000,1900-01-01 00:16:11.950000,Everyone's gonna dump me,Everyone's gonna dump me,rejection,sadness,intense
+1900-01-01 00:16:12.029000,1900-01-01 00:16:13.670000,exactly,exactly,agreement,neutral,neutral
+1900-01-01 00:16:13.670000,1900-01-01 00:16:16.469000,I'm not sure why but I feel uneasy,I'm not sure why but I feel uneasy,unease,fear,mild
+1900-01-01 00:16:18.749000,1900-01-01 00:16:23.469000,The immunity necklace is incredibly important and keeps getting more and more important with each vote and,The immunity necklace is incredibly important and keeps getting more and more important with each vote and,anticipation,fear,moderate
+1900-01-01 00:16:24.189000,1900-01-01 00:16:28.349000,It scares me quite frankly. It scares me how much lucky has been able to hold on to it,It scares me quite frankly. It scares me how much lucky has been able to hold on to it,apprehension,fear,moderate
+1900-01-01 00:16:30.069000,1900-01-01 00:16:32.390000,I'm nervous going to the immunity challenge,I'm nervous going to the immunity challenge,anxiety,fear,moderate
+1900-01-01 00:16:32.990000,1900-01-01 00:16:37.950000,If lucky wins it again the target has to be Ziggy. I believe that's the best path forward,If lucky wins it again the target has to be Ziggy. I believe that's the best path forward,determination,neutral,moderate
+1900-01-01 00:16:38.469000,1900-01-01 00:16:40.950000,Has to be Ziggy's because we need to get rid of the threat,Has to be Ziggy's because we need to get rid of the threat,determination,anger,moderate
+1900-01-01 00:16:43.909000,1900-01-01 00:16:50.830000,You know me and Michelle really see that and I honestly think Tara sees it too,You know me and Michelle really see that and I honestly think Tara sees it too,validation,happiness,mild
+1900-01-01 00:16:53.749000,1900-01-01 00:16:55.749000,Thanks for Tara one on one,Thanks for Tara one on one,gratitude,happiness,mild
+1900-01-01 00:16:56.150000,1900-01-01 00:16:58.150000,So,So,anticipation,neutral,neutral
+1900-01-01 00:16:58.349000,1900-01-01 00:17:03.629000,I'm hoping Tara sees that those two are the biggest threat and that one of them has to go home tonight,I'm hoping Tara sees that those two are the biggest threat and that one of them has to go home tonight,anticipation,fear,moderate
+1900-01-01 00:17:03.909000,1900-01-01 00:17:06.270000,Or else her gang's potentially in danger,Or else her gang's potentially in danger,apprehension,fear,moderate
+1900-01-01 00:17:07.629000,1900-01-01 00:17:10.309000,Convincing Tara to vote Vicky could be a bit tricky,Convincing Tara to vote Vicky could be a bit tricky,apprehension,fear,mild
+1900-01-01 00:17:11.589000,1900-01-01 00:17:15.749000,And so I'm hoping one of the five of us can beat out lucky today,And so I'm hoping one of the five of us can beat out lucky today,hope,happiness,mild
+1900-01-01 00:17:17.230000,1900-01-01 00:17:19.230000,Lucky needs to go home,Lucky needs to go home,longing,sadness,mild
+1900-01-01 00:17:25.749000,1900-01-01 00:17:27.749000,You,You,neutrality,neutral,neutral
+1900-01-01 00:17:34.390000,1900-01-01 00:17:36.390000,Come on in guys,Come on in guys,invitation,neutral,neutral
+1900-01-01 00:17:41.430000,1900-01-01 00:17:44.629000,Peter how's it feeling at camp after tribal last night?,Peter how's it feeling at camp after tribal last night?,curiosity,neutral,mild
+1900-01-01 00:17:44.629000,1900-01-01 00:17:48.150000,I feel like we're all kind of on the same page for the vote,I feel like we're all kind of on the same page for the vote,agreement,happiness,mild
+1900-01-01 00:17:48.150000,1900-01-01 00:17:51.870000,But then things still got a bit messy when we got back home,But then things still got a bit messy when we got back home,unease,sadness,mild
+1900-01-01 00:17:52.870000,1900-01-01 00:17:55.870000,"Jericho you rolled your eyes to that. No, not really","Jericho you rolled your eyes to that. No, not really",dismissal,disgust,mild
+1900-01-01 00:17:56.589000,1900-01-01 00:18:00.750000,"Everyone was definitely on the same page, but my best friend in this game went home","Everyone was definitely on the same page, but my best friend in this game went home",loss,sadness,moderate
+1900-01-01 00:18:02.750000,1900-01-01 00:18:04.269000,Ziggy,Ziggy,neutrality,neutral,neutral
+1900-01-01 00:18:04.269000,1900-01-01 00:18:09.789000,You have a chance to win individual immunity for the third time. What would that mean to you?,You have a chance to win individual immunity for the third time. What would that mean to you?,curiosity,neutral,neutral
+1900-01-01 00:18:10.269000,1900-01-01 00:18:14.949000,"Well, my name was written down twice last night at tribal. So I do feel a little bit insecure","Well, my name was written down twice last night at tribal. So I do feel a little bit insecure",insecurity,fear,moderate
+1900-01-01 00:18:16.430000,1900-01-01 00:18:18.870000,It would mean that I would last another day,It would mean that I would last another day,hope,happiness,mild
+1900-01-01 00:18:19.870000,1900-01-01 00:18:23.230000,What about you lucky you have a shot to win it three times in a row,What about you lucky you have a shot to win it three times in a row,envy,sadness,mild
+1900-01-01 00:18:24.110000,1900-01-01 00:18:25.909000,What would that mean for you?,What would that mean for you?,curiosity,neutral,neutral
+1900-01-01 00:18:25.909000,1900-01-01 00:18:29.630000,"That's huge. Like yeah, like he said gets you another day in the game now","That's huge. Like yeah, like he said gets you another day in the game now",relief,happiness,moderate
+1900-01-01 00:18:29.630000,1900-01-01 00:18:35.550000,So winning it is massive and seeing that we both want it twice that we've probably got big targets on our back anyway,So winning it is massive and seeing that we both want it twice that we've probably got big targets on our back anyway,apprehension,fear,moderate
+1900-01-01 00:18:35.460000,1900-01-01 00:18:41.460000,You guys ready to get to today's immunity challenge?,You guys ready to get to today's immunity challenge?,anticipation,happiness,mild
+1900-01-01 00:18:41.460000,1900-01-01 00:18:42.460000,Yeah.,Yeah.,agreement,neutral,neutral
+1900-01-01 00:18:42.460000,1900-01-01 00:18:43.460000,Yes.,Yes.,agreement,neutral,neutral
+1900-01-01 00:18:43.460000,1900-01-01 00:18:44.460000,"Locky, you need to take it back.","Locky, you need to take it back.",insistence,anger,moderate
+1900-01-01 00:18:44.460000,1900-01-01 00:18:48.460000,You feel like you just gave it to me.,You feel like you just gave it to me.,resentment,anger,mild
+1900-01-01 00:18:48.460000,1900-01-01 00:18:53.460000,"All right, once again, immunity is backup for grabs.","All right, once again, immunity is backup for grabs.",anticipation,surprise,mild
+1900-01-01 00:18:53.460000,1900-01-01 00:18:59.460000,"For today's challenge, you will spin a ball around a circular track using centrifugal","For today's challenge, you will spin a ball around a circular track using centrifugal",anticipation,happiness,mild
+1900-01-01 00:18:59.460000,1900-01-01 00:19:00.460000,force.,force.,determination,neutral,neutral
+1900-01-01 00:19:00.460000,1900-01-01 00:19:04.460000,"You'll need to keep the momentum up because if the ball drops, you're out of the challenge.","You'll need to keep the momentum up because if the ball drops, you're out of the challenge.",pressure,fear,moderate
+1900-01-01 00:19:04.460000,1900-01-01 00:19:09.460000,"Last person to keep their ball spinning wins immunity, safe from the vote.","Last person to keep their ball spinning wins immunity, safe from the vote.",anticipation,neutral,mild
+1900-01-01 00:19:09.460000,1900-01-01 00:19:13.460000,Guaranteed a one in five shot at winning this game.,Guaranteed a one in five shot at winning this game.,hope,happiness,mild
+1900-01-01 00:19:13.460000,1900-01-01 00:19:17.460000,"As for the rest of you, tribal council, someone's going to become the 19th person voted out,","As for the rest of you, tribal council, someone's going to become the 19th person voted out,",foreboding,fear,moderate
+1900-01-01 00:19:17.460000,1900-01-01 00:19:19.460000,7th member of our jury.,7th member of our jury.,anticipation,neutral,neutral
+1900-01-01 00:19:19.460000,1900-01-01 00:19:27.460000,"All right, let's draw for spots and get started.","All right, let's draw for spots and get started.",readiness,neutral,neutral
+1900-01-01 00:19:28.460000,1900-01-01 00:19:31.460000,"Okay, everybody grab your circular track.","Okay, everybody grab your circular track.",instruction,neutral,neutral
+1900-01-01 00:19:31.460000,1900-01-01 00:19:34.460000,Get your ball spinning.,Get your ball spinning.,encouragement,happiness,mild
+1900-01-01 00:19:34.460000,1900-01-01 00:19:35.460000,We're up and running.,We're up and running.,readiness,happiness,mild
+1900-01-01 00:19:35.460000,1900-01-01 00:19:41.460000,I'll count you in to the challenge.,I'll count you in to the challenge.,inclusion,happiness,mild
+1900-01-01 00:19:41.460000,1900-01-01 00:19:45.460000,"All right, everyone's up and spinning.","All right, everyone's up and spinning.",readiness,happiness,mild
+1900-01-01 00:19:45.460000,1900-01-01 00:19:51.460000,"Three, two, one.","Three, two, one.",anticipation,surprise,mild
+1900-01-01 00:19:51.460000,1900-01-01 00:19:57.460000,This challenge is now on.,This challenge is now on.,anticipation,surprise,moderate
+1900-01-01 00:20:16.460000,1900-01-01 00:20:20.460000,Michelle is out.,Michelle is out.,resignation,neutral,neutral
+1900-01-01 00:20:20.460000,1900-01-01 00:20:26.460000,No shot at immunity.,No shot at immunity.,resignation,sadness,moderate
+1900-01-01 00:20:33.460000,1900-01-01 00:20:37.460000,Tara not far behind.,Tara not far behind.,anticipation,neutral,mild
+1900-01-01 00:20:37.460000,1900-01-01 00:20:39.460000,We're left with four.,We're left with four.,resignation,sadness,mild
+1900-01-01 00:20:39.460000,1900-01-01 00:20:43.460000,"Peter, Ziggy, Jericho and Lockie.","Peter, Ziggy, Jericho and Lockie.",neutrality,neutral,neutral
+1900-01-01 00:20:43.460000,1900-01-01 00:20:49.460000,"All right, now the rain is kicking in just to make it a little bit harder.","All right, now the rain is kicking in just to make it a little bit harder.",resignation,sadness,mild
+1900-01-01 00:20:59.460000,1900-01-01 00:21:03.460000,It takes a lot of concentration in this challenge.,It takes a lot of concentration in this challenge.,focus,neutral,moderate
+1900-01-01 00:21:03.460000,1900-01-01 00:21:11.460000,One lapse and that ball will drop and you're out.,One lapse and that ball will drop and you're out.,pressure,fear,moderate
+1900-01-01 00:21:11.460000,1900-01-01 00:21:16.460000,"Just as I say that, Ziggy drops out.","Just as I say that, Ziggy drops out.",frustration,anger,mild
+1900-01-01 00:21:16.460000,1900-01-01 00:21:19.460000,So hard.,So hard.,frustration,sadness,moderate
+1900-01-01 00:21:19.460000,1900-01-01 00:21:21.460000,And we're down to three.,And we're down to three.,resignation,sadness,mild
+1900-01-01 00:21:21.460000,1900-01-01 00:21:27.460000,"Peter, Jericho and Lockie.","Peter, Jericho and Lockie.",neutrality,neutral,neutral
+1900-01-01 00:21:42.460000,1900-01-01 00:21:43.460000,Jericho's out of the challenge.,Jericho's out of the challenge.,disappointment,sadness,moderate
+1900-01-01 00:21:43.460000,1900-01-01 00:21:47.460000,We're down to two.,We're down to two.,resignation,sadness,mild
+1900-01-01 00:21:47.460000,1900-01-01 00:21:53.460000,It's just Peter and Lockie battling it out for that immunity necklace.,It's just Peter and Lockie battling it out for that immunity necklace.,anticipation,surprise,moderate
+1900-01-01 00:21:57.460000,1900-01-01 00:22:01.460000,Who wants it more?,Who wants it more?,curiosity,neutral,mild
+1900-01-01 00:22:04.460000,1900-01-01 00:22:09.460000,Peter's looking for his first individual immunity win.,Peter's looking for his first individual immunity win.,hope,happiness,mild
+1900-01-01 00:22:09.460000,1900-01-01 00:22:14.460000,Lockie's looking for his third in a row.,Lockie's looking for his third in a row.,anticipation,happiness,mild
+1900-01-01 00:22:14.460000,1900-01-01 00:22:18.460000,Whoever gets it tonight will be guaranteed a one in five shot,Whoever gets it tonight will be guaranteed a one in five shot,anticipation,neutral,mild
+1900-01-01 00:22:18.460000,1900-01-01 00:22:24.460000,at winning the half a million dollars at the end of this game.,at winning the half a million dollars at the end of this game.,anticipation,happiness,moderate
+1900-01-01 00:22:24.460000,1900-01-01 00:22:30.460000,The rain is just pelting down now.,The rain is just pelting down now.,resignation,neutral,mild
+1900-01-01 00:22:31.460000,1900-01-01 00:22:36.460000,It's going to make it even harder to concentrate.,It's going to make it even harder to concentrate.,frustration,anger,moderate
+1900-01-01 00:22:36.460000,1900-01-01 00:22:40.460000,It's going to make the track wet.,It's going to make the track wet.,concern,fear,mild
+1900-01-01 00:22:40.460000,1900-01-01 00:22:44.460000,That's going to complicate things.,That's going to complicate things.,apprehension,fear,mild
+1900-01-01 00:22:49.460000,1900-01-01 00:22:55.460000,"If Lockie takes it today, it will be an incredible winning streak.","If Lockie takes it today, it will be an incredible winning streak.",anticipation,happiness,moderate
+1900-01-01 00:22:55.460000,1900-01-01 00:23:02.460000,Peter and Lockie looking very solid.,Peter and Lockie looking very solid.,confidence,happiness,mild
+1900-01-01 00:23:26.460000,1900-01-01 00:23:32.460000,It requires a very specific rhythm to keep it going.,It requires a very specific rhythm to keep it going.,focus,neutral,neutral
+1900-01-01 00:23:37.460000,1900-01-01 00:23:40.460000,"Too fast, you use too much energy.","Too fast, you use too much energy.",concern,fear,mild
+1900-01-01 00:23:40.460000,1900-01-01 00:23:43.460000,"Too slow, you won't have enough momentum.","Too slow, you won't have enough momentum.",doubt,fear,moderate
+1900-01-01 00:23:43.460000,1900-01-01 00:23:47.460000,The ball will drop.,The ball will drop.,anticipation,surprise,mild
+1900-01-01 00:23:47.460000,1900-01-01 00:23:50.460000,One lapse and concentration.,One lapse and concentration.,apprehension,fear,mild
+1900-01-01 00:23:51.460000,1900-01-01 00:23:54.460000,Lockie looking over at Peter.,Lockie looking over at Peter.,curiosity,neutral,mild
+1900-01-01 00:23:54.460000,1900-01-01 00:23:57.460000,Peter not daring to look over.,Peter not daring to look over.,anxiety,fear,moderate
+1900-01-01 00:23:57.460000,1900-01-01 00:24:01.460000,"Come on, Pete.","Come on, Pete.",encouragement,happiness,mild
+1900-01-01 00:24:01.460000,1900-01-01 00:24:05.460000,Lockie looking very comfortable.,Lockie looking very comfortable.,contentment,happiness,mild
+1900-01-01 00:24:05.460000,1900-01-01 00:24:08.460000,Peter less so.,Peter less so.,indifference,neutral,mild
+1900-01-01 00:24:08.460000,1900-01-01 00:24:12.460000,He's not going to take his focus off Lockie.,He's not going to take his focus off Lockie.,determination,neutral,mild
+1900-01-01 00:24:12.460000,1900-01-01 00:24:16.460000,He's not going to take his focus off Lockie.,He's not going to take his focus off Lockie.,determination,neutral,mild
+1900-01-01 00:24:16.460000,1900-01-01 00:24:18.460000,Peter less so.,Peter less so.,indifference,neutral,mild
+1900-01-01 00:24:18.460000,1900-01-01 00:24:22.460000,He's not going to take his focus off that ball.,He's not going to take his focus off that ball.,determination,neutral,moderate
+1900-01-01 00:24:24.460000,1900-01-01 00:24:27.460000,"And just as I say that, he's out of the challenge.","And just as I say that, he's out of the challenge.",resignation,sadness,mild
+1900-01-01 00:24:27.460000,1900-01-01 00:24:33.460000,And Lockie wins individual immunity for the third time in a row.,And Lockie wins individual immunity for the third time in a row.,admiration,happiness,moderate
+1900-01-01 00:24:41.460000,1900-01-01 00:24:44.460000,"Good job, Lockie.","Good job, Lockie.",appreciation,happiness,mild
+1900-01-01 00:24:45.460000,1900-01-01 00:24:47.460000,I had that for an hour.,I had that for an hour.,resignation,sadness,mild
+1900-01-01 00:24:47.460000,1900-01-01 00:24:51.460000,I had that forever.,I had that forever.,nostalgia,sadness,mild
+1900-01-01 00:25:00.460000,1900-01-01 00:25:04.460000,"Lockie, come on over.","Lockie, come on over.",invitation,neutral,neutral
+1900-01-01 00:25:04.460000,1900-01-01 00:25:08.460000,Third individual immunity win in a row.,Third individual immunity win in a row.,pride,happiness,moderate
+1900-01-01 00:25:08.460000,1900-01-01 00:25:11.460000,Guaranteed another day in this game.,Guaranteed another day in this game.,relief,happiness,mild
+1900-01-01 00:25:11.460000,1900-01-01 00:25:12.460000,Safe at Tribal tonight.,Safe at Tribal tonight.,relief,happiness,mild
+1900-01-01 00:25:12.460000,1900-01-01 00:25:13.460000,Congrats.,Congrats.,congratulation,happiness,mild
+1900-01-01 00:25:13.460000,1900-01-01 00:25:14.460000,Well done.,Well done.,appreciation,happiness,mild
+1900-01-01 00:25:14.460000,1900-01-01 00:25:16.460000,Thank you.,Thank you.,gratitude,happiness,mild
+1900-01-01 00:25:16.460000,1900-01-01 00:25:21.460000,"As for the rest of you, after 47 tough days out here,","As for the rest of you, after 47 tough days out here,",weariness,sadness,moderate
+1900-01-01 00:25:21.460000,1900-01-01 00:25:24.460000,someone's dream of becoming sole survivor,someone's dream of becoming sole survivor,ambition,happiness,moderate
+1900-01-01 00:25:24.460000,1900-01-01 00:25:28.460000,and the half million that goes with it come to an end tonight.,and the half million that goes with it come to an end tonight.,finality,sadness,moderate
+1900-01-01 00:25:28.460000,1900-01-01 00:25:30.460000,"Grab your gear, head on out.","Grab your gear, head on out.",determination,neutral,neutral
+1900-01-01 00:25:30.460000,1900-01-01 00:25:34.460000,I'll see you tonight at Tribal.,I'll see you tonight at Tribal.,expectation,neutral,neutral
+1900-01-01 00:25:34.460000,1900-01-01 00:25:35.460000,Third immunity win in a row.,Third immunity win in a row.,pride,happiness,moderate
+1900-01-01 00:25:35.460000,1900-01-01 00:25:37.460000,"I mean, it was great.","I mean, it was great.",satisfaction,happiness,mild
+1900-01-01 00:25:37.460000,1900-01-01 00:25:39.460000,"Like, I know for a fact that everyone's gunning for me.","Like, I know for a fact that everyone's gunning for me.",paranoia,fear,moderate
+1900-01-01 00:25:39.460000,1900-01-01 00:25:43.460000,So I needed it badly today.,So I needed it badly today.,longing,sadness,moderate
+1900-01-01 00:25:43.460000,1900-01-01 00:25:46.460000,Come on!,Come on!,impatience,anger,moderate
+1900-01-01 00:25:46.460000,1900-01-01 00:25:48.460000,"Come on, you!","Come on, you!",encouragement,happiness,mild
+1900-01-01 00:25:56.460000,1900-01-01 00:25:58.460000,Die!,Die!,hostility,anger,intense
+1900-01-01 00:26:10.460000,1900-01-01 00:26:14.460000,Lockie won the necklace today again.,Lockie won the necklace today again.,pride,happiness,moderate
+1900-01-01 00:26:14.460000,1900-01-01 00:26:16.460000,Yay!,Yay!,excitement,happiness,intense
+1900-01-01 00:26:16.460000,1900-01-01 00:26:18.460000,"Work again, Lockie.","Work again, Lockie.",impatience,anger,mild
+1900-01-01 00:26:18.460000,1900-01-01 00:26:20.460000,"If he didn't win that necklace today,","If he didn't win that necklace today,",doubt,sadness,mild
+1900-01-01 00:26:20.460000,1900-01-01 00:26:24.460000,his head would have been on that chopping block and sent home.,his head would have been on that chopping block and sent home.,threat,fear,intense
+1900-01-01 00:26:26.460000,1900-01-01 00:26:28.460000,"The fact is, he might just keep winning.","The fact is, he might just keep winning.",anticipation,happiness,mild
+1900-01-01 00:26:28.460000,1900-01-01 00:26:33.460000,I need to work out what's best for my play.,I need to work out what's best for my play.,contemplation,neutral,mild
+1900-01-01 00:26:33.460000,1900-01-01 00:26:38.460000,"There's still a great alliance going on with myself, Ziggy and Lockie.","There's still a great alliance going on with myself, Ziggy and Lockie.",camaraderie,happiness,mild
+1900-01-01 00:26:38.460000,1900-01-01 00:26:43.460000,"And I feel that the three of us are very, you know, strong and tight-knit.","And I feel that the three of us are very, you know, strong and tight-knit.",closeness,happiness,moderate
+1900-01-01 00:26:45.460000,1900-01-01 00:26:48.460000,"The other three, which is Michelle, Jericho and Petey,","The other three, which is Michelle, Jericho and Petey,",neutrality,neutral,neutral
+1900-01-01 00:26:48.460000,1900-01-01 00:26:51.460000,I feel are just a little bit on the outs.,I feel are just a little bit on the outs.,alienation,sadness,mild
+1900-01-01 00:26:54.460000,1900-01-01 00:26:56.460000,"Challenge today, Lockie wins.","Challenge today, Lockie wins.",pride,happiness,mild
+1900-01-01 00:26:56.460000,1900-01-01 00:27:00.460000,"And once again, our plans to burn him out are shut down.","And once again, our plans to burn him out are shut down.",frustration,anger,moderate
+1900-01-01 00:27:00.460000,1900-01-01 00:27:02.460000,So now a new plan is needed.,So now a new plan is needed.,resignation,neutral,mild
+1900-01-01 00:27:04.460000,1900-01-01 00:27:07.460000,"For me, this means the target has to be Ziggy.","For me, this means the target has to be Ziggy.",determination,neutral,mild
+1900-01-01 00:27:07.460000,1900-01-01 00:27:09.460000,"Myself, Jericho and Michelle,","Myself, Jericho and Michelle,",neutrality,neutral,neutral
+1900-01-01 00:27:09.460000,1900-01-01 00:27:13.460000,our main plan is to try and get Tara to flip over and vote with us.,our main plan is to try and get Tara to flip over and vote with us.,strategy,neutral,neutral
+1900-01-01 00:27:14.460000,1900-01-01 00:27:18.460000,"Tara needs to understand that at this stage in the game, big threats need to go.","Tara needs to understand that at this stage in the game, big threats need to go.",determination,neutral,moderate
+1900-01-01 00:27:18.460000,1900-01-01 00:27:20.460000,Ziggy is a huge physical threat.,Ziggy is a huge physical threat.,apprehension,fear,moderate
+1900-01-01 00:27:20.460000,1900-01-01 00:27:23.460000,"And if we can't get Lockie out, it has to be Ziggy.","And if we can't get Lockie out, it has to be Ziggy.",resignation,sadness,moderate
+1900-01-01 00:27:26.460000,1900-01-01 00:27:27.460000,I want to get Ziggy out.,I want to get Ziggy out.,determination,happiness,moderate
+1900-01-01 00:27:27.460000,1900-01-01 00:27:30.460000,She's the only hope to get to beat Lockie.,She's the only hope to get to beat Lockie.,hope,happiness,moderate
+1900-01-01 00:27:30.460000,1900-01-01 00:27:33.460000,I feel like I'm a bit of the swing vote tonight.,I feel like I'm a bit of the swing vote tonight.,uncertainty,neutral,mild
+1900-01-01 00:27:33.460000,1900-01-01 00:27:36.460000,I feel like I'm a bit of the swing vote tonight.,I feel like I'm a bit of the swing vote tonight.,uncertainty,neutral,mild
+1900-01-01 00:27:38.460000,1900-01-01 00:27:42.460000,"I could go with Michelle, Jericho and Petey and vote Ziggy.","I could go with Michelle, Jericho and Petey and vote Ziggy.",calculation,neutral,neutral
+1900-01-01 00:27:42.460000,1900-01-01 00:27:44.460000,"But next Tribal, they just might vote me straight out.","But next Tribal, they just might vote me straight out.",apprehension,fear,moderate
+1900-01-01 00:27:44.460000,1900-01-01 00:27:48.460000,"I just don't want to go and go again, Ziggy, because you guys will just get me out.","I just don't want to go and go again, Ziggy, because you guys will just get me out.",resignation,sadness,moderate
+1900-01-01 00:27:48.460000,1900-01-01 00:27:50.460000,What's the point of just going one more day?,What's the point of just going one more day?,hopelessness,sadness,intense
+1900-01-01 00:27:50.460000,1900-01-01 00:27:52.460000,"Listen, why don't we look at getting a shot?","Listen, why don't we look at getting a shot?",suggestion,neutral,neutral
+1900-01-01 00:27:53.190000,1900-01-01 00:27:59.830000,Or I could live a little and vote Michelle with Lachy and Ziggy who might take me to the end,Or I could live a little and vote Michelle with Lachy and Ziggy who might take me to the end,hope,happiness,mild
+1900-01-01 00:28:02.310000,1900-01-01 00:28:04.310000,He just said see,He just said see,confusion,surprise,mild
+1900-01-01 00:28:04.390000,1900-01-01 00:28:07.870000,"While I still have the Lachy and Ziggy Alliance, I do feel safe","While I still have the Lachy and Ziggy Alliance, I do feel safe",security,happiness,mild
+1900-01-01 00:28:08.590000,1900-01-01 00:28:10.550000,He's telling me,He's telling me,curiosity,neutral,neutral
+1900-01-01 00:28:10.550000,1900-01-01 00:28:15.950000,"Jerry and Michelle's to vote Ziggy. We stay strong and we got to try to sway, but there's only three","Jerry and Michelle's to vote Ziggy. We stay strong and we got to try to sway, but there's only three",determination,happiness,moderate
+1900-01-01 00:28:15.950000,1900-01-01 00:28:20.950000,"Okay, so who should I persuade if I do go ahead with Ziggy and Lachy we've still got three aside","Okay, so who should I persuade if I do go ahead with Ziggy and Lachy we've still got three aside",uncertainty,neutral,mild
+1900-01-01 00:28:20.950000,1900-01-01 00:28:27.070000,And so this might be a good opportunity for myself Lachy and Ziggy to maybe bring one or two over,And so this might be a good opportunity for myself Lachy and Ziggy to maybe bring one or two over,hopefulness,happiness,mild
+1900-01-01 00:28:28.430000,1900-01-01 00:28:33.430000,Us three can hold strong. We all vote Michelle. We got to try to get Jericho on board,Us three can hold strong. We all vote Michelle. We got to try to get Jericho on board,determination,happiness,moderate
+1900-01-01 00:28:33.430000,1900-01-01 00:28:37.309000,If he's not on board Petey will flip. Are you sure Petey's gonna flip? Yeah,If he's not on board Petey will flip. Are you sure Petey's gonna flip? Yeah,apprehension,fear,moderate
+1900-01-01 00:28:38.070000,1900-01-01 00:28:41.750000,"We need to go. Hey, we're voting for Michelle come with us, but we're all drawing rocks","We need to go. Hey, we're voting for Michelle come with us, but we're all drawing rocks",urgency,fear,moderate
+1900-01-01 00:28:43.149000,1900-01-01 00:28:45.149000,Okay,Okay,acceptance,neutral,neutral
+1900-01-01 00:28:46.109000,1900-01-01 00:28:48.109000,I,I,neutrality,neutral,neutral
+1900-01-01 00:28:48.350000,1900-01-01 00:28:51.350000,Myself Ziggy and Tara are voting for Michelle,Myself Ziggy and Tara are voting for Michelle,determination,neutral,neutral
+1900-01-01 00:28:53.070000,1900-01-01 00:28:56.030000,Michelle hey and Jericho are voting for Ziggy,Michelle hey and Jericho are voting for Ziggy,determination,neutral,neutral
+1900-01-01 00:28:57.829000,1900-01-01 00:29:01.910000,It's gonna come to a draw no one's gonna change their vote so it's gonna draw rocks,It's gonna come to a draw no one's gonna change their vote so it's gonna draw rocks,resignation,sadness,moderate
+1900-01-01 00:29:03.310000,1900-01-01 00:29:07.069000,So the people that have voted for at the start become immune,So the people that have voted for at the start become immune,curiosity,neutral,neutral
+1900-01-01 00:29:08.870000,1900-01-01 00:29:12.870000,The rest have to draw rocks person who draws the black one goes home,The rest have to draw rocks person who draws the black one goes home,apprehension,fear,moderate
+1900-01-01 00:29:13.870000,1900-01-01 00:29:17.829000,But with that necklace I know that I'm safe,But with that necklace I know that I'm safe,reassurance,happiness,mild
+1900-01-01 00:29:20.590000,1900-01-01 00:29:23.350000,"Hi Jericho, what are you thinking?","Hi Jericho, what are you thinking?",curiosity,neutral,mild
+1900-01-01 00:29:24.029000,1900-01-01 00:29:27.429000,What am I thinking? We're gonna have to drop draw rocks if you side with them,What am I thinking? We're gonna have to drop draw rocks if you side with them,apprehension,fear,moderate
+1900-01-01 00:29:28.069000,1900-01-01 00:29:33.510000,"Yeah, would you side with them over us and take the risk on drawing rocks? Yeah, because I want risk. I love risk school","Yeah, would you side with them over us and take the risk on drawing rocks? Yeah, because I want risk. I love risk school",excitement,happiness,moderate
+1900-01-01 00:29:34.029000,1900-01-01 00:29:36.029000,happy days,happy days,contentment,happiness,mild
+1900-01-01 00:29:36.190000,1900-01-01 00:29:38.190000,Okay,Okay,acceptance,neutral,neutral
+1900-01-01 00:29:39.310000,1900-01-01 00:29:45.029000,If no one decides to flip and it's a draw three to me say and three to Michelle,If no one decides to flip and it's a draw three to me say and three to Michelle,uncertainty,neutral,mild
+1900-01-01 00:29:45.029000,1900-01-01 00:29:47.469000,Then that means pulling rocks and I'll be safe,Then that means pulling rocks and I'll be safe,reassurance,happiness,mild
+1900-01-01 00:29:49.109000,1900-01-01 00:29:51.350000,So pulling rocks could be good,So pulling rocks could be good,curiosity,neutral,mild
+1900-01-01 00:29:54.029000,1900-01-01 00:30:00.350000,The fact that I'm completely safe tonight means if it's a tie Tara Pete and Jericho are gonna have to draw for rocks,The fact that I'm completely safe tonight means if it's a tie Tara Pete and Jericho are gonna have to draw for rocks,relief,happiness,moderate
+1900-01-01 00:30:01.309000,1900-01-01 00:30:06.190000,"Who's your head out, but I think we can get paid on board we can either move forward with a solid","Who's your head out, but I think we can get paid on board we can either move forward with a solid",uncertainty,neutral,mild
+1900-01-01 00:30:07.029000,1900-01-01 00:30:10.389000,Or or like whatever it is. No one has to draw rocks,Or or like whatever it is. No one has to draw rocks,indifference,neutral,neutral
+1900-01-01 00:30:10.389000,1900-01-01 00:30:13.109000,We move or we can go three three and we draw rocks,We move or we can go three three and we draw rocks,confusion,neutral,mild
+1900-01-01 00:30:14.749000,1900-01-01 00:30:16.749000,You have to draw rocks,You have to draw rocks,expectation,neutral,neutral
+1900-01-01 00:30:18.790000,1900-01-01 00:30:20.790000,So you're willing to,So you're willing to,curiosity,neutral,mild
+1900-01-01 00:30:21.550000,1900-01-01 00:30:23.550000,Go three three and tie it up,Go three three and tie it up,encouragement,happiness,moderate
+1900-01-01 00:30:24.550000,1900-01-01 00:30:29.350000,If at the end of the day I hear everything and I think going to be tied up and taking that risk,If at the end of the day I hear everything and I think going to be tied up and taking that risk,apprehension,fear,moderate
+1900-01-01 00:30:29.350000,1900-01-01 00:30:35.510000,It's a thing then that's all of us here a summer town like we can move forward. It's good to come through with some of that,It's a thing then that's all of us here a summer town like we can move forward. It's good to come through with some of that,acceptance,happiness,mild
+1900-01-01 00:30:35.510000,1900-01-01 00:30:36.990000,but,but,hesitation,neutral,neutral
+1900-01-01 00:30:36.990000,1900-01-01 00:30:40.949000,I'm still weighing up. That's my sometimes you got to take risk,I'm still weighing up. That's my sometimes you got to take risk,uncertainty,fear,mild
+1900-01-01 00:30:45.270000,1900-01-01 00:30:48.290000,Like it has this ability to be out of coach people into,Like it has this ability to be out of coach people into,confusion,neutral,mild
+1900-01-01 00:30:48.829000,1900-01-01 00:30:53.070000,Doing what he wants and manipulating people and I haven't stood for it for a moment,Doing what he wants and manipulating people and I haven't stood for it for a moment,defiance,anger,moderate
+1900-01-01 00:30:54.270000,1900-01-01 00:30:56.270000,I,I,neutrality,neutral,neutral
+1900-01-01 00:30:56.749000,1900-01-01 00:30:59.829000,Try to bluff us at this point for this boat,Try to bluff us at this point for this boat,suspicion,fear,moderate
+1900-01-01 00:30:59.829000,1900-01-01 00:31:06.510000,"I trust your shell and Jericho, but I know where everyone stands, and I know that Tara is the key person tonight","I trust your shell and Jericho, but I know where everyone stands, and I know that Tara is the key person tonight",confidence,neutral,mild
+1900-01-01 00:31:06.510000,1900-01-01 00:31:08.510000,I,I,neutrality,neutral,neutral
+1900-01-01 00:31:18.790000,1900-01-01 00:31:20.790000,"Use coming with us tonight, I don't know","Use coming with us tonight, I don't know",uncertainty,fear,mild
+1900-01-01 00:31:21.990000,1900-01-01 00:31:25.749000,I'm not budging Jericho not budging which I was like. I'm not looking,I'm not budging Jericho not budging which I was like. I'm not looking,stubbornness,anger,moderate
+1900-01-01 00:31:27.589000,1900-01-01 00:31:30.249000,If you stay with them it it will go to rocks,If you stay with them it it will go to rocks,foreboding,fear,moderate
+1900-01-01 00:31:30.770000,1900-01-01 00:31:32.770000,Um,Um,hesitation,neutral,mild
+1900-01-01 00:31:32.969000,1900-01-01 00:31:34.969000,Honestly the I think Ziggy is the best,Honestly the I think Ziggy is the best,admiration,happiness,mild
+1900-01-01 00:31:35.249000,1900-01-01 00:31:37.609000,Thing for all of us means take out a threat right now,Thing for all of us means take out a threat right now,determination,fear,moderate
+1900-01-01 00:31:37.889000,1900-01-01 00:31:43.249000,We just take out people who are gonna be up there in the finals and have really powerful resume,We just take out people who are gonna be up there in the finals and have really powerful resume,strategy,neutral,neutral
+1900-01-01 00:31:43.249000,1900-01-01 00:31:45.249000,It's like we worry if she's got an idol,It's like we worry if she's got an idol,anxiety,fear,moderate
+1900-01-01 00:31:46.290000,1900-01-01 00:31:50.130000,"And if it is then they'll cancel out outside the boats, and you'll still be fine","And if it is then they'll cancel out outside the boats, and you'll still be fine",reassurance,happiness,mild
+1900-01-01 00:31:50.729000,1900-01-01 00:31:54.249000,But I won't because you three will get up on me cuz lucky we win another one,But I won't because you three will get up on me cuz lucky we win another one,defensiveness,fear,moderate
+1900-01-01 00:31:54.369000,1900-01-01 00:31:56.369000,Right,Right,agreement,neutral,neutral
+1900-01-01 00:31:56.410000,1900-01-01 00:32:00.770000,"He's won three we have to stop him. Oh, we think I'll say I'm doing the same as you","He's won three we have to stop him. Oh, we think I'll say I'm doing the same as you",determination,anger,moderate
+1900-01-01 00:32:00.770000,1900-01-01 00:32:03.369000,I'm just trying to weigh up all my options. That's that,I'm just trying to weigh up all my options. That's that,deliberation,neutral,mild
+1900-01-01 00:32:05.050000,1900-01-01 00:32:08.130000,Michelle Jericho and Petey they're not gonna budge,Michelle Jericho and Petey they're not gonna budge,stubbornness,anger,moderate
+1900-01-01 00:32:12.529000,1900-01-01 00:32:15.809000,I didn't come this far to leave holding a rock in my hand,I didn't come this far to leave holding a rock in my hand,determination,happiness,moderate
+1900-01-01 00:32:16.570000,1900-01-01 00:32:22.249000,"One of us has to flip, but I just don't know if I feel confident enough going over to them because","One of us has to flip, but I just don't know if I feel confident enough going over to them because",uncertainty,fear,moderate
+1900-01-01 00:32:22.489000,1900-01-01 00:32:26.489000,"Next time well, they just might vote me straight out because I was like the bottom of the pecking order","Next time well, they just might vote me straight out because I was like the bottom of the pecking order",insecurity,fear,moderate
+1900-01-01 00:32:28.369000,1900-01-01 00:32:30.369000,If I stick with the Locky and Ziggy Alliance,If I stick with the Locky and Ziggy Alliance,consideration,neutral,neutral
+1900-01-01 00:32:30.529000,1900-01-01 00:32:36.410000,"We as in me Jerry and Petey have to draw rocks, and there's a one in three chance. I'm going home tonight","We as in me Jerry and Petey have to draw rocks, and there's a one in three chance. I'm going home tonight",resignation,sadness,moderate
+1900-01-01 00:32:39.489000,1900-01-01 00:32:42.290000,But if I flip to keep myself in the game,But if I flip to keep myself in the game,dilemma,fear,moderate
+1900-01-01 00:32:42.290000,1900-01-01 00:32:47.570000,"If I flip to keep myself in the game, you know it could be 100% chance. I'm going home tomorrow","If I flip to keep myself in the game, you know it could be 100% chance. I'm going home tomorrow",resignation,sadness,moderate
+1900-01-01 00:32:48.929000,1900-01-01 00:32:50.929000,That's a risk. I don't know if I want to take,That's a risk. I don't know if I want to take,hesitation,fear,moderate
+1900-01-01 00:33:12.290000,1900-01-01 00:33:14.290000,I,I,neutrality,neutral,neutral
+1900-01-01 00:33:26.730000,1900-01-01 00:33:28.730000,Now bring in the members of our jury,Now bring in the members of our jury,anticipation,surprise,mild
+1900-01-01 00:33:32.690000,1900-01-01 00:33:34.690000,Jared Annalise,Jared Annalise,neutrality,neutral,neutral
+1900-01-01 00:33:36.209000,1900-01-01 00:33:37.890000,Henry,Henry,neutrality,neutral,neutral
+1900-01-01 00:33:37.890000,1900-01-01 00:33:39.610000,Tessa,Tessa,neutrality,neutral,neutral
+1900-01-01 00:33:39.610000,1900-01-01 00:33:43.170000,Sarah and Luke voted out last trouble counsel,Sarah and Luke voted out last trouble counsel,resignation,sadness,mild
+1900-01-01 00:33:50.290000,1900-01-01 00:33:52.649000,All right well first of all I want to acknowledge,All right well first of all I want to acknowledge,consideration,neutral,mild
+1900-01-01 00:33:53.570000,1900-01-01 00:33:59.489000,Locky's hat trick today three individual immunity wins in a row. That's quite the achievement,Locky's hat trick today three individual immunity wins in a row. That's quite the achievement,admiration,happiness,moderate
+1900-01-01 00:34:01.610000,1900-01-01 00:34:08.570000,How did it feel winning that necklace three times in a row it's amazing I think if anyone needed it I did,How did it feel winning that necklace three times in a row it's amazing I think if anyone needed it I did,pride,happiness,moderate
+1900-01-01 00:34:10.049000,1900-01-01 00:34:12.049000,I,I,neutrality,neutral,neutral
+1900-01-01 00:34:12.170000,1900-01-01 00:34:18.089000,"Heard my name all the time, so when that three times in a row and not having to go back and like scramble","Heard my name all the time, so when that three times in a row and not having to go back and like scramble",relief,happiness,mild
+1900-01-01 00:34:18.089000,1900-01-01 00:34:20.089000,And it's great,And it's great,satisfaction,happiness,mild
+1900-01-01 00:34:21.489000,1900-01-01 00:34:28.649000,"Jericho what did you think when he won it again today? Yeah, I thought that you know he's done really well in challenges","Jericho what did you think when he won it again today? Yeah, I thought that you know he's done really well in challenges",admiration,happiness,mild
+1900-01-01 00:34:28.649000,1900-01-01 00:34:33.170000,"And that is his field, but survivors more than just challenges","And that is his field, but survivors more than just challenges",reflection,neutral,neutral
+1900-01-01 00:34:34.969000,1900-01-01 00:34:38.249000,Real battle is the social strategic game at camp,Real battle is the social strategic game at camp,observation,neutral,neutral
+1900-01-01 00:34:39.610000,1900-01-01 00:34:42.890000,And then the real arena is this tribal council,And then the real arena is this tribal council,anticipation,surprise,moderate
+1900-01-01 00:34:48.089000,1900-01-01 00:34:52.969000,Peter you went up against him today for the necklace. What did you think when he won it again I?,Peter you went up against him today for the necklace. What did you think when he won it again I?,curiosity,neutral,neutral
+1900-01-01 00:34:54.049000,1900-01-01 00:35:00.529000,"Thought good on him, but at the same time in my head. I'm like God wish someone else would want it","Thought good on him, but at the same time in my head. I'm like God wish someone else would want it",resentment,sadness,moderate
+1900-01-01 00:35:01.089000,1900-01-01 00:35:03.330000,Why do you wish that someone else could have won it I?,Why do you wish that someone else could have won it I?,resentment,sadness,moderate
+1900-01-01 00:35:04.330000,1900-01-01 00:35:12.010000,I just think share the love share the immunity around and also open up the playing field,I just think share the love share the immunity around and also open up the playing field,generosity,happiness,mild
+1900-01-01 00:35:15.249000,1900-01-01 00:35:17.249000,Sorry,Sorry,regret,sadness,mild
+1900-01-01 00:35:17.610000,1900-01-01 00:35:23.809000,"What I know if I if I didn't have this around my neck I'd be gone on is that definite yeah, yeah definite hundred percent","What I know if I if I didn't have this around my neck I'd be gone on is that definite yeah, yeah definite hundred percent",certainty,sadness,intense
+1900-01-01 00:35:25.570000,1900-01-01 00:35:32.089000,Jericho is that true was he in trouble tonight with that net without that necklace yeah Peter absolutely,Jericho is that true was he in trouble tonight with that net without that necklace yeah Peter absolutely,concern,fear,moderate
+1900-01-01 00:35:33.330000,1900-01-01 00:35:35.330000,Tara,Tara,neutrality,neutral,neutral
+1900-01-01 00:35:37.290000,1900-01-01 00:35:42.529000,Was lucky in trouble tonight without that necklace by the sounds of it he was,Was lucky in trouble tonight without that necklace by the sounds of it he was,relief,happiness,moderate
+1900-01-01 00:35:47.690000,1900-01-01 00:35:50.570000,Ziggy you've won it a couple times you feeling the heat tonight,Ziggy you've won it a couple times you feeling the heat tonight,pressure,fear,moderate
+1900-01-01 00:35:51.290000,1900-01-01 00:35:59.010000,"Yeah, very much. So no one else sitting up here has won a challenge. He's won three. I've won two so I think if","Yeah, very much. So no one else sitting up here has won a challenge. He's won three. I've won two so I think if",pride,happiness,mild
+1900-01-01 00:35:59.769000,1900-01-01 00:36:03.249000,"People are looking for threats, then it's an obvious","People are looking for threats, then it's an obvious",suspicion,fear,moderate
+1900-01-01 00:36:04.010000,1900-01-01 00:36:10.049000,"Threat if you have the necklace or if you've worn it before so yeah, I wish that I was wearing that necklace tonight as well","Threat if you have the necklace or if you've worn it before so yeah, I wish that I was wearing that necklace tonight as well",longing,sadness,moderate
+1900-01-01 00:36:12.570000,1900-01-01 00:36:14.570000,Michelle after the challenge today,Michelle after the challenge today,anticipation,neutral,neutral
+1900-01-01 00:36:15.249000,1900-01-01 00:36:21.830000,When you got back to the beach was it pretty straightforward or were there multiple names thrown out there Ziggy's obviously one of them,When you got back to the beach was it pretty straightforward or were there multiple names thrown out there Ziggy's obviously one of them,curiosity,neutral,mild
+1900-01-01 00:36:22.450000,1900-01-01 00:36:25.890000,No this afternoon definitely was not,No this afternoon definitely was not,disappointment,sadness,moderate
+1900-01-01 00:36:26.970000,1900-01-01 00:36:28.970000,straightforward,straightforward,calm,neutral,neutral
+1900-01-01 00:36:29.010000,1900-01-01 00:36:30.849000,It's hard,It's hard,struggle,sadness,moderate
+1900-01-01 00:36:30.849000,1900-01-01 00:36:32.849000,because you've got,because you've got,expectation,neutral,neutral
+1900-01-01 00:36:32.970000,1900-01-01 00:36:39.289000,Half the people that want to vote together and then obviously six is an even number so you've got the other half who want to vote,Half the people that want to vote together and then obviously six is an even number so you've got the other half who want to vote,explanation,neutral,neutral
+1900-01-01 00:36:39.289000,1900-01-01 00:36:41.289000,together,together,connection,happiness,mild
+1900-01-01 00:36:41.289000,1900-01-01 00:36:47.809000,"So you're saying that the tribe is split tonight, it's pretty split yeah even number","So you're saying that the tribe is split tonight, it's pretty split yeah even number",uncertainty,neutral,mild
+1900-01-01 00:36:50.530000,1900-01-01 00:36:57.409000,Pete Jericho and myself are all voting together for one person. We're not budging well. Let's put it out there,Pete Jericho and myself are all voting together for one person. We're not budging well. Let's put it out there,determination,anger,moderate
+1900-01-01 00:36:58.409000,1900-01-01 00:37:00.409000,We're voting for,We're voting for,anticipation,happiness,mild
+1900-01-01 00:37:00.849000,1900-01-01 00:37:02.849000,It was obvious you'd give that away,It was obvious you'd give that away,resignation,sadness,mild
+1900-01-01 00:37:04.049000,1900-01-01 00:37:06.409000,"No, but you could have played it just let me speak","No, but you could have played it just let me speak",frustration,anger,moderate
+1900-01-01 00:37:07.809000,1900-01-01 00:37:10.890000,Tara Lockie Ziggy a vote,Tara Lockie Ziggy a vote,confusion,neutral,neutral
+1900-01-01 00:37:10.920000,1900-01-01 00:37:13.920000,for one of us.,for one of us.,uncertainty,neutral,neutral
+1900-01-01 00:37:13.920000,1900-01-01 00:37:15.920000,"Tara, is that true?","Tara, is that true?",doubt,surprise,mild
+1900-01-01 00:37:15.920000,1900-01-01 00:37:16.920000,"Oh, yeah.","Oh, yeah.",agreement,happiness,mild
+1900-01-01 00:37:16.920000,1900-01-01 00:37:17.920000,Yep.,Yep.,agreement,neutral,neutral
+1900-01-01 00:37:17.920000,1900-01-01 00:37:19.920000,"We just need one more person just to come in the middle,","We just need one more person just to come in the middle,",expectation,neutral,mild
+1900-01-01 00:37:19.920000,1900-01-01 00:37:20.920000,and that would be great.,and that would be great.,hopefulness,happiness,mild
+1900-01-01 00:37:20.920000,1900-01-01 00:37:21.920000,"Well, yeah.","Well, yeah.",resignation,neutral,mild
+1900-01-01 00:37:21.920000,1900-01-01 00:37:25.920000,"I mean, in a tribe of six, you need four for the majority, so.","I mean, in a tribe of six, you need four for the majority, so.",calculation,neutral,neutral
+1900-01-01 00:37:25.920000,1900-01-01 00:37:26.920000,Yep.,Yep.,agreement,neutral,neutral
+1900-01-01 00:37:26.920000,1900-01-01 00:37:29.920000,No one's budging.,No one's budging.,frustration,anger,moderate
+1900-01-01 00:37:29.920000,1900-01-01 00:37:32.920000,"If we go to vote and we tie, then we will re-vote.","If we go to vote and we tie, then we will re-vote.",anticipation,neutral,neutral
+1900-01-01 00:37:32.920000,1900-01-01 00:37:35.920000,"If we tie again, then we're deadlocked.","If we tie again, then we're deadlocked.",apprehension,fear,mild
+1900-01-01 00:37:35.920000,1900-01-01 00:37:37.920000,"In the event of a deadlock,","In the event of a deadlock,",uncertainty,fear,mild
+1900-01-01 00:37:37.920000,1900-01-01 00:37:40.920000,then you will need to unanimously decide,then you will need to unanimously decide,expectation,neutral,neutral
+1900-01-01 00:37:40.920000,1900-01-01 00:37:43.920000,which of the two that you voted for should go home.,which of the two that you voted for should go home.,curiosity,neutral,neutral
+1900-01-01 00:37:43.920000,1900-01-01 00:37:45.920000,"If you cannot unanimously decide,","If you cannot unanimously decide,",uncertainty,neutral,mild
+1900-01-01 00:37:45.920000,1900-01-01 00:37:48.920000,"then the two that were at risk are now safe,","then the two that were at risk are now safe,",relief,happiness,mild
+1900-01-01 00:37:48.920000,1900-01-01 00:37:51.920000,and Locky's safe because he has the necklace.,and Locky's safe because he has the necklace.,reassurance,happiness,mild
+1900-01-01 00:37:51.920000,1900-01-01 00:37:53.920000,And so the other three will then draw rocks,And so the other three will then draw rocks,anticipation,surprise,mild
+1900-01-01 00:37:53.920000,1900-01-01 00:37:55.920000,to decide who's gonna go home.,to decide who's gonna go home.,apprehension,fear,moderate
+1900-01-01 00:37:55.920000,1900-01-01 00:37:56.920000,Is that clear?,Is that clear?,uncertainty,neutral,mild
+1900-01-01 00:37:56.920000,1900-01-01 00:37:57.920000,Mm-hmm.,Mm-hmm.,acknowledgment,neutral,neutral
+1900-01-01 00:37:57.920000,1900-01-01 00:37:59.920000,So there's a chance that you could go home tonight,So there's a chance that you could go home tonight,hope,happiness,mild
+1900-01-01 00:37:59.920000,1900-01-01 00:38:02.920000,if you go down that road.,if you go down that road.,apprehension,fear,mild
+1900-01-01 00:38:02.920000,1900-01-01 00:38:04.920000,"I'm confident that us three are not budging,","I'm confident that us three are not budging,",determination,happiness,moderate
+1900-01-01 00:38:04.920000,1900-01-01 00:38:08.920000,but I think Ty can see the best option is coming with us.,but I think Ty can see the best option is coming with us.,optimism,happiness,mild
+1900-01-01 00:38:10.920000,1900-01-01 00:38:13.920000,"The thing is, Ziggy is a huge threat in this game,","The thing is, Ziggy is a huge threat in this game,",apprehension,fear,moderate
+1900-01-01 00:38:13.920000,1900-01-01 00:38:14.920000,"and at this stage in the game,","and at this stage in the game,",anticipation,neutral,neutral
+1900-01-01 00:38:14.920000,1900-01-01 00:38:16.920000,we need to be getting big threats out.,we need to be getting big threats out.,urgency,fear,moderate
+1900-01-01 00:38:16.920000,1900-01-01 00:38:17.920000,"You're just using me to get rid of her,","You're just using me to get rid of her,",betrayal,anger,moderate
+1900-01-01 00:38:17.920000,1900-01-01 00:38:19.920000,and then you'll get me out tomorrow.,and then you'll get me out tomorrow.,hope,happiness,mild
+1900-01-01 00:38:19.920000,1900-01-01 00:38:20.920000,"No, stop, stop.","No, stop, stop.",alarm,fear,intense
+1900-01-01 00:38:20.920000,1900-01-01 00:38:21.920000,I have promised you.,I have promised you.,commitment,neutral,neutral
+1900-01-01 00:38:21.920000,1900-01-01 00:38:22.920000,"Stop, stop.","Stop, stop.",alarm,fear,moderate
+1900-01-01 00:38:22.920000,1900-01-01 00:38:23.920000,I'll promise.,I'll promise.,commitment,neutral,mild
+1900-01-01 00:38:23.920000,1900-01-01 00:38:24.920000,Stop!,Stop!,alarm,fear,intense
+1900-01-01 00:38:24.920000,1900-01-01 00:38:29.920000,"Now, we are all open to working with you for this tribal.","Now, we are all open to working with you for this tribal.",willingness,happiness,mild
+1900-01-01 00:38:29.920000,1900-01-01 00:38:32.920000,"We really are, and I can promise you that.","We really are, and I can promise you that.",assurance,happiness,mild
+1900-01-01 00:38:33.920000,1900-01-01 00:38:36.920000,"The thing is, if we don't go to rocks tonight,","The thing is, if we don't go to rocks tonight,",apprehension,fear,mild
+1900-01-01 00:38:36.920000,1900-01-01 00:38:39.920000,we're just gonna be picked off anyway.,we're just gonna be picked off anyway.,resignation,sadness,moderate
+1900-01-01 00:38:39.920000,1900-01-01 00:38:41.920000,"So you're better off taking the chances,","So you're better off taking the chances,",encouragement,happiness,mild
+1900-01-01 00:38:41.920000,1900-01-01 00:38:45.920000,"sticking with the people you trust, and going to rocks.","sticking with the people you trust, and going to rocks.",determination,neutral,mild
+1900-01-01 00:38:45.920000,1900-01-01 00:38:48.920000,It's up to Tara what she wants to do for her game.,It's up to Tara what she wants to do for her game.,acceptance,neutral,neutral
+1900-01-01 00:38:48.920000,1900-01-01 00:38:50.920000,"You just said that if we go forward,","You just said that if we go forward,",confusion,surprise,mild
+1900-01-01 00:38:50.920000,1900-01-01 00:38:51.920000,you're gonna get picked off.,you're gonna get picked off.,threat,fear,moderate
+1900-01-01 00:38:51.920000,1900-01-01 00:38:53.920000,So why wouldn't you do that to us?,So why wouldn't you do that to us?,suspicion,fear,moderate
+1900-01-01 00:38:53.920000,1900-01-01 00:38:54.920000,That's not true.,That's not true.,denial,anger,mild
+1900-01-01 00:38:54.920000,1900-01-01 00:38:55.920000,Then why?,Then why?,confusion,surprise,moderate
+1900-01-01 00:38:55.920000,1900-01-01 00:38:57.920000,"If you're so willing to work with Tara,","If you're so willing to work with Tara,",skepticism,anger,mild
+1900-01-01 00:38:57.920000,1900-01-01 00:39:00.920000,"then Jericho and Michelle, you guys should be scared.","then Jericho and Michelle, you guys should be scared.",warning,fear,moderate
+1900-01-01 00:39:00.920000,1900-01-01 00:39:02.920000,I'll put it out there for my girls.,I'll put it out there for my girls.,supportiveness,happiness,mild
+1900-01-01 00:39:02.920000,1900-01-01 00:39:05.920000,"Okay, so I know for a fact, if you go with them,","Okay, so I know for a fact, if you go with them,",certainty,neutral,mild
+1900-01-01 00:39:05.920000,1900-01-01 00:39:07.920000,"you either make it through tonight,","you either make it through tonight,",determination,fear,moderate
+1900-01-01 00:39:07.920000,1900-01-01 00:39:08.920000,and you're the next one to go.,and you're the next one to go.,threat,fear,moderate
+1900-01-01 00:39:08.920000,1900-01-01 00:39:09.920000,That's not true.,That's not true.,denial,anger,moderate
+1900-01-01 00:39:09.920000,1900-01-01 00:39:12.920000,"I knew that when I was coming to this tribal council,","I knew that when I was coming to this tribal council,",anticipation,fear,mild
+1900-01-01 00:39:12.920000,1900-01-01 00:39:14.920000,"if I was gonna go to draw rocks, I don't care,","if I was gonna go to draw rocks, I don't care,",indifference,neutral,mild
+1900-01-01 00:39:14.920000,1900-01-01 00:39:16.920000,"because I know that I'm gonna fight for my chance here,","because I know that I'm gonna fight for my chance here,",determination,happiness,moderate
+1900-01-01 00:39:16.920000,1900-01-01 00:39:19.920000,"and if it means that I'm gonna go out with fireworks,","and if it means that I'm gonna go out with fireworks,",defiance,anger,moderate
+1900-01-01 00:39:19.920000,1900-01-01 00:39:20.920000,fine by me.,fine by me.,acceptance,neutral,mild
+1900-01-01 00:39:20.920000,1900-01-01 00:39:21.920000,"Well, then, let's draw rocks.","Well, then, let's draw rocks.",acceptance,neutral,neutral
+1900-01-01 00:39:21.920000,1900-01-01 00:39:23.920000,"Write my name down, and we'll draw rocks,","Write my name down, and we'll draw rocks,",readiness,neutral,neutral
+1900-01-01 00:39:23.920000,1900-01-01 00:39:24.920000,and I'll be safe.,and I'll be safe.,reassurance,happiness,mild
+1900-01-01 00:39:24.920000,1900-01-01 00:39:25.920000,"Sweet, that's fine by me.","Sweet, that's fine by me.",acceptance,happiness,mild
+1900-01-01 00:39:27.920000,1900-01-01 00:39:29.920000,"Well, we don't have to go draw rocks.","Well, we don't have to go draw rocks.",relief,happiness,mild
+1900-01-01 00:39:29.920000,1900-01-01 00:39:32.920000,This game is still really open if you come with us tonight.,This game is still really open if you come with us tonight.,hope,happiness,mild
+1900-01-01 00:39:36.920000,1900-01-01 00:39:40.920000,"Tara, you're clearly in the middle of this.","Tara, you're clearly in the middle of this.",accusation,anger,moderate
+1900-01-01 00:39:40.920000,1900-01-01 00:39:42.920000,There's a lot of stuff going on.,There's a lot of stuff going on.,overwhelm,surprise,moderate
+1900-01-01 00:39:42.920000,1900-01-01 00:39:45.920000,What are you hearing from both sides?,What are you hearing from both sides?,curiosity,neutral,neutral
+1900-01-01 00:39:45.920000,1900-01-01 00:39:48.920000,I guess what I'm hearing is I've stuck with these two.,I guess what I'm hearing is I've stuck with these two.,resignation,sadness,mild
+1900-01-01 00:39:48.920000,1900-01-01 00:39:51.920000,"I've worked with them for a long, you know, for the merge,","I've worked with them for a long, you know, for the merge,",nostalgia,neutral,mild
+1900-01-01 00:39:51.920000,1900-01-01 00:39:56.920000,and I just feel confident going forward in this side.,and I just feel confident going forward in this side.,confidence,happiness,moderate
+1900-01-01 00:39:56.920000,1900-01-01 00:39:58.920000,Do you feel confident about your game?,Do you feel confident about your game?,curiosity,neutral,mild
+1900-01-01 00:40:00.920000,1900-01-01 00:40:01.920000,"At this stage in the game,","At this stage in the game,",anticipation,neutral,mild
+1900-01-01 00:40:01.920000,1900-01-01 00:40:03.920000,"I think you very much have to play your own game,","I think you very much have to play your own game,",conviction,neutral,mild
+1900-01-01 00:40:03.920000,1900-01-01 00:40:06.920000,and there's something I've learned about Sir Lockie,and there's something I've learned about Sir Lockie,curiosity,neutral,mild
+1900-01-01 00:40:06.920000,1900-01-01 00:40:08.920000,is that it's very hard to play with him.,is that it's very hard to play with him.,frustration,anger,moderate
+1900-01-01 00:40:08.920000,1900-01-01 00:40:11.920000,It's very much you play under him.,It's very much you play under him.,resignation,neutral,mild
+1900-01-01 00:40:13.920000,1900-01-01 00:40:15.920000,"Tara, you got a headache?","Tara, you got a headache?",concern,sadness,mild
+1900-01-01 00:40:17.920000,1900-01-01 00:40:20.920000,"No, I just want to really make the right decision.","No, I just want to really make the right decision.",uncertainty,fear,moderate
+1900-01-01 00:40:23.920000,1900-01-01 00:40:25.920000,I'm really trying to sink in the numbers,I'm really trying to sink in the numbers,concentration,neutral,moderate
+1900-01-01 00:40:25.920000,1900-01-01 00:40:28.920000,"and where I can go and who I can trust,","and where I can go and who I can trust,",uncertainty,fear,moderate
+1900-01-01 00:40:28.920000,1900-01-01 00:40:32.920000,"so I guess, yeah, I've got a headache.","so I guess, yeah, I've got a headache.",discomfort,sadness,mild
+1900-01-01 00:40:34.920000,1900-01-01 00:40:37.920000,"All right, it's time to vote.","All right, it's time to vote.",anticipation,neutral,mild
+1900-01-01 00:40:37.920000,1900-01-01 00:40:39.920000,Lockie's safe tonight.,Lockie's safe tonight.,reassurance,happiness,mild
+1900-01-01 00:40:39.920000,1900-01-01 00:40:42.920000,Everyone else is fair game.,Everyone else is fair game.,indifference,neutral,neutral
+1900-01-01 00:40:43.920000,1900-01-01 00:40:45.920000,"Ziggy, you're up.","Ziggy, you're up.",expectation,neutral,neutral
+1900-01-01 00:40:45.920000,1900-01-01 00:40:47.920000,"We'll get it, girl.","We'll get it, girl.",encouragement,happiness,mild
+1900-01-01 00:40:47.920000,1900-01-01 00:40:50.920000,You are the worse in challenges.,You are the worse in challenges.,criticism,anger,moderate
+1900-01-01 00:40:50.920000,1900-01-01 00:40:53.920000,We need strong people here won't go easy on you,We need strong people here won't go easy on you,challenge,anger,moderate
+1900-01-01 00:40:53.920000,1900-01-01 00:40:56.920000,"how about you, what're your thoughts?","how about you, what're your thoughts?",curiosity,neutral,mild
+1900-01-01 00:41:06.920000,1900-01-01 00:41:08.920000,Oh my goodness.,Oh my goodness.,astonishment,surprise,mild
+1900-01-01 00:41:11.920000,1900-01-01 00:41:13.920000,It's well worth a shot.,It's well worth a shot.,hope,happiness,mild
+1900-01-01 00:41:13.920000,1900-01-01 00:41:16.920000,You are the worse in challenges.,You are the worse in challenges.,criticism,anger,moderate
+1900-01-01 00:41:16.920000,1900-01-01 00:41:19.920000,We need strong people here so we can get Lachie out next,We need strong people here so we can get Lachie out next,determination,anger,moderate
+1900-01-01 00:41:19.920000,1900-01-01 00:41:22.920000,and you're not going to be one of those people who can knock Lachie off.,and you're not going to be one of those people who can knock Lachie off.,doubt,sadness,moderate
+1900-01-01 00:41:22.920000,1900-01-01 00:41:25.920000,"So yes, let's hope we draw rocks though.","So yes, let's hope we draw rocks though.",hope,happiness,mild
+1900-01-01 00:41:43.920000,1900-01-01 00:42:06.920000,I'll go count the votes.,I'll go count the votes.,determination,neutral,neutral
+1900-01-01 00:42:14.920000,1900-01-01 00:42:17.920000,"If anyone has a hidden immunity idol and they want to play it,","If anyone has a hidden immunity idol and they want to play it,",anticipation,surprise,mild
+1900-01-01 00:42:17.920000,1900-01-01 00:42:20.920000,now would be the time to do so.,now would be the time to do so.,readiness,neutral,neutral
+1900-01-01 00:42:20.920000,1900-01-01 00:42:23.920000,"Okay, once the votes are read, the decision is final.","Okay, once the votes are read, the decision is final.",finality,neutral,neutral
+1900-01-01 00:42:23.920000,1900-01-01 00:42:26.920000,Person voted out will be asked to leave the Tribal Council area immediately.,Person voted out will be asked to leave the Tribal Council area immediately.,finality,neutral,neutral
+1900-01-01 00:42:26.920000,1900-01-01 00:42:29.920000,I'll read the votes.,I'll read the votes.,anticipation,surprise,mild
+1900-01-01 00:42:33.920000,1900-01-01 00:42:36.920000,"First vote, Ziggy.","First vote, Ziggy.",anticipation,surprise,mild
+1900-01-01 00:42:36.920000,1900-01-01 00:42:39.920000,Michelle.,Michelle.,neutrality,neutral,neutral
+1900-01-01 00:42:39.920000,1900-01-01 00:42:42.920000,"First vote, Ziggy.","First vote, Ziggy.",anticipation,surprise,mild
+1900-01-01 00:42:42.920000,1900-01-01 00:42:45.920000,Michelle.,Michelle.,neutrality,neutral,neutral
+1900-01-01 00:42:45.920000,1900-01-01 00:42:48.920000,"One vote Ziggy, one vote Michelle.","One vote Ziggy, one vote Michelle.",anticipation,neutral,mild
+1900-01-01 00:42:48.920000,1900-01-01 00:42:51.920000,Ziggy.,Ziggy.,neutrality,neutral,neutral
+1900-01-01 00:42:51.920000,1900-01-01 00:42:54.920000,"Two votes Ziggy, one vote Michelle.","Two votes Ziggy, one vote Michelle.",anticipation,surprise,mild
+1900-01-01 00:42:54.920000,1900-01-01 00:42:57.920000,Michelle.,Michelle.,neutrality,neutral,neutral
+1900-01-01 00:42:57.920000,1900-01-01 00:43:00.920000,We're tied.,We're tied.,uncertainty,neutral,neutral
+1900-01-01 00:43:00.920000,1900-01-01 00:43:03.920000,"Two votes Ziggy, two votes Michelle.","Two votes Ziggy, two votes Michelle.",anticipation,surprise,moderate
+1900-01-01 00:43:03.920000,1900-01-01 00:43:06.920000,"Two votes Ziggy, two votes Michelle.","Two votes Ziggy, two votes Michelle.",anticipation,surprise,mild
+1900-01-01 00:43:08.920000,1900-01-01 00:43:11.920000,Ziggy.,Ziggy.,neutrality,neutral,neutral
+1900-01-01 00:43:11.920000,1900-01-01 00:43:14.920000,"That's three votes Ziggy, two votes Michelle, one vote left.","That's three votes Ziggy, two votes Michelle, one vote left.",anticipation,surprise,moderate
+1900-01-01 00:43:24.920000,1900-01-01 00:43:27.920000,Nineteenth person voted out from Australian Survivor.,Nineteenth person voted out from Australian Survivor.,resignation,sadness,mild
+1900-01-01 00:43:27.920000,1900-01-01 00:43:30.920000,Seventh member of our jury.,Seventh member of our jury.,anticipation,neutral,neutral
+1900-01-01 00:43:30.920000,1900-01-01 00:43:33.920000,Ziggy.,Ziggy.,neutrality,neutral,neutral
+1900-01-01 00:43:36.920000,1900-01-01 00:43:39.920000,You need to bring me a torch.,You need to bring me a torch.,expectation,neutral,neutral
+1900-01-01 00:43:39.920000,1900-01-01 00:43:42.920000,Thanks guys.,Thanks guys.,gratitude,happiness,mild
+1900-01-01 00:43:42.920000,1900-01-01 00:43:45.920000,Say hello to Gal.,Say hello to Gal.,friendliness,happiness,mild
+1900-01-01 00:43:45.920000,1900-01-01 00:43:48.920000,Bye.,Bye.,farewell,neutral,neutral
+1900-01-01 00:43:48.920000,1900-01-01 00:43:51.920000,"Good job, guys.","Good job, guys.",appreciation,happiness,mild
+1900-01-01 00:43:51.920000,1900-01-01 00:43:54.920000,"Good luck, everyone.","Good luck, everyone.",encouragement,happiness,mild
+1900-01-01 00:43:54.920000,1900-01-01 00:43:57.920000,"Good support, Michelle.","Good support, Michelle.",appreciation,happiness,mild
+1900-01-01 00:43:58.920000,1900-01-01 00:44:01.920000,Time for you to go.,Time for you to go.,dismissal,anger,mild
+1900-01-01 00:44:01.920000,1900-01-01 00:44:04.920000,Bye.,Bye.,farewell,neutral,neutral
+1900-01-01 00:44:17.920000,1900-01-01 00:44:20.920000,"Well, you all made a lot of promises here tonight.","Well, you all made a lot of promises here tonight.",skepticism,neutral,mild
+1900-01-01 00:44:20.920000,1900-01-01 00:44:23.920000,"And with only eight days left in this game,","And with only eight days left in this game,",anticipation,surprise,mild
+1900-01-01 00:44:23.920000,1900-01-01 00:44:26.920000,we're soon going to find out who will keep their word,we're soon going to find out who will keep their word,anticipation,surprise,moderate
+1900-01-01 00:44:26.920000,1900-01-01 00:44:29.920000,and who won't.,and who won't.,uncertainty,neutral,neutral
+1900-01-01 00:44:29.920000,1900-01-01 00:44:32.920000,"Grab your torches, head on back to camp.","Grab your torches, head on back to camp.",resignation,sadness,mild
+1900-01-01 00:44:40.920000,1900-01-01 00:44:43.920000,Next time on Australian Survivor.,Next time on Australian Survivor.,anticipation,surprise,mild
+1900-01-01 00:44:43.920000,1900-01-01 00:44:46.920000,"I'm with you no matter what you do, but you flip.","I'm with you no matter what you do, but you flip.",confusion,sadness,moderate
+1900-01-01 00:44:46.920000,1900-01-01 00:44:49.920000,"I feel like I'm breaking up with Lockie,","I feel like I'm breaking up with Lockie,",heartbreak,sadness,moderate
+1900-01-01 00:44:49.920000,1900-01-01 00:44:52.920000,but I have to do what I have to do.,but I have to do what I have to do.,resignation,sadness,mild
+1900-01-01 00:44:52.920000,1900-01-01 00:44:55.920000,It's Lockie versus the Tribe.,It's Lockie versus the Tribe.,anticipation,surprise,moderate
+1900-01-01 00:44:55.920000,1900-01-01 00:44:58.920000,"I have one goal, and that is to get Lockie out.","I have one goal, and that is to get Lockie out.",determination,anger,moderate
+1900-01-01 00:44:58.920000,1900-01-01 00:45:01.920000,And his days seem numbered.,And his days seem numbered.,foreboding,fear,moderate
+1900-01-01 00:45:01.920000,1900-01-01 00:45:04.920000,"So at this point, everyone's out to get me.","So at this point, everyone's out to get me.",paranoia,fear,moderate
+1900-01-01 00:45:04.920000,1900-01-01 00:45:07.920000,"But in this game, nothing is certain.","But in this game, nothing is certain.",uncertainty,fear,mild
+1900-01-01 00:45:07.920000,1900-01-01 00:45:10.920000,That's a clue. He's showing a clue.,That's a clue. He's showing a clue.,realization,surprise,mild
+1900-01-01 00:45:12.920000,1900-01-01 00:45:15.920000,Because he's got an idol.,Because he's got an idol.,resignation,neutral,mild
+1900-01-01 00:45:15.920000,1900-01-01 00:45:18.920000,Of course he has an idol.,Of course he has an idol.,certainty,neutral,mild
+1900-01-01 00:45:18.920000,1900-01-01 00:45:21.920000,It's making me feel sick.,It's making me feel sick.,nausea,disgust,moderate
+1900-01-01 00:45:21.920000,1900-01-01 00:45:24.920000,He will win. He will get that half a mil.,He will win. He will get that half a mil.,confidence,happiness,moderate
+1900-01-01 00:45:26.920000,1900-01-01 00:45:29.920000,"The closer you get to the end,","The closer you get to the end,",anticipation,fear,mild
+1900-01-01 00:45:29.920000,1900-01-01 00:45:32.920000,the more you start to think about your final speech.,the more you start to think about your final speech.,anticipation,fear,mild
+1900-01-01 00:45:32.920000,1900-01-01 00:45:36.920000,"And in my head, I was already preparing that.","And in my head, I was already preparing that.",anticipation,happiness,mild
+1900-01-01 00:45:36.920000,1900-01-01 00:45:39.920000,"I'm devastated, but I saw this coming tonight.","I'm devastated, but I saw this coming tonight.",resignation,sadness,intense
+1900-01-01 00:45:39.920000,1900-01-01 00:45:42.920000,"Like, I wasn't totally blindsided.","Like, I wasn't totally blindsided.",resignation,surprise,mild
+1900-01-01 00:45:42.920000,1900-01-01 00:45:46.920000,"I could see that Tara, even walking in,","I could see that Tara, even walking in,",observation,neutral,neutral
+1900-01-01 00:45:46.920000,1900-01-01 00:45:49.920000,wasn't sure what she was going to do.,wasn't sure what she was going to do.,uncertainty,fear,mild
+1900-01-01 00:45:49.920000,1900-01-01 00:45:52.920000,"I like to cause a little bit of drama at Tribal,","I like to cause a little bit of drama at Tribal,",mischief,happiness,mild
+1900-01-01 00:45:53.920000,1900-01-01 00:45:56.920000,and you were always going to go.,and you were always going to go.,resignation,sadness,mild
+1900-01-01 00:45:56.920000,1900-01-01 00:45:59.920000,"The other guys are good with their words, so hats off to them.","The other guys are good with their words, so hats off to them.",admiration,happiness,mild
+1900-01-01 00:45:59.920000,1900-01-01 00:46:02.920000,I totally wanted to be remembered as an immunity master.,I totally wanted to be remembered as an immunity master.,aspiration,happiness,moderate
+1900-01-01 00:46:02.920000,1900-01-01 00:46:05.920000,"I mean, I think Lockie's got that title right now, not me.","I mean, I think Lockie's got that title right now, not me.",resignation,sadness,mild
+1900-01-01 00:46:05.920000,1900-01-01 00:46:09.920000,"But at the same time, I've won 2 individual immunities,","But at the same time, I've won 2 individual immunities,",pride,happiness,mild
+1900-01-01 00:46:09.920000,1900-01-01 00:46:11.920000,so I'm so proud of myself.,so I'm so proud of myself.,pride,happiness,intense
+1900-01-01 00:46:11.920000,1900-01-01 00:46:14.920000,No regrets. I gave this game everything that I had.,No regrets. I gave this game everything that I had.,acceptance,happiness,moderate
+1900-01-01 00:46:22.920000,1900-01-01 00:46:27.920000,© transcript Emily Beynon,© transcript Emily Beynon,neutrality,neutral,neutral

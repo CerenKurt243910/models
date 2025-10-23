@@ -1,0 +1,470 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+00:00:00,00:00:07,"Program zawiera treści nieodpowiednie dla widzów niepełnoletnich oraz takie, które mogą urazić niektórych dorosłych.",The program contains content inappropriate for underage viewers and content that may offend some adults.,warning,fear,mild
+00:00:07,00:00:09,Oglądasz na własną odpowiedzialność.,You watch at your own risk.,caution,fear,mild
+00:00:10,00:00:13,Jedziemy do Piękowa!,We're going to Pięków!,excitement,happiness,moderate
+00:00:14,00:00:17,"Krakowiacek jeden, a okoliców siedem.","One Krakowiacek, and seven surroundings.",pride,happiness,mild
+00:00:19,00:00:22,"Tak go dźgnąłem w tą tarczę i widziałem, że się wkurwił.",So I stabbed him in that shield and I saw that he got pissed off.,irritation,anger,moderate
+00:00:25,00:00:26,I co kurde?,So what the hell?,defiance,anger,mild
+00:00:26,00:00:28,Jesteśmy na pełnej pisie!,We're going full throttle!,enthusiasm,happiness,intense
+00:00:31,00:00:33,O szóstej w nocy pojechałem do szpitala.,At six at night I went to the hospital.,concern,fear,moderate
+00:00:33,00:00:35,Tak zajebiście źle się czułem.,I felt fucking awful.,misery,sadness,intense
+00:00:37,00:00:39,A w nocy czułeś się jakby całe życie ci przeleciało przed oczy?,And at night did you feel like your whole life flashed before your eyes?,reflection,surprise,moderate
+00:00:39,00:00:40,No.,No.,indifference,neutral,neutral
+00:00:41,00:00:42,Tak długo pracujesz?,Have you been working that long?,curiosity,neutral,mild
+00:00:43,00:00:44,To jest mój nos.,This is my nose.,assertion,neutral,neutral
+00:00:44,00:00:45,Aha.,Aha.,acknowledgment,neutral,neutral
+00:00:45,00:00:46,Także Wojtek nic nie powyrywał.,So Wojtek didn't tear anything out.,relief,happiness,mild
+00:00:47,00:00:48,Nieudany balet!,Failed ballet!,disappointment,sadness,moderate
+00:00:50,00:00:52,Ej kurwa studenciki pojebało was!,"Hey fuck, students, are you out of your minds!",outrage,anger,intense
+00:00:53,00:00:55,Nie wiem jak można pomilić kibel z bidetem.,I don't know how you can confuse a toilet with a bidet.,bewilderment,surprise,mild
+00:00:57,00:00:59,"Jestem nie tylko przystojny, ale i świetnie wyposażony.","I am not only handsome, but also well-endowed.",pride,happiness,moderate
+00:01:00,00:01:02,"Męża szukam, miłość się szukam.","I'm looking for a husband, I'm looking for love.",longing,sadness,moderate
+00:01:03,00:01:04,Mieć się mega pompa.,To be super pumped.,excitement,happiness,intense
+00:01:05,00:01:07,Ja robię rozpychuchę! Ja!,I'm making a mess! Me!,assertiveness,anger,moderate
+00:01:07,00:01:09,Jestem największą pogromcą wszystkich gąsek.,I am the greatest vanquisher of all geese.,pride,happiness,moderate
+00:01:09,00:01:11,Jestem naturalną pięknością.,I am a natural beauty.,pride,happiness,mild
+00:01:12,00:01:14,"Wszystkie dziewczyny i wszyscy parkety są moje, tylko moje.","All the girls and all the dance floors are mine, only mine.",possessiveness,anger,moderate
+00:01:15,00:01:17,"Jestem mała, ale jak Ci przywalę to się zginiesz.","I am small, but if I hit you, you'll be gone.",threat,anger,intense
+00:01:18,00:01:19,ŁOKSAN SZÓL!,ŁOKSAN SPEAKS!,announcement,surprise,moderate
+00:01:22,00:01:23,Gdzie jedziemy?,Where are we going?,curiosity,neutral,mild
+00:01:23,00:01:25,Jedziemy do Piękowa!,We're going to Pięków!,excitement,happiness,moderate
+00:01:26,00:01:27,Zapolować nas smogu.,Hunt us in the smog.,foreboding,fear,moderate
+00:01:27,00:01:28,Na dziewicę.,For the virgin.,contempt,disgust,mild
+00:01:30,00:01:31,Do Polski!,To Poland!,longing,happiness,mild
+00:01:51,00:01:53,Dojechaliśmy do Krakowa na pełnej kurwie.,We arrived in Krakow at full throttle.,excitement,happiness,intense
+00:01:54,00:01:56,"Wjechaliśmy tam wszyscy, całą ekipą.","We all went in there, the whole crew.",camaraderie,happiness,mild
+00:02:00,00:02:04,"Po prostu jest pełno ludzi, jest ciągle wszędzie muzyka gra, wszędzie jakieś tańce.","There are just lots of people, there is always music playing everywhere, there are dances everywhere.",liveliness,happiness,moderate
+00:02:04,00:02:08,"Jacyś Hiszpanie tańczyli, czy nie wiadomo kto. Ciemni byli w każdym bądź razie.","Some Spaniards were dancing, or maybe it wasn't clear who. They were dark-skinned anyway.",prejudice,disgust,moderate
+00:02:10,00:02:15,Paweł mnie wziął na ręce i oczywiście zaprowadził do tych ludzi pijanych czy tam naćpanych.,Paweł picked me up and of course led me to those drunk or maybe high people.,apprehension,fear,moderate
+00:02:15,00:02:19,"Nie potańczyłam sobie długo, bo stwierdziłam, że to nie mój klimat tańca.","I didn't dance for long, because I decided that this wasn't my kind of dance atmosphere.",disinterest,neutral,mild
+00:02:21,00:02:25,"Szliśmy później przy jakimś kurcze scenie, jakimś kurcze tańcu ludowym.","We were later walking by some, damn, stage, some, damn, folk dance.",confusion,neutral,mild
+00:02:25,00:02:28,Przygrywały tam dziewczyny tam na jakiś tam.,"The girls were playing music there, there on some kind of something.",confusion,neutral,mild
+00:02:28,00:02:33,"No jak się na tych kurwa, co tam pizdo pizdo skrzypcą.","Well, what about those fuckers, who are fiddling there like pizdo pizdo.",contempt,disgust,intense
+00:02:35,00:02:37,Ale ja pierdolę.,But fuck me.,frustration,anger,moderate
+00:02:37,00:02:42,"Wskoczyliśmy szybko tam, zrobiliśmy małe show, żeby tam potańczyć z tymi babciami.","We jumped in there quickly, put on a little show to dance with those grandmas.",playfulness,happiness,mild
+00:02:42,00:02:46,"W Krakowie CGW, na okolniku 7.","In Krakow CGW, at Okolnik 7.",neutrality,neutral,neutral
+00:02:46,00:02:51,"Ogólnie zobaczyłem, że w Krakowie, że wszystkie dziewczyny się uśmiechają jak przechodzą.","Generally, I noticed that in Krakow, all the girls smile as they walk by.",appreciation,happiness,mild
+00:02:51,00:02:56,"I podobno nawet Tyson dwa razy mi zwrócił uwagę, że zobacz stary, ta dziewczyna stanęła","And apparently even Tyson pointed out to me twice, like look man, that girl stopped",recollection,neutral,mild
+00:02:56,00:02:59,i obraca się tak i patrzy za tobą.,and he turns like this and looks after you.,curiosity,surprise,mild
+00:02:59,00:03:01,To było miłe.,That was nice.,appreciation,happiness,mild
+00:03:01,00:03:03,Ale może to właśnie ten Kraków tak przyciąga.,But maybe it's this Krakow that attracts so much.,curiosity,surprise,mild
+00:03:03,00:03:08,"Może ta hiszpańska, jakaś tam podobizna moja do Hiszpana.","Maybe the Spanish one, some kind of resemblance of mine to a Spaniard.",self-reflection,neutral,neutral
+00:03:15,00:03:19,"Jak żeśmy szły z Eweliną, to stał taki facet z takim pieskiem.","When Ewelina and I were walking, there was a guy standing with a little dog.",recollection,neutral,neutral
+00:03:19,00:03:22,Gościu nas jakimś kotem przestraszył.,The guy scared us with some cat.,startlement,surprise,mild
+00:03:23,00:03:25,Jak żeśmy się zaczęły drzeć.,How we started yelling at each other.,conflict,anger,moderate
+00:03:25,00:03:28,"Boże, jak ja się wystraszyłam.","God, how scared I was.",alarm,fear,intense
+00:03:28,00:03:31,"No masakra, nie? To było przestraszne.","Total massacre, right? That was terrifying.",horror,fear,intense
+00:03:33,00:03:35,Koło sceny stał rycerz.,A knight stood by the stage.,calm,neutral,neutral
+00:03:35,00:03:38,No i zbrojem. Ale chuj tam.,And I will arm myself. But fuck it.,resignation,sadness,moderate
+00:03:38,00:03:40,Wyglądał na kozaka.,He looked like a tough guy.,admiration,happiness,mild
+00:03:40,00:03:42,"To mówię, musisz się ze mną zmierzyć.","That's what I'm saying, you have to face me.",challenge,anger,moderate
+00:03:42,00:03:43,Siema.,Hi.,greeting,neutral,neutral
+00:03:43,00:03:46,"Podjął on męski bój, tam wymachiwał.","He undertook a manly fight, he was brandishing there.",determination,anger,moderate
+00:03:46,00:03:49,"W pewnym momencie na mnie wynakł, który psał.","At some point, he barked at me, the one who was barking.",startlement,surprise,mild
+00:03:50,00:03:53,"Tak go dźgnąłem w tą tarczę i widziałem, że się wkurwił.",So I stabbed him in that shield and I saw that he got pissed off.,provocation,anger,moderate
+00:03:54,00:03:58,W sensie chuj po koniec już macha szybciej tym mieczem.,"I mean, fuck, at the end he already swings that sword faster.",frustration,anger,moderate
+00:03:58,00:04:01,"Ale dawałem radę tam, nadrawiałem.","But I managed there, I made up for it.",resilience,happiness,mild
+00:04:01,00:04:03,Oszczędziłem chłopa.,I spared the guy.,relief,happiness,mild
+00:04:03,00:04:05,"No co, kurwa no.","Well, fuck, no.",frustration,anger,moderate
+00:04:05,00:04:08,"Niech sobie chłopak tam dorobi, nie?","Let the boy earn some extra money there, right?",acceptance,neutral,mild
+00:04:13,00:04:15,Pochodziliśmy trochę po rynku.,We walked a bit around the market square.,contentment,happiness,mild
+00:04:15,00:04:16,Nie spać!,Don't sleep!,command,anger,moderate
+00:04:16,00:04:17,Nie spać!,Don't sleep!,command,anger,moderate
+00:04:17,00:04:18,Zapierdalać!,Fuck off!,hostility,anger,intense
+00:04:18,00:04:19,Zapierdalać!,Fuck off!,hostility,anger,intense
+00:04:21,00:04:23,Byliśmy na smoku.,We were on the dragon.,nostalgia,happiness,mild
+00:04:23,00:04:25,Smok ogólnie jest kozakiem.,The dragon is generally a badass.,admiration,happiness,mild
+00:04:25,00:04:27,Ja ogólnie nie widziałem smoka nigdy.,I have never seen a dragon in general.,curiosity,neutral,neutral
+00:04:27,00:04:29,Gdzie ogień?,Where is the fire?,concern,fear,moderate
+00:04:29,00:04:30,Taki przyjadowy troszkę.,A bit spiteful.,spite,anger,mild
+00:04:30,00:04:32,"Ja myślałem, że troszeczkę większy będzie, nie?","I thought it would be a little bigger, right?",disappointment,sadness,mild
+00:04:32,00:04:34,"Chcieliśmy znaleźć dla niego dziewicę,","We wanted to find a virgin for him,",expectation,neutral,mild
+00:04:34,00:04:37,ale w całym Krajakowie nie znaleźliśmy takiej.,but in all of Krajaków we didn't find one like that.,disappointment,sadness,mild
+00:04:37,00:04:38,A nie żonie ogień?,And not fire to the wife?,confusion,surprise,mild
+00:04:38,00:04:40,Zrobimy sobie zdjęcie na smoku.,We will take a photo on the dragon.,anticipation,happiness,mild
+00:04:43,00:04:45,Ja nie wchodzę na to.,I'm not going on that.,refusal,fear,moderate
+00:04:47,00:04:48,Jestem!,I'm here!,presence,happiness,mild
+00:04:48,00:04:50,"Kurwa, tutaj wejść?","Fuck, go in here?",confusion,surprise,moderate
+00:04:50,00:04:52,"Czekaj, ja muszę wejść z drugiej strony.","Wait, I have to enter from the other side.",impatience,neutral,mild
+00:04:52,00:04:53,Wszyscy weszli na tego smoka.,Everyone got on that dragon.,curiosity,neutral,neutral
+00:04:53,00:04:56,"Ja oczywiście nie, bo założyłam pojebane jakieś obcasy.","Of course not me, because I put on some fucked up heels.",frustration,anger,moderate
+00:04:56,00:04:58,"Mi się spierdoliła swego, więc sobie...","Mine got fucked up, so I...",frustration,anger,moderate
+00:04:58,00:05:01,wziąłam sobie koło smoka.,I took a seat near the dragon.,contentment,happiness,mild
+00:05:01,00:05:02,"Dawaj, tu jadę.","Come on, I'm coming here.",determination,neutral,mild
+00:05:02,00:05:04,"Nie, naprawdę, nie wejdę na to.","No, really, I won't get on that.",refusal,fear,moderate
+00:05:04,00:05:06,W tych butach się spieprzę i się połamie. Nie chcę.,In these shoes I'll fall and break myself. I don't want to.,dread,fear,moderate
+00:05:06,00:05:07,Chodź.,Come.,invitation,neutral,neutral
+00:05:07,00:05:08,"Nie, naprawdę.","No, really.",insistence,neutral,mild
+00:05:08,00:05:09,Tu ustań.,Stand here.,command,neutral,neutral
+00:05:09,00:05:11,"Ewelina nie wyszła, bo się chyba bała.",Ewelina didn't go out because she was probably afraid.,apprehension,fear,moderate
+00:05:11,00:05:13,Jestem.,I am.,neutrality,neutral,neutral
+00:05:13,00:05:14,"Dobra, Kataniu.","Alright, Kataniu.",acceptance,neutral,neutral
+00:05:14,00:05:15,Wszyscy weszli na smoka.,Everyone got on the dragon.,excitement,happiness,moderate
+00:05:15,00:05:17,"Ja postanowiłem, żeby być troszkę wyżej,","I decided to be a little higher,",aspiration,happiness,mild
+00:05:17,00:05:19,żeby być bliżej zionącej głowy.,to be closer to the gaping head.,curiosity,neutral,mild
+00:05:19,00:05:20,"Dobra, do punktu.","Alright, to the point.",impatience,anger,mild
+00:05:20,00:05:21,"A nie, bo Wojtek jest tam na górze.","Oh no, because Wojtek is up there.",concern,fear,mild
+00:05:21,00:05:22,"Wojtek, uważaj.","Wojtek, be careful.",concern,fear,mild
+00:05:23,00:05:24,Każdy z nas go trzymał.,Each of us held it.,reminiscence,neutral,neutral
+00:05:24,00:05:27,"Ja im wisiałem, mocno go trzymałem.","I was hanging on them, I was holding him tightly.",determination,neutral,moderate
+00:05:29,00:05:31,"Tak go ścisłem, że aż zionął ogniem.",I squeezed him so hard that he breathed fire.,dominance,anger,intense
+00:05:35,00:05:37,"Smok zionął, to poczułem takie gorąco,","The dragon breathed, then I felt such heat,",alarm,fear,moderate
+00:05:37,00:05:39,"że byłem pewien, że zaraz mi spali włosy.",that I was sure they were about to burn my hair.,apprehension,fear,moderate
+00:05:46,00:05:47,Nie.,No.,rejection,anger,mild
+00:05:51,00:05:55,"Weszliśmy do baru, no i prosiliśmy tam takiego pana,","We entered the bar, and we asked a man there,",recollection,neutral,neutral
+00:05:55,00:05:56,żeby włączyłem TV.,so that I turned on the TV.,expectation,neutral,neutral
+00:05:57,00:05:58,I nagle słyszę krzyk.,And suddenly I hear a scream.,alarm,fear,moderate
+00:05:58,00:06:00,"Odwracam się, patrzę.","I turn around, I look.",curiosity,neutral,neutral
+00:06:02,00:06:04,"To nasza reklama, ekipa z Warszawy.","This is our advertisement, the team from Warsaw.",pride,happiness,mild
+00:06:04,00:06:05,"Nie, to...","No, it's...",hesitation,neutral,mild
+00:06:05,00:06:06,Ja nie pływam.,I don't swim.,indifference,neutral,neutral
+00:06:06,00:06:07,Ja nie pływam.,I don't swim.,indifference,neutral,neutral
+00:06:07,00:06:09,"Ja nie jestem w klasie, nie tak samo wam.","I'm not in the classroom, it's not the same for you.",alienation,sadness,moderate
+00:06:09,00:06:10,Ja nie pływam.,I don't swim.,indifference,neutral,neutral
+00:06:10,00:06:12,Dziewczyny zajebiście się podnieciły.,The girls got really excited.,excitement,happiness,intense
+00:06:12,00:06:13,Ja tak samo.,Me too.,agreement,neutral,neutral
+00:06:13,00:06:16,"Jak zobaczyłem te nasze spoty, to po prostu dostałem energii.","When I saw our spots, I just got energized.",excitement,happiness,moderate
+00:06:18,00:06:19,"Ej, była platyna jakaś.","Hey, there was some platinum.",curiosity,surprise,mild
+00:06:20,00:06:23,"Jezu, kochany, to było niesamowite.","Jesus, dear, that was amazing.",awe,happiness,intense
+00:06:23,00:06:27,"Ja spałem w basenie, nagle znowu ja ujeżdżając na szpinie.","I was sleeping in the pool, suddenly again I was riding on a spinach.",confusion,surprise,moderate
+00:06:28,00:06:30,"Nie, no po prostu to było szaleństwo, naprawdę.","No, it was just madness, really.",astonishment,surprise,intense
+00:06:30,00:06:32,Ja byłam tak podjarana.,I was so excited.,excitement,happiness,intense
+00:06:32,00:06:33,"Masakra, jogurt.","Massacre, yogurt.",disappointment,disgust,moderate
+00:06:33,00:06:34,"To wiesz, że do tej pory.","You know, until now.",resignation,neutral,neutral
+00:06:36,00:06:37,Zjedliśmy sobie dobre jadło.,We ate some good food.,satisfaction,happiness,mild
+00:06:37,00:06:39,Limuzyna podjechała pod nas.,The limousine pulled up to us.,expectation,surprise,mild
+00:06:39,00:06:41,"Zapraszamy, drogie panie.","Welcome, dear ladies.",warmth,happiness,mild
+00:06:41,00:06:42,"Zapraszamy, drogie panie.","Welcome, dear ladies.",warmth,happiness,mild
+00:06:42,00:06:43,Wypad.,Get out.,dismissal,anger,moderate
+00:06:44,00:06:45,"No i na imprezę, nie?","And to the party, right?",expectation,happiness,mild
+00:06:47,00:06:50,"Jechaliśmy przez centrum, dlatego otworzyliśmy szyber dach.","We were driving through the city center, so we opened the sunroof.",contentment,happiness,mild
+00:06:51,00:06:54,Oglądajcie ekipę z Warszawy!,Watch the crew from Warsaw!,enthusiasm,happiness,moderate
+00:06:57,00:06:59,Warsaw!,Warsaw!,excitement,happiness,mild
+00:06:59,00:07:00,Puszczyliśmy do ludzi co chwilę.,We sent it out to people every now and then.,routine,neutral,neutral
+00:07:00,00:07:02,"Warsaw, oglądajcie, Warsaw.","Warsaw, watch, Warsaw.",exhortation,neutral,neutral
+00:07:03,00:07:05,Warszawa!,Warsaw!,excitement,happiness,mild
+00:07:06,00:07:08,"Nasze hasło, nie spać, zwiedzać.","Our motto, don't sleep, explore.",enthusiasm,happiness,moderate
+00:07:08,00:07:10,Zapierdalać!,Fuck off!,hostility,anger,intense
+00:07:10,00:07:13,Ekipa z Warszawy!,Team from Warsaw!,pride,happiness,mild
+00:07:13,00:07:15,Na chwilę się da już pozytywnie.,"For a moment, it's already possible to be positive.",hope,happiness,mild
+00:07:15,00:07:18,"Więcej do NRG, Warszawa 4 będzie!","More to NRG, Warsaw 4 will be!",anticipation,happiness,moderate
+00:07:18,00:07:20,"Ania chrzczała, zapraszamy do NRG.","Ania was having a christening, we invite you to NRG.",invitation,happiness,mild
+00:07:23,00:07:26,"I brzmiamy, Warszawa 4, wielkie krzyki dla was!","And we sound, Warsaw 4, big shouts for you!",excitement,happiness,intense
+00:07:27,00:07:28,No i co?,So what now?,curiosity,neutral,neutral
+00:07:28,00:07:31,"I brzmiamy, Warszawa 4, wielkie krzyki dla was!","And we sound, Warsaw 4, big shouts for you!",excitement,happiness,intense
+00:07:38,00:07:40,"Przybijaliśmy piątki tam na przystankach,","We were high-fiving there at the bus stops,",camaraderie,happiness,mild
+00:07:40,00:07:43,"chcieliśmy porwać jedną laskę, ale się nie dało.","We wanted to kidnap one girl, but it wasn't possible.",frustration,sadness,mild
+00:07:46,00:07:48,"Chodzi o to, żeby pobudzić troszkę ludzi,","The point is to stimulate people a little,",motivation,happiness,mild
+00:07:48,00:07:50,pobudzić ludzi w Krakowie.,to energize people in Krakow.,motivation,happiness,mild
+00:07:50,00:07:51,"Pokazać, że się dobrze bawimy,","Show that we are having a good time,",enjoyment,happiness,mild
+00:07:51,00:07:52,"że się dobrze bawimy,","that we are having a good time,",enjoyment,happiness,mild
+00:07:52,00:07:53,"że się dobrze bawimy,","that we are having a good time,",enjoyment,happiness,mild
+00:07:53,00:07:54,"że się dobrze bawimy,","that we are having a good time,",enjoyment,happiness,mild
+00:07:54,00:07:55,"że się dobrze bawimy,","that we are having a good time,",enjoyment,happiness,mild
+00:07:55,00:07:57,"pokazać, że się dobrze bawimy",to show that we are having a good time,enjoyment,happiness,mild
+00:07:57,00:07:59,"i że dajemy czadu wszędzie, gdzie jesteśmy,","and that we rock everywhere we are,",confidence,happiness,moderate
+00:07:59,00:08:00,że ekipa nie śpi.,that the crew is not sleeping.,alertness,neutral,neutral
+00:08:04,00:08:06,W ogóle był całkiem taki miły i fajny dzień.,"Overall, it was quite a nice and pleasant day.",contentment,happiness,mild
+00:08:06,00:08:08,Taki po prostu byliśmy ekipą.,We were just a team like that.,nostalgia,happiness,mild
+00:08:14,00:08:16,Wjechaliśmy do klubu już też na pewnej głowie.,We entered the club already also on a certain head.,anticipation,happiness,mild
+00:08:18,00:08:20,"Widać było zainteresowanie ludzi,","You could see people's interest,",curiosity,happiness,mild
+00:08:20,00:08:22,"kto to jest, kto przyjeżdża limuzyną.","Who is it, who is arriving in a limousine.",curiosity,surprise,mild
+00:08:22,00:08:24,Po wejściu do klubu się czułem tak,After entering the club I felt like this,uncertainty,neutral,mild
+00:08:24,00:08:25,"wow, wchodzimy na VIP-a,","wow, we're going into the VIP area,",excitement,happiness,moderate
+00:08:25,00:08:27,"do nas do WIB-loży,","to us to the WIB-lodge,",invitation,neutral,neutral
+00:08:27,00:08:28,"ochroniarze nas przepuszczają,","the security guards are letting us through,",relief,happiness,mild
+00:08:28,00:08:29,"wszyscy mówią,","everyone says,",expectation,neutral,neutral
+00:08:29,00:08:30,Łocusz odjdzie.,Łocusz will leave.,resignation,sadness,mild
+00:08:35,00:08:36,"Energii, tyle ludzi,","Energy, so many people,",excitement,happiness,moderate
+00:08:36,00:08:38,"po prostu, że to jest masakra.",just that it's a massacre.,frustration,anger,moderate
+00:08:38,00:08:40,"Fani zaskoczyli nas bardzo miło,","The fans surprised us very pleasantly,",gratitude,happiness,moderate
+00:08:40,00:08:42,przywitali nas ciepło.,they welcomed us warmly.,warmth,happiness,mild
+00:08:45,00:08:47,"Zdjęcia, artografy,","Photos, autographs,",anticipation,happiness,mild
+00:08:47,00:08:49,dziewczynom daliśmy po buziaczku.,We gave each of the girls a little kiss.,affection,happiness,mild
+00:08:50,00:08:52,"Wskoczyliśmy za DJ-kę,","We jumped behind the DJ booth,",excitement,happiness,moderate
+00:08:52,00:08:54,zaczęliśmy pozdrawiać wszystkich fanów.,we started greeting all the fans.,warmth,happiness,mild
+00:08:55,00:08:57,"Nie czułam jakaś się taka, nie wiem,","I didn't feel somehow, I don't know,",confusion,neutral,mild
+00:08:57,00:08:59,jak gwiazda czy coś.,like a star or something.,uncertainty,neutral,mild
+00:08:59,00:09:01,Po prostu chciałam się dobrze bawić.,I just wanted to have a good time.,longing,happiness,mild
+00:09:02,00:09:04,"Klub zajebisty, no to zajebista,","Awesome club, so awesome,",enthusiasm,happiness,moderate
+00:09:04,00:09:06,także fajnie.,so cool.,contentment,happiness,mild
+00:09:08,00:09:09,"Chłopacy klaskali,","The boys were clapping,",approval,happiness,mild
+00:09:09,00:09:10,"dziewczyny chciały buziaki,","the girls wanted kisses,",desire,happiness,mild
+00:09:10,00:09:12,dlatego schyliłem się do nich.,that's why I bent down to them.,explanation,neutral,neutral
+00:09:12,00:09:13,Wszystkie wycałowały po policzku.,They all kissed on the cheek.,affection,happiness,mild
+00:09:13,00:09:15,"Nawet jeden gość już się wypchał szybko,","Even one guest already bailed quickly,",disappointment,sadness,mild
+00:09:15,00:09:17,żeby mnie pocałować w policzek.,to kiss me on the cheek.,longing,happiness,mild
+00:09:18,00:09:20,Bawić się energii,To play with energy,curiosity,happiness,mild
+00:09:20,00:09:22,to jedna wielka przyjemność.,it's a great pleasure.,pleasure,happiness,moderate
+00:09:23,00:09:25,"Fajne było też, że ludzie tak się mega podjerali",It was also cool that people got so hyped up,excitement,happiness,moderate
+00:09:25,00:09:26,tym wszystkim.,all of this.,resignation,sadness,mild
+00:09:26,00:09:27,"Gdy weszliśmy w tłum,","When we entered the crowd,",anticipation,surprise,mild
+00:09:27,00:09:28,dosłownie co chwilę dziewczyna,literally every moment the girl,irritation,anger,mild
+00:09:28,00:09:29,"mnie jakoś chwytała za tyłek,","she somehow grabbed my butt,",discomfort,disgust,mild
+00:09:29,00:09:30,"albo szczypała,","or she pinched,",annoyance,anger,mild
+00:09:30,00:09:31,albo ktoś mnie tutaj klepnął.,or someone slapped me here.,confusion,surprise,mild
+00:09:31,00:09:33,Czułem się jak taka mega gwiazda.,I felt like such a mega star.,pride,happiness,moderate
+00:09:33,00:09:34,Dziewczyny to sobie piszczały.,The girls were squealing to themselves.,excitement,happiness,moderate
+00:09:34,00:09:36,Ale rozglądałem się tak dookoła i...,But I was looking around like this and...,curiosity,neutral,mild
+00:09:38,00:09:39,"Powiedzmy, że nie widziałem",Let's say I didn't see,evasiveness,neutral,mild
+00:09:39,00:09:41,zbytnio kandydatek do działań.,too many candidates for action.,indecision,neutral,neutral
+00:09:43,00:09:44,"Byłam z nadzieją,","I was with hope,",hope,happiness,mild
+00:09:44,00:09:46,"że jak jeszcze tańczyłam pierwsze piosenki,","that when I was still dancing to the first songs,",nostalgia,sadness,mild
+00:09:46,00:09:48,spotkam zajebiste ciacho,I'm going to meet an awesome hottie,anticipation,happiness,moderate
+00:09:48,00:09:50,i po prostu pójdę z nim w melanż.,and I'll just go party with him.,anticipation,happiness,mild
+00:09:52,00:09:53,"Przepraszam, że to powiem.",I'm sorry to say this.,regret,sadness,mild
+00:09:53.710000,00:09:55.710000,Towaru tam dla dziewczyn nie ma.,There is no merchandise there for girls.,disappointment,sadness,mild
+00:09:57.710000,00:09:58.710000,Niestety.,Unfortunately.,regret,sadness,mild
+00:09:58.710000,00:10:00.710000,Ja się bawiłam u nas na naszym VIP-ie.,I was having fun with us in our VIP area.,enjoyment,happiness,mild
+00:10:00.710000,00:10:03.710000,"Patrzyłam po sali i oczywiście szukałam jakiegoś klucza,","I looked around the room and of course I was looking for some kind of key,",curiosity,neutral,mild
+00:10:03.710000,00:10:05.710000,kluczu zaczepnego w końcu dla mnie.,the key of the latch finally for me.,expectation,happiness,mild
+00:10:05.710000,00:10:08.710000,"Miałam cichą nadzieję, że w końcu ktoś tam będzie.",I had a quiet hope that finally someone would be there.,hope,happiness,mild
+00:10:13.710000,00:10:14.710000,I zobaczyłam.,And I saw.,realization,surprise,mild
+00:10:14.710000,00:10:16.710000,Śliczną blondyneczkę.,A pretty blonde girl.,admiration,happiness,mild
+00:10:24.710000,00:10:26.710000,Zaczęłyśmy się bawić.,We started to play.,playfulness,happiness,mild
+00:10:26.710000,00:10:27.710000,Później jakoś tak dużo.,Later somehow so much.,confusion,surprise,mild
+00:10:27.710000,00:10:29.710000,Po prostu dałam im każdego buziaczka.,I just gave each of them a little kiss.,affection,happiness,mild
+00:10:29.710000,00:10:31.710000,"Jednego, drugiego, trzeciego.","One, the second, the third.",indifference,neutral,neutral
+00:10:35.710000,00:10:38.710000,"Nagle czuję, że ktoś się umądrywa ode mnie.",Suddenly I feel that someone is acting smarter than me.,insecurity,sadness,moderate
+00:10:38.710000,00:10:39.710000,Jak my się całujemy.,How we kiss.,affection,happiness,mild
+00:10:39.710000,00:10:40.710000,"Ja mówię, kurwa, o co chodzi, nie?","I say, fuck, what's going on, you know?",confusion,surprise,moderate
+00:10:40.710000,00:10:43.710000,"Ja patrzę, tam jakiś koleś robi jazdę, nie?","I'm looking, there's some guy making a scene over there, right?",curiosity,surprise,mild
+00:10:43.710000,00:10:44.710000,"Ja mówię, to twój facet?","I say, is that your guy?",curiosity,neutral,mild
+00:10:44.710000,00:10:46.710000,"No, no, już mój były, nie?","No, no, already my ex, right?",resignation,sadness,mild
+00:10:46.710000,00:10:48.710000,"A ja kurwa, ja mówię, to chodź tu, nie?","And I fucking, I say, so come here, right?",impatience,anger,moderate
+00:10:48.710000,00:10:49.710000,I dalej zaczęłam.,And then I started.,determination,neutral,neutral
+00:10:49.710000,00:10:51.710000,"Wzięłam ją na picie, znowu zabawę i tak dalej.","I took her out for drinks, fun again, and so on.",resignation,neutral,mild
+00:10:54.710000,00:10:56.710000,"Po jakimś tam czasie przyszedł po nią i powiedział,","After some time, he came for her and said,",expectation,neutral,neutral
+00:10:56.710000,00:10:58.710000,"zapytał, czy ona wraca do domu,","he asked if she was coming home,",curiosity,neutral,neutral
+00:10:58.710000,00:11:00.710000,a chyba musiała z nim po prostu jechać.,and she probably just had to go with him.,resignation,sadness,mild
+00:11:00.710000,00:11:01.710000,Ale było miło.,But it was nice.,nostalgia,happiness,mild
+00:11:01.710000,00:11:02.710000,Było miło.,It was nice.,contentment,happiness,mild
+00:11:02.710000,00:11:06.710000,"I mogę z pełnym przekonaniem powiedzieć,","And I can say with full conviction,",confidence,happiness,moderate
+00:11:06.710000,00:11:08.710000,że wyrwamy już Hongkongskę.,that we will already snatch the Hong Kong girl.,anticipation,happiness,mild
+00:11:08.710000,00:11:11.710000,"W ogóle, kurwa, na pewno na tej imprezie.","Anyway, fuck, definitely at this party.",certainty,anger,moderate
+00:11:14.710000,00:11:16.710000,Zabrałam ją do limuzyny.,I took her to the limousine.,calm,neutral,neutral
+00:11:16.710000,00:11:18.710000,Na chwileczkę pogadaliśmy.,We talked for a moment.,contentment,happiness,mild
+00:11:18.710000,00:11:21.710000,A później wzięliśmy się do domu.,And then we went home.,contentment,happiness,mild
+00:11:21.710000,00:11:24.710000,A później wzięliśmy się do dzieła.,And then we got down to work.,determination,neutral,mild
+00:11:27.710000,00:11:29.710000,"Dobra, jebać te, kurwy, z Warszawy.","Alright, fuck those whores from Warsaw.",contempt,anger,intense
+00:11:29.710000,00:11:31.710000,"No co, myślałyśmy, że z Małowicą ją zabijemy tam.","Well, we thought that with Małowica we would kill her there.",reminiscence,neutral,neutral
+00:11:31.710000,00:11:33.710000,"Ale coś nam później krzyczała tam,","But then she was shouting something at us there,",annoyance,anger,mild
+00:11:33.710000,00:11:35.710000,"oczywiście, z daleka, wielki kozak, nie?","of course, from a distance, a big tough guy, right?",sarcasm,disgust,mild
+00:11:35.710000,00:11:37.710000,"Chyba, kurwa, zrobię śledztwo.","Damn, I think I'll do an investigation.",determination,anger,moderate
+00:11:38.710000,00:11:39.710000,"Teraz sobie o tym pomyślam,","Now I thought about it,",reflection,neutral,mild
+00:11:39.710000,00:11:41.710000,że to chyba numery telefonów.,that these are probably phone numbers.,uncertainty,neutral,mild
+00:11:41.710000,00:11:43.710000,"I chyba, no, zapierdolę te liściki","And I guess, well, I'll fucking throw away these notes",frustration,anger,moderate
+00:11:43.710000,00:11:44.710000,i pójdę jej porównam.,and I will go compare her.,determination,neutral,mild
+00:11:45.710000,00:11:47.710000,Łączą się!,They are connecting!,anticipation,happiness,moderate
+00:11:47.710000,00:11:49.710000,Łączą się!,They are connecting!,anticipation,surprise,moderate
+00:11:52.710000,00:11:53.710000,"No, żeby wejść na podest,","Well, to get on the podium,",expectation,happiness,mild
+00:11:53.710000,00:11:55.710000,no to pomógł mi Trybson i Śmietana.,so Trybson and Śmietana helped me.,gratitude,happiness,mild
+00:11:56.710000,00:11:59.710000,"Widziałam, że tam tańczy jakiś ziomek w ogóle",I saw that some guy was dancing there at all,curiosity,surprise,mild
+00:11:59.710000,00:12:01.710000,"z jakąś laską, taką blondynką.","with some girl, a blonde one.",dismissiveness,neutral,neutral
+00:12:02.710000,00:12:04.710000,"No, no i mówię, żeby ze mną poszli tam,","No, no and I say, that they should go there with me,",insistence,neutral,mild
+00:12:04.710000,00:12:06.710000,"bo ja się sama, jak będę się ryła,","because I am alone, when I will be struggling,",apprehension,fear,moderate
+00:12:06.710000,00:12:07.710000,"to jeszcze dostanę w ryj, kurwa,","so I'll still get punched in the face, fuck,",resignation,sadness,moderate
+00:12:07.710000,00:12:08.710000,od tego ziomka czy coś.,from that dude or something.,uncertainty,neutral,mild
+00:12:08.710000,00:12:09.710000,Będzie kapa.,There will be trouble.,apprehension,fear,mild
+00:12:09.710000,00:12:11.710000,"Ale lepiej dostać, kurwa, od laski","But it's better to get, fuck, from a girl",defiance,anger,moderate
+00:12:11.710000,00:12:13.710000,"niż od faceta, wiadomo.","than from a guy, you know.",resignation,sadness,mild
+00:12:15.710000,00:12:17.710000,"No każdy człowiek miał się tam prawo bawić,","Well, every person had the right to have fun there,",fairness,neutral,neutral
+00:12:17.710000,00:12:19.710000,no ale już nas tak poprosili.,but they already asked us like that.,resignation,sadness,mild
+00:12:19.710000,00:12:23.710000,"To poszliśmy, no i siłą perswazji ruchowej,","So we went, and with the force of physical persuasion,",determination,neutral,mild
+00:12:24.710000,00:12:26.710000,"na zasadzie trpnięcia barkiem,","on the principle of a shoulder nudge,",indifference,neutral,neutral
+00:12:27.710000,00:12:29.710000,"no, wyprosiliśmy tę osobę.","no, we asked that person to leave.",dismissal,anger,moderate
+00:12:31.710000,00:12:32.710000,"I chłopak się przeraził,","And the boy got scared,",alarm,fear,moderate
+00:12:32.710000,00:12:34.710000,bo chłop tego się rzucił.,because the guy threw himself at it.,surprise,surprise,moderate
+00:12:34.710000,00:12:35.710000,"Ja tam usiedłem z boku,","I sat there on the side,",reservation,neutral,neutral
+00:12:35.710000,00:12:37.710000,"miał ciasto, jak z góry zszedł.",he had cake when he came down from the mountain.,contentment,happiness,mild
+00:12:37.710000,00:12:39.710000,"Popatrzył się chwilę, niewinnie,","He looked for a moment, innocently,",innocence,neutral,mild
+00:12:39.710000,00:12:40.710000,zszedł na dół.,he went downstairs.,calm,neutral,neutral
+00:12:40.710000,00:12:42.710000,"No, zania zadowolona.","No, Zania is happy.",contentment,happiness,mild
+00:12:42.710000,00:12:43.710000,"Wiem, że to już miał jakieś akcje",I know that it already had some incidents,suspicion,fear,mild
+00:12:43.710000,00:12:44.710000,"z jakimś facetem,","with some guy,",curiosity,neutral,neutral
+00:12:44.710000,00:12:45.710000,"co tam, no, wkurwiał, zaczepiał","what's up, well, he pissed me off, he was provoking",irritation,anger,moderate
+00:12:45.710000,00:12:47.710000,"i mówił sobie, że to jest chłop.",and he told himself that this is a man.,reflection,neutral,neutral
+00:12:47.710000,00:12:49.710000,"Facetem, co tam, no, wkurwiał, zaczepiał","The guy, you know, was pissing me off, provoking me",irritation,anger,moderate
+00:12:49.710000,00:12:51.710000,i mu zajebała zęby podobno.,and she supposedly knocked his teeth out.,shock,surprise,moderate
+00:12:53.710000,00:12:55.710000,"Wkurwił mnie jeden ziomek tak na maksa,","One dude pissed me off so much,",irritation,anger,intense
+00:12:55.710000,00:12:56.710000,"że po prostu myślałam,","that I just thought,",reflection,neutral,neutral
+00:12:56.710000,00:12:57.710000,"że go rozszarpę,","that I will tear him apart,",threat,anger,intense
+00:12:57.710000,00:12:59.710000,bo siedział z Eweliną.,because he was sitting with Ewelina.,resentment,anger,mild
+00:13:00.710000,00:13:01.710000,"Ewelina już w ogóle nie chciała,","Ewelina didn't want to at all anymore,",reluctance,sadness,moderate
+00:13:01.710000,00:13:03.710000,żeby on tam z nią go ui w ogóle.,so that he would even go there with her at all.,resentment,anger,mild
+00:13:04.710000,00:13:05.710000,"No i mnie woła, żebym coś zrobiła.",And now he's calling me to do something.,annoyance,anger,mild
+00:13:05.710000,00:13:07.710000,"No to mówią, no, ziomek, mówię,","So they say, well, dude, I say,",hesitation,neutral,neutral
+00:13:07.710000,00:13:08.710000,"wypierdalaj, mówię i w ogóle,","fuck off, I say and all that,",contempt,anger,intense
+00:13:08.710000,00:13:10.710000,"no, bo, kurwa, no, na razie nie,","no, because, fuck, no, not for now,",frustration,anger,moderate
+00:13:10.710000,00:13:12.710000,"no, nie chcemy cię tutaj.","no, we don't want you here.",rejection,disgust,moderate
+00:13:13.710000,00:13:15.710000,I tak patrzy się na mnie i...,And so he looks at me and...,unease,fear,mild
+00:13:16.710000,00:13:17.710000,I tak patrzy się na mnie.,And yet he looks at me.,unease,fear,mild
+00:13:17.710000,00:13:19.710000,"Ja mówię, no, kretyn.","I say, well, idiot.",contempt,disgust,moderate
+00:13:19.710000,00:13:20.710000,"Mała do niego napierdala,","The girl is yelling at him,",aggression,anger,moderate
+00:13:20.710000,00:13:21.710000,"że ma stąd wyjść po prostu z jej loża,","that she should just leave her box from here,",dismissal,anger,mild
+00:13:21.710000,00:13:22.710000,"bla, bla, bla, on.","bla, bla, bla, on.",boredom,neutral,neutral
+00:13:27.710000,00:13:29.710000,"No i wybuchłam, dałam mu w ryj,","And I exploded, I punched him in the face,",outburst,anger,intense
+00:13:29.710000,00:13:30.710000,"potem go popchnęłam, no i...","then I pushed him, and...",hesitation,neutral,mild
+00:13:30.710000,00:13:32.710000,"Impreza mu się skończyła, nie?","His party is over, isn't it?",resignation,sadness,mild
+00:13:36.710000,00:13:38.710000,"Idę taki zmarnowany do loży,","I'm going to the lodge so worn out,",exhaustion,sadness,moderate
+00:13:38.710000,00:13:39.710000,"patrzę, mała Ania","I look, little Ania",curiosity,surprise,mild
+00:13:39.710000,00:13:41.710000,gada sobie z jakimś rzeczonem.,he/she is chatting with some so-called person.,curiosity,neutral,mild
+00:13:41.710000,00:13:42.710000,Nie za dupa.,Not so great.,disappointment,sadness,mild
+00:13:42.710000,00:13:45.710000,Przypominała Saszę z Pornolim.,She resembled Sasha from Pornolim.,reminiscence,neutral,neutral
+00:13:45.710000,00:13:46.710000,Nie Forem.,Not Forem.,confusion,neutral,neutral
+00:13:48.710000,00:13:50.710000,"Ja zabrałem ją do limuzyny,","I took her to the limousine,",pride,happiness,mild
+00:13:50.710000,00:13:52.710000,"tam chwileczkę pogadaliśmy,","we talked there for a moment,",calm,neutral,neutral
+00:13:52.710000,00:13:55.710000,a później wzięliśmy się do dzieła.,and then we got down to work.,determination,neutral,mild
+00:13:58.710000,00:14:00.710000,"Limuzyna tak się trzęsła,","The limousine was shaking so much,",unease,fear,mild
+00:14:00.710000,00:14:01.710000,"że bałem się,","that I was afraid,",apprehension,fear,moderate
+00:14:01.710000,00:14:03.710000,że za chwilę ruszy do przodu.,that in a moment it will move forward.,anticipation,surprise,mild
+00:14:04.710000,00:14:06.710000,"Zrobiliśmy, co do nas należy",We did what we were supposed to do,satisfaction,happiness,mild
+00:14:06.710000,00:14:08.710000,"i wróciliśmy, wróciliśmy na parkiet.","and we came back, we came back to the dance floor.",relief,happiness,mild
+00:14:12.710000,00:14:13.710000,Dobra impreza.,Good party.,satisfaction,happiness,mild
+00:14:13.710000,00:14:15.710000,"Dobra impreza, no tylko szkoda,","Good party, but it's a pity,",regret,sadness,mild
+00:14:15.710000,00:14:17.710000,"że po prostu nie było za bardzo facetów,","that there just weren't really any men,",resignation,sadness,mild
+00:14:17.710000,00:14:19.710000,"z czym wybierać, na kim oka zawiesić.","what to choose from, on whom to rest one's eyes.",indecision,neutral,mild
+00:14:19.710000,00:14:21.710000,"Jedyne, co to była taka akcja,","The only thing is, it was such an action,",recollection,neutral,neutral
+00:14:21.710000,00:14:22.710000,to z małą tańczyłam sobie,I was dancing with the little one,fondness,happiness,mild
+00:14:22.710000,00:14:26.710000,i jakaś dupa nam wchodziła ciągle do nas,and some idiot kept coming into us all the time,annoyance,anger,moderate
+00:14:26.710000,00:14:27.710000,i po prostu nas...,and just us...,uncertainty,neutral,mild
+00:14:27.710000,00:14:29.710000,"My tańczyłyśmy i to już czułyśmy,","We were dancing and we already felt it,",anticipation,happiness,mild
+00:14:29.710000,00:14:30.710000,że ona się wpycha na nas.,that she is pushing in on us.,resentment,anger,moderate
+00:14:30.710000,00:14:31.710000,"No to zwracałyśmy jej jeden raz,","So we returned it to her once,",recollection,neutral,neutral
+00:14:31.710000,00:14:33.710000,"drugi raz, trzeci raz uwagę.","second time, third time a warning.",irritation,anger,mild
+00:14:33.710000,00:14:35.710000,"Po prostu się wkurzyła i się odwróciła jej,","She just got pissed off and turned away from her,",irritation,anger,moderate
+00:14:35.710000,00:14:37.710000,"że dobra, jebać te kurwy z Warszawy.","Alright, fuck those whores from Warsaw.",contempt,anger,intense
+00:14:37.710000,00:14:39.710000,No i po prostu...,And just...,hesitation,neutral,neutral
+00:14:39.710000,00:14:41.710000,"Dobra, jebać te kurwy z Warszawy.","Alright, fuck those whores from Warsaw.",contempt,anger,intense
+00:14:41.710000,00:14:43.710000,"No co, myśleliśmy, że z małą ją zabijemy tam,","Well, we thought that with the little one we would kill her there,",guilt,sadness,moderate
+00:14:43.710000,00:14:45.710000,ale coś nam później krzyczała tam oczywiście,"but then she was shouting something at us there, of course",annoyance,anger,mild
+00:14:45.710000,00:14:47.710000,"z daleka wielki kozak, nie?","from afar a big tough guy, right?",mockery,disgust,mild
+00:14:50.710000,00:14:51.710000,"Akcja jest taka,","Here's the situation,",narration,neutral,neutral
+00:14:51.710000,00:14:54.710000,podbiłam ze śmietaną do dwóch klasek.,I went up with the cream to two girls from another class.,recollection,neutral,neutral
+00:14:54.710000,00:14:56.710000,Były średnie klasy.,They were average classes.,evaluation,neutral,neutral
+00:14:56.710000,00:15:01.710000,"No to podchodzimy, chcieliśmy być mili, zagadać, pogadać.","So we approach, we wanted to be nice, to start a conversation, to chat.",goodwill,happiness,mild
+00:15:01.710000,00:15:02.710000,"A one się nas pytają,","And they ask us,",curiosity,neutral,neutral
+00:15:02.710000,00:15:03.710000,czy my jesteśmy desperaci.,if we are desperate.,judgment,disgust,moderate
+00:15:03.710000,00:15:05.710000,"Nie wiem, o co chodzi,","I don't know what's going on,",confusion,surprise,mild
+00:15:05.710000,00:15:07.710000,bo ona w tym momencie sama sobie pojechała.,because at that moment she insulted herself.,realization,surprise,mild
+00:15:07.710000,00:15:08.710000,"Skoro ja jestem desperatem,","If I'm the desperate one,",self-doubt,sadness,mild
+00:15:08.710000,00:15:10.710000,to mamówka jechana musi być chujowa.,then the 'mamówka' being insulted must be shitty.,contempt,disgust,moderate
+00:15:11.710000,00:15:14.710000,"No dupa, kurwa, sama siebie pojechała, nie?","Well damn, fuck, she insulted herself, right?",mockery,disgust,moderate
+00:15:14.710000,00:15:16.710000,Nie ma to jak pojechać samą siebie.,There's nothing like insulting yourself.,sarcasm,disgust,mild
+00:15:16.710000,00:15:18.710000,"Jesteś, kurwa, w chuj inteligentna.",You're fucking so intelligent.,sarcasm,disgust,moderate
+00:15:18.710000,00:15:20.710000,"Brawo dla ciebie, mamówka.","Bravo for you, mamówka.",sarcasm,disgust,mild
+00:15:23.710000,00:15:26.710000,Ogólnie nie mogłam się na tej imprezie najebać.,"Overall, I couldn't get drunk at this party.",frustration,sadness,mild
+00:15:27.710000,00:15:28.710000,Jakoś tak nie mogłam.,Somehow I just couldn't.,resignation,sadness,mild
+00:15:28.710000,00:15:29.710000,Nie wiem dlaczego.,I don't know why.,confusion,surprise,mild
+00:15:29.710000,00:15:31.710000,"Piła, piłam i nie mogłam się najebać.",I drank and drank and couldn't get drunk.,frustration,sadness,mild
+00:15:31.710000,00:15:32.710000,Ale było spoko.,But it was cool.,contentment,happiness,mild
+00:15:38.710000,00:15:42.710000,"Bawiłam się z dziewczynami, potańczyłam, wypiłam.","I had fun with the girls, danced, drank.",enjoyment,happiness,mild
+00:15:43.710000,00:15:44.710000,Kozak.,Kozak.,neutrality,neutral,neutral
+00:15:44.710000,00:15:45.710000,Dobra impreza.,Good party.,satisfaction,happiness,mild
+00:15:47.710000,00:15:48.710000,No i dawaliśmy radę.,And we managed.,pride,happiness,mild
+00:15:48.710000,00:15:50.710000,Byliśmy właśnie zajebistą ekipą.,We were just an awesome crew.,pride,happiness,moderate
+00:15:50.710000,00:15:53.710000,"Razem bawiliśmy, razem wskakiwaliśmy na sceny,","We had fun together, we jumped on stages together,",nostalgia,happiness,mild
+00:15:53.710000,00:15:55.710000,"razem pozdrawialiśmy ludzi, fanki.","Together we greeted people, fans.",camaraderie,happiness,mild
+00:15:56.710000,00:15:57.710000,Było zajebiście.,It was awesome.,excitement,happiness,intense
+00:15:58.710000,00:15:59.710000,Daliśmy czadu.,We rocked it.,excitement,happiness,moderate
+00:15:59.710000,00:16:00.710000,Na maksa.,To the max.,excitement,happiness,intense
+00:16:09.710000,00:16:10.710000,Dzisiaj mega ciężki dzień.,Today is a super hard day.,exhaustion,sadness,intense
+00:16:10.710000,00:16:12.710000,Wróciliśmy straci potem energii.,We came back having lost energy afterwards.,exhaustion,sadness,moderate
+00:16:15.710000,00:16:17.710000,Przejechaliśmy do Warszawy na ciężkim kacu.,We arrived in Warsaw with a heavy hangover.,weariness,sadness,moderate
+00:16:17.710000,00:16:18.710000,Byliśmy zwęczeni.,We were tired.,fatigue,sadness,mild
+00:16:19.710000,00:16:22.710000,"Przyszliśmy do domu, no to każdy chciał załapać jakiegoś tam parę godzin snu.","We came home, so everyone wanted to catch a few hours of sleep.",weariness,neutral,mild
+00:16:23.710000,00:16:25.710000,Taki skacowany się budzę,I wake up so hungover,regret,sadness,moderate
+00:16:25.710000,00:16:27.710000,"i słyszę, kurwa, że",and I fucking hear that,irritation,anger,moderate
+00:16:28.710000,00:16:30.710000,nasz hiszpan dostał list,our Spaniard received a letter,curiosity,surprise,mild
+00:16:31.710000,00:16:33.710000,od niejakiej Tamary.,from a certain Tamara.,curiosity,neutral,neutral
+00:16:35.710000,00:16:36.710000,No i?,No i?,confusion,surprise,mild
+00:16:36.710000,00:16:37.710000,No i?,No i?,confusion,surprise,mild
+00:16:37.710000,00:16:38.710000,No i?,No i?,confusion,surprise,mild
+00:16:38.710000,00:16:39.710000,No i?,No i?,confusion,surprise,mild
+00:16:39.710000,00:16:40.710000,No i?,No i?,confusion,surprise,mild
+00:16:40.710000,00:16:41.710000,No i?,No i?,confusion,surprise,mild
+00:16:41.710000,00:16:42.710000,No i?,No i?,confusion,surprise,mild
+00:16:42.710000,00:16:43.710000,No i?,No i?,confusion,surprise,mild
+00:16:43.710000,00:16:44.710000,No i?,No i?,confusion,surprise,mild
+00:16:44.710000,00:16:45.710000,No i?,No i?,confusion,surprise,mild
+00:16:45.710000,00:16:46.710000,No i?,No i?,confusion,surprise,mild
+00:16:46.710000,00:16:47.710000,No i?,No i?,confusion,surprise,mild
+00:16:47.710000,00:16:48.710000,No i?,No i?,confusion,surprise,mild
+00:16:48.710000,00:16:49.710000,No i?,No i?,confusion,surprise,mild
+00:16:49.710000,00:16:50.710000,No i?,No i?,confusion,surprise,mild
+00:16:50.710000,00:16:51.710000,No i?,No i?,confusion,surprise,mild
+00:16:54.710000,00:16:56.710000,"Kurwa, aż rozpisała.","Fuck, she wrote so much.",annoyance,anger,mild
+00:16:57.710000,00:16:59.710000,Czytałem go na mega kacu.,I read it with a massive hangover.,weariness,sadness,moderate
+00:16:59.710000,00:17:02.710000,"Totalnie skacowany, ale z mega zaciekawieniem.","Totally hungover, but with huge curiosity.",curiosity,surprise,moderate
+00:17:03.710000,00:17:05.710000,"Dotykanie, morskanie,","Touching, squinting,",curiosity,neutral,mild
+00:17:05.710000,00:17:07.710000,łaskanie po kolanko i policzku.,caressing the knee and cheek.,affection,happiness,mild
+00:17:08.710000,00:17:09.710000,Dłoń,Hand,neutrality,neutral,neutral
+00:17:10.710000,00:17:11.710000,nie może,cannot,frustration,sadness,mild
+00:17:13.710000,00:17:16.710000,wibrować szybko do mojej muszelki.,vibrate quickly to my shell.,anticipation,happiness,mild
+00:17:16.710000,00:17:18.710000,"Wibrować szybko do mojej muszelki,","Vibrate quickly to my shell,",anticipation,happiness,mild
+00:17:18.710000,00:17:19.710000,która jest,which is,curiosity,neutral,neutral
+00:17:23.710000,00:17:25.710000,zaciśnięta niekiedy.,clenched sometimes.,tension,fear,mild
+00:17:29.710000,00:17:30.710000,Co za dupa.,What an ass.,contempt,disgust,moderate
+00:17:31.710000,00:17:33.710000,"W liście wypisuję pacjentowi,","In the letter, I am discharging the patient,",detachment,neutral,neutral
+00:17:33.710000,00:17:35.710000,"że ona jest z tych porządnych,","that she is one of the decent ones,",approval,happiness,mild
+00:17:35.710000,00:17:37.710000,"a za chwilę wypisuję,","and in a moment I'm being discharged,",expectation,surprise,mild
+00:17:37.710000,00:17:39.710000,"że liżę sobie suty z myślą,","that I lick my nipples thinking,",desire,happiness,moderate
+00:17:39.710000,00:17:41.710000,że to Wojtek jej liże.,that it's Wojtek who is licking her.,gossip,surprise,mild
+00:17:42.710000,00:17:43.710000,"Rumienisz jak to pisze,","You blush as I write this,",embarrassment,sadness,mild
+00:17:43.710000,00:17:45.710000,a moje majteczki robią się mokre,and my panties are getting wet,arousal,happiness,moderate
+00:17:45.710000,00:17:47.710000,"od śmietanki, która...","from the cream, which...",anticipation,neutral,neutral
+00:17:48.710000,00:17:50.710000,się śmietanę tu ściągnęła.,she brought the cream here.,routine,neutral,neutral
+00:17:50.710000,00:17:52.710000,"Z muszelki, z muszelki latuje jej śmietanka.","From the shell, from the shell her cream is leaking out.",curiosity,neutral,neutral
+00:17:52.710000,00:17:54.710000,Mam udział w tym wszystkim.,I have a part in all of this.,involvement,neutral,neutral
+00:17:54.710000,00:17:55.710000,Chyba będzie trójką.,It will probably be a three.,uncertainty,neutral,mild
+00:17:55.710000,00:17:57.710000,Dlatego dzisiaj jestem tutaj,That's why I'm here today,determination,neutral,mild
+00:17:57.710000,00:17:59.710000,"i obserwuję cię,","I'm watching you,",suspicion,fear,mild
+00:17:59.710000,00:18:01.710000,"ale nie spotkam się z tobą, Wojtku,","but I will not meet with you, Wojtek,",rejection,sadness,moderate
+00:18:01.710000,00:18:03.710000,"choć chciałabym być,","although I would like to be,",longing,sadness,mild
+00:18:03.710000,00:18:05.710000,byś mnie przytulił i wziął w ramiona.,that you would hug me and take me in your arms.,longing,sadness,moderate
+00:18:06.710000,00:18:07.710000,"Na pewno dla niej niemiło, tak?","Surely unpleasant for her, right?",discomfort,disgust,mild
+00:18:07.710000,00:18:09.710000,"No, bo dostałem piosenki list i w ogóle blablabla,","No, because I got a list of songs and all that blah blah blah,",dismissiveness,neutral,mild
+00:18:09.710000,00:18:11.710000,ale ja bym się bał takiej osoby.,but I would be afraid of such a person.,apprehension,fear,moderate
+00:18:13.710000,00:18:14.710000,"Fajnie jest wiedzieć,","It's nice to know,",contentment,happiness,mild
+00:18:14.710000,00:18:16.710000,"że są jakieś tam osoby,","that there are some people there,",uncertainty,neutral,neutral
+00:18:16.710000,00:18:18.710000,które pomimo wszystko podobam,which despite everything I like,affection,happiness,mild
+00:18:18.710000,00:18:21.710000,i może jakoś przyciągam swoim wyglądem.,and maybe I somehow attract with my appearance.,insecurity,fear,mild
+00:18:21.710000,00:18:23.710000,"Chociaż wolałbym swoim charakterem przyciągać,","Although I would prefer to attract with my character,",yearning,sadness,mild
+00:18:23.710000,00:18:25.710000,niż czego wyglądem.,than by appearance.,indifference,neutral,neutral
+00:18:25.710000,00:18:27.710000,Ale kojarzę z domu takie pismo.,But I recognize such handwriting from home.,reminiscence,neutral,mild
+00:18:27.710000,00:18:29.710000,Faceta.,Facet.,neutrality,neutral,neutral
+00:18:31.710000,00:18:33.710000,"Mi się wydaje, że faceta.","It seems to me, a guy.",uncertainty,neutral,mild
+00:18:33.710000,00:18:35.710000,Gdzieś na jakichś zapiskach,Somewhere in some notes,uncertainty,neutral,mild
+00:18:35.710000,00:18:37.710000,"czy w numerach telefonów,","in phone numbers,",curiosity,neutral,mild
+00:18:37.710000,00:18:38.710000,coś gdzieś to kojarzę.,I recognize this from somewhere.,recollection,neutral,mild
+00:18:38.710000,00:18:40.710000,"Chyba, kurwa, zrobię śledztwo.","Damn, I guess I'll do an investigation.",determination,anger,moderate
+00:18:40.710000,00:18:42.710000,"Teraz sobie o tym pomyślam,","Now I thought about it,",reflection,neutral,mild
+00:18:42.710000,00:18:44.710000,że to chyba numery telefonów,that these are probably phone numbers,uncertainty,neutral,mild
+00:18:44.710000,00:18:46.710000,i chyba mu zapierdolę ten liściek,and I think I'll fucking take that little letter from him,hostility,anger,moderate
+00:18:46.710000,00:18:48.710000,i pójdę jej porównam.,and I will go compare her.,determination,neutral,neutral
+00:18:48.710000,00:18:50.710000,"Styl, teksty,","Style, lyrics,",curiosity,neutral,neutral
+00:18:50.710000,00:18:52.710000,"które są tam w tym liście,","which are there in that letter,",curiosity,neutral,mild
+00:18:52.710000,00:18:54.710000,muszą po prostu dobrze dopasować do kogoś.,they just have to fit someone well.,acceptance,neutral,neutral
+00:18:54.710000,00:18:56.710000,Śmietana by tego nie odjebał.,Śmietana wouldn't have screwed this up.,disapproval,anger,moderate
+00:18:56.710000,00:18:58.710000,"On by nie był tak kreatywny,","He wouldn't be so creative,",doubt,sadness,mild
+00:18:58.710000,00:19:00.710000,"żeby pisać o jakiejś mokrej muszelce,","to write about some wet seashell,",curiosity,neutral,neutral
+00:19:00.710000,00:19:02.710000,"która marzy o jego szabli,","who dreams of his saber,",longing,happiness,mild
+00:19:02.710000,00:19:04.710000,którą będzie wkładał intensywnie,which he will put in intensely,determination,neutral,moderate
+00:19:04.710000,00:19:06.710000,"i w ogóle nie, nie.","and not at all, no.",rejection,disgust,mild
+00:19:06.710000,00:19:08.710000,To trochę mi do śmietany nie pasuje.,It doesn't quite go with the sour cream for me.,doubt,disgust,mild
+00:19:08.710000,00:19:10.710000,Ale taki trybson?,But such a trybson?,confusion,surprise,mild
+00:19:10.710000,00:19:13.710000,"On akurat w takich kwestiach jest właśnie kreatywny,","He is actually creative in such matters,",appreciation,happiness,mild
+00:19:13.710000,00:19:15.710000,więc być może on to zrobił.,so maybe he did it.,suspicion,surprise,mild
+00:19:19.710000,00:19:21.710000,Łączą się!,They are connecting!,anticipation,surprise,moderate
+00:19:21.710000,00:19:23.710000,Wybuchnąłem i to było tylko i wyłącznie,I exploded and it was only and exclusively,outburst,anger,intense
+00:19:23.710000,00:19:25.710000,w mojej obronie.,in my defense.,defensiveness,fear,mild
+00:19:25.710000,00:19:27.710000,"On nie szanuje w ogóle ludzi, więc...","He doesn't respect people at all, so...",contempt,disgust,moderate
+00:19:27.710000,00:19:29.710000,"Dowiedziałam się o tym, że trybson robi mi koło dupy.",I found out that Trybson is going behind my back.,betrayal,anger,moderate
+00:19:31.710000,00:19:33.710000,"Ej, kurwa, studenciki pojebało was?","Hey, fuck, students, are you out of your minds?",contempt,anger,intense
+00:19:33.710000,00:19:35.710000,"Nie wiem, jak można pomienić",I don't know how one can change,confusion,sadness,mild
+00:19:35.710000,00:19:37.710000,kibel z bidetem.,toilet with a bidet.,indifference,neutral,neutral
+00:19:37.710000,00:19:39.710000,Trzeba to być opróżnione i wyczyścione.,It needs to be emptied and cleaned.,demand,neutral,neutral
+00:19:39.710000,00:19:41.710000,"Chłopacy nalewali sobie wody, mu nalewali wódkę.","The guys were pouring themselves water, but they were pouring him vodka.",injustice,anger,moderate
+00:19:41.710000,00:19:43.710000,"No nie wiem, o czym ty myślisz.","Well, I don't know what you're thinking about.",uncertainty,fear,mild
+00:19:43.710000,00:19:45.710000,Ja mi chodziło o coś takiego.,I meant something like that.,clarification,neutral,neutral
+00:19:45.710000,00:19:47.710000,Łączą się!,They are connecting!,anticipation,surprise,moderate

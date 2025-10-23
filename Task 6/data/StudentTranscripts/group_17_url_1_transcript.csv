@@ -1,0 +1,792 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+1900-01-01 00:00:00,1900-01-01 00:00:02,To jest MasterChef.,This is MasterChef.,anticipation,neutral,neutral
+1900-01-01 00:00:02,1900-01-01 00:00:06,Szansę na tytuł najlepszego kucharza w Polsce ma już tylko 12 osób.,Only 12 people still have a chance at the title of best chef in Poland.,anticipation,neutral,mild
+1900-01-01 00:00:06,1900-01-01 00:00:07,Oto oni.,Here they are.,anticipation,surprise,mild
+1900-01-01 00:00:07,1900-01-01 00:00:11,"Jestem dinozaurem, który chce walczyć, który się nie podda.","I am a dinosaur who wants to fight, who will not give up.",determination,happiness,intense
+1900-01-01 00:00:11,1900-01-01 00:00:14,Ten program daje mi ogromną siłę.,This program gives me tremendous strength.,empowerment,happiness,intense
+1900-01-01 00:00:14,1900-01-01 00:00:15,Wiatr żagla.,Wind of the sail.,anticipation,happiness,mild
+1900-01-01 00:00:15,1900-01-01 00:00:20,"Będę walczyć do ostatniej minuty, do ostatniej siły, którą mam.","I will fight until the last minute, until the last strength I have.",determination,anger,intense
+1900-01-01 00:00:20,1900-01-01 00:00:24,"Zacząłem gotować, ponieważ zawsze podglądałem moją mamę i babcię,","I started cooking because I always watched my mom and grandma,",nostalgia,happiness,mild
+1900-01-01 00:00:24,1900-01-01 00:00:26,które tam krzątały się po kuchni.,which were bustling around the kitchen there.,contentment,happiness,mild
+1900-01-01 00:00:26,1900-01-01 00:00:28,Gotowanie jest moją pasją.,Cooking is my passion.,enthusiasm,happiness,moderate
+1900-01-01 00:00:28,1900-01-01 00:00:31,"Jak zaczynam gotować, to odpływam.","When I start cooking, I drift away.",absorption,happiness,mild
+1900-01-01 00:00:31,1900-01-01 00:00:35,Urodziłem się z wyczuciem kuchni i z wyczuciem smaku.,I was born with a sense for the kitchen and a sense of taste.,pride,happiness,mild
+1900-01-01 00:00:35,1900-01-01 00:00:39,Ja uwielbiam jeść dobre rzeczy.,I love to eat good things.,pleasure,happiness,moderate
+1900-01-01 00:00:39,1900-01-01 00:00:43,"Chciałabym poświęcić się gotowaniu, robić to już do końca życia.","I would like to devote myself to cooking, to do it for the rest of my life.",devotion,happiness,moderate
+1900-01-01 00:00:43,1900-01-01 00:00:46,"Chciałem być w kuchni, którą Polska jeszcze nie widziała.",I wanted to be in a kitchen that Poland has not yet seen.,aspiration,happiness,mild
+1900-01-01 00:00:46,1900-01-01 00:00:49,"Polską, ale w takim new style.","Polish, but in such a new style.",curiosity,neutral,mild
+1900-01-01 00:00:49,1900-01-01 00:00:50,Lubię ryzyko w kuchni.,I like risk in the kitchen.,excitement,happiness,mild
+1900-01-01 00:00:50,1900-01-01 00:00:54,"Wysokie stawki, wygrywa się tylko ryzykiem.","High stakes, you only win by taking risks.",determination,neutral,moderate
+1900-01-01 00:00:54,1900-01-01 00:00:56,"To jest to, co kocham, to jest to, co lubię","This is what I love, this is what I like",affection,happiness,moderate
+1900-01-01 00:00:56,1900-01-01 00:00:59,i tego fartucha już prędko nie oddam.,and I won't give this apron back anytime soon.,determination,happiness,moderate
+1900-01-01 00:00:59,1900-01-01 00:01:03,Startowałam pod hasłem od kotleta do Masterchefa.,I started under the slogan from cutlet to Masterchef.,pride,happiness,mild
+1900-01-01 00:01:03,1900-01-01 00:01:06,I tak łatwo się robi.,And it's so easy to do.,ease,happiness,mild
+1900-01-01 00:01:06,1900-01-01 00:01:09,Masterchef będzie tylko jeden.,There will be only one Masterchef.,determination,neutral,neutral
+1900-01-01 00:01:14,1900-01-01 00:01:16,"Kraków, rynek główny.","Kraków, main square.",serenity,neutral,neutral
+1900-01-01 00:01:16,1900-01-01 00:01:20,To tutaj kucharze Masterchefa staną przed kolejnym kulinarnym testem.,It is here that the Masterchef chefs will face another culinary test.,anticipation,surprise,mild
+1900-01-01 00:01:20,1900-01-01 00:01:24,Groży przygotowali dla nich nietypowe i bardzo wymagające zadanie.,The Groży prepared an unusual and very demanding task for them.,apprehension,fear,moderate
+1900-01-01 00:01:27,1900-01-01 00:01:29,"I zobacz, jak piękny ten rynek krakowski.","And look, how beautiful this Krakow market square is.",admiration,happiness,mild
+1900-01-01 00:01:29,1900-01-01 00:01:32,"Myślę, że lepszej mięsy nie ma, żeby gotować coś dobrego w końcu.",I think there is no better meat to finally cook something good.,satisfaction,happiness,mild
+1900-01-01 00:01:32,1900-01-01 00:01:34,No i żeby gotować dla takich gości.,And to have to cook for such guests.,resentment,anger,moderate
+1900-01-01 00:01:37,1900-01-01 00:01:40,Wchodzę na rynek i patrzę.,I enter the market square and look.,curiosity,neutral,neutral
+1900-01-01 00:01:40,1900-01-01 00:01:43,Wszyscy spodziewaliśmy się czegoś zupełnie innego.,We all expected something completely different.,disappointment,sadness,moderate
+1900-01-01 00:01:43,1900-01-01 00:01:45,Dotąd gotowali na własny rachunek.,"Until now, they cooked on their own account.",independence,neutral,neutral
+1900-01-01 00:01:45,1900-01-01 00:01:48,"Dziś, żeby wygrać, będą musieli współpracować.","Today, to win, they will have to cooperate.",expectation,neutral,neutral
+1900-01-01 00:01:48,1900-01-01 00:01:50,"To co, łapiemy gołębie na czas?","So, are we catching pigeons for time?",playfulness,happiness,mild
+1900-01-01 00:01:50,1900-01-01 00:01:52,Adam będzie szukał wiewiórek.,Adam will be looking for squirrels.,curiosity,neutral,mild
+1900-01-01 00:01:52,1900-01-01 00:01:53,Ja mam wiewiórki.,I have squirrels.,contentment,happiness,mild
+1900-01-01 00:01:53,1900-01-01 00:01:54,"Co, jakieś drzewa?","What, some trees?",confusion,surprise,mild
+1900-01-01 00:01:54,1900-01-01 00:01:56,Jak posadzisz.,As you plant.,curiosity,neutral,neutral
+1900-01-01 00:02:00,1900-01-01 00:02:02,Witajcie na krakowskim rynku.,Welcome to the Krakow market square.,welcome,happiness,mild
+1900-01-01 00:02:05,1900-01-01 00:02:07,Przed Wami monumentalne zadanie.,A monumental task lies ahead of you.,anticipation,surprise,moderate
+1900-01-01 00:02:07,1900-01-01 00:02:13,"Nigdy w moim życiu nie przypuszczałbym, że ja rynku będę gotować coś fajnego.",Never in my life would I have thought that I would be cooking something cool at the market.,amazement,surprise,moderate
+1900-01-01 00:02:13,1900-01-01 00:02:15,Były jakieś spekulacje.,There were some speculations.,uncertainty,neutral,mild
+1900-01-01 00:02:15,1900-01-01 00:02:18,"Może na wesele, może dla kogoś ważnego.","Maybe for a wedding, maybe for someone important.",consideration,neutral,mild
+1900-01-01 00:02:18,1900-01-01 00:02:20,"Różne pomysły, może kuchnia francuska.","Various ideas, maybe French cuisine.",curiosity,neutral,mild
+1900-01-01 00:02:20,1900-01-01 00:02:22,"Kuchnia hiszpańska, kuchnia włoska.","Spanish cuisine, Italian cuisine.",interest,neutral,neutral
+1900-01-01 00:02:22,1900-01-01 00:02:24,Ja byłam przygotowana na Meksyk.,I was prepared for Mexico.,readiness,neutral,neutral
+1900-01-01 00:02:24,1900-01-01 00:02:26,Na Meksyk.,To Mexico.,anticipation,happiness,mild
+1900-01-01 00:02:26,1900-01-01 00:02:36,Przygotujecie imprezę urodzinową dla 150 wyjątkowych osób.,You will prepare a birthday party for 150 special people.,anticipation,happiness,moderate
+1900-01-01 00:02:38,1900-01-01 00:02:41,Dla tak dużej ilości ludzi nigdy nie gotowałem.,I have never cooked for so many people.,apprehension,fear,mild
+1900-01-01 00:02:42,1900-01-01 00:02:44,Waszymi gośćmi będą...,Your guests will be...,anticipation,surprise,mild
+1900-01-01 00:02:44,1900-01-01 00:02:46,DZIECI!,CHILDREN!,alarm,surprise,intense
+1900-01-01 00:02:47,1900-01-01 00:02:49,Lubię gotować leleczki.,I like to cook leleczki.,fondness,happiness,mild
+1900-01-01 00:02:49,1900-01-01 00:02:52,Sam mam troje i naprawdę super.,I myself have three and it's really great.,contentment,happiness,mild
+1900-01-01 00:02:52,1900-01-01 00:02:58,Każda drużyna zrobi dziecięce menu składające się z głównego dania i deserów.,Each team will make a children's menu consisting of a main course and desserts.,anticipation,neutral,neutral
+1900-01-01 00:02:58,1900-01-01 00:03:00,150 dzieciaków.,150 kids.,neutrality,neutral,neutral
+1900-01-01 00:03:00,1900-01-01 00:03:02,No ręce mi opadły.,"Well, my hands dropped (idiom: I'm at a loss / I'm exasperated).",exasperation,sadness,moderate
+1900-01-01 00:03:02,1900-01-01 00:03:05,Jeszcze mnie nikt nie chciał wziąć do drużyny.,No one has wanted to take me into the team yet.,rejection,sadness,moderate
+1900-01-01 00:03:05,1900-01-01 00:03:09,Podzielicie się na dwie drużyny i to będzie pojedynek.,You will split into two teams and it will be a duel.,anticipation,surprise,mild
+1900-01-01 00:03:09,1900-01-01 00:03:11,Bardzo trudny pojedynek.,A very difficult duel.,challenge,fear,moderate
+1900-01-01 00:03:11,1900-01-01 00:03:24,"Leszek, to ty wygrałeś ostatnią konkurencję i teraz w nagrodę to ty będziesz mógł sobie wybrać najlepszą twoim zdaniem ekipę i będziesz jej kapitanem.","Leszek, you won the last competition and now as a reward you will be able to choose the team you think is the best and you will be its captain.",recognition,happiness,mild
+1900-01-01 00:03:24,1900-01-01 00:03:26,Dobry wybór to kluczowa decyzja.,A good choice is a key decision.,thoughtfulness,neutral,neutral
+1900-01-01 00:03:26,1900-01-01 00:03:29,Zespół musi być jak świetnie działający mechanizm.,The team must be like a perfectly functioning mechanism.,expectation,neutral,neutral
+1900-01-01 00:03:32,1900-01-01 00:03:35,Leszek mi wybrał nawet jako pierwszy.,Leszek even chose me first.,gratitude,happiness,mild
+1900-01-01 00:03:35,1900-01-01 00:03:39,"Zaskoczony byłem, ale no fajnie.","I was surprised, but well, nice.",curiosity,surprise,mild
+1900-01-01 00:03:40,1900-01-01 00:03:41,Ania.,Ania.,neutrality,neutral,neutral
+1900-01-01 00:03:42,1900-01-01 00:03:43,Jola.,Jola.,neutrality,neutral,neutral
+1900-01-01 00:03:46,1900-01-01 00:03:47,Beata.,Beata.,neutrality,neutral,neutral
+1900-01-01 00:03:49,1900-01-01 00:03:51,I ostatni w zespole Adam.,And the last one in the team is Adam.,acknowledgment,neutral,neutral
+1900-01-01 00:03:53,1900-01-01 00:03:56,"No tak, Leszek mnie nie wziął do swojej drużyny.","Well, Leszek didn't take me into his team.",rejection,sadness,moderate
+1900-01-01 00:03:56,1900-01-01 00:03:58,No troszkę mnie było przykro.,"Well, I was a little sad.",disappointment,sadness,mild
+1900-01-01 00:03:58,1900-01-01 00:04:00,Ja go też nie wybiorę.,I won't choose him either.,rejection,disgust,mild
+1900-01-01 00:04:01,1900-01-01 00:04:05,"Wydawało mi się, że to będzie takie dobre zestawienie trzech wybuchowych, dynamicznych facetów.","It seemed to me that it would be such a good combination of three explosive, dynamic guys.",expectation,happiness,mild
+1900-01-01 00:04:05,1900-01-01 00:04:13,"No i postawiłem na trzy dziewczyny, które są spokojne, bardzo schematyczne co prawda, ale można wydawać im polecenia.","So I chose three girls who are calm, very methodical to be honest, but you can give them orders.",pragmatism,neutral,neutral
+1900-01-01 00:04:13,1900-01-01 00:04:14,Przyjmują to jakby z pokorą.,They accept it as if with humility.,acceptance,neutral,mild
+1900-01-01 00:04:14,1900-01-01 00:04:19,"On ma bardzo silny charakter, tak samo jak my obaj raczej dominujemy.","He has a very strong character, just like both of us, we tend to dominate.",assertiveness,neutral,moderate
+1900-01-01 00:04:19,1900-01-01 00:04:23,"Więc ja myślę, że gdyby on mnie wybrał to by było samobójstwo, bo ja bym nie był grzeczny.","So I think that if he chose me, it would be suicide, because I wouldn't be well-behaved.",apprehension,fear,moderate
+1900-01-01 00:04:23,1900-01-01 00:04:25,Ja bym rozwalił cały zespół pewnie.,I would probably destroy the whole team.,hostility,anger,moderate
+1900-01-01 00:04:26,1900-01-01 00:04:31,Reszta tworzy drugą drużynę i musicie spośród siebie wybrać kapitana.,The rest form the second team and you have to choose a captain among yourselves.,instruction,neutral,neutral
+1900-01-01 00:04:34,1900-01-01 00:04:36,Krzysztof jesteś w takim razie kapitanem.,"Krzysztof, you are the captain then.",acceptance,neutral,neutral
+1900-01-01 00:04:37,1900-01-01 00:04:40,"Nie mieliśmy problemu z tym, żeby ustawić Krzyśka jako lidera.",We had no problem with appointing Krzysiek as the leader.,acceptance,neutral,neutral
+1900-01-01 00:04:40,1900-01-01 00:04:47,On charakteryzuje się dość dużym ego i jest taki bardzo pewny siebie i tak dalej.,He is characterized by quite a big ego and is very self-confident and so on.,judgment,neutral,mild
+1900-01-01 00:04:47,1900-01-01 00:04:50,Dlaczego nie zrzucić tej całej odpowiedzialności na niego?,Why not put all this responsibility on him?,resentment,anger,moderate
+1900-01-01 00:04:56,1900-01-01 00:04:57,"Leszek, kto to będzie?","Leszek, who will it be?",curiosity,neutral,mild
+1900-01-01 00:04:57,1900-01-01 00:04:58,Jola.,Jola.,neutrality,neutral,neutral
+1900-01-01 00:04:58,1900-01-01 00:05:05,"Jola ma dzieci, gotuje dla dzieci, także to będzie bezpieczne, fajne rozwiązanie.","Jola has children, she cooks for children, so it will be a safe, nice solution.",reassurance,happiness,mild
+1900-01-01 00:05:05,1900-01-01 00:05:06,Krzysiek?,Krzysiek?,curiosity,neutral,mild
+1900-01-01 00:05:06,1900-01-01 00:05:10,"Diana, z bardzo prostej przyczyny Diana jest naszą najlepszą sukienniczką.","Diana, for a very simple reason, Diana is our best seamstress.",pride,happiness,mild
+1900-01-01 00:05:10,1900-01-01 00:05:13,"Jest odpowiedzialna za deser, więc najlepiej wybierze do niego składniki.","She is responsible for the dessert, so she will choose the ingredients for it best.",confidence,neutral,mild
+1900-01-01 00:05:14,1900-01-01 00:05:15,No i uwaga!,And attention!,alertness,surprise,moderate
+1900-01-01 00:05:18,1900-01-01 00:05:19,Start!,Start!,anticipation,surprise,mild
+1900-01-01 00:05:20,1900-01-01 00:05:21,"Szybko, szybko!","Quickly, quickly!",urgency,fear,moderate
+1900-01-01 00:05:21,1900-01-01 00:05:23,Kapitanowie i pomocnicy mają pięć minut.,Captains and assistants have five minutes.,anticipation,neutral,neutral
+1900-01-01 00:05:23,1900-01-01 00:05:26,"Kapitanowie i pomocnicy mają pięć minut, żeby wybrać wszystkie potrzebne produkty.",Captains and assistants have five minutes to choose all the necessary products.,anticipation,neutral,neutral
+1900-01-01 00:05:26,1900-01-01 00:05:27,Jajka są niewygodne?,Are eggs uncomfortable?,confusion,surprise,mild
+1900-01-01 00:05:27,1900-01-01 00:05:28,Tak.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:05:28,1900-01-01 00:05:29,"Dobra, ja biorę w rękę jajka.","Alright, I'll take the eggs in my hand.",readiness,neutral,neutral
+1900-01-01 00:05:33,1900-01-01 00:05:34,"Masło, masło, masło.","Butter, butter, butter.",insistence,neutral,neutral
+1900-01-01 00:05:35,1900-01-01 00:05:36,Ile?,How much?,curiosity,neutral,neutral
+1900-01-01 00:05:36,1900-01-01 00:05:37,Masło.,Butter.,neutrality,neutral,neutral
+1900-01-01 00:05:37,1900-01-01 00:05:38,Kurde.,Damn.,frustration,anger,mild
+1900-01-01 00:05:42,1900-01-01 00:05:46,"Ty jesteś za desery, ja nic nie szukam dla deserów, ty wszystko do deserów ty szukasz.","You are for desserts, I don't look for anything for desserts, you look for everything for desserts.",accusation,anger,mild
+1900-01-01 00:05:46,1900-01-01 00:05:47,"Okej, dobra.","Okay, fine.",acceptance,neutral,neutral
+1900-01-01 00:05:47,1900-01-01 00:05:48,Masz wszystko do ciasta?,Do you have everything for the cake?,curiosity,neutral,neutral
+1900-01-01 00:05:48,1900-01-01 00:05:49,Tak.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:05:49,1900-01-01 00:05:50,Bo ja w ogóle o tym nie myślę.,Because I don't think about it at all.,detachment,neutral,neutral
+1900-01-01 00:05:51,1900-01-01 00:05:52,Bierz pomidora.,Take the tomato.,instruction,neutral,neutral
+1900-01-01 00:05:52,1900-01-01 00:05:53,Ja biorę pomidora.,I am taking a tomato.,determination,neutral,neutral
+1900-01-01 00:05:53,1900-01-01 00:05:56,"Taką presję czułam na sobie, że no cokolwiek zabraknie, tak?","I felt such pressure on myself, that if anything was missing, right?",pressure,fear,moderate
+1900-01-01 00:05:56,1900-01-01 00:05:58,To potem będzie to moja wina.,Then it will be my fault.,guilt,sadness,moderate
+1900-01-01 00:06:00,1900-01-01 00:06:05,"Myślałem, że mnie tam Włodek zabije, jak wychodziłem z chłopniem, bo tak trochę dużo na nim było.","I thought Włodek would kill me there when I was leaving with the boy, because there was a bit too much on him.",apprehension,fear,moderate
+1900-01-01 00:06:06,1900-01-01 00:06:07,"Uważaj, lezuj!","Watch out, chill!",warning,fear,moderate
+1900-01-01 00:06:08,1900-01-01 00:06:09,"Jest, jest.","Jest, jest.",dismissiveness,neutral,mild
+1900-01-01 00:06:10,1900-01-01 00:06:11,"Cicho, cicho, cicho.","Quiet, quiet, quiet.",warning,anger,moderate
+1900-01-01 00:06:12,1900-01-01 00:06:14,"Weź paprykę, więcej cebuli, więcej pomidorów.","Take the pepper, more onions, more tomatoes.",determination,neutral,neutral
+1900-01-01 00:06:15,1900-01-01 00:06:16,Nie ma poszu.,There is no poszu.,confusion,neutral,neutral
+1900-01-01 00:06:18,1900-01-01 00:06:19,To bierz rękę i biegaj.,So grab the hand and run.,urgency,fear,moderate
+1900-01-01 00:06:20,1900-01-01 00:06:21,Nie bierz rękę!,Don't take the hand!,alarm,fear,moderate
+1900-01-01 00:06:21,1900-01-01 00:06:22,Nie bierz rękę!,Don't take the hand!,warning,fear,moderate
+1900-01-01 00:06:26,1900-01-01 00:06:33,"Biegałam chyba, nie wiem, z pięć, sześć, siedem, nie liczę, ale już tylko biegałam i biegałam.","I was running, I think, I don't know, five, six, seven times, I don't count, but I was just running and running.",restlessness,neutral,moderate
+1900-01-01 00:06:33,1900-01-01 00:06:35,"Krzysiek, Leszek, 30 sekund!","Krzysiek, Leszek, 30 seconds!",urgency,fear,moderate
+1900-01-01 00:06:36,1900-01-01 00:06:37,Nie bierz rękę!,Don't take the hand!,warning,fear,moderate
+1900-01-01 00:06:37,1900-01-01 00:06:38,Nie bierz rękę!,Don't take the hand!,alarm,fear,moderate
+1900-01-01 00:06:38,1900-01-01 00:06:39,Nie bierz rękę!,Don't take the hand!,alarm,fear,moderate
+1900-01-01 00:06:40,1900-01-01 00:06:44,"Cztery, trzy, dwa, jeden, stop!","Four, three, two, one, stop!",anticipation,surprise,moderate
+1900-01-01 00:06:44,1900-01-01 00:06:45,Stop!,Stop!,alarm,fear,intense
+1900-01-01 00:06:47,1900-01-01 00:06:54,"To, co Krzysiek razem z Dianą wybrali nam z pizzarni MasterChefa, starczyłoby spokojnie do wykarmienia pół klakowa.",What Krzysiek and Diana picked for us from the MasterChef pizzeria would easily be enough to feed half the town.,amusement,happiness,mild
+1900-01-01 00:06:55,1900-01-01 00:06:56,Jakie menu?,What menu?,confusion,surprise,mild
+1900-01-01 00:06:57,1900-01-01 00:07:04,"Zaczniemy od najprostszych rzeczy, zwykłą pizzę Fungi, z tym, że przyprawioną dużo delikatniej, niż my byśmy to zjedli.","We will start with the simplest things, a regular Fungi pizza, but seasoned much more delicately than we would eat it ourselves.",consideration,neutral,mild
+1900-01-01 00:07:05,1900-01-01 00:07:06,Dzieci lubią pieczarki?,Do children like mushrooms?,curiosity,neutral,mild
+1900-01-01 00:07:07,1900-01-01 00:07:08,Dzieci lubią pizzę.,Children like pizza.,fondness,happiness,mild
+1900-01-01 00:07:09,1900-01-01 00:07:10,A pieczarki?,And mushrooms?,curiosity,neutral,mild
+1900-01-01 00:07:10,1900-01-01 00:07:14,"Dzieci nie lubią grzybów, a szczególnie pieczarek. Pieczarki to jest bleee.","Children don't like mushrooms, especially champignons. Champignons are yuck.",aversion,disgust,moderate
+1900-01-01 00:07:15,1900-01-01 00:07:17,"Łapy w górę, kto bez pieczarek?","Hands up, who is without mushrooms?",curiosity,neutral,mild
+1900-01-01 00:07:18,1900-01-01 00:07:19,Kto jest za bez pieczarek?,Who is in favor of without mushrooms?,curiosity,neutral,neutral
+1900-01-01 00:07:20,1900-01-01 00:07:21,Bez pieczarek.,Without mushrooms.,preference,neutral,neutral
+1900-01-01 00:07:21,1900-01-01 00:07:22,Deser?,Desert?,curiosity,neutral,mild
+1900-01-01 00:07:22,1900-01-01 00:07:26,"Deser będzie czekoladny biskwit, bo dzieci lubią czekoladę.","The dessert will be a chocolate biscuit, because children like chocolate.",consideration,happiness,mild
+1900-01-01 00:07:27,1900-01-01 00:07:30,"Czekolada musi być. Dzieci, czekolada to i kropka.","There must be chocolate. Kids, chocolate, that's it, period.",insistence,neutral,moderate
+1900-01-01 00:07:31,1900-01-01 00:07:32,Co będzie?,What will happen?,uncertainty,fear,mild
+1900-01-01 00:07:32,1900-01-01 00:07:35,"Jako danie głównie nuggetsy, do tego będą chipsy ziemniaczane.","As the main dish, mainly nuggets, and there will also be potato chips.",anticipation,neutral,neutral
+1900-01-01 00:07:35,1900-01-01 00:07:40,"Wiadomo, wszyscy w tej chwili obecni lubią fast foody, tym bardziej dzieci.","Obviously, everyone present at this moment likes fast food, especially children.",acceptance,neutral,neutral
+1900-01-01 00:07:41,1900-01-01 00:07:47,"Na deser będą naleśniki z serem mascarpone z żółtkami, będzie to udekorowane bitą śmietaną i bardzo dużo owoców.","For dessert there will be pancakes with mascarpone cheese and egg yolks, it will be decorated with whipped cream and lots of fruit.",anticipation,happiness,mild
+1900-01-01 00:07:48,1900-01-01 00:07:49,150 dzieci?,150 children?,bewilderment,surprise,moderate
+1900-01-01 00:07:49,1900-01-01 00:07:50,150 dzieci.,150 children.,neutrality,neutral,neutral
+1900-01-01 00:07:50,1900-01-01 00:07:51,Naleśniki?,Pancakes?,curiosity,surprise,mild
+1900-01-01 00:07:51,1900-01-01 00:07:52,Naleśniki.,Pancakes.,craving,happiness,mild
+1900-01-01 00:07:52,1900-01-01 00:07:53,Zrobiłeś to kiedyś?,Have you ever done it?,curiosity,neutral,mild
+1900-01-01 00:07:53,1900-01-01 00:07:54,Zrobimy.,We will do it.,determination,neutral,mild
+1900-01-01 00:07:54,1900-01-01 00:07:55,Jestem w programie Masterchefa.,I am on the Masterchef show.,pride,happiness,mild
+1900-01-01 00:07:55,1900-01-01 00:07:56,Ta konkurencja jest nasza.,This competition is ours.,confidence,happiness,moderate
+1900-01-01 00:07:57,1900-01-01 00:07:58,Jesteście gotowi? Czerwoni?,Are you ready? Reds?,anticipation,surprise,mild
+1900-01-01 00:07:59,1900-01-01 00:08:00,Tak!,Yes!,agreement,happiness,mild
+1900-01-01 00:08:00,1900-01-01 00:08:01,Niebiescy?,The Blues?,curiosity,neutral,mild
+1900-01-01 00:08:01,1900-01-01 00:08:02,Tak!,Yes!,agreement,happiness,mild
+1900-01-01 00:08:03,1900-01-01 00:08:04,Gotujemy!,We are cooking!,enthusiasm,happiness,moderate
+1900-01-01 00:08:05,1900-01-01 00:08:08,Drużyna Czerwonych to kucharze odrzuceni przez Leszka.,The Red Team consists of chefs rejected by Leszek.,rejection,sadness,moderate
+1900-01-01 00:08:08,1900-01-01 00:08:10,Odrzuceni nie oznacza gorsi.,Being rejected does not mean being worse.,reassurance,happiness,mild
+1900-01-01 00:08:11,1900-01-01 00:08:16,"Planem jest to, żeby zrobić najpyszniejszą pizzę, żeby wszystkie dzieci były zaszarowane naszą pizzą.",The plan is to make the most delicious pizza so that all the children are enchanted by our pizza.,enthusiasm,happiness,moderate
+1900-01-01 00:08:17,1900-01-01 00:08:20,"Fajnie jest gotować dla takiej ilości osób, taki live cooking.","It's nice to cook for such a number of people, such live cooking.",enjoyment,happiness,mild
+1900-01-01 00:08:21,1900-01-01 00:08:22,A jak oni sobie radzą?,And how are they coping?,curiosity,neutral,mild
+1900-01-01 00:08:23,1900-01-01 00:08:25,U niebieskich wszystko działa jak w zegarku.,"With the blues, everything works like clockwork.",admiration,happiness,mild
+1900-01-01 00:08:26,1900-01-01 00:08:27,Nie stresujemy się!,We are not stressing!,reassurance,neutral,mild
+1900-01-01 00:08:27,1900-01-01 00:08:28,Stresujemy się!,We are stressed!,anxiety,fear,moderate
+1900-01-01 00:08:28,1900-01-01 00:08:29,Nie stresujemy się!,We are not stressing!,reassurance,happiness,mild
+1900-01-01 00:08:34,1900-01-01 00:08:37,"Leszek, kapitan niebieski wymyślił chipsy i nuggetsy.","Leszek, the blue captain invented chips and nuggets.",amusement,happiness,mild
+1900-01-01 00:08:38,1900-01-01 00:08:40,Mega amerykańskie menu.,Mega American menu.,interest,neutral,mild
+1900-01-01 00:08:41,1900-01-01 00:08:43,"Powiem szczerze, że jestem trochę zasmucona.","I'll be honest, I'm a little sad.",disappointment,sadness,mild
+1900-01-01 00:08:52.387982,1900-01-01 00:08:56.867982,"Niebezpiecznie, bo moim zdaniem pizza dla 150 osób to jest niemożliwe.","Dangerous, because in my opinion pizza for 150 people is impossible.",doubt,fear,moderate
+1900-01-01 00:08:56.867982,1900-01-01 00:08:58.867982,"Pizze nie wyobrażam, to jest niemożliwe.","I can't imagine pizza, it's impossible.",incredulity,surprise,moderate
+1900-01-01 00:08:58.867982,1900-01-01 00:09:00.867982,Ile pizze ma na 150 dzieci?,How many pizzas are there for 150 children?,curiosity,neutral,neutral
+1900-01-01 00:09:01.787982,1900-01-01 00:09:04.267982,"Krzysiek, jesteś kapitan, ty masz kierować to, nie ja.","Krzysiek, you are the captain, you are supposed to lead this, not me.",resignation,sadness,mild
+1900-01-01 00:09:04.267982,1900-01-01 00:09:08.227982,"Myślałem, chłopie, idź mi stąd, daj mi pracować, tak?","I thought, man, get out of here, let me work, right?",irritation,anger,moderate
+1900-01-01 00:09:08.227982,1900-01-01 00:09:10.707982,"Ale szybszej, co ty mi robisz, kolego?","But faster, what are you doing to me, buddy?",impatience,anger,mild
+1900-01-01 00:09:11.547982,1900-01-01 00:09:12.867982,Jak postawisz ten ser?,How will you place that cheese?,curiosity,neutral,mild
+1900-01-01 00:09:13.547982,1900-01-01 00:09:17.867982,"Dzieci, dzieci, dzieci, a za dziećmi jeszcze stały dzieci.","Children, children, children, and behind the children there were still more children standing.",overwhelm,surprise,intense
+1900-01-01 00:09:22.547982,1900-01-01 00:09:23.547982,Jak to idzie?,How is it going?,curiosity,neutral,neutral
+1900-01-01 00:09:24.547982,1900-01-01 00:09:27.547982,"Ja cały czas kontroluję, jak jest na wszystkich stanowiskach",I am constantly monitoring how things are at all the stations,vigilance,neutral,mild
+1900-01-01 00:09:27.547982,1900-01-01 00:09:30.547982,"no i pomagam te nieszczęsne naleśniki, żeby z nich wybrnąć.","so I'm helping with these unfortunate pancakes, just to get out of it.",resignation,sadness,mild
+1900-01-01 00:09:30.547982,1900-01-01 00:09:31.547982,"Jakie nieszczęsne, o czym ty mówisz?","What unfortunate things, what are you talking about?",confusion,surprise,mild
+1900-01-01 00:09:31.547982,1900-01-01 00:09:32.547982,Ale będzie zaraz dobrze.,But it will be fine soon.,reassurance,happiness,mild
+1900-01-01 00:09:32.547982,1900-01-01 00:09:35.547982,"Pierwszych mi się nie udało, natomiast nie jest to nic strasznego,","I didn't succeed with the first ones, but it's nothing terrible,",acceptance,neutral,mild
+1900-01-01 00:09:35.547982,1900-01-01 00:09:37.547982,bo ja jestem człowiekiem.,because I am a human being.,assertion,neutral,neutral
+1900-01-01 00:09:37.547982,1900-01-01 00:09:40.547982,"Zresztą zasada też jest taka, która mówi, że zawsze pierwszy idzie","Anyway, the rule is also that the first one always goes",assertion,neutral,neutral
+1900-01-01 00:09:40.547982,1900-01-01 00:09:42.547982,"do zjedzenia na szybko, tak?","to eat quickly, right?",curiosity,neutral,mild
+1900-01-01 00:09:42.547982,1900-01-01 00:09:43.547982,"Ilesiek, co to jest?","Ilesiek, what is this?",curiosity,neutral,mild
+1900-01-01 00:09:43.547982,1900-01-01 00:09:44.547982,To jest niespodzianka.,This is a surprise.,unexpectedness,surprise,moderate
+1900-01-01 00:09:44.547982,1900-01-01 00:09:46.547982,"Ale powiedz mi, jaka niespodzianka?","But tell me, what surprise?",curiosity,surprise,mild
+1900-01-01 00:09:46.547982,1900-01-01 00:09:48.547982,To jak będzie niespodzianka?,So will there be a surprise?,curiosity,surprise,mild
+1900-01-01 00:09:48.547982,1900-01-01 00:09:49.547982,"Powiedz mi, co to jest?","Tell me, what is this?",curiosity,neutral,mild
+1900-01-01 00:09:49.707982,1900-01-01 00:09:50.707982,To ma być beza na początku.,This is supposed to be meringue at the beginning.,expectation,neutral,neutral
+1900-01-01 00:09:52.707982,1900-01-01 00:09:53.707982,Beza?,Beza?,curiosity,neutral,mild
+1900-01-01 00:09:53.707982,1900-01-01 00:09:54.707982,"Podnosimy poprzeczkę, tak.","We are raising the bar, yes.",determination,happiness,moderate
+1900-01-01 00:09:54.707982,1900-01-01 00:09:56.707982,"Słuchajcie, wysoka poczewka, wysoka.","Listen, high expectation, high.",expectation,neutral,mild
+1900-01-01 00:09:56.707982,1900-01-01 00:09:57.707982,Wysoka.,High.,neutrality,neutral,neutral
+1900-01-01 00:09:57.707982,1900-01-01 00:09:58.707982,Tam przygotuję się.,I will get ready there.,preparation,neutral,neutral
+1900-01-01 00:09:58.707982,1900-01-01 00:09:59.707982,Dwie i pół godziny.,Two and a half hours.,impatience,anger,mild
+1900-01-01 00:09:59.707982,1900-01-01 00:10:02.707982,"Leszku, wracaj na ziemi, wracaj na ziemi, Leszku.","Leszek, come back to earth, come back to earth, Leszek.",concern,fear,moderate
+1900-01-01 00:10:02.707982,1900-01-01 00:10:03.707982,Wracam do pracy.,I'm going back to work.,resignation,neutral,neutral
+1900-01-01 00:10:03.707982,1900-01-01 00:10:04.707982,Wracaj.,Come back.,command,neutral,neutral
+1900-01-01 00:10:07.707982,1900-01-01 00:10:09.707982,"Lub dwa razy po trzy kilo, to idziemy z ogromnym zapasem ciasta,","Or two times three kilos, so we're going with a huge supply of cake,",assurance,neutral,mild
+1900-01-01 00:10:09.707982,1900-01-01 00:10:12.707982,"ale wolę z ogromnym zapasem, niż ma zabraknąć, tak?","but I prefer to have a huge surplus, rather than run out, right?",prudence,fear,mild
+1900-01-01 00:10:12.707982,1900-01-01 00:10:15.707982,"Sam się zgłosiłem do wyrabiania ciasta,","I volunteered myself to knead the dough,",willingness,happiness,mild
+1900-01-01 00:10:15.867982,1900-01-01 00:10:18.867982,"gdyż wiedziałem, że mi najbardziej starczy siły",because I knew that I would have the most strength,confidence,happiness,mild
+1900-01-01 00:10:18.867982,1900-01-01 00:10:21.867982,na wyrobienie dziesięciu kilo mąki.,to knead ten kilos of flour.,determination,neutral,neutral
+1900-01-01 00:10:26.867982,1900-01-01 00:10:28.867982,"Tu jeszcze musi ze szklana wody wejść, tak?","Here, someone still has to come in with a glass of water, right?",expectation,neutral,mild
+1900-01-01 00:10:28.867982,1900-01-01 00:10:31.867982,"To jest typowy pieróg, a to ma być dwa razy lżejszy.","This is a typical dumpling, and this one is supposed to be twice as light.",expectation,neutral,mild
+1900-01-01 00:10:33.867982,1900-01-01 00:10:34.867982,Synu.,Son.,affection,happiness,mild
+1900-01-01 00:10:34.867982,1900-01-01 00:10:35.867982,"Tak, matko?","Yes, mother?",readiness,neutral,neutral
+1900-01-01 00:10:35.867982,1900-01-01 00:10:36.867982,Popraw się.,Improve yourself.,criticism,anger,mild
+1900-01-01 00:10:36.867982,1900-01-01 00:10:37.867982,Poprawię.,I will correct it.,determination,neutral,mild
+1900-01-01 00:10:39.867982,1900-01-01 00:10:41.867982,"Zostawiam, niech się trochę przeżyje.","I leave it, let it be experienced a little.",resignation,sadness,mild
+1900-01-01 00:10:42.026982,1900-01-01 00:10:43.026982,Co się ma przeżyć?,What is meant to be experienced?,curiosity,neutral,neutral
+1900-01-01 00:10:43.026982,1900-01-01 00:10:47.026982,"Drożdże popracować, żeby tylko podjadły sobie.","Let the yeast work, just so they nibble a little.",anticipation,neutral,mild
+1900-01-01 00:10:47.026982,1900-01-01 00:10:48.026982,To ma...,It has...,uncertainty,neutral,neutral
+1900-01-01 00:10:48.026982,1900-01-01 00:10:49.026982,"O, przepraszam.","Oh, I'm sorry.",regret,sadness,mild
+1900-01-01 00:10:49.026982,1900-01-01 00:10:50.026982,To ma urosnąć?,Is this supposed to grow?,doubt,surprise,mild
+1900-01-01 00:10:50.026982,1900-01-01 00:10:51.026982,Tak.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:10:53.026982,1900-01-01 00:10:54.026982,"Maria, co robisz?","Maria, what are you doing?",curiosity,neutral,mild
+1900-01-01 00:10:54.026982,1900-01-01 00:10:55.026982,Ubijam białka.,I'm beating egg whites.,focus,neutral,neutral
+1900-01-01 00:10:55.026982,1900-01-01 00:10:58.026982,"Do ciasta, do ciasta, do brownies.","For cake, for cake, for brownies.",enthusiasm,happiness,mild
+1900-01-01 00:10:58.026982,1900-01-01 00:11:00.026982,To jest uśmiech murzynka.,This is the smile of a black boy.,affection,happiness,mild
+1900-01-01 00:11:00.026982,1900-01-01 00:11:02.026982,Uśmiech murzynka.,Smile of a black boy.,warmth,happiness,mild
+1900-01-01 00:11:02.026982,1900-01-01 00:11:04.026982,Rozweseli dzisiaj dzieci.,He will cheer up the children today.,cheerfulness,happiness,mild
+1900-01-01 00:11:04.026982,1900-01-01 00:11:05.026982,I wygramy.,And we will win.,confidence,happiness,moderate
+1900-01-01 00:11:05.187982,1900-01-01 00:11:07.187982,Minęło 45 minut.,45 minutes have passed.,impatience,anger,mild
+1900-01-01 00:11:07.187982,1900-01-01 00:11:08.187982,Cieszycie się?,Are you happy?,curiosity,neutral,neutral
+1900-01-01 00:11:08.187982,1900-01-01 00:11:09.187982,Nie słyszę?,I can't hear?,confusion,surprise,mild
+1900-01-01 00:11:09.187982,1900-01-01 00:11:10.187982,Tak!,Yes!,agreement,happiness,mild
+1900-01-01 00:11:10.187982,1900-01-01 00:11:11.187982,Dobrze.,Okay.,acceptance,neutral,neutral
+1900-01-01 00:11:11.187982,1900-01-01 00:11:12.187982,Do roboty!,Get to work!,impatience,anger,moderate
+1900-01-01 00:11:18.187982,1900-01-01 00:11:19.187982,Wszystkie?,All of them?,curiosity,surprise,mild
+1900-01-01 00:11:19.187982,1900-01-01 00:11:20.187982,Wszystkie?,All of them?,doubt,surprise,mild
+1900-01-01 00:11:20.187982,1900-01-01 00:11:21.187982,Tak.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:11:21.187982,1900-01-01 00:11:22.187982,Każdą peseczkę?,Every little piece?,curiosity,surprise,mild
+1900-01-01 00:11:22.187982,1900-01-01 00:11:23.187982,Na pół.,In half.,indifference,neutral,neutral
+1900-01-01 00:11:23.187982,1900-01-01 00:11:24.187982,Daj na pół.,Split it in half.,request,neutral,neutral
+1900-01-01 00:11:24.187982,1900-01-01 00:11:25.187982,"No, daj.","Come on, give it.",impatience,anger,mild
+1900-01-01 00:11:26.187982,1900-01-01 00:11:27.187982,Dobra.,Okay.,acceptance,neutral,neutral
+1900-01-01 00:11:27.187982,1900-01-01 00:11:29.187982,"Przemknęła mi myśl, czy to jest dobrze, że ja...","A thought crossed my mind, is it good that I...",doubt,fear,mild
+1900-01-01 00:11:29.187982,1900-01-01 00:11:30.187982,"Nie, nie, nie.","No, no, no.",rejection,anger,moderate
+1900-01-01 00:11:30.187982,1900-01-01 00:11:31.187982,"Nie, nie, nie.","No, no, no.",rejection,anger,moderate
+1900-01-01 00:11:31.187982,1900-01-01 00:11:32.187982,"Nie, nie, nie.","No, no, no.",rejection,anger,moderate
+1900-01-01 00:11:32.187982,1900-01-01 00:11:33.187982,"Nie, nie, nie.","No, no, no.",rejection,anger,moderate
+1900-01-01 00:11:33.187982,1900-01-01 00:11:34.187982,"Nie, nie, nie.","No, no, no.",rejection,anger,moderate
+1900-01-01 00:11:34.347982,1900-01-01 00:11:37.347982,"Czy to jest dobrze, że ja tracę tyle czasu, żeby obrać warzywa,","Is it good that I waste so much time peeling vegetables,",doubt,sadness,mild
+1900-01-01 00:11:37.347982,1900-01-01 00:11:39.347982,"ale potem sobie myślę, hmm...","but then I think to myself, hmm...",contemplation,neutral,mild
+1900-01-01 00:11:39.347982,1900-01-01 00:11:43.347982,"Dziecko potrafi wydłubać z sosiku kawałeczek skórki,","A child can pick out a piece of skin from the sauce,",admiration,happiness,mild
+1900-01-01 00:11:43.347982,1900-01-01 00:11:45.347982,"kawałeczek ziarenka i powiedzieć,","a little piece of grain and to say,",curiosity,neutral,neutral
+1900-01-01 00:11:45.347982,1900-01-01 00:11:47.347982,"ble, nie, jem niedobre, fuj.","yuck, no, I eat something bad, ew.",aversion,disgust,moderate
+1900-01-01 00:11:47.347982,1900-01-01 00:11:48.347982,Ładne jest.,It is nice.,appreciation,happiness,mild
+1900-01-01 00:11:48.347982,1900-01-01 00:11:50.347982,Ja też się już trochę nauczyłam.,I have also learned a bit already.,pride,happiness,mild
+1900-01-01 00:11:53.347982,1900-01-01 00:11:54.347982,A ile już wam brakuje naleśników?,And how many pancakes are you missing already?,curiosity,neutral,mild
+1900-01-01 00:11:54.347982,1900-01-01 00:11:57.347982,"16, 17, 18, 15, 20, 21.","16, 17, 18, 15, 20, 21.",neutrality,neutral,neutral
+1900-01-01 00:11:57.347982,1900-01-01 00:11:58.347982,Dobra.,Okay.,acceptance,neutral,neutral
+1900-01-01 00:11:59.347982,1900-01-01 00:12:02.347982,"Tu jeszcze 20, a ponad 20 muszę usmażyć.","Here are 20 more, and I have to fry over 20.",resignation,neutral,mild
+1900-01-01 00:12:02.506982,1900-01-01 00:12:04.506982,Żeby nie zabyła głodu dla żadnego dziecka.,So that no child would ever know hunger.,compassion,sadness,moderate
+1900-01-01 00:12:04.506982,1900-01-01 00:12:06.506982,Zrobię trochę więcej dla głodoworów.,I will do a little more for the hungry ones.,compassion,happiness,mild
+1900-01-01 00:12:11.506982,1900-01-01 00:12:14.506982,"Krzysiek, kapitan czerwonych, jest informatykiem.","Krzysiek, the captain of the reds, is an IT specialist.",objectivity,neutral,neutral
+1900-01-01 00:12:14.506982,1900-01-01 00:12:16.506982,Teraz musi być szefem kuchni.,Now he has to be the chef.,expectation,neutral,neutral
+1900-01-01 00:12:16.506982,1900-01-01 00:12:17.506982,"Dobra, piekarnik.","Alright, oven.",acceptance,neutral,neutral
+1900-01-01 00:12:17.506982,1900-01-01 00:12:21.506982,"Wschodzi skórka, wyjmujesz, jesz co dalej, tak?","The crust rises, you take it out, you eat, what next, right?",curiosity,neutral,mild
+1900-01-01 00:12:23.506982,1900-01-01 00:12:24.506982,"Krzysiek, jak idzie?","Krzysiek, how's it going?",curiosity,neutral,neutral
+1900-01-01 00:12:24.506982,1900-01-01 00:12:27.506982,"Kompocik, myślę, że za jakieś 15-20 minut skończy.","Kompocik, I think it will be done in about 15-20 minutes.",expectation,neutral,neutral
+1900-01-01 00:12:27.506982,1900-01-01 00:12:30.506982,"Sos do pizzy mamy już cały, w tym momencie się smaży.","We already have all the pizza sauce, it's frying at this moment.",contentment,happiness,mild
+1900-01-01 00:12:30.506982,1900-01-01 00:12:31.506982,I wyrobi się się?,And will he manage?,uncertainty,fear,mild
+1900-01-01 00:12:31.666982,1900-01-01 00:12:32.666982,Nie ma problemu.,No problem.,acceptance,neutral,neutral
+1900-01-01 00:12:32.666982,1900-01-01 00:12:33.666982,Ciasto idzie do pieca?,Is the cake going into the oven?,curiosity,neutral,mild
+1900-01-01 00:12:33.666982,1900-01-01 00:12:35.666982,Mamy wszystkie elementy składowe.,We have all the components.,satisfaction,happiness,mild
+1900-01-01 00:12:36.666982,1900-01-01 00:12:38.666982,"Ale Krzysiek, wszystko zostało do zrobienia.","But Krzysiek, everything still needs to be done.",resignation,sadness,moderate
+1900-01-01 00:12:38.666982,1900-01-01 00:12:40.666982,"Musisz teraz zaczynać, dasz do pieca.","You have to start now, you'll give it your all.",determination,happiness,moderate
+1900-01-01 00:12:40.666982,1900-01-01 00:12:42.666982,Nie można czekać na ostatniego minuta.,You can't wait until the last minute.,urgency,fear,moderate
+1900-01-01 00:12:42.666982,1900-01-01 00:12:43.666982,Wszystko 150.,Everything 150.,indifference,neutral,neutral
+1900-01-01 00:12:43.666982,1900-01-01 00:12:46.666982,"Krzysiek, jesteś kapitan, ty masz kierować to, nie ja.","Krzysiek, you are the captain, you are supposed to lead this, not me.",resignation,sadness,mild
+1900-01-01 00:12:46.666982,1900-01-01 00:12:47.666982,Dobrze?,Good?,uncertainty,neutral,mild
+1900-01-01 00:12:47.666982,1900-01-01 00:12:48.666982,Oczywiście.,Of course.,agreement,neutral,neutral
+1900-01-01 00:12:48.666982,1900-01-01 00:12:49.666982,Okej.,Okay.,acceptance,neutral,neutral
+1900-01-01 00:12:49.666982,1900-01-01 00:12:50.666982,"Piana, ciasto do pieca.","Foam, dough to the oven.",anticipation,neutral,neutral
+1900-01-01 00:12:50.666982,1900-01-01 00:12:51.666982,"Jedzie, jedzie, jedzie.","He/she/it is going, going, going.",anticipation,neutral,mild
+1900-01-01 00:12:51.666982,1900-01-01 00:12:52.666982,"Nareszcie, nareszcie.","Finally, finally.",relief,happiness,moderate
+1900-01-01 00:12:52.666982,1900-01-01 00:12:53.666982,"Jest szef, jest szef.","There is the boss, there is the boss.",acknowledgment,neutral,neutral
+1900-01-01 00:12:53.666982,1900-01-01 00:12:54.666982,Dzięki szefie.,Thanks boss.,gratitude,happiness,mild
+1900-01-01 00:12:56.666982,1900-01-01 00:12:57.666982,Puszczą gotowe?,Will they play the finished one?,curiosity,neutral,mild
+1900-01-01 00:12:57.666982,1900-01-01 00:12:58.666982,Tak.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:12:58.827982,1900-01-01 00:13:01.827982,"Uwaga, każdy degustuje nuggetsy, szybciutko.","Attention, everyone is tasting the nuggets, quickly.",urgency,surprise,moderate
+1900-01-01 00:13:01.827982,1900-01-01 00:13:03.827982,Dla mnie są zajebiste.,"For me, they are awesome.",admiration,happiness,moderate
+1900-01-01 00:13:03.827982,1900-01-01 00:13:04.827982,Spróbujcie.,Try it.,encouragement,neutral,mild
+1900-01-01 00:13:04.827982,1900-01-01 00:13:07.827982,"Ale takie będą w tym, my wyjmiemy z frytury, spokojnie.","But that's how they will be in this, we'll take them out of the fryer, don't worry.",reassurance,happiness,mild
+1900-01-01 00:13:07.827982,1900-01-01 00:13:09.827982,"Wszyscy mi się słuchali, nie ze względu na wiek,","Everyone listened to me, not because of my age,",pride,happiness,mild
+1900-01-01 00:13:09.827982,1900-01-01 00:13:13.827982,"tylko ze względu na to, że byłem ich szefem w tej momencie.",only because I was their boss at that moment.,resignation,neutral,mild
+1900-01-01 00:13:13.827982,1900-01-01 00:13:14.827982,Czy słuchacie się szefa?,Do you listen to the boss?,curiosity,neutral,neutral
+1900-01-01 00:13:14.827982,1900-01-01 00:13:15.827982,Tak.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:13:15.827982,1900-01-01 00:13:16.827982,Jakie pytanie.,What question.,confusion,surprise,mild
+1900-01-01 00:13:17.827982,1900-01-01 00:13:19.827982,"Fajnie mieć taki zespół potem w kuchni,","It's nice to have such a team later in the kitchen,",appreciation,happiness,mild
+1900-01-01 00:13:19.827982,1900-01-01 00:13:23.827982,gotując już naprawdę w restauracji czy gdziekolwiek.,cooking for real in a restaurant or anywhere.,reflection,neutral,neutral
+1900-01-01 00:13:23.987982,1900-01-01 00:13:24.987982,"Myślisz, że czerwoni są lepsi?",Do you think the reds are better?,curiosity,neutral,mild
+1900-01-01 00:13:24.987982,1900-01-01 00:13:27.987982,"Ja się obawiam, że jeszcze ciasto do pizza jest w trakcie zrobienia.",I'm afraid that the pizza dough is still in the process of being made.,worry,fear,mild
+1900-01-01 00:13:27.987982,1900-01-01 00:13:30.987982,"Paweł od godzina ma mozzarella w maszyny,","Paweł has had mozzarella in the machine for an hour,",impatience,anger,mild
+1900-01-01 00:13:30.987982,1900-01-01 00:13:32.987982,które mieli od godziny.,which they had for an hour.,boredom,neutral,neutral
+1900-01-01 00:13:34.987982,1900-01-01 00:13:36.987982,Ja jestem przy fabryce sera po prostu teraz.,I am just at the cheese factory right now.,calm,neutral,neutral
+1900-01-01 00:13:36.987982,1900-01-01 00:13:39.987982,"Mamy tego sera tyle, ale potrzeba go tyle dla dzieciaków na pizzę,","We have so much of this cheese, but we need this much for the kids' pizza,",concern,fear,mild
+1900-01-01 00:13:39.987982,1900-01-01 00:13:42.987982,bo pizza bez sera jest jak żołnierz bez karabinu.,because pizza without cheese is like a soldier without a rifle.,disappointment,sadness,mild
+1900-01-01 00:13:42.987982,1900-01-01 00:13:44.987982,"Paweł, ile czasu potrzebujesz do końca sera?","Paweł, how much time do you need to finish the cheese?",curiosity,neutral,neutral
+1900-01-01 00:13:44.987982,1900-01-01 00:13:45.987982,Pół godziny.,Half an hour.,expectation,neutral,neutral
+1900-01-01 00:13:45.987982,1900-01-01 00:13:46.987982,Pół godziny?,Half an hour?,curiosity,surprise,mild
+1900-01-01 00:13:46.987982,1900-01-01 00:13:47.987982,Pół godziny.,Half an hour.,neutrality,neutral,neutral
+1900-01-01 00:13:47.987982,1900-01-01 00:13:48.987982,Pół godziny.,Half an hour.,neutrality,neutral,neutral
+1900-01-01 00:13:48.987982,1900-01-01 00:13:49.987982,Pół godziny.,Half an hour.,neutrality,neutral,neutral
+1900-01-01 00:13:49.987982,1900-01-01 00:13:50.987982,Pół godziny.,Half an hour.,neutrality,neutral,neutral
+1900-01-01 00:13:51.147982,1900-01-01 00:13:53.147982,"Paweł, ile czasu potrzebujesz do końca sera?","Paweł, how much time do you need to finish the cheese?",curiosity,neutral,neutral
+1900-01-01 00:13:53.147982,1900-01-01 00:13:54.147982,Pół godziny.,Half an hour.,expectation,neutral,neutral
+1900-01-01 00:13:54.147982,1900-01-01 00:13:55.147982,Masz 20 minut.,You have 20 minutes.,pressure,fear,mild
+1900-01-01 00:13:56.147982,1900-01-01 00:13:57.147982,Okej.,Okay.,acceptance,neutral,neutral
+1900-01-01 00:13:57.147982,1900-01-01 00:13:58.147982,To tyle potrzebuję.,That's all I need.,contentment,happiness,mild
+1900-01-01 00:13:58.147982,1900-01-01 00:13:59.147982,Dzięki.,Thanks.,gratitude,happiness,mild
+1900-01-01 00:13:59.147982,1900-01-01 00:14:02.147982,"Za każdym razem jak wykonałem zadanie zgłaszałem się do Krzyśka,","Every time I completed a task, I reported to Krzysiek,",diligence,neutral,mild
+1900-01-01 00:14:02.147982,1900-01-01 00:14:03.147982,tak jak ustaliliśmy.,as we agreed.,agreement,neutral,neutral
+1900-01-01 00:14:04.147982,1900-01-01 00:14:06.147982,"On mówił okej, to teraz zrób to.","He said okay, now do it.",compliance,neutral,neutral
+1900-01-01 00:14:06.147982,1900-01-01 00:14:08.147982,"Paweł, jesteś własnością Marii, pomóż mi z tym.","Paweł, you are Maria's property, help me with this.",submission,neutral,mild
+1900-01-01 00:14:09.147982,1900-01-01 00:14:11.147982,"Czułem się może trochę jak kuchcik,","I felt maybe a bit like a kitchen helper,",self-deprecation,sadness,mild
+1900-01-01 00:14:11.147982,1900-01-01 00:14:13.147982,"ale wiedziałem, że taka osoba jest niezbędna",but I knew that such a person is indispensable,certainty,neutral,mild
+1900-01-01 00:14:13.147982,1900-01-01 00:14:15.147982,"po to, żeby zadanie zostało wykonane.",so that the task gets done.,determination,neutral,neutral
+1900-01-01 00:14:21.147982,1900-01-01 00:14:22.147982,Chodź.,Come.,invitation,neutral,neutral
+1900-01-01 00:14:24.147982,1900-01-01 00:14:25.147982,Paweł.,Paweł.,neutrality,neutral,neutral
+1900-01-01 00:14:25.147982,1900-01-01 00:14:28.147982,"Paweł, prosiłbym Cię o smarowanie już tych blatów","Paweł, I would ask you to start greasing those countertops now",request,neutral,neutral
+1900-01-01 00:14:28.147982,1900-01-01 00:14:30.147982,"i nakładanie sera, dziękuję.","and putting on cheese, thank you.",gratitude,happiness,mild
+1900-01-01 00:14:32.147982,1900-01-01 00:14:34.147982,"To wkładamy już pizzę, pieczemy i następnie...","Now we put the pizza in, bake it, and then...",anticipation,neutral,mild
+1900-01-01 00:14:34.147982,1900-01-01 00:14:36.147982,Tam pod wianą masz sos.,There under the wreath you have sauce.,calm,neutral,neutral
+1900-01-01 00:14:37.147982,1900-01-01 00:14:39.147982,A w Kanadzie macie keczup?,"And in Canada, do you have ketchup?",curiosity,neutral,mild
+1900-01-01 00:14:40.147982,1900-01-01 00:14:41.147982,Tak.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:14:41.147982,1900-01-01 00:14:42.147982,A spróbowałeś ten?,And did you try this one?,curiosity,neutral,mild
+1900-01-01 00:14:43.147982,1900-01-01 00:14:44.147982,Tak.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:14:44.147982,1900-01-01 00:14:45.147982,I?,I?,confusion,surprise,mild
+1900-01-01 00:14:45.147982,1900-01-01 00:14:47.147982,"No, muszę dostosować go do dzieci.","No, I have to adapt it for children.",responsibility,neutral,neutral
+1900-01-01 00:14:48.147982,1900-01-01 00:14:50.147982,"Ale dzieci lubią keczup, keczup.","But children like ketchup, ketchup.",fondness,happiness,mild
+1900-01-01 00:14:50.307982,1900-01-01 00:14:52.307982,"O smaku keczupu, a nie przecieru.","With the taste of ketchup, not puree.",preference,neutral,neutral
+1900-01-01 00:14:53.307982,1900-01-01 00:14:54.307982,Czarli to doświadczony tata.,Czarli is an experienced dad.,pride,happiness,mild
+1900-01-01 00:14:54.307982,1900-01-01 00:14:56.307982,"Wie, co dzieci lubią.",He/she knows what children like.,confidence,neutral,neutral
+1900-01-01 00:14:58.307982,1900-01-01 00:15:00.307982,Nie wykorzystaliśmy tej wskazówki.,We didn't use this clue.,regret,sadness,mild
+1900-01-01 00:15:00.307982,1900-01-01 00:15:03.307982,"Nie wiem w tej chwili, czy to dobrze, czy to źle.",I don't know right now if it's good or bad.,uncertainty,neutral,mild
+1900-01-01 00:15:03.307982,1900-01-01 00:15:04.307982,To się okaże.,We'll see.,uncertainty,neutral,neutral
+1900-01-01 00:15:06.307982,1900-01-01 00:15:08.307982,"Spokojnie, nie mamy źle, tak?","Calm down, we don't have it bad, right?",reassurance,happiness,mild
+1900-01-01 00:15:09.307982,1900-01-01 00:15:11.307982,"Mamy obsuwę, ale jest dobrze.","We have a delay, but it's okay.",reassurance,happiness,mild
+1900-01-01 00:15:13.307982,1900-01-01 00:15:16.307982,"Ludzie, słuchajcie, nie nakładamy tak ciasta.","People, listen, we don't put the dough on like that.",impatience,anger,mild
+1900-01-01 00:15:16.307982,1900-01-01 00:15:17.307982,Co to jest?,What is this?,curiosity,neutral,neutral
+1900-01-01 00:15:17.307982,1900-01-01 00:15:19.307982,To jest ciasto jeszcze raz do zrobienia.,This is a cake to be made again.,resignation,neutral,neutral
+1900-01-01 00:15:20.307982,1900-01-01 00:15:21.307982,Dobra.,Okay.,acceptance,neutral,neutral
+1900-01-01 00:15:22.307982,1900-01-01 00:15:25.307982,Minęło już godzinę i piętnaście minut.,An hour and fifteen minutes have already passed.,impatience,anger,mild
+1900-01-01 00:15:25.307982,1900-01-01 00:15:26.307982,Pół metra.,Half a meter.,neutrality,neutral,neutral
+1900-01-01 00:15:27.307982,1900-01-01 00:15:28.307982,Słyszycie?,Do you hear?,curiosity,neutral,mild
+1900-01-01 00:15:28.307982,1900-01-01 00:15:29.307982,Jest pół metra?,Is it half a meter?,uncertainty,neutral,neutral
+1900-01-01 00:15:29.307982,1900-01-01 00:15:30.307982,"Pół metra, tak.","Half a meter, yes.",acceptance,neutral,neutral
+1900-01-01 00:15:32.307982,1900-01-01 00:15:34.307982,A ja zaczynam się martwić.,And I'm starting to worry.,worry,fear,mild
+1900-01-01 00:15:34.307982,1900-01-01 00:15:36.307982,"Jak skończymy z mięsem, zawijamy naleśniki.","When we finish with the meat, we wrap the pancakes.",anticipation,neutral,mild
+1900-01-01 00:15:36.307982,1900-01-01 00:15:37.307982,Kto żyw?,Who is alive?,curiosity,surprise,mild
+1900-01-01 00:15:37.307982,1900-01-01 00:15:42.307982,"Dla mnie u niebieskich jest dobre to, że już coś usmażyli.","For me, what's good about the blue team is that they've already fried something.",appreciation,happiness,mild
+1900-01-01 00:15:43.307982,1900-01-01 00:15:44.307982,"Tak, to prawda.","Yes, that's true.",acceptance,neutral,neutral
+1900-01-01 00:15:45.307982,1900-01-01 00:15:49.307982,"Czarli, stajesz tu, ja ci podaję, a ty zwijasz i odkrabasz, dobrze?","Czarli, you stand here, I hand it to you, and you roll it up and scrape it off, okay?",instruction,neutral,neutral
+1900-01-01 00:15:49.466982,1900-01-01 00:15:50.466982,Dobra.,Okay.,acceptance,neutral,neutral
+1900-01-01 00:15:51.466982,1900-01-01 00:15:54.466982,"Ruchaj teraz, trzeba się ruszać tam.","Move now, we need to move there.",urgency,fear,moderate
+1900-01-01 00:15:58.466982,1900-01-01 00:16:02.466982,"Czy jesteś przekonany, że się wyrobisz, czy masz wątpliwości?","Are you convinced that you will make it, or do you have doubts?",uncertainty,fear,moderate
+1900-01-01 00:16:02.466982,1900-01-01 00:16:03.466982,Uczciwie powiedz.,Say it honestly.,expectation,neutral,mild
+1900-01-01 00:16:03.466982,1900-01-01 00:16:05.466982,"Mam lekkie wątpliwości, ale staramy się, żeby było dobrze.","I have slight doubts, but we are trying to make it right.",uncertainty,fear,mild
+1900-01-01 00:16:05.466982,1900-01-01 00:16:07.466982,Co najbardziej ci martwi teraz?,What worries you the most right now?,concern,fear,mild
+1900-01-01 00:16:07.466982,1900-01-01 00:16:08.466982,Ciasto.,Cake.,neutrality,neutral,neutral
+1900-01-01 00:16:08.466982,1900-01-01 00:16:11.466982,"Michel zauważył, że mamy troszeczkę spowolnione tempo.",Michel noticed that we have a slightly slowed pace.,observation,neutral,neutral
+1900-01-01 00:16:11.466982,1900-01-01 00:16:14.466982,"Ty widzisz tę pizzę w piecu za dwie minuty, zgadza się?","You see that pizza in the oven in two minutes, right?",expectation,neutral,mild
+1900-01-01 00:16:14.466982,1900-01-01 00:16:15.466982,"Tak, szef.","Yes, boss.",compliance,neutral,neutral
+1900-01-01 00:16:15.466982,1900-01-01 00:16:17.466982,"Muszą być w piecu, dlatego że nie się wyrobisz.","They have to be in the oven, because otherwise you won't make it in time.",pressure,fear,moderate
+1900-01-01 00:16:17.626982,1900-01-01 00:16:19.626982,"Ciasto ma być w piecu, teraz.","The cake is supposed to be in the oven, now.",impatience,anger,moderate
+1900-01-01 00:16:19.626982,1900-01-01 00:16:22.626982,"Myślałem, chłopie, idź mi stąd, daj mi pracować, tak?","I thought, man, get out of here, let me work, right?",irritation,anger,moderate
+1900-01-01 00:16:23.626982,1900-01-01 00:16:26.626982,"Daniel, Paweł, wałkować ciasto na pizzę.","Daniel, Paweł, roll out the pizza dough.",instruction,neutral,neutral
+1900-01-01 00:16:26.626982,1900-01-01 00:16:29.626982,"I do piecu mają być pizze, tutaj są ciastka, dobra?","And pizzas are supposed to go in the oven, here are cookies, okay?",confusion,surprise,mild
+1900-01-01 00:16:29.626982,1900-01-01 00:16:30.626982,"Tak, tak, szef.","Yes, yes, boss.",compliance,neutral,neutral
+1900-01-01 00:16:32.626982,1900-01-01 00:16:36.626982,"Michel miał rację, dlatego że nie zdawaliśmy sobie sprawy z tego,","Michel was right, because we were not aware of it,",realization,neutral,mild
+1900-01-01 00:16:36.626982,1900-01-01 00:16:39.626982,że musimy wsadzić tyle ptacy pizzy naraz.,that we have to put so many pizza birds in at once.,resignation,neutral,neutral
+1900-01-01 00:16:40.626982,1900-01-01 00:16:43.626982,"Ale szybszej, co ty mi robisz, kolego?","But faster, what are you doing to me, buddy?",impatience,anger,moderate
+1900-01-01 00:16:44.626982,1900-01-01 00:16:45.626982,Jak postawisz ten ser?,How will you place this cheese?,curiosity,neutral,mild
+1900-01-01 00:16:47.626982,1900-01-01 00:16:49.626982,"Do pieca, nie czekaj, do pieca.","To the oven, don't wait, to the oven.",impatience,anger,moderate
+1900-01-01 00:16:50.626982,1900-01-01 00:16:51.626982,"Do pieca, dawaj.","To the oven, come on.",impatience,anger,mild
+1900-01-01 00:16:52.626982,1900-01-01 00:16:53.626982,"Dał nam kopa, dał nam powera.","He gave us a kick, he gave us power.",motivation,happiness,moderate
+1900-01-01 00:16:53.626982,1900-01-01 00:16:55.626982,"Pizza ma być sos, nie może być sucha.","There has to be sauce on the pizza, it can't be dry.",insistence,anger,mild
+1900-01-01 00:16:56.626982,1900-01-01 00:16:57.626982,I było naprawdę...,And it was really...,anticipation,neutral,mild
+1900-01-01 00:17:02.626982,1900-01-01 00:17:05.626982,"Byłem przekonany, że czerwoni są lepsi, a ja martwię.","I was convinced that the reds are better, and I am worried.",worry,fear,moderate
+1900-01-01 00:17:05.626982,1900-01-01 00:17:08.626982,"Organizacja rozpadła się całkowicie, jest dramat.","The organization has completely fallen apart, it's a drama.",despair,sadness,intense
+1900-01-01 00:17:08.626982,1900-01-01 00:17:11.626982,"A u niebiescy myślę, że trochę lepszy.","And with the blue ones, I think it's a bit better.",preference,neutral,mild
+1900-01-01 00:17:11.626982,1900-01-01 00:17:12.626982,A co do smaku jest lepiej.,"And as for the taste, it's better.",satisfaction,happiness,mild
+1900-01-01 00:17:12.626982,1900-01-01 00:17:15.626982,"Mają to dać dzieciom jeść, to jest ewidentne.","They are supposed to give this to the children to eat, that's obvious.",certainty,neutral,neutral
+1900-01-01 00:17:15.786982,1900-01-01 00:17:20.786982,"Ostatnie piętnaście minut i słuchajcie, dzieci jadą do nas już.","The last fifteen minutes and listen, the children are already coming to us.",anticipation,happiness,moderate
+1900-01-01 00:17:20.786982,1900-01-01 00:17:22.786982,Ostatnie piętnaście minut.,The last fifteen minutes.,anticipation,neutral,neutral
+1900-01-01 00:17:22.786982,1900-01-01 00:17:24.787982,Ugotowanie potraw to nie wszystko.,Cooking the dishes is not everything.,resignation,neutral,neutral
+1900-01-01 00:17:24.787982,1900-01-01 00:17:26.787982,Trzeba pomyśleć o ich sprawnym wydawaniu.,We need to think about distributing them efficiently.,consideration,neutral,neutral
+1900-01-01 00:17:27.787982,1900-01-01 00:17:31.787982,"Ja wydaję nuggetsy, Adam kładzie chipsy, Jola nakłada naleśnik.","I serve nuggets, Adam puts chips, Jola puts a pancake.",routine,neutral,neutral
+1900-01-01 00:17:31.787982,1900-01-01 00:17:32.787982,Kto warzywa daje dla dzieci?,Who gives vegetables to the children?,curiosity,neutral,neutral
+1900-01-01 00:17:33.787982,1900-01-01 00:17:35.787982,"I keczup, dobrze?","And ketchup, okay?",expectation,neutral,mild
+1900-01-01 00:17:35.787982,1900-01-01 00:17:37.787982,"Słucham, jesteś koło mnie tutaj.","I'm listening, you are next to me here.",receptiveness,neutral,neutral
+1900-01-01 00:17:37.787982,1900-01-01 00:17:39.787982,"Za warzywa, owoce i keczup.","For vegetables, fruits, and ketchup.",indifference,neutral,neutral
+1900-01-01 00:17:39.787982,1900-01-01 00:17:42.787982,"Dla mnie najważniejsze, żeby zadowolować te dzieci.","For me, the most important thing is to please these children.",care,happiness,mild
+1900-01-01 00:17:42.787982,1900-01-01 00:17:43.787982,Niech się najedzą.,Let them eat their fill.,resignation,neutral,neutral
+1900-01-01 00:17:44.775986,1900-01-01 00:17:56.775986,Kiedyś hejnał Zwierzy Mariackiej ogłaszał niebezpieczeństwo. Dziś także będzie się działo.,"Once, the bugle call of St. Mary's Church announced danger. Today, something will also happen.",anticipation,surprise,mild
+1900-01-01 00:17:56.775986,1900-01-01 00:18:20.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:18:20.775986,1900-01-01 00:18:24.775986,Jak zobaczyłem ta banda dzieciaków.,When I saw that gang of kids.,apprehension,fear,mild
+1900-01-01 00:18:24.775986,1900-01-01 00:18:26.775986,Wow!,Wow!,amazement,surprise,moderate
+1900-01-01 00:18:26.775986,1900-01-01 00:18:29.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:18:29.775986,1900-01-01 00:18:32.775986,"Nie jest dobrze, jest ich multum.","It's not good, there are a lot of them.",concern,fear,moderate
+1900-01-01 00:18:32.775986,1900-01-01 00:18:34.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:18:34.775986,1900-01-01 00:18:38.775986,"Nie no, wydało mi się, że jest więcej niż 150 dzieciaków, no nie?","No, I thought there were more than 150 kids, right?",doubt,surprise,mild
+1900-01-01 00:18:38.775986,1900-01-01 00:18:40.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:18:40.775986,1900-01-01 00:18:44.775986,"Dzieci, dzieci, dzieci, a za dziećmi jeszcze stały dzieci.","Children, children, children, and behind the children there were still more children standing.",overwhelm,surprise,intense
+1900-01-01 00:18:44.775986,1900-01-01 00:18:47.775986,Witajcie w Masterchefie!,Welcome to Masterchef!,excitement,happiness,moderate
+1900-01-01 00:18:47.775986,1900-01-01 00:18:51.775986,Gdzie są solenizanci?,Where are the birthday people?,curiosity,neutral,mild
+1900-01-01 00:18:51.775986,1900-01-01 00:18:55.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:18:55.775986,1900-01-01 00:18:57.775986,Lubicie prezenty?,Do you like gifts?,curiosity,neutral,mild
+1900-01-01 00:18:57.775986,1900-01-01 00:18:58.775986,Tak.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:18:58.775986,1900-01-01 00:19:01.775986,Mamy prawdziwy fartucha Masterchefa.,We have a real Masterchef apron.,pride,happiness,moderate
+1900-01-01 00:19:01.775986,1900-01-01 00:19:05.775986,"Pójdź Kalenka, ładny.","Come on, Kalenka, pretty one.",affection,happiness,mild
+1900-01-01 00:19:05.775986,1900-01-01 00:19:07.775986,Troszkę za duży.,A little too big.,dissatisfaction,disgust,mild
+1900-01-01 00:19:07.775986,1900-01-01 00:19:09.775986,Będziesz mogła gotować w prawdziwym fartuchu.,You will be able to cook in a real apron.,anticipation,happiness,mild
+1900-01-01 00:19:09.775986,1900-01-01 00:19:11.775986,Wyglądasz jak prawdziwy Masterchef.,You look like a real Masterchef.,admiration,happiness,mild
+1900-01-01 00:19:11.775986,1900-01-01 00:19:13.775986,Oklaski,Applause,appreciation,happiness,mild
+1900-01-01 00:19:13.775986,1900-01-01 00:19:16.775986,Oczywiście kosze też są dla Was.,"Of course, the baskets are for you too.",inclusion,happiness,mild
+1900-01-01 00:19:16.775986,1900-01-01 00:19:20.775986,"Słuchajcie, tutaj są dwie drużyny, niebiescy i czerwony,","Listen, there are two teams here, the blue and the red,",announcement,neutral,neutral
+1900-01-01 00:19:20.775986,1900-01-01 00:19:22.775986,które przygotowali coś dla Was.,who prepared something for you.,appreciation,happiness,mild
+1900-01-01 00:19:22.775986,1900-01-01 00:19:25.775986,Będziecie spróbowali danie główne i deser.,You will try the main course and dessert.,expectation,neutral,neutral
+1900-01-01 00:19:25.775986,1900-01-01 00:19:28.775986,"I najważniejszej po jedzeniu musicie wybierać,","And most importantly, after eating you have to choose,",instruction,neutral,neutral
+1900-01-01 00:19:28.775986,1900-01-01 00:19:31.775986,która drużyna najlepszej gotowała.,which team cooked the best.,curiosity,neutral,neutral
+1900-01-01 00:19:31.775986,1900-01-01 00:19:33.775986,I to jest ważne dzisiaj.,And this is important today.,importance,neutral,mild
+1900-01-01 00:19:33.775986,1900-01-01 00:19:38.775986,Dostaniecie szpigulec i wybijecie balon kolorowy,You will get a pin and pop a colorful balloon,anticipation,surprise,mild
+1900-01-01 00:19:38.775986,1900-01-01 00:19:40.775986,"na tę drużynę, której nie smakował.","for that team, which he did not like.",displeasure,disgust,mild
+1900-01-01 00:19:40.775986,1900-01-01 00:19:42.775986,"Albo niebieski, albo czerwony.",Either blue or red.,indecision,neutral,neutral
+1900-01-01 00:19:42.775986,1900-01-01 00:19:44.775986,Ok?,Ok?,uncertainty,neutral,mild
+1900-01-01 00:19:44.775986,1900-01-01 00:19:46.775986,Jesteście głodni?,Are you hungry?,curiosity,neutral,neutral
+1900-01-01 00:19:46.775986,1900-01-01 00:19:48.775986,Tak!,Yes!,agreement,happiness,mild
+1900-01-01 00:19:48.775986,1900-01-01 00:19:50.775986,"Trzy minuty do końca, trzy minuty.","Three minutes to the end, three minutes.",anticipation,surprise,moderate
+1900-01-01 00:19:50.775986,1900-01-01 00:19:52.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:19:52.775986,1900-01-01 00:19:54.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:19:54.775986,1900-01-01 00:19:56.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:19:56.775986,1900-01-01 00:19:58.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:19:58.775986,1900-01-01 00:20:00.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:00.775986,1900-01-01 00:20:02.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:02.775986,1900-01-01 00:20:04.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:04.775986,1900-01-01 00:20:06.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:06.775986,1900-01-01 00:20:08.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:08.775986,1900-01-01 00:20:10.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:10.775986,1900-01-01 00:20:12.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:12.775986,1900-01-01 00:20:14.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:14.775986,1900-01-01 00:20:16.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:16.775986,1900-01-01 00:20:18.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:18.775986,1900-01-01 00:20:20.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:20.775986,1900-01-01 00:20:22.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:22.775986,1900-01-01 00:20:24.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:24.775986,1900-01-01 00:20:26.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:26.775986,1900-01-01 00:20:28.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:28.775986,1900-01-01 00:20:30.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:30.775986,1900-01-01 00:20:32.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:32.775986,1900-01-01 00:20:34.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:34.775986,1900-01-01 00:20:36.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:36.775986,1900-01-01 00:20:38.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:38.775986,1900-01-01 00:20:40.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:40.775986,1900-01-01 00:20:42.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:42.775986,1900-01-01 00:20:44.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:44.775986,1900-01-01 00:20:46.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:46.775986,1900-01-01 00:20:48.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:48.775986,1900-01-01 00:20:50.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:50.775986,1900-01-01 00:20:52.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:52.775986,1900-01-01 00:20:54.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:54.775986,1900-01-01 00:20:56.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:56.775986,1900-01-01 00:20:58.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:20:58.775986,1900-01-01 00:21:00.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:00.775986,1900-01-01 00:21:02.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:02.775986,1900-01-01 00:21:04.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:04.775986,1900-01-01 00:21:06.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:06.775986,1900-01-01 00:21:08.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:08.775986,1900-01-01 00:21:10.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:10.775986,1900-01-01 00:21:12.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:12.775986,1900-01-01 00:21:14.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:14.775986,1900-01-01 00:21:16.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:16.775986,1900-01-01 00:21:18.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:18.775986,1900-01-01 00:21:20.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:20.775986,1900-01-01 00:21:22.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:22.775986,1900-01-01 00:21:24.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:24.775986,1900-01-01 00:21:26.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:26.775986,1900-01-01 00:21:28.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:28.775986,1900-01-01 00:21:30.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:30.775986,1900-01-01 00:21:32.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:32.775986,1900-01-01 00:21:34.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:34.775986,1900-01-01 00:21:36.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:36.775986,1900-01-01 00:21:38.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:38.775986,1900-01-01 00:21:40.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:40.775986,1900-01-01 00:21:42.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:42.775986,1900-01-01 00:21:44.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:44.775986,1900-01-01 00:21:46.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:46.775986,1900-01-01 00:21:48.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:48.775986,1900-01-01 00:21:50.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:50.775986,1900-01-01 00:21:52.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:52.775986,1900-01-01 00:21:54.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:54.775986,1900-01-01 00:21:56.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:56.775986,1900-01-01 00:21:58.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:21:58.775986,1900-01-01 00:22:00.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:22:00.775986,1900-01-01 00:22:02.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:22:02.775986,1900-01-01 00:22:04.775986,Muzyka,Music,neutrality,neutral,neutral
+1900-01-01 00:22:05.775986,1900-01-01 00:22:10.775986,"Na szybko rzucamy jakieś pomysły w stylu pomidorki, to są oczy Shreka.","We quickly throw out some ideas like little tomatoes, these are Shrek's eyes.",spontaneity,neutral,mild
+1900-01-01 00:22:10.775986,1900-01-01 00:22:14.775986,I tu mamy zęby Shreka. Co wolisz? Oczy czy zęby?,And here we have Shrek's teeth. What do you prefer? Eyes or teeth?,curiosity,neutral,mild
+1900-01-01 00:22:14.775986,1900-01-01 00:22:18.775986,Metoda na Shreka pomogła. Niebiescy odrabiają straty.,The Shrek method helped. The Blues are making a comeback.,hope,happiness,moderate
+1900-01-01 00:22:18.775986,1900-01-01 00:22:21.775986,"No trzeba walczyć do końca, zawsze trzeba walczyć do końca.","You have to fight until the end, you always have to fight until the end.",determination,happiness,moderate
+1900-01-01 00:22:21.775986,1900-01-01 00:22:24.775986,"Pod okładkę możesz wrócić później, jak będziesz chciał.","You can come back under the cover later, whenever you want.",permission,neutral,neutral
+1900-01-01 00:22:24.775986,1900-01-01 00:22:29.775986,"Bardzo mi smakowały niebiescy, że zrobili niebiescy.","I really liked the blue ones, that they made the blue ones.",appreciation,happiness,mild
+1900-01-01 00:22:30.775986,1900-01-01 00:22:34.775986,Najbardziej mi smakują naleśniki.,I like pancakes the most.,preference,happiness,mild
+1900-01-01 00:22:36.775986,1900-01-01 00:22:38.775986,Ja głosuję na niebieski.,I vote for blue.,preference,neutral,neutral
+1900-01-01 00:22:38.775986,1900-01-01 00:22:40.775986,Na przykład ćwiczenie.,"For example, exercise.",neutrality,neutral,neutral
+1900-01-01 00:22:42.775986,1900-01-01 00:22:44.775986,Głosujemy na niebieski.,We vote for blue.,preference,neutral,neutral
+1900-01-01 00:22:44.775986,1900-01-01 00:22:47.775986,Całe siły! Całe siły!,All strength! All strength!,determination,happiness,intense
+1900-01-01 00:22:48.775986,1900-01-01 00:22:51.775986,"Byłem zadowolony, byłem pewien, że wygramy to zadanie.","I was satisfied, I was sure that we would win this task.",confidence,happiness,moderate
+1900-01-01 00:22:52.775986,1900-01-01 00:22:53.775986,Kto wygra?,Who will win?,curiosity,neutral,mild
+1900-01-01 00:22:53.775986,1900-01-01 00:22:54.775986,Czerwoni.,Red ones.,neutrality,neutral,neutral
+1900-01-01 00:22:54.775986,1900-01-01 00:22:55.775986,Dlaczego?,Why?,confusion,surprise,mild
+1900-01-01 00:22:55.775986,1900-01-01 00:22:57.775986,No bo oni mają to.,Because they have it.,resentment,anger,mild
+1900-01-01 00:22:57.775986,1900-01-01 00:22:59.775986,"Oni mają to, czekoladę.","They have it, chocolate.",desire,happiness,mild
+1900-01-01 00:23:00.775986,1900-01-01 00:23:04.775986,Uśmiechnięte dzieci. Całe brązowe buzie od murzynka.,Smiling children. Entirely brown faces from chocolate cake.,amusement,happiness,mild
+1900-01-01 00:23:04.775986,1900-01-01 00:23:06.775986,To szaleństwo.,This is madness.,bewilderment,surprise,moderate
+1900-01-01 00:23:11.775986,1900-01-01 00:23:14.775986,Czerwoni! Czerwoni!,Reds! Reds!,excitement,happiness,intense
+1900-01-01 00:23:15.775986,1900-01-01 00:23:17.775986,"Proszę bardzo, truskawka.","Here you go, strawberry.",generosity,happiness,mild
+1900-01-01 00:23:19.775986,1900-01-01 00:23:22.775986,"Dzieciaki, chce ktoś jeszcze pizzę?","Kids, does anyone want more pizza?",curiosity,neutral,neutral
+1900-01-01 00:23:22.775986,1900-01-01 00:23:25.775986,Zapraszamy do nas z talerzykami!,Come to us with your plates!,invitation,happiness,mild
+1900-01-01 00:23:25.775986,1900-01-01 00:23:26.775986,Można dwa kawałki?,Can I have two pieces?,desire,happiness,mild
+1900-01-01 00:23:26.775986,1900-01-01 00:23:27.775986,Proszę bardzo.,You're welcome.,politeness,neutral,neutral
+1900-01-01 00:23:28.775986,1900-01-01 00:23:30.775986,"To jest najlepszy komplement, który może być,","This is the best compliment there can be,",appreciation,happiness,mild
+1900-01-01 00:23:30.775986,1900-01-01 00:23:33.775986,kiedy dzieciaki przychodzą do ciebie i mówią,when the kids come to you and say,anticipation,surprise,mild
+1900-01-01 00:23:33.775986,1900-01-01 00:23:36.775986,"wy mieli smaczne danie, będziemy za Czerwonych.","you had a tasty dish, we will be for the Reds.",preference,neutral,neutral
+1900-01-01 00:23:36.775986,1900-01-01 00:23:39.775986,"I ja tak, jest, my to zrobili, jest!","And me too, yes, we did it, yes!",triumph,happiness,intense
+1900-01-01 00:23:39.775986,1900-01-01 00:23:44.775986,Czerwoni! Czerwoni! Czerwoni!,Reds! Reds! Reds!,excitement,happiness,intense
+1900-01-01 00:23:45.775986,1900-01-01 00:23:46.775986,Dokładkę?,A second helping?,curiosity,neutral,neutral
+1900-01-01 00:23:47.775986,1900-01-01 00:23:49.775986,"Jak fajnie, dokładkę, jest!","How nice, seconds, yes!",excitement,happiness,moderate
+1900-01-01 00:23:50.775986,1900-01-01 00:23:51.775986,Dzięki!,Thanks!,gratitude,happiness,mild
+1900-01-01 00:23:52.775986,1900-01-01 00:23:53.775986,Jesteście super!,You are great!,admiration,happiness,moderate
+1900-01-01 00:23:55.775986,1900-01-01 00:23:58.775986,"Moi kochani, większość z was już zagłosowała","My dears, most of you have already voted",affection,happiness,mild
+1900-01-01 00:23:58.775986,1900-01-01 00:24:03.775986,i teraz wynik jest z przewagą drużyny czerwonej.,and now the score is in favor of the red team.,acknowledgment,neutral,neutral
+1900-01-01 00:24:03.775986,1900-01-01 00:24:06.775986,80 do 58.,80 to 58.,indifference,neutral,neutral
+1900-01-01 00:24:06.775986,1900-01-01 00:24:08.775986,"Natomiast wszystko może się zdarzyć,","However, anything can happen,",uncertainty,surprise,mild
+1900-01-01 00:24:08.775986,1900-01-01 00:24:11.775986,"ponieważ trzy najważniejsze dzisiaj osoby,","because the three most important people today,",anticipation,neutral,mild
+1900-01-01 00:24:11.775986,1900-01-01 00:24:14.775986,"Dawid, Oliwia i Helenka, jeszcze nie zagłosowały,","Dawid, Oliwia and Helenka have not voted yet,",expectation,neutral,neutral
+1900-01-01 00:24:14.775986,1900-01-01 00:24:18.775986,a ich głos liczy się tak jak 10 balonów.,and their voice counts as much as 10 balloons.,comparison,neutral,neutral
+1900-01-01 00:24:19.775986,1900-01-01 00:24:25.775986,"Dziękujemy, dziękujemy, dziękujemy!","Thank you, thank you, thank you!",gratitude,happiness,intense
+1900-01-01 00:24:25.775986,1900-01-01 00:24:28.775986,"Nie, nie, nie, proszę, proszę, nie, nie, nie.","No, no, no, please, please, no, no, no.",pleading,fear,intense
+1900-01-01 00:24:28.775986,1900-01-01 00:24:31.775986,"Dziękujemy, dziękujemy, dziękujemy!","Thank you, thank you, thank you!",gratitude,happiness,intense
+1900-01-01 00:24:31.775986,1900-01-01 00:24:33.775986,10 balonów opisanych po półtora miesiąca.,10 balloons described after one and a half months.,curiosity,neutral,neutral
+1900-01-01 00:24:33.775986,1900-01-01 00:24:35.775986,Czy po półtora zacznie się otworzyć?,Will it start to open after one and a half?,uncertainty,neutral,mild
+1900-01-01 00:24:41.775986,1900-01-01 00:24:44.775986,"Koniec, jesteśmy ugotowani generalnie.","It's over, we're basically done for.",resignation,sadness,moderate
+1900-01-01 00:24:44.775986,1900-01-01 00:24:45.775986,Wymywaliśmy.,We were making things up.,improvisation,neutral,neutral
+1900-01-01 00:24:47.775986,1900-01-01 00:24:51.775986,"Kamień serca, naprawdę, my się sobie wygraliśmy!","A weight off the heart, really, we won for ourselves!",relief,happiness,intense
+1900-01-01 00:24:59.775986,1900-01-01 00:25:02.775986,Wszystko w rękach dziewięcioletniej Oliwki.,Everything is in the hands of nine-year-old Oliwka.,anticipation,surprise,moderate
+1900-01-01 00:25:02.775986,1900-01-01 00:25:05.775986,Tym samym wygrywa drużyna czerwona!,"Thus, the red team wins!",triumph,happiness,moderate
+1900-01-01 00:25:20.775986,1900-01-01 00:25:22.775986,Uwielbiam wygrywać.,I love winning.,exhilaration,happiness,moderate
+1900-01-01 00:25:22.775986,1900-01-01 00:25:24.775986,Jak ja uwielbiam wygrywać.,How I love to win.,exhilaration,happiness,intense
+1900-01-01 00:25:26.775986,1900-01-01 00:25:27.775986,Super!,Super!,enthusiasm,happiness,moderate
+1900-01-01 00:25:28.775986,1900-01-01 00:25:30.775986,Drużyna odrzuconych zwyciężyła.,The team of the rejected has won.,triumph,happiness,moderate
+1900-01-01 00:25:33.775986,1900-01-01 00:25:34.775986,Dzięki!,Thanks!,gratitude,happiness,mild
+1900-01-01 00:25:36.775986,1900-01-01 00:25:38.775986,Czemu przegraliśmy?,Why did we lose?,disappointment,sadness,moderate
+1900-01-01 00:25:41.775986,1900-01-01 00:25:43.775986,Czemu przegraliśmy?,Why did we lose?,disappointment,sadness,moderate
+1900-01-01 00:25:43.775986,1900-01-01 00:25:46.775986,"No bo dzieci wolały pizzę, no nie?","Because the kids preferred pizza, right?",resignation,neutral,mild
+1900-01-01 00:25:49.775986,1900-01-01 00:25:50.775986,"I mużynek, który...","And the little black boy, who...",hesitation,neutral,neutral
+1900-01-01 00:25:50.775986,1900-01-01 00:25:51.775986,Uśmiech mużynka!,Smile of a black man!,appreciation,happiness,mild
+1900-01-01 00:25:51.775986,1900-01-01 00:25:55.775986,"I uśmiech mużynka, który w przeciwieństwie do naleśnika z serem","And the smile of the black man, which unlike the cheese pancake",curiosity,neutral,mild
+1900-01-01 00:25:55.775986,1900-01-01 00:25:57.775986,dzieci uważają za deser!,children consider it a dessert!,amusement,happiness,mild
+1900-01-01 00:25:57.775986,1900-01-01 00:26:00.775986,"Czekolada, ser, wygrana.","Chocolate, cheese, victory.",satisfaction,happiness,mild
+1900-01-01 00:26:00.775986,1900-01-01 00:26:02.775986,"Maria, Maria, Maria!","Maria, Maria, Maria!",longing,sadness,intense
+1900-01-01 00:26:03.775986,1900-01-01 00:26:07.775986,"Gdyby była kolejna grupowa konkurencja, biorę dokładnie w ten sam sposób.","If there was another group competition, I would do it exactly the same way.",determination,neutral,mild
+1900-01-01 00:26:13.775986,1900-01-01 00:26:17.775986,Drużyna Leszka przegrała na rynku i będzie musiała walczyć w kolejnym zadaniu.,Leszek's team lost in the market and will have to fight in the next task.,disappointment,sadness,moderate
+1900-01-01 00:26:17.775986,1900-01-01 00:26:22.775986,Krzysiek i reszta czerwonych w nagrodę za zwycięstwo są już bezpieczni.,Krzysiek and the rest of the reds are already safe as a reward for their victory.,relief,happiness,mild
+1900-01-01 00:26:30.775986,1900-01-01 00:26:34.775986,"Patrząc na was z boku, ja zauważyłam, że pracowaliście jak dobry szwajcarski zegarek,","Looking at you from the side, I noticed that you worked like a good Swiss watch,",admiration,happiness,mild
+1900-01-01 00:26:34.775986,1900-01-01 00:26:36.775986,ale chyba gdzieś tam zbagatelizowaliście.,but I think you somehow neglected it somewhere.,disappointment,sadness,mild
+1900-01-01 00:26:37.163991,1900-01-01 00:26:41.163991,wysublimowany smak naszych gości.,the sophisticated taste of our guests.,admiration,happiness,mild
+1900-01-01 00:26:41.163991,1900-01-01 00:26:44.163991,"Co mnie rozczarowało, gdzie jest ta niespodzianka,","What disappointed me, where is that surprise,",disappointment,sadness,moderate
+1900-01-01 00:26:44.163991,1900-01-01 00:26:45.163991,która miała być?,which one was supposed to be?,confusion,surprise,mild
+1900-01-01 00:26:45.163991,1900-01-01 00:26:48.163991,"Miała być niespodzianka i ta główna niespodzianka,","There was supposed to be a surprise and the main surprise,",expectation,surprise,mild
+1900-01-01 00:26:48.163991,1900-01-01 00:26:51.163991,"którą przygotowaliśmy, rozpłynęła się w piecu.",the one we prepared melted in the oven.,disappointment,sadness,mild
+1900-01-01 00:26:51.163991,1900-01-01 00:26:55.163991,"Miał być tort bezowy, no ale tak się zdarzyło","There was supposed to be a meringue cake, but that's just how it happened",resignation,sadness,mild
+1900-01-01 00:26:55.163991,1900-01-01 00:26:57.163991,i jest nam przykro.,and we are sorry.,regret,sadness,mild
+1900-01-01 00:26:57.163991,1900-01-01 00:26:59.163991,"Leszek, byłeś kapitanem, prawda?","Leszek, you were the captain, right?",curiosity,neutral,mild
+1900-01-01 00:26:59.163991,1900-01-01 00:27:02.163991,"Według ciebie, kto wśród was był najlepszy?","In your opinion, who among you was the best?",curiosity,neutral,mild
+1900-01-01 00:27:03.163991,1900-01-01 00:27:09.163991,Drużyna naprawdę była wspaniała i nie mogę wymienić.,The team was really wonderful and I can't name them.,admiration,happiness,moderate
+1900-01-01 00:27:09.163991,1900-01-01 00:27:11.163991,"Jeżeli byłaby naprawdę wspaniała,","If she were truly wonderful,",doubt,neutral,mild
+1900-01-01 00:27:11.163991,1900-01-01 00:27:12.163991,to byśmy wygrali.,then we would have won.,regret,sadness,mild
+1900-01-01 00:27:12.163991,1900-01-01 00:27:14.163991,"Ty byłeś z nimi na balkonie, a oni tam na dole.","You were with them on the balcony, and they were down there.",recollection,neutral,neutral
+1900-01-01 00:27:14.163991,1900-01-01 00:27:15.163991,Przepraszam.,I'm sorry.,remorse,sadness,mild
+1900-01-01 00:27:16.163991,1900-01-01 00:27:20.163991,"Leszek, a jeśli teraz mógłbyś wybrać jedną osobę,","Leszek, and if you could choose one person now,",curiosity,neutral,mild
+1900-01-01 00:27:20.163991,1900-01-01 00:27:22.163991,"która na pewno mogłaby zachować fartuch,","who could definitely keep the apron,",certainty,neutral,mild
+1900-01-01 00:27:22.163991,1900-01-01 00:27:24.163991,to kogo byś wybrał?,so who would you choose?,curiosity,neutral,mild
+1900-01-01 00:27:24.163991,1900-01-01 00:27:26.163991,To możesz być również ty.,It could be you too.,possibility,neutral,neutral
+1900-01-01 00:27:26.163991,1900-01-01 00:27:27.163991,Pamiętaj o tym.,Remember this.,insistence,neutral,mild
+1900-01-01 00:27:27.163991,1900-01-01 00:27:29.163991,"Nie, siebie nie mogę wybrać.","No, I can't choose myself.",resignation,sadness,mild
+1900-01-01 00:27:30.163991,1900-01-01 00:27:33.163991,"Byłby to kac moralny i nie na moim poziomie,","It would be a moral hangover and not on my level,",disapproval,disgust,moderate
+1900-01-01 00:27:33.163991,1900-01-01 00:27:36.163991,bo pójście na taką łatwiznę.,because taking such an easy way out.,disapproval,disgust,moderate
+1900-01-01 00:27:36.163991,1900-01-01 00:27:41.163991,"Byłbym chyba tchórzem i myślę, że postąpiłem tak, jak powinienem.",I would probably be a coward and I think I acted as I should have.,self-reflection,neutral,mild
+1900-01-01 00:27:41.163991,1900-01-01 00:27:43.163991,Wybieram...,I choose...,anticipation,happiness,mild
+1900-01-01 00:27:48.163991,1900-01-01 00:27:49.163991,Charles.,Charles.,neutrality,neutral,neutral
+1900-01-01 00:27:51.163991,1900-01-01 00:27:55.163991,"Decyzja Leszka jest zaskoczeniem, także dla Charlesa.","Leszek's decision is a surprise, also for Charles.",astonishment,surprise,moderate
+1900-01-01 00:27:56.163991,1900-01-01 00:27:58.163991,"Szok, nie?","Shock, right?",astonishment,surprise,moderate
+1900-01-01 00:27:59.163991,1900-01-01 00:28:01.163991,"Czemu ja, to nie wiem.","Why me, I don't know.",confusion,sadness,mild
+1900-01-01 00:28:03.163991,1900-01-01 00:28:05.163991,"Nie, że musiałem wybrać Charlie'ego.",Not that I had to choose Charlie.,regret,sadness,mild
+1900-01-01 00:28:05.163991,1900-01-01 00:28:07.163991,Ja chciałem wybrać Charlie'ego z dwóch powodów.,I wanted to choose Charlie for two reasons.,preference,neutral,neutral
+1900-01-01 00:28:07.163991,1900-01-01 00:28:10.163991,"Raz to jest przyjaźń, druga to jest pomoc dla przyjaciela.","First, it is friendship, second, it is help for a friend.",camaraderie,happiness,mild
+1900-01-01 00:28:10.163991,1900-01-01 00:28:14.163991,"Fajny facet i myślę, że postąpiłem słusznie.",Nice guy and I think I did the right thing.,satisfaction,happiness,mild
+1900-01-01 00:28:16.163991,1900-01-01 00:28:19.163991,"Potrafię w biznesie być bardzo twardy,","I can be very tough in business,",determination,neutral,moderate
+1900-01-01 00:28:19.163991,1900-01-01 00:28:23.163991,ale te emocje wygrają na twardego człowieka.,but these emotions will win over a tough man.,resignation,sadness,moderate
+1900-01-01 00:28:24.163991,1900-01-01 00:28:26.163991,Na miejscu Leszka to...,If I were in Leszek's place...,contemplation,neutral,neutral
+1900-01-01 00:28:28.163991,1900-01-01 00:28:30.163991,"Nie wiem, co ja bym zrobił.",I don't know what I would do.,uncertainty,fear,mild
+1900-01-01 00:28:30.163991,1900-01-01 00:28:31.163991,Nie wiem.,I don't know.,uncertainty,neutral,neutral
+1900-01-01 00:28:31.163991,1900-01-01 00:28:34.163991,"Myślę, że też może Leszek bym wybrał.",I think maybe I would also choose Leszek.,consideration,neutral,mild
+1900-01-01 00:28:39.163991,1900-01-01 00:28:42.163991,"Dzisiejsza konkurencja pokazała,","Today's competition showed,",anticipation,neutral,mild
+1900-01-01 00:28:44.163991,1900-01-01 00:28:46.163991,jakie to wszystko jest trudne.,how difficult all this is.,discouragement,sadness,moderate
+1900-01-01 00:28:49.163991,1900-01-01 00:28:51.163991,"Byliście drużyną, drużyną niebieskich,","You were a team, a team of the blue ones,",nostalgia,sadness,mild
+1900-01-01 00:28:51.163991,1900-01-01 00:28:53.163991,ale teraz macie czarne fartuchy,but now you have black aprons,observation,neutral,neutral
+1900-01-01 00:28:53.163991,1900-01-01 00:28:57.163991,i teraz każdy z was będzie musiał walczyć sam o siebie.,and now each of you will have to fight for yourself.,apprehension,fear,moderate
+1900-01-01 00:28:57.163991,1900-01-01 00:28:59.163991,"Czy to będzie deser, czy to będzie ryba, czy to będzie mięso,","Will it be dessert, will it be fish, will it be meat,",curiosity,surprise,mild
+1900-01-01 00:28:59.163991,1900-01-01 00:29:01.163991,"czy to będzie, nie wiem, wieloryb.","will it be, I don't know, a whale.",uncertainty,surprise,mild
+1900-01-01 00:29:01.163991,1900-01-01 00:29:04.163991,"Jestem przygotowany na to chwilę, na wszystko.","I am prepared for this moment, for everything.",readiness,neutral,mild
+1900-01-01 00:29:04.163991,1900-01-01 00:29:08.163991,"Jako pierwszy z konkurencją zmierzy się kapitan, czyli Leszek.","The captain, that is Leszek, will be the first to face the competition.",anticipation,surprise,mild
+1900-01-01 00:29:22.163991,1900-01-01 00:29:25.163991,"Masterchef musi wiedzieć, z czego gotuje.",Masterchef must know what he is cooking with.,certainty,neutral,neutral
+1900-01-01 00:29:25.163991,1900-01-01 00:29:28.163991,Dlatego pragniemy sprawdzić twoją wiedzę.,"Therefore, we want to test your knowledge.",curiosity,neutral,mild
+1900-01-01 00:29:28.163991,1900-01-01 00:29:32.163991,Na tym stole jest 37 produktów z całego świata.,There are 37 products from all over the world on this table.,curiosity,neutral,neutral
+1900-01-01 00:29:32.163991,1900-01-01 00:29:35.163991,"Owoce, kwiaty, nasiona, korzenie.","Fruits, flowers, seeds, roots.",neutrality,neutral,neutral
+1900-01-01 00:29:35.163991,1900-01-01 00:29:37.163991,Podróż poprzez smak.,Journey through taste.,curiosity,neutral,neutral
+1900-01-01 00:29:37.163991,1900-01-01 00:29:41.163991,Twoim zadaniem będzie rozpoznanie jak największej ilości produktów.,Your task will be to recognize as many products as possible.,expectation,neutral,neutral
+1900-01-01 00:29:41.163991,1900-01-01 00:29:45.163991,"Możesz je oglądać, dotykać, wąchać, podnosić,","You can watch them, touch them, smell them, pick them up,",curiosity,neutral,mild
+1900-01-01 00:29:45.163991,1900-01-01 00:29:48.163991,ale nie możesz ich próbować.,but you can't try them.,restriction,sadness,mild
+1900-01-01 00:29:48.163991,1900-01-01 00:29:52.163991,"Ja jestem takim facetem, który lubi chodzić po sklepach, pooglądać.","I am the kind of guy who likes to walk around shops, to look around.",interest,happiness,mild
+1900-01-01 00:29:52.163991,1900-01-01 00:29:54.163991,Dzisiaj jest kontakt z tymi produktami.,Today there is contact with these products.,expectation,neutral,neutral
+1900-01-01 00:29:54.163991,1900-01-01 00:29:56.163991,"Sporo z nich znam, no byłem spokojny.","I know quite a few of them, but I was calm.",calmness,neutral,mild
+1900-01-01 00:29:56.163991,1900-01-01 00:29:58.163991,"No Leszek, jesteś gotowy?","So Leszek, are you ready?",anticipation,surprise,mild
+1900-01-01 00:30:03.163991,1900-01-01 00:30:04.163991,No zaczynaj.,"Well, start.",impatience,anger,mild
+1900-01-01 00:30:14.163991,1900-01-01 00:30:15.163991,Granat.,Grenade.,alarm,fear,moderate
+1900-01-01 00:30:16.163991,1900-01-01 00:30:17.163991,Granat.,Grenade.,alertness,surprise,mild
+1900-01-01 00:30:18.163991,1900-01-01 00:30:19.163991,"Tak, to jest granat.","Yes, this is a grenade.",certainty,neutral,neutral
+1900-01-01 00:30:30.163991,1900-01-01 00:30:31.163991,Pietruszka.,Parsley.,neutrality,neutral,neutral
+1900-01-01 00:30:31.163991,1900-01-01 00:30:32.163991,Jestem pewien.,I am sure.,confidence,happiness,mild
+1900-01-01 00:30:37.163991,1900-01-01 00:30:38.163991,100%?,100%?,doubt,surprise,mild
+1900-01-01 00:30:38.163991,1900-01-01 00:30:39.163991,100%.,100%.,certainty,neutral,neutral
+1900-01-01 00:30:40.163991,1900-01-01 00:30:41.163991,Może zmienić się jeszcze?,Can it still change?,uncertainty,fear,mild
+1900-01-01 00:30:43.163991,1900-01-01 00:30:44.163991,Nie.,No.,rejection,anger,mild
+1900-01-01 00:30:46.163991,1900-01-01 00:30:47.163991,Leszek.,Leszek.,neutrality,neutral,neutral
+1900-01-01 00:30:47.163991,1900-01-01 00:30:50.163991,"To jest, znaczy, pietruszka w sensie, że to jest korzeń z pietruszki.","This is, I mean, parsley in the sense that this is the root of parsley.",clarification,neutral,neutral
+1900-01-01 00:30:50.163991,1900-01-01 00:30:52.163991,"Dobrze, ja ci powiem co to jest.","Alright, I'll tell you what it is.",readiness,neutral,neutral
+1900-01-01 00:30:55.163991,1900-01-01 00:30:56.163991,To jest pasternak.,This is a parsnip.,neutrality,neutral,neutral
+1900-01-01 00:31:00.163991,1900-01-01 00:31:04.163991,"Pietruszka jest taka bardzo, czuje się ten, a tu faktycznie jest mniejszy ten, ten, ten,","Parsley is so very, you can feel it, and here actually it's less, less, less,",uncertainty,neutral,mild
+1900-01-01 00:31:04.163991,1900-01-01 00:31:05.163991,mniej intensywny zapach.,less intense smell.,indifference,neutral,neutral
+1900-01-01 00:31:05.163991,1900-01-01 00:31:08.163991,Jest i faktycznie można jako takie warzywo używać.,"It is, and you can actually use it as a kind of vegetable.",acceptance,neutral,neutral
+1900-01-01 00:31:08.163991,1900-01-01 00:31:10.163991,Na pewno go wytestujemy.,We will definitely test it.,determination,neutral,moderate
+1900-01-01 00:31:11.163991,1900-01-01 00:31:12.163991,"Leszek, zapraszam ci.","Leszek, I invite you.",invitation,neutral,neutral
+1900-01-01 00:31:13.163991,1900-01-01 00:31:18.163991,"Dwaj kucharze, którzy odgadną najmniej produktów, będą czekać w kuchni.",The two chefs who guess the fewest products will wait in the kitchen.,apprehension,fear,mild
+1900-01-01 00:31:18.163991,1900-01-01 00:31:21.163991,"Pozostali, bezpieczni, trafią na balkon.","The others, safe, will go to the balcony.",reassurance,neutral,mild
+1900-01-01 00:31:35.163991,1900-01-01 00:31:37.163991,Adam nie wie jaki jest wynik Leszka.,Adam doesn't know what Leszek's result is.,uncertainty,neutral,neutral
+1900-01-01 00:31:37.163991,1900-01-01 00:31:38.163991,Pietruszka.,Parsley.,neutrality,neutral,neutral
+1900-01-01 00:31:41.163991,1900-01-01 00:31:42.163991,Nie chce ryzykować.,I don't want to take a risk.,apprehension,fear,mild
+1900-01-01 00:31:42.163991,1900-01-01 00:31:43.163991,Zaczyna od pewniaka.,He starts with a sure thing.,confidence,happiness,mild
+1900-01-01 00:31:46.163991,1900-01-01 00:31:47.163991,Pietruszka.,Parsley.,neutrality,neutral,neutral
+1900-01-01 00:31:57.163991,1900-01-01 00:31:58.163991,I odkładać to?,And to put it away?,confusion,surprise,mild
+1900-01-01 00:32:00.163991,1900-01-01 00:32:02.163991,"Adam, czy jesteś pewien?","Adam, are you sure?",doubt,fear,mild
+1900-01-01 00:32:04.163991,1900-01-01 00:32:06.163991,Chyba idioti ze mnie jakieś debile robią.,I think idiots are making a fool out of me.,contempt,anger,moderate
+1900-01-01 00:32:06.163991,1900-01-01 00:32:09.163991,"Nie zastanowi, no co jest innego podobnego do tej pietruszki.",He won't think about what else is similar to this parsley.,indifference,neutral,neutral
+1900-01-01 00:32:15.163991,1900-01-01 00:32:16.163991,"Tak, jestem pewien.","Yes, I am sure.",certainty,neutral,moderate
+1900-01-01 00:32:19.163991,1900-01-01 00:32:22.163991,"Adam, to jest pasternak.","Adam, this is a parsnip.",informing,neutral,neutral
+1900-01-01 00:32:27.163991,1900-01-01 00:32:28.163991,Trudno.,It's hard.,resignation,sadness,mild
+1900-01-01 00:32:29.163991,1900-01-01 00:32:30.163991,Ale zaczęłabym.,But I would start.,hesitation,neutral,mild
+1900-01-01 00:32:32.163991,1900-01-01 00:32:35.163991,"Przed momentem ja popełniłem ten sam błąd, nie?","A moment ago I made the same mistake, didn't I?",regret,sadness,mild
+1900-01-01 00:32:36.163991,1900-01-01 00:32:39.163991,"Radość jakaś, no bo, no trzeba powiedzieć, to jest też rywalizacja.","Some kind of joy, because, well, you have to say, it's also a competition.",excitement,happiness,moderate
+1900-01-01 00:32:39.163991,1900-01-01 00:32:41.163991,"Ja myślę, że do tego tak trzeba podejść.",I think that's the way to approach this.,thoughtfulness,neutral,neutral
+1900-01-01 00:32:41.163991,1900-01-01 00:32:42.163991,Bardzo podobne.,Very similar.,indifference,neutral,neutral
+1900-01-01 00:32:46.163991,1900-01-01 00:32:48.163991,Leszek i Adam się nie popisali.,Leszek and Adam did not do well.,disappointment,sadness,mild
+1900-01-01 00:32:48.163991,1900-01-01 00:32:52.163991,"Żeby być bezpieczną, Ania musi rozpoznać tylko dwa produkty.","To be safe, Ania only has to recognize two products.",caution,fear,mild
+1900-01-01 00:32:57.163991,1900-01-01 00:32:58.163991,To jest granat?,Is this a grenade?,suspicion,fear,moderate
+1900-01-01 00:33:00.163991,1900-01-01 00:33:01.163991,"Tak, to jest granat.","Yes, this is a grenade.",confirmation,neutral,neutral
+1900-01-01 00:33:07.163991,1900-01-01 00:33:08.163991,To jest kardamon?,Is this cardamom?,curiosity,surprise,mild
+1900-01-01 00:33:12.163991,1900-01-01 00:33:13.163991,Tak.,Yes.,acceptance,neutral,neutral
+1900-01-01 00:33:18.163991,1900-01-01 00:33:19.163991,To jest mango?,Is this a mango?,curiosity,neutral,mild
+1900-01-01 00:33:20.163991,1900-01-01 00:33:21.163991,"Tak, to jest mango.","Yes, this is a mango.",certainty,neutral,neutral
+1900-01-01 00:33:37.163991,1900-01-01 00:33:38.163991,To jest owoc litchi?,Is this a lychee fruit?,curiosity,neutral,mild
+1900-01-01 00:33:53.163991,1900-01-01 00:33:56.163991,"Aniu, to niestety nie jest owoc litchi.","Aniu, unfortunately, this is not a lychee fruit.",disappointment,sadness,mild
+1900-01-01 00:33:57.163991,1900-01-01 00:33:58.163991,To jest miechunka.,This is a physalis.,neutrality,neutral,neutral
+1900-01-01 00:34:07.163991,1900-01-01 00:34:10.163991,"37 składników, odgadłaś tylko 3.","37 ingredients, you guessed only 3.",disappointment,sadness,moderate
+1900-01-01 00:34:12.163991,1900-01-01 00:34:15.163991,"To nie jest wiedza na miarę Masterchefa, ale równocześnie","This is not knowledge on the level of Masterchef, but at the same time",doubt,neutral,mild
+1900-01-01 00:34:15.163991,1900-01-01 00:34:19.163991,"posiadałaś większą wiedzę niż Leszek i Adam,","you had more knowledge than Leszek and Adam,",pride,happiness,mild
+1900-01-01 00:34:19.163991,1900-01-01 00:34:22.163991,w związku z czym jesteś bezpieczna i możesz iść na balkon.,therefore you are safe and you can go to the balcony.,reassurance,happiness,mild
+1900-01-01 00:34:24.163991,1900-01-01 00:34:26.163991,Nie mogłam w to uwierzyć.,I couldn't believe it.,disbelief,surprise,moderate
+1900-01-01 00:34:26.163991,1900-01-01 00:34:28.163991,"Pomyślałam, że w ogóle to jest abstrakcyjne.","I thought that, in general, this is abstract.",bewilderment,surprise,mild
+1900-01-01 00:34:28.163991,1900-01-01 00:34:30.163991,Nie docierało to do mnie w ogóle.,It didn't reach me at all.,detachment,neutral,neutral
+1900-01-01 00:34:31.163991,1900-01-01 00:34:33.163991,W ogóle nie mogłam w to uwierzyć.,I couldn't believe it at all.,disbelief,surprise,intense
+1900-01-01 00:34:33.163991,1900-01-01 00:34:35.163991,Nie docierało to do mnie w ogóle.,It didn't reach me at all.,confusion,neutral,mild
+1900-01-01 00:34:36.163991,1900-01-01 00:34:39.163991,"W ogóle nie pamiętam drogi od momentu, kiedy to usłyszałam, aż na góra.",I don't remember the way at all from the moment I heard it until the top.,bewilderment,surprise,moderate
+1900-01-01 00:34:41.163991,1900-01-01 00:34:43.163991,"Jola marzy o własnym, małym bistro.","Jola dreams of her own, small bistro.",longing,happiness,mild
+1900-01-01 00:34:44.163991,1900-01-01 00:34:46.163991,"Tytuł Masterchefa ma jej pomóc w spełnieniu marzenia,","The title of Masterchef is supposed to help her fulfill her dream,",hope,happiness,mild
+1900-01-01 00:34:46.163991,1900-01-01 00:34:48.163991,więc jest bardzo zdeterminowana.,so she is very determined.,determination,neutral,intense
+1900-01-01 00:34:50.163991,1900-01-01 00:34:51.163991,Jesteś gotowa?,Are you ready?,anticipation,neutral,neutral
+1900-01-01 00:34:51.163991,1900-01-01 00:34:52.163991,Jestem gotowa.,I am ready.,readiness,neutral,neutral
+1900-01-01 00:34:54.163991,1900-01-01 00:34:55.163991,To zaczynaj.,Then start.,impatience,anger,mild
+1900-01-01 00:34:56.163991,1900-01-01 00:34:57.163991,Mango.,Mango.,neutrality,neutral,neutral
+1900-01-01 00:34:58.163991,1900-01-01 00:34:59.163991,"Tak, to jest mango.","Yes, this is a mango.",certainty,neutral,neutral
+1900-01-01 00:35:14.163991,1900-01-01 00:35:19.163991,"Jakbym brał udział, to ja bym grał tego pasternaka na dzień dobry,","If I were participating, I would play that Pasternak right away,",eagerness,happiness,mild
+1900-01-01 00:35:19.163991,1900-01-01 00:35:21.163991,no to bym się nie spodziewała.,"Well, I wouldn't have expected that.",astonishment,surprise,moderate
+1900-01-01 00:35:21.163991,1900-01-01 00:35:26.163991,"Jakbym grał tego pasternaka na dzień dobry, no to bym upadł dzisiaj.","If I had played that pasternak right away, I would have collapsed today.",regret,sadness,mild
+1900-01-01 00:35:27.163991,1900-01-01 00:35:28.163991,Jesteś pewna?,Are you sure?,doubt,fear,mild
+1900-01-01 00:35:29.551995,1900-01-01 00:35:52.551995,"Na 99% byłam pewna, że to jest pasternak, ale mówię, jeszcze nie powiem, bo jak pietruszka, no to niepotrzebnie mogę ryzykować, prawda?","I was 99% sure it was parsnip, but I thought, I won't say anything yet, because if it's parsley, then I might be taking an unnecessary risk, right?",uncertainty,fear,moderate
+1900-01-01 00:35:52.551995,1900-01-01 00:35:58.551995,Bazylia.,Bazylia.,neutrality,neutral,neutral
+1900-01-01 00:35:58.551995,1900-01-01 00:35:59.551995,Ale jaka bazylia?,But which basil?,confusion,surprise,mild
+1900-01-01 00:35:59.551995,1900-01-01 00:36:10.551995,Bazylia fioletowa.,Purple basil.,neutrality,neutral,neutral
+1900-01-01 00:36:10.551995,1900-01-01 00:36:14.551995,"Tak, to jest bazylia fioletowa i też bazylia czerwona.","Yes, this is purple basil and also red basil.",confirmation,neutral,neutral
+1900-01-01 00:36:14.551995,1900-01-01 00:36:18.551995,Granat.,Grenade.,alarm,fear,moderate
+1900-01-01 00:36:18.551995,1900-01-01 00:36:41.551995,"Tak, to jest granat.","Yes, this is a grenade.",certainty,neutral,neutral
+1900-01-01 00:36:41.551995,1900-01-01 00:36:46.551995,Oregano.,Oregano.,neutrality,neutral,neutral
+1900-01-01 00:36:46.551995,1900-01-01 00:36:54.551995,"Tak, to jest oregano.","Yes, this is oregano.",certainty,neutral,neutral
+1900-01-01 00:36:54.551995,1900-01-01 00:36:57.551995,Owoce goi.,Eat the fruit.,encouragement,neutral,neutral
+1900-01-01 00:36:57.551995,1900-01-01 00:37:00.551995,Jesteś pewna?,Are you sure?,doubt,fear,mild
+1900-01-01 00:37:00.551995,1900-01-01 00:37:02.551995,"Mam nadzieję, że się nie mylę.",I hope I'm not wrong.,hope,fear,mild
+1900-01-01 00:37:02.551995,1900-01-01 00:37:09.551995,Nie mieliście.,You didn't have.,disappointment,sadness,mild
+1900-01-01 00:37:09.551995,1900-01-01 00:37:11.551995,Trawa cytrynowa.,Lemongrass.,neutrality,neutral,neutral
+1900-01-01 00:37:11.551995,1900-01-01 00:37:40.551995,"Tak, to jest trawa cytrynowa.","Yes, this is lemongrass.",confirmation,neutral,neutral
+1900-01-01 00:37:40.551995,1900-01-01 00:37:44.551995,Marakuja.,Marakuja.,neutrality,neutral,neutral
+1900-01-01 00:37:44.551995,1900-01-01 00:37:56.551995,"Tak, to jest marakuja.","Yes, this is passion fruit.",confirmation,neutral,neutral
+1900-01-01 00:37:56.551995,1900-01-01 00:37:58.551995,Grzyby shiitake.,Shiitake mushrooms.,neutrality,neutral,neutral
+1900-01-01 00:37:58.551995,1900-01-01 00:38:08.551995,"Tak, to są grzyby shiitake.","Yes, these are shiitake mushrooms.",confirmation,neutral,neutral
+1900-01-01 00:38:08.551995,1900-01-01 00:38:10.551995,Bakłażan chiński.,Chinese eggplant.,neutrality,neutral,neutral
+1900-01-01 00:38:10.551995,1900-01-01 00:38:20.551995,"Tak, to jest bakłażan.","Yes, this is an eggplant.",certainty,neutral,neutral
+1900-01-01 00:38:20.551995,1900-01-01 00:38:23.551995,Pigwa.,Pigwa.,neutrality,neutral,neutral
+1900-01-01 00:38:23.551995,1900-01-01 00:38:25.551995,Jesteś pewna?,Are you sure?,doubt,fear,mild
+1900-01-01 00:38:25.551995,1900-01-01 00:38:29.551995,"To jest moja odpowiedź, pigwa.","This is my answer, quince.",assertiveness,neutral,neutral
+1900-01-01 00:38:29.551995,1900-01-01 00:38:32.551995,"Jola, to się nazywa papaya.","Jola, this is called papaya.",informing,neutral,neutral
+1900-01-01 00:38:32.551995,1900-01-01 00:38:33.551995,To nie jest pigwa.,This is not a quince.,denial,neutral,neutral
+1900-01-01 00:38:33.551995,1900-01-01 00:38:36.551995,Pigwa trochę inaczej wygląda.,Quince looks a little different.,curiosity,neutral,mild
+1900-01-01 00:38:36.551995,1900-01-01 00:38:39.551995,"Nie wiem, ile odgadnęli pozostali.",I don't know how many the others guessed.,uncertainty,fear,mild
+1900-01-01 00:38:39.551995,1900-01-01 00:38:44.551995,"Jak stałam, ja mówię, czy to wystarczy.","As I stood, I said, is that enough?",uncertainty,fear,mild
+1900-01-01 00:38:44.551995,1900-01-01 00:38:51.551995,"Jola, to nie jest bardzo zły wynik, jeśli porównamy go z wynikiem Twoich kolegów.","Jola, this is not a very bad result if we compare it with the results of your colleagues.",reassurance,happiness,mild
+1900-01-01 00:38:51.551995,1900-01-01 00:39:07.551995,"Od nich lepsza, dlatego możesz wejść na balkon, jesteś bezpieczna.","Better than them, so you can go out on the balcony, you are safe.",reassurance,happiness,mild
+1900-01-01 00:39:07.551995,1900-01-01 00:39:11.551995,Beata podchodzi do testu wiedzy jak do kolejnego naukowego eksperymentu.,Beata approaches the knowledge test as if it were another scientific experiment.,curiosity,neutral,mild
+1900-01-01 00:39:11.551995,1900-01-01 00:39:13.551995,Konkretnie i precyzyjnie.,Specifically and precisely.,determination,neutral,neutral
+1900-01-01 00:39:13.551995,1900-01-01 00:39:15.551995,Czy to się sprawdzi?,Will it work?,uncertainty,fear,mild
+1900-01-01 00:39:15.551995,1900-01-01 00:39:16.551995,"Beata, jesteś gotowa?","Beata, are you ready?",curiosity,neutral,neutral
+1900-01-01 00:39:16.551995,1900-01-01 00:39:18.551995,"Tak, jak w jakimś supermarkecie.","Yes, like in some supermarket.",comparison,neutral,neutral
+1900-01-01 00:39:18.551995,1900-01-01 00:39:28.551995,"Potrzebuję coś, biorę, sięgam, wącham, nie zastanawiam się, co to jest, ponieważ z tymi produktami miałam do czynienia i są mi znane.","I need something, I take it, I reach for it, I smell it, I don't wonder what it is, because I have dealt with these products before and they are familiar to me.",familiarity,neutral,neutral
+1900-01-01 00:39:28.551995,1900-01-01 00:39:30.551995,Karambola.,Karambola.,neutrality,neutral,neutral
+1900-01-01 00:39:30.551995,1900-01-01 00:39:35.551995,"Tak, to jest karambola.","Yes, this is a carambola.",confirmation,neutral,neutral
+1900-01-01 00:39:35.551995,1900-01-01 00:39:46.551995,"Jest to pitaya, bądź też pitahaya.","This is pitaya, or also pitahaya.",information,neutral,neutral
+1900-01-01 00:39:46.551995,1900-01-01 00:40:00.551995,"Tak, masz rację, po polsku można go również nazwać smoczym owocem.","Yes, you are right, in Polish it can also be called dragon fruit.",agreement,neutral,neutral
+1900-01-01 00:40:00.551995,1900-01-01 00:40:02.551995,Czarnuszka.,Czarnuszka.,neutrality,neutral,neutral
+1900-01-01 00:40:02.551995,1900-01-01 00:40:18.551995,"Tak, to jest czarnuszka.","Yes, this is black cumin.",certainty,neutral,neutral
+1900-01-01 00:40:18.551995,1900-01-01 00:40:19.551995,Kardamon.,Cardamom.,neutrality,neutral,neutral
+1900-01-01 00:40:19.551995,1900-01-01 00:40:24.551995,"Tak, to jest kardamon.","Yes, this is cardamom.",certainty,neutral,neutral
+1900-01-01 00:40:24.551995,1900-01-01 00:40:25.551995,Granat.,Grenade.,alarm,fear,moderate
+1900-01-01 00:40:25.551995,1900-01-01 00:40:31.551995,"Tak, to jest granat.","Yes, this is a grenade.",certainty,neutral,neutral
+1900-01-01 00:40:31.551995,1900-01-01 00:40:32.551995,Jalapeno.,Jalapeno.,neutrality,neutral,neutral
+1900-01-01 00:40:32.551995,1900-01-01 00:40:36.551995,Czy jesteś pewna?,Are you sure?,doubt,fear,mild
+1900-01-01 00:40:36.551995,1900-01-01 00:40:37.551995,Jestem pewna.,I am sure.,confidence,happiness,mild
+1900-01-01 00:40:37.551995,1900-01-01 00:40:53.551995,"Ja wiem, jak wygląda jalapeno. To jest taka krótka, czerwona, jak mały pomidorek papryczka.","I know what a jalapeno looks like. It's a short, red pepper, like a small tomato.",certainty,neutral,neutral
+1900-01-01 00:40:53.551995,1900-01-01 00:40:54.551995,"Wiesz, co tu mam?",Do you know what I have here?,curiosity,neutral,mild
+1900-01-01 00:40:54.551995,1900-01-01 00:40:55.551995,Jalapeno.,Jalapeno.,neutrality,neutral,neutral
+1900-01-01 00:40:55.551995,1900-01-01 00:40:56.551995,"Wiesz, co tu masz?",Do you know what you have here?,curiosity,neutral,mild
+1900-01-01 00:40:56.551995,1900-01-01 00:40:57.551995,Nie.,No.,rejection,anger,mild
+1900-01-01 00:40:58.551995,1900-01-01 00:41:04.551995,"Papryka jalapeno, papryka jalapeno zielona i czerwona. Prezent.","Jalapeno pepper, green and red jalapeno pepper. Gift.",curiosity,neutral,neutral
+1900-01-01 00:41:04.551995,1900-01-01 00:41:09.551995,Dziękuję. Kolejna nauka.,Thank you. Another lesson.,gratitude,happiness,mild
+1900-01-01 00:41:09.551995,1900-01-01 00:41:16.551995,"No i tak, że byłaś lepsza niż kolegów, znalazłaś pięć produktów, jest też bezpieczna, możesz iść na balkon.","And also, you were better than your colleagues, you found five products, it's also safe, you can go to the balcony.",pride,happiness,mild
+1900-01-01 00:41:16.551995,1900-01-01 00:41:19.551995,Dziękuję bardzo.,Thank you very much.,gratitude,happiness,mild
+1900-01-01 00:41:19.551995,1900-01-01 00:41:24.551995,"Dzisiaj jestem bardzo szczęśliwa, że jeszcze nie pora na mnie.",Today I am very happy that it is not my time yet.,relief,happiness,intense
+1900-01-01 00:41:24.551995,1900-01-01 00:41:29.551995,"Manko przecież tam leży, leży trawa cytrynowa.","But after all, there it is, there is lemongrass lying there.",confusion,surprise,mild
+1900-01-01 00:41:29.551995,1900-01-01 00:41:31.551995,"Leszek, Adam, zapraszam do nas.","Leszek, Adam, I invite you to us.",welcoming,happiness,mild
+1900-01-01 00:41:31.551995,1900-01-01 00:41:37.551995,"Leszek odgadł zaledwie jeden produkt, Adam nie poznał żadnego. Czy obaj pożegnają się z programem?","Leszek guessed only one product, Adam didn't recognize any. Will both of them say goodbye to the show?",uncertainty,fear,mild
+1900-01-01 00:41:37.551995,1900-01-01 00:41:46.551995,"Ta konkurencja pokazała, że dziewczyny były od was znacznie lepsze. One mają się czym chwalić, a wy niestety nie.","This competition showed that the girls were much better than you. They have something to boast about, and unfortunately you do not.",disappointment,sadness,moderate
+1900-01-01 00:41:46.551995,1900-01-01 00:41:55.551995,"Leszek, odgadłeś jeden składnik, a ty, Adam, żadnego. To jest po prostu nie do wymyślenia sobie taki scenariusz.","Leszek, you guessed one ingredient, and you, Adam, none. It's just impossible to imagine such a scenario.",bewilderment,surprise,moderate
+1900-01-01 00:41:55.551995,1900-01-01 00:42:00.551995,Myśmy się tego absolutnie nie spodziewali. To duży szok dla nas.,We absolutely did not expect this. This is a big shock for us.,shock,surprise,intense
+1900-01-01 00:42:00.551995,1900-01-01 00:42:10.551995,Kuchnia MasterChefa opuści Adam.,Adam will leave the MasterChef kitchen.,resignation,sadness,moderate
+1900-01-01 00:42:16.551995,1900-01-01 00:42:27.551995,"Adam, ja wiem, że ty umiesz gotować. Ja wiem, że ty masz olbrzymią wiedzę, ale takie są zasady tej gry.","Adam, I know that you can cook. I know that you have enormous knowledge, but these are the rules of this game.",resignation,sadness,mild
+1900-01-01 00:42:27.551995,1900-01-01 00:42:35.551995,"Życzę ci powodzenia i radości z gotowania nie tylko ryb i owoców morza, ale również kurczaków.","I wish you good luck and joy in cooking not only fish and seafood, but also chicken.",encouragement,happiness,mild
+1900-01-01 00:42:35.551995,1900-01-01 00:42:45.551995,Odłóż fartucha na swoje stanowisko.,Put the apron back in your place.,command,neutral,neutral
+1900-01-01 00:42:45.551995,1900-01-01 00:42:51.551995,Po prostu źle trafiłem i tyle. Zabawa idzie dalej. Ja też mam swoje zajęcie.,"I just had bad luck, that's all. The fun goes on. I also have my own thing to do.",resignation,sadness,mild
+1900-01-01 00:42:51.551995,1900-01-01 00:42:56.551995,"Myślę, że ktoś mnie zauważy po tym programie i może jakąś inną szansę dostanę.",I think someone will notice me after this show and maybe I'll get another chance.,hope,happiness,moderate
+1900-01-01 00:42:56.551995,1900-01-01 00:43:04.551995,"Na chwilę obecną wracam do Londynu, a mam nadzieję, że szybko wrócę do Polski.","For now, I'm going back to London, and I hope I'll return to Poland soon.",longing,sadness,mild
+1900-01-01 00:43:04.551995,1900-01-01 00:43:13.551995,"Jakbym brał udział, to ja bym grał tego pasternaka na dzień dobry, no to bym upadł dzisiaj.","If I were participating, I would play that Pasternak right away, well, then I would have failed today.",resignation,sadness,mild
+1900-01-01 00:43:13.551995,1900-01-01 00:43:16.551995,"Ale fajnie, że jestem.",But it's nice that I'm here.,contentment,happiness,mild
+1900-01-01 00:43:16.551995,1900-01-01 00:43:21.551995,Już za tydzień dzisiaj zrobimy wam warsztaty z mistrzem kuchni.,"In just a week today, we will do a workshop with a master chef for you.",anticipation,happiness,moderate
+1900-01-01 00:43:21.551995,1900-01-01 00:43:25.551995,No i się nie zawiodłam. Na to czekam.,And I was not disappointed. This is what I'm waiting for.,satisfaction,happiness,moderate
+1900-01-01 00:43:25.551995,1900-01-01 00:43:31.551995,"Magda Gessler pokaże wam swoje popisowe danie, a waszym zadaniem będzie odtworzenie go w jak najlepszy sposób.","Magda Gessler will show you her signature dish, and your task will be to recreate it in the best possible way.",anticipation,neutral,mild
+1900-01-01 00:43:31.551995,1900-01-01 00:43:35.551995,Bardzo ważną rzeczą jest temperatura tego farszu.,A very important thing is the temperature of this filling.,attentiveness,neutral,neutral
+1900-01-01 00:43:35.551995,1900-01-01 00:43:38.551995,"Nie rzucę w ciebie, obiecuję.","I won't throw it at you, I promise.",reassurance,happiness,mild
+1900-01-01 00:43:38.551995,1900-01-01 00:43:41.551995,"To tu, to tu. Na co czekasz?","Here, here. What are you waiting for?",impatience,anger,moderate
+1900-01-01 00:43:41.551995,1900-01-01 00:43:42.551995,No nie ma czasu.,"Well, there is no time.",impatience,sadness,moderate
+1900-01-01 00:43:42.551995,1900-01-01 00:43:44.551995,Czas szybko leci.,Time flies quickly.,nostalgia,sadness,mild
+1900-01-01 00:43:44.551995,1900-01-01 00:43:47.551995,"Czuję, że będziemy mieli niespodziankę dzisiaj następnej.",I feel that we will have a surprise today or next time.,anticipation,surprise,mild
+1900-01-01 00:43:47.551995,1900-01-01 00:43:48.551995,Przeprawiłeś?,Did you cross?,curiosity,neutral,mild
+1900-01-01 00:43:48.551995,1900-01-01 00:43:50.551995,Jeszcze nie.,Not yet.,patience,neutral,neutral
+1900-01-01 00:43:50.551995,1900-01-01 00:43:51.551995,"Kurczę, zapomniałem.","Damn, I forgot.",frustration,sadness,mild
+1900-01-01 00:43:51.551995,1900-01-01 00:43:54.551995,To będzie po prostu poezja.,It will simply be poetry.,anticipation,happiness,mild
+1900-01-01 00:43:54.551995,1900-01-01 00:43:56.551995,Takich rzeczy się nie podaje ludziom.,You don't give such things to people.,disapproval,disgust,moderate
+1900-01-01 00:43:56.551995,1900-01-01 00:43:59.551995,"To ciasto jest tak twarde, ja go nie chcę próbować.","This cake is so hard, I don't want to try it.",aversion,disgust,moderate
+1900-01-01 00:43:59.551995,1900-01-01 00:44:02.551995,"Jak ci powiedzisz prawda, to ja już nie mam siły.","If I tell you the truth, I just don't have the strength anymore.",exhaustion,sadness,moderate

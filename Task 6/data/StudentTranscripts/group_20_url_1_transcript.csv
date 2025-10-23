@@ -1,0 +1,837 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+00:00:00,00:00:05,Previously on Australian Survivor.,Previously on Australian Survivor.,anticipation,neutral,neutral
+00:00:07.080000,00:00:10.560000,Rihanna's blind side left Kirby reeling.,Rihanna's blind side left Kirby reeling.,shock,surprise,moderate
+00:00:10.560000,00:00:13.360000,"I thought you were working with me, right, Mark?","I thought you were working with me, right, Mark?",doubt,surprise,mild
+00:00:13.360000,00:00:14.560000,Maybe it's a game.,Maybe it's a game.,curiosity,surprise,mild
+00:00:14.560000,00:00:17.920000,"Yeah, maybe someone told me it's a game.","Yeah, maybe someone told me it's a game.",uncertainty,neutral,mild
+00:00:17.920000,00:00:20.520000,As the target on her back grew.,As the target on her back grew.,apprehension,fear,moderate
+00:00:20.520000,00:00:24.120000,Mark in the lead with his final block.,Mark in the lead with his final block.,anticipation,happiness,moderate
+00:00:24.120000,00:00:26.639000,So did her determination.,So did her determination.,resolve,happiness,moderate
+00:00:26.639000,00:00:28.639000,She said she was gonna walk out of here,She said she was gonna walk out of here,resignation,sadness,moderate
+00:00:28.639000,00:00:30.680000,wearing that necklace again.,wearing that necklace again.,suspicion,surprise,mild
+00:00:30.680000,00:00:32.560000,"And that is it, she does it.","And that is it, she does it.",satisfaction,happiness,mild
+00:00:32.560000,00:00:33.400000,Yeah!,Yeah!,enthusiasm,happiness,moderate
+00:00:34.320000,00:00:36.520000,As Ferris and Kirby grew closer.,As Ferris and Kirby grew closer.,affection,happiness,mild
+00:00:36.520000,00:00:38.439000,Just thinking about me and you sitting at the end,Just thinking about me and you sitting at the end,nostalgia,sadness,mild
+00:00:38.439000,00:00:40.320000,looks so close.,looks so close.,anticipation,surprise,mild
+00:00:40.320000,00:00:42.400000,Kirby feels like an older sister.,Kirby feels like an older sister.,affection,happiness,mild
+00:00:42.400000,00:00:43.919000,We think alike.,We think alike.,affinity,happiness,mild
+00:00:43.919000,00:00:45.759000,"One, two, three.","One, two, three.",calm,neutral,neutral
+00:00:45.759000,00:00:46.599000,Itty.,Itty.,neutrality,neutral,neutral
+00:00:46.599000,00:00:48.119000,"Oh, that's what I was gonna say.","Oh, that's what I was gonna say.",recognition,surprise,mild
+00:00:48.119000,00:00:52.160000,Caroline was getting ready for a massive blindside.,Caroline was getting ready for a massive blindside.,anticipation,fear,moderate
+00:00:52.160000,00:00:53.360000,I'm so happy!,I'm so happy!,joy,happiness,intense
+00:00:53.360000,00:00:54.720000,Just wait.,Just wait.,anticipation,neutral,mild
+00:00:54.720000,00:00:56.160000,"Yep, yep, yes, yeah.","Yep, yep, yes, yeah.",agreement,happiness,mild
+00:00:56.160000,00:00:57,Okay.,Okay.,acceptance,neutral,neutral
+00:00:57.040000,00:00:58.799000,"I've been trying to get Mark, but I can't, so.","I've been trying to get Mark, but I can't, so.",frustration,sadness,moderate
+00:00:58.799000,00:00:59.639000,"Yeah, yeah.","Yeah, yeah.",dismissiveness,disgust,mild
+00:00:59.639000,00:01:00.799000,Finally we get him.,Finally we get him.,satisfaction,happiness,moderate
+00:01:00.799000,00:01:04.440000,Nobody knows I'm playing this idol for Mark tonight.,Nobody knows I'm playing this idol for Mark tonight.,secrecy,neutral,mild
+00:01:04.440000,00:01:07,And I'm gonna vote Ferris out.,And I'm gonna vote Ferris out.,determination,anger,moderate
+00:01:09.639000,00:01:11.360000,At Tribal Council.,At Tribal Council.,anticipation,surprise,mild
+00:01:11.360000,00:01:13.519000,If anyone has a hidden immunity idol,If anyone has a hidden immunity idol,anticipation,surprise,mild
+00:01:13.519000,00:01:14.360000,"and you'd like to play it,","and you'd like to play it,",curiosity,neutral,mild
+00:01:14.360000,00:01:16.599000,now would be the time to do so.,now would be the time to do so.,readiness,neutral,neutral
+00:01:16.599000,00:01:17.440000,Jonathan.,Jonathan.,neutrality,neutral,neutral
+00:01:19.639000,00:01:20.919000,For you.,For you.,generosity,happiness,mild
+00:01:20.919000,00:01:22.879000,I'm gonna play it for Mark.,I'm gonna play it for Mark.,anticipation,happiness,mild
+00:01:22.879000,00:01:24.160000,Thank you.,Thank you.,gratitude,happiness,mild
+00:01:24.160000,00:01:25.959000,Caroline made her move.,Caroline made her move.,anticipation,neutral,neutral
+00:01:27.040000,00:01:28.040000,Kitty.,Kitty.,affection,happiness,mild
+00:01:28.040000,00:01:30.160000,But she missed her mark.,But she missed her mark.,disappointment,sadness,mild
+00:01:30.160000,00:01:31.839000,"Naughty, naughty.","Naughty, naughty.",teasing,neutral,mild
+00:01:31.839000,00:01:32.959000,The tribe has spoken.,The tribe has spoken.,finality,neutral,moderate
+00:01:35.559000,00:01:36.879000,Five are left.,Five are left.,anticipation,surprise,mild
+00:01:36.879000,00:01:39.559000,Who will be going home tonight?,Who will be going home tonight?,curiosity,surprise,moderate
+00:01:39.559000,00:01:40.680000,You should have told me.,You should have told me.,regret,sadness,moderate
+00:01:40.680000,00:01:42,"Thank you, man.","Thank you, man.",gratitude,happiness,mild
+00:01:57.599000,00:02:02.599000,"Well, I won't lie, you had me nervous for a second, Caroline.","Well, I won't lie, you had me nervous for a second, Caroline.",nervousness,fear,mild
+00:02:02.599000,00:02:04.599000,"Tonight was the night to make a move,","Tonight was the night to make a move,",determination,happiness,moderate
+00:02:04.599000,00:02:05.839000,and I missed.,and I missed.,regret,sadness,mild
+00:02:08.199000,00:02:10.600000,"Caroline, if I see her pull out an idol,","Caroline, if I see her pull out an idol,",suspense,fear,moderate
+00:02:10.600000,00:02:12.399000,really scared the crap out of me.,really scared the crap out of me.,fright,fear,intense
+00:02:13.600000,00:02:17,Thank God she played it for Mark.,Thank God she played it for Mark.,relief,happiness,moderate
+00:02:18.600000,00:02:21.600000,"Well, I'm gonna play it for Mark.","Well, I'm gonna play it for Mark.",resolve,happiness,mild
+00:02:21.600000,00:02:24,I'm gonna play it for Mark.,I'm gonna play it for Mark.,resolve,happiness,mild
+00:02:24,00:02:26,I'm gonna play it for Mark.,I'm gonna play it for Mark.,resolve,happiness,mild
+00:02:26,00:02:29.399000,"Well, we live to see another day.","Well, we live to see another day.",relief,happiness,mild
+00:02:29.399000,00:02:31,"That's all that matters, guys.","That's all that matters, guys.",acceptance,neutral,mild
+00:02:32.399000,00:02:35.399000,"Well, Ray, we start gazing?","Well, Ray, we start gazing?",hope,happiness,mild
+00:02:35.399000,00:02:37.720000,I'm feeling very confident going ahead.,I'm feeling very confident going ahead.,confidence,happiness,moderate
+00:02:37.720000,00:02:39.679000,Now in the top five.,Now in the top five.,pride,happiness,mild
+00:02:39.679000,00:02:43.119000,"I'm in a majority, I've got an idol,","I'm in a majority, I've got an idol,",confidence,happiness,moderate
+00:02:43.119000,00:02:47.119000,and I've had my idol a month.,and I've had my idol a month.,contentment,happiness,mild
+00:02:47.119000,00:02:50,That is longer than majority of the people,That is longer than majority of the people,comparison,neutral,neutral
+00:02:50,00:02:51.919000,have lasted in this game.,have lasted in this game.,perseverance,neutral,neutral
+00:02:51.919000,00:02:55.399000,And I literally have one more chance,And I literally have one more chance,pressure,fear,moderate
+00:02:55.399000,00:02:56.800000,to play this idol.,to play this idol.,anticipation,happiness,mild
+00:02:58.399000,00:03:02,All we need to do now is fight.,All we need to do now is fight.,determination,anger,moderate
+00:03:02,00:03:02.800000,Yep.,Yep.,agreement,neutral,neutral
+00:03:02.800000,00:03:05.199000,"Can I be honest with you, Caroline?","Can I be honest with you, Caroline?",hesitation,fear,mild
+00:03:05.199000,00:03:06.600000,Very honest with you.,Very honest with you.,sincerity,neutral,mild
+00:03:06.600000,00:03:07.800000,"Yeah, man.","Yeah, man.",agreement,neutral,neutral
+00:03:09.800000,00:03:11.600000,"Okay, cool.","Okay, cool.",acceptance,neutral,mild
+00:03:11.600000,00:03:15,"So, you win, tomorrow's the challenge.","So, you win, tomorrow's the challenge.",resignation,sadness,mild
+00:03:15,00:03:17,I don't think so.,I don't think so.,doubt,neutral,mild
+00:03:17,00:03:18.800000,Ray means we're gonna be sweet enemies,Ray means we're gonna be sweet enemies,playfulness,happiness,mild
+00:03:18.800000,00:03:20.199000,because we have them on us.,because we have them on us.,assurance,neutral,neutral
+00:03:20.199000,00:03:21.800000,We are making it to Donnybrook.,We are making it to Donnybrook.,anticipation,happiness,mild
+00:03:21.800000,00:03:23.800000,"We're making it to Donnybrook, yep.","We're making it to Donnybrook, yep.",confidence,happiness,mild
+00:03:23.800000,00:03:25.600000,Very easy.,Very easy.,confidence,happiness,mild
+00:03:25.600000,00:03:29.600000,It's mapped out very simply.,It's mapped out very simply.,assurance,neutral,neutral
+00:03:29.600000,00:03:31.199000,Kirby needs me.,Kirby needs me.,responsibility,neutral,mild
+00:03:31.199000,00:03:33,I need Kirby.,I need Kirby.,longing,sadness,mild
+00:03:33,00:03:36.600000,Ray has been loyal to me this whole time.,Ray has been loyal to me this whole time.,gratitude,happiness,mild
+00:03:36.600000,00:03:40.399000,"And unless someone finds an idol last minute,","And unless someone finds an idol last minute,",anticipation,fear,mild
+00:03:40.399000,00:03:44.399000,I can't see how this could go wrong.,I can't see how this could go wrong.,confidence,happiness,mild
+00:03:44.399000,00:03:47.800000,I love this situation because it's almost concrete.,I love this situation because it's almost concrete.,appreciation,happiness,mild
+00:03:47.800000,00:03:50.600000,"Yeah, literally, yeah.","Yeah, literally, yeah.",agreement,neutral,neutral
+00:03:50.800000,00:03:52,The last one standing.,The last one standing.,resilience,happiness,moderate
+00:03:52,00:03:53.399000,"Hell yeah, baby.","Hell yeah, baby.",excitement,happiness,intense
+00:04:20.799000,00:04:22.399000,"You know, I wonder what these two are discussing.","You know, I wonder what these two are discussing.",curiosity,neutral,mild
+00:04:22.399000,00:04:23.799000,I was just about to ask you,I was just about to ask you,curiosity,neutral,mild
+00:04:23.799000,00:04:25.799000,what you thought they were talking about.,what you thought they were talking about.,curiosity,neutral,mild
+00:04:27.399000,00:04:28.799000,"Well, they're not looking for idols,","Well, they're not looking for idols,",dismissal,neutral,mild
+00:04:28.799000,00:04:30.799000,so maybe they don't think there is any yet.,so maybe they don't think there is any yet.,uncertainty,neutral,mild
+00:04:30.799000,00:04:31.799000,"They're going to, don't they?","They're going to, don't they?",uncertainty,fear,mild
+00:04:34.200000,00:04:35.799000,"We launched this, I'm not.","We launched this, I'm not.",confusion,surprise,mild
+00:04:35.799000,00:04:36.799000,"No, I know, bro, I know.","No, I know, bro, I know.",reassurance,neutral,mild
+00:04:36.799000,00:04:38.399000,"We've told them, last week.","We've told them, last week.",recollection,neutral,neutral
+00:04:38.399000,00:04:41.399000,"And I'm just, as long as I beat Marge,","And I'm just, as long as I beat Marge,",competitiveness,happiness,moderate
+00:04:41.399000,00:04:42.799000,I'm going to do it.,I'm going to do it.,determination,happiness,moderate
+00:04:42.799000,00:04:43.799000,I'm going to do it.,I'm going to do it.,determination,neutral,moderate
+00:04:43.799000,00:04:44.799000,I'm going to do it.,I'm going to do it.,determination,neutral,mild
+00:04:44.799000,00:04:45.799000,I'm going to do it.,I'm going to do it.,determination,neutral,mild
+00:04:45.799000,00:04:46.799000,I'm going to do it.,I'm going to do it.,determination,neutral,moderate
+00:04:46.799000,00:04:47.799000,I'm going to do it.,I'm going to do it.,determination,neutral,mild
+00:04:47.799000,00:04:48.799000,I'm going to do it.,I'm going to do it.,determination,neutral,mild
+00:04:48.799000,00:04:49.799000,I'm going to do it.,I'm going to do it.,determination,neutral,mild
+00:04:50,00:04:53,"If I beat Marge, then we're so good.","If I beat Marge, then we're so good.",confidence,happiness,moderate
+00:04:53,00:04:54,Yeah.,Yeah.,agreement,neutral,neutral
+00:04:58,00:05:00,"Well, all three of them are having a chat.","Well, all three of them are having a chat.",observation,neutral,neutral
+00:05:00,00:05:01,OK.,OK.,acceptance,neutral,neutral
+00:05:01,00:05:02,Yeah.,Yeah.,agreement,neutral,neutral
+00:05:02,00:05:03,"Because obviously, it's me or you.","Because obviously, it's me or you.",defensiveness,fear,moderate
+00:05:03,00:05:04,"Yeah, that's right.","Yeah, that's right.",agreement,neutral,neutral
+00:05:04,00:05:05,Yeah.,Yeah.,agreement,neutral,neutral
+00:05:06,00:05:10,"I took a shot last night at Ferris, and I missed.","I took a shot last night at Ferris, and I missed.",regret,sadness,moderate
+00:05:10,00:05:14,"And now, these OG rebels have a majority.","And now, these OG rebels have a majority.",triumph,happiness,moderate
+00:05:14,00:05:15,This is a sinking ship.,This is a sinking ship.,despair,sadness,moderate
+00:05:15,00:05:16,Yeah.,Yeah.,agreement,neutral,neutral
+00:05:16.200000,00:05:20.200000,My biggest threat right now is Kirby and Ferris.,My biggest threat right now is Kirby and Ferris.,apprehension,fear,moderate
+00:05:20.200000,00:05:23.200000,They've been mortal enemies at times.,They've been mortal enemies at times.,hostility,anger,moderate
+00:05:23.200000,00:05:28.200000,"But now, it's kind of like a brother-sister relationship.","But now, it's kind of like a brother-sister relationship.",acceptance,neutral,mild
+00:05:28.200000,00:05:31.200000,"Like, they're constantly poking each other,","Like, they're constantly poking each other,",annoyance,anger,mild
+00:05:31.200000,00:05:33.200000,making fun of each other.,making fun of each other.,playfulness,happiness,mild
+00:05:33.200000,00:05:34.200000,Go for a swim?,Go for a swim?,invitation,neutral,neutral
+00:05:34.200000,00:05:36.200000,Very calm today.,Very calm today.,calmness,neutral,mild
+00:05:36.200000,00:05:38.200000,"Go very, very far.","Go very, very far.",determination,neutral,moderate
+00:05:38.200000,00:05:39.200000,You're so mean.,You're so mean.,resentment,anger,moderate
+00:05:43.200000,00:05:45.200000,I want them to go next.,I want them to go next.,impatience,anger,mild
+00:05:45.399000,00:05:46.399000,They're very novel.,They're very novel.,interest,surprise,mild
+00:05:46.399000,00:05:47.399000,They stick around.,They stick around.,reliability,happiness,mild
+00:05:47.399000,00:05:49.399000,One of us should go home.,One of us should go home.,reluctance,sadness,mild
+00:05:49.399000,00:05:53.399000,"Well, I'm telling you right now, if Kirby doesn't win immunity,","Well, I'm telling you right now, if Kirby doesn't win immunity,",warning,fear,moderate
+00:05:53.399000,00:05:54.399000,then I'm voting her.,then I'm voting her.,determination,neutral,mild
+00:05:54.399000,00:05:55.399000,Mm-hmm.,Mm-hmm.,agreement,neutral,neutral
+00:05:55.399000,00:05:57.399000,She should be next.,She should be next.,expectation,neutral,neutral
+00:05:57.399000,00:05:59.399000,Everything's going to really depend,Everything's going to really depend,uncertainty,fear,mild
+00:05:59.399000,00:06:01.399000,on who wins the next immunity.,on who wins the next immunity.,anticipation,surprise,mild
+00:06:01.399000,00:06:04.399000,"If the rebels stay strong, then it's","If the rebels stay strong, then it's",anticipation,neutral,mild
+00:06:04.399000,00:06:05.399000,going to be a tight and gone.,going to be a tight and gone.,resignation,sadness,mild
+00:06:05.399000,00:06:07.399000,And that's either Mark or myself.,And that's either Mark or myself.,uncertainty,neutral,neutral
+00:06:07.399000,00:06:10.399000,But I'm not going to give up.,But I'm not going to give up.,determination,happiness,moderate
+00:06:10.399000,00:06:12.399000,I think that there's eyeball out there.,I think that there's eyeball out there.,unease,fear,mild
+00:06:12.399000,00:06:14.399000,"Yeah, I think so, too.","Yeah, I think so, too.",agreement,neutral,mild
+00:06:14.600000,00:06:15.600000,Should we go for a walk?,Should we go for a walk?,curiosity,neutral,neutral
+00:06:15.600000,00:06:16.600000,Yeah.,Yeah.,agreement,neutral,neutral
+00:06:16.600000,00:06:17.600000,"All right, there's a couple of places","All right, there's a couple of places",readiness,neutral,neutral
+00:06:17.600000,00:06:18.600000,I want to go and have a look at.,I want to go and have a look at.,curiosity,neutral,mild
+00:06:18.600000,00:06:19.600000,All right.,All right.,acceptance,neutral,neutral
+00:06:19.600000,00:06:20.600000,So I'm going to go and have a look.,So I'm going to go and have a look.,curiosity,neutral,mild
+00:06:20.600000,00:06:21.600000,All right.,All right.,acceptance,neutral,neutral
+00:06:34.600000,00:06:35.600000,Where's Caroline?,Where's Caroline?,concern,fear,mild
+00:06:39.600000,00:06:40.600000,I don't know.,I don't know.,uncertainty,neutral,neutral
+00:06:40.600000,00:06:41.600000,I haven't seen her.,I haven't seen her.,uncertainty,neutral,neutral
+00:06:41.600000,00:06:43.600000,She should probably go have a look as well.,She should probably go have a look as well.,suggestion,neutral,neutral
+00:06:43.799000,00:06:44.799000,Yeah.,Yeah.,agreement,neutral,neutral
+00:06:49.799000,00:06:52.799000,"To see that Mark and Caroline are looking for an idol,","To see that Mark and Caroline are looking for an idol,",curiosity,surprise,mild
+00:06:52.799000,00:06:55.799000,"honestly, it makes me extremely nervous.","honestly, it makes me extremely nervous.",nervousness,fear,intense
+00:06:55.799000,00:06:58.799000,"Because if they find one, this stuffs up my game plan.","Because if they find one, this stuffs up my game plan.",apprehension,fear,moderate
+00:07:01.799000,00:07:04.799000,I know Kirby can win the challenge tomorrow.,I know Kirby can win the challenge tomorrow.,confidence,happiness,moderate
+00:07:04.799000,00:07:07.799000,But Raymond's a lot more vulnerable.,But Raymond's a lot more vulnerable.,concern,fear,moderate
+00:07:07.799000,00:07:10.799000,And I need to protect him.,And I need to protect him.,determination,fear,moderate
+00:07:11,00:07:14,"And then I remember, light bulb moment.","And then I remember, light bulb moment.",realization,surprise,moderate
+00:07:14,00:07:19,I have the remains of my second idol that I found.,I have the remains of my second idol that I found.,nostalgia,sadness,mild
+00:07:22,00:07:26,The way I see it is an idol has so many different powers.,The way I see it is an idol has so many different powers.,admiration,happiness,mild
+00:07:26,00:07:30,My idol has saved me through more than a dozen,My idol has saved me through more than a dozen,gratitude,happiness,moderate
+00:07:30,00:07:31,tribal councils.,tribal councils.,neutrality,neutral,neutral
+00:07:31,00:07:35,"Because I was able to plant seeds,","Because I was able to plant seeds,",satisfaction,happiness,mild
+00:07:35,00:07:37,confuse the crap out of everyone.,confuse the crap out of everyone.,mischief,surprise,moderate
+00:07:37,00:07:39,And I'll do it again.,And I'll do it again.,defiance,anger,moderate
+00:07:39,00:07:40,"Right, right.","Right, right.",agreement,neutral,neutral
+00:07:40.200000,00:07:43.200000,You just make find the idol.,You just make find the idol.,determination,neutral,mild
+00:07:43.200000,00:07:44.200000,Pardon?,Pardon?,confusion,surprise,mild
+00:07:44.200000,00:07:47.200000,I'll fix it up and I'll print it somewhere,I'll fix it up and I'll print it somewhere,determination,neutral,mild
+00:07:47.200000,00:07:49.200000,where they're around.,where they're around.,uncertainty,neutral,neutral
+00:07:49.200000,00:07:51.200000,You literally go and find them.,You literally go and find them.,insistence,anger,moderate
+00:07:51.200000,00:07:52.200000,Yeah?,Yeah?,curiosity,surprise,mild
+00:07:52.200000,00:07:53.200000,"Yeah, right?","Yeah, right?",skepticism,disgust,mild
+00:07:53.200000,00:07:55.200000,"Yeah, I think it's a great idea.","Yeah, I think it's a great idea.",enthusiasm,happiness,mild
+00:07:56.200000,00:07:59.200000,"Caroline and Mark, for them to actually see","Caroline and Mark, for them to actually see",anticipation,happiness,mild
+00:07:59.200000,00:08:01.200000,"Raymond find this idol,","Raymond find this idol,",curiosity,neutral,neutral
+00:08:01.200000,00:08:05.200000,they will stop looking for an idol immediately.,they will stop looking for an idol immediately.,resignation,sadness,mild
+00:08:06.200000,00:08:08.200000,"How's everything in here, OK?","How's everything in here, OK?",concern,neutral,mild
+00:08:08.399000,00:08:10.399000,Keep it in here.,Keep it in here.,insistence,neutral,mild
+00:08:11.399000,00:08:15.399000,This plan definitely relies on Raymond's acting skills.,This plan definitely relies on Raymond's acting skills.,expectation,neutral,mild
+00:08:15.399000,00:08:18.399000,"If Raymond doesn't look believable,","If Raymond doesn't look believable,",doubt,fear,mild
+00:08:18.399000,00:08:21.399000,the grenade idol will blow up in my face.,the grenade idol will blow up in my face.,apprehension,fear,moderate
+00:08:22.399000,00:08:24.399000,And I'm picking a fire.,And I'm picking a fire.,determination,happiness,mild
+00:08:30.399000,00:08:34.400000,I've kind of looked through the rooty trees over here.,I've kind of looked through the rooty trees over here.,curiosity,neutral,mild
+00:08:38.400000,00:08:40.400000,"Come on, baby, come to Mama and Papa.","Come on, baby, come to Mama and Papa.",encouragement,happiness,mild
+00:08:46.400000,00:08:47.400000,About half an hour.,About half an hour.,neutrality,neutral,neutral
+00:08:47.476984,00:08:51.476984,"Nah, I've had no luck, I'll be honest, I hope this will.","Nah, I've had no luck, I'll be honest, I hope this will.",hope,happiness,mild
+00:09:10.876984,00:09:12.476984,"Uh-oh, uh-oh.","Uh-oh, uh-oh.",apprehension,fear,mild
+00:09:12.476984,00:09:13.476984,Cowboy.,Cowboy.,neutrality,neutral,neutral
+00:09:18.476984,00:09:19.476984,"Oh, God.","Oh, God.",dread,fear,moderate
+00:09:31.476984,00:09:32.476984,Is that what I actually need?,Is that what I actually need?,doubt,fear,mild
+00:09:37.476984,00:09:38.476984,Where did you find her?,Where did you find her?,curiosity,neutral,mild
+00:09:38.476984,00:09:39.476984,When?,When?,curiosity,neutral,neutral
+00:09:39.476984,00:09:40.476984,She's got you.,She's got you.,resignation,sadness,mild
+00:09:43.476984,00:09:45.476984,Raymond has found the hidden immunity idol,Raymond has found the hidden immunity idol,excitement,happiness,moderate
+00:09:45.476984,00:09:48.476984,in a fern that I've walked past about 50 million times.,in a fern that I've walked past about 50 million times.,familiarity,neutral,neutral
+00:09:49.476984,00:09:53.476984,"This is terrible, terrible news for my game.","This is terrible, terrible news for my game.",dismay,sadness,intense
+00:09:53.476984,00:09:58.476984,"Wow, well, buddy, congratulations on top four.","Wow, well, buddy, congratulations on top four.",admiration,happiness,mild
+00:09:58.476984,00:09:59.476984,Let me shake your hand.,Let me shake your hand.,cordiality,happiness,mild
+00:10:00.476984,00:10:01.476984,"Go, go.","Go, go.",encouragement,happiness,mild
+00:10:02.476984,00:10:04.476984,I am so devastated.,I am so devastated.,despair,sadness,intense
+00:10:04.476984,00:10:05.476984,I'm so bitter.,I'm so bitter.,resentment,anger,intense
+00:10:06.476984,00:10:10.476984,Raymond has one chance left to play this hidden immunity idol,Raymond has one chance left to play this hidden immunity idol,pressure,fear,moderate
+00:10:10.476984,00:10:12.476984,and he'll play it at the next Tribal Council.,and he'll play it at the next Tribal Council.,expectation,neutral,neutral
+00:10:12.476984,00:10:15.476984,"And I'm pretty sure that Ferris has an idol, too.","And I'm pretty sure that Ferris has an idol, too.",suspicion,surprise,mild
+00:10:16.476984,00:10:17.476984,He's biting on Duree.,He's biting on Duree.,concern,fear,moderate
+00:10:18.476984,00:10:19.476984,Now I want to see if it's real.,Now I want to see if it's real.,curiosity,surprise,mild
+00:10:19.476984,00:10:21.476984,"It's real, buddy, it's like a chocolate idol.","It's real, buddy, it's like a chocolate idol.",amazement,surprise,moderate
+00:10:23.476984,00:10:26.476984,"It narrows the range of targets to only three people,","It narrows the range of targets to only three people,",focus,neutral,neutral
+00:10:26.476984,00:10:29.476984,"Kirby, Caroline and myself,","Kirby, Caroline and myself,",anticipation,neutral,neutral
+00:10:29.476984,00:10:32.476984,and I'm feeling the pressure that it could be me,and I'm feeling the pressure that it could be me,anxiety,fear,moderate
+00:10:32.476984,00:10:34.476984,going to the jury tomorrow night,going to the jury tomorrow night,anticipation,fear,moderate
+00:10:34.476984,00:10:36.476984,if I don't win that immunity necklace.,if I don't win that immunity necklace.,anxiety,fear,moderate
+00:10:38.476984,00:10:40.476984,"Whatever we do, we cannot win.","Whatever we do, we cannot win.",hopelessness,sadness,moderate
+00:10:40.476984,00:10:41.476984,100%.,100%.,certainty,neutral,neutral
+00:10:42.476984,00:10:44.476984,We just need to make sure that he falls out first.,We just need to make sure that he falls out first.,calculation,neutral,mild
+00:10:45.476984,00:10:46.476984,Perfect.,Perfect.,satisfaction,happiness,mild
+00:10:46.476984,00:10:47.476984,"Whatever happens, whatever comes.","Whatever happens, whatever comes.",acceptance,neutral,neutral
+00:10:47.476984,00:10:50.476984,And then Marks the play first.,And then Marks the play first.,anticipation,neutral,neutral
+00:10:50.476984,00:10:51.476984,Yeah.,Yeah.,agreement,neutral,neutral
+00:10:51.476984,00:10:53.476984,And then we kick off Caroline after.,And then we kick off Caroline after.,anticipation,neutral,mild
+00:10:53.476984,00:10:54.476984,Yep.,Yep.,agreement,neutral,neutral
+00:10:54.476984,00:10:55.476984,Sticking to the plan.,Sticking to the plan.,determination,neutral,mild
+00:10:55.476984,00:10:56.476984,I'm sticking to the plan.,I'm sticking to the plan.,determination,neutral,mild
+00:10:56.476984,00:10:57.476984,"Yeah, same.","Yeah, same.",agreement,neutral,neutral
+00:10:59.476984,00:11:01.476984,"Even though we're sitting in a majority,","Even though we're sitting in a majority,",uncertainty,fear,mild
+00:11:01.476984,00:11:03.476984,I'm in a vulnerable position.,I'm in a vulnerable position.,vulnerability,fear,moderate
+00:11:03.476984,00:11:07.476984,We've now got Raymond and Ferris with two idols in play.,We've now got Raymond and Ferris with two idols in play.,anticipation,surprise,mild
+00:11:08.476984,00:11:10.476984,So there's no question about it.,So there's no question about it.,certainty,neutral,neutral
+00:11:10.476984,00:11:12.476984,I have to win today.,I have to win today.,determination,happiness,moderate
+00:11:13.476984,00:11:15.476984,And no one's going to take that necklace from me.,And no one's going to take that necklace from me.,defiance,anger,moderate
+00:11:37.476984,00:11:40.476984,♪,♪,neutrality,neutral,neutral
+00:11:55.476984,00:11:56.476984,Come on in.,Come on in.,welcoming,happiness,mild
+00:11:58.476984,00:12:00.476984,Looks fun.,Looks fun.,interest,happiness,mild
+00:12:02.476984,00:12:03.476984,Scary.,Scary.,dread,fear,moderate
+00:12:07.476984,00:12:10.476984,♪,♪,neutrality,neutral,neutral
+00:12:11.476984,00:12:12.476984,It's a Survivor Classic.,It's a Survivor Classic.,appreciation,happiness,mild
+00:12:15.476984,00:12:20.476984,"Raymond, Kirby is the only person here who's worn that necklace.","Raymond, Kirby is the only person here who's worn that necklace.",suspicion,surprise,moderate
+00:12:20.476984,00:12:21.476984,Yeah.,Yeah.,agreement,neutral,neutral
+00:12:21.476984,00:12:24.476984,What's it going to take to stop her from wearing it again today?,What's it going to take to stop her from wearing it again today?,frustration,anger,moderate
+00:12:24.476984,00:12:28.476984,"I mean, Kirby is a very, very all-round talented person.","I mean, Kirby is a very, very all-round talented person.",admiration,happiness,mild
+00:12:28.476984,00:12:30.476984,Let's just see what happens.,Let's just see what happens.,curiosity,surprise,mild
+00:12:31.476984,00:12:33.476984,"So, Mark, you've come close.","So, Mark, you've come close.",acknowledgment,neutral,neutral
+00:12:33.476984,00:12:35.476984,Is today the day for you?,Is today the day for you?,curiosity,neutral,mild
+00:12:36.476984,00:12:39.476984,"Jonathan, close but no cigar, that's the saying.","Jonathan, close but no cigar, that's the saying.",disappointment,sadness,mild
+00:12:39.476984,00:12:43.476984,And today I want to be puffing on a big cigar after the challenge.,And today I want to be puffing on a big cigar after the challenge.,anticipation,happiness,mild
+00:12:47.476984,00:12:50.476984,"All right, Kirby, am I going to have to take that back for you","All right, Kirby, am I going to have to take that back for you",annoyance,anger,mild
+00:12:50.476984,00:12:52.476984,or are you just going to loan it to me today?,or are you just going to loan it to me today?,uncertainty,neutral,mild
+00:12:52.476984,00:12:54.476984,I'm just lending it. It's a boomerang for me.,I'm just lending it. It's a boomerang for me.,detachment,neutral,neutral
+00:12:54.476984,00:12:56.476984,"So, I'll have it back.","So, I'll have it back.",expectation,neutral,mild
+00:12:56.476984,00:12:57.476984,Love that.,Love that.,appreciation,happiness,mild
+00:13:00.476984,00:13:02.476984,"All right, shall we get to today's immunity challenge?","All right, shall we get to today's immunity challenge?",anticipation,surprise,mild
+00:13:02.476984,00:13:03.476984,Yeah.,Yeah.,agreement,neutral,neutral
+00:13:03.476984,00:13:04.476984,First things first.,First things first.,determination,neutral,neutral
+00:13:04.476984,00:13:05.476984,Thank you.,Thank you.,gratitude,happiness,mild
+00:13:07.476984,00:13:10.476984,"Once again, immunity is back up for grabs.","Once again, immunity is back up for grabs.",anticipation,surprise,mild
+00:13:11.476984,00:13:14.476984,"For today's challenge, on my go,","For today's challenge, on my go,",anticipation,surprise,mild
+00:13:14.476984,00:13:17.476984,"you're going to drop a ball into the top of a track,","you're going to drop a ball into the top of a track,",anticipation,surprise,mild
+00:13:17.476984,00:13:20.476984,"run back down to catch it, and then feed it back in again.","run back down to catch it, and then feed it back in again.",determination,neutral,mild
+00:13:20.476984,00:13:25.476984,"At regular intervals, you'll add another ball, making it more difficult.","At regular intervals, you'll add another ball, making it more difficult.",apprehension,fear,mild
+00:13:25.476984,00:13:29.476984,"If at any point you drop a ball, you're out of the challenge.","If at any point you drop a ball, you're out of the challenge.",warning,fear,mild
+00:13:29.476984,00:13:33.476984,"Last person left standing wins immunity and is safe from the vote,","Last person left standing wins immunity and is safe from the vote,",anticipation,neutral,mild
+00:13:33.476984,00:13:36.476984,but loses tribal council where somebody's going to be killed.,but loses tribal council where somebody's going to be killed.,dread,fear,moderate
+00:13:36.476984,00:13:38.476984,The 20th person voted out.,The 20th person voted out.,finality,neutral,neutral
+00:13:39.476984,00:13:42.476984,"All right, let's draw for spots. Let's get this thing rolling.","All right, let's draw for spots. Let's get this thing rolling.",readiness,happiness,mild
+00:13:42.476984,00:13:43.476984,Yes.,Yes.,agreement,neutral,neutral
+00:13:43.476984,00:13:44.476984,Let's do it.,Let's do it.,readiness,happiness,mild
+00:13:45.476984,00:13:46.476984,It's a classic.,It's a classic.,appreciation,happiness,mild
+00:13:46.476984,00:13:47.476984,So cool.,So cool.,admiration,happiness,mild
+00:13:47.476984,00:13:48.476984,So cool.,So cool.,admiration,happiness,mild
+00:13:51.476984,00:13:55.476984,"All right, here we go. Everyone grab their first ball.","All right, here we go. Everyone grab their first ball.",readiness,neutral,mild
+00:13:56.476984,00:13:57.476984,Head to the top.,Head to the top.,determination,neutral,neutral
+00:13:58.476984,00:13:59.476984,Everyone...,Everyone...,anticipation,surprise,mild
+00:14:01.476984,00:14:02.476984,drop it in.,drop it in.,impatience,anger,mild
+00:14:03.476984,00:14:04.476984,Let's go.,Let's go.,readiness,happiness,mild
+00:14:16.476984,00:14:18.476984,This is the easy part.,This is the easy part.,confidence,happiness,mild
+00:14:19.476984,00:14:20.476984,Warm up.,Warm up.,encouragement,neutral,neutral
+00:14:20.476984,00:14:26.476984,"16, 17, 18, 19, 20.","16, 17, 18, 19, 20.",neutrality,neutral,neutral
+00:14:28.476984,00:14:32.476984,This is where you have time to figure out just how long it takes,This is where you have time to figure out just how long it takes,contemplation,neutral,neutral
+00:14:32.476984,00:14:35.476984,for that ball to make its way down the track.,for that ball to make its way down the track.,anticipation,neutral,mild
+00:14:36.476984,00:14:38.476984,Get used to the ladder.,Get used to the ladder.,instruction,neutral,neutral
+00:14:41.476984,00:14:44.476984,This challenge is all about focus.,This challenge is all about focus.,determination,neutral,neutral
+00:14:47.476984,00:14:48.476984,Concentration.,Concentration.,focus,neutral,neutral
+00:14:49.476984,00:14:54.476984,"One mistake, you drop a ball. That is it. No shot at immunity.","One mistake, you drop a ball. That is it. No shot at immunity.",pressure,fear,moderate
+00:14:58.476984,00:15:01.476984,"All right, in a minute,","All right, in a minute,",patience,neutral,mild
+00:15:01.476984,00:15:04.476984,I'm going to get you to add another ball.,I'm going to get you to add another ball.,expectation,neutral,neutral
+00:15:04.476984,00:15:07.476984,You'll have a 15-second window to do so.,You'll have a 15-second window to do so.,anticipation,neutral,neutral
+00:15:08.476984,00:15:11.476984,Take this time to think about the spacing.,Take this time to think about the spacing.,reflection,neutral,mild
+00:15:11.476984,00:15:14.476984,"25, 26, 27.","25, 26, 27.",neutrality,neutral,neutral
+00:15:15.476984,00:15:19.476984,You want to make sure you have enough time between the balls,You want to make sure you have enough time between the balls,caution,fear,mild
+00:15:19.476984,00:15:22.476984,so you can get back down and catch it.,so you can get back down and catch it.,encouragement,happiness,mild
+00:15:22.476984,00:15:23.476984,Divide it by four.,Divide it by four.,neutrality,neutral,neutral
+00:15:23.476984,00:15:24.476984,Divide it by four.,Divide it by four.,neutrality,neutral,neutral
+00:15:26.476984,00:15:27.476984,One second.,One second.,expectation,neutral,neutral
+00:15:32.476984,00:15:33.476984,All right.,All right.,acceptance,neutral,neutral
+00:15:34.476984,00:15:38.476984,Now you have 15 seconds to drop in another ball. Don't panic.,Now you have 15 seconds to drop in another ball. Don't panic.,reassurance,fear,mild
+00:15:47.476984,00:15:48.476984,Too soon.,Too soon.,regret,sadness,mild
+00:15:49.476984,00:15:50.476984,"Too soon, too soon.","Too soon, too soon.",regret,sadness,moderate
+00:15:51.476984,00:15:52.476984,Five.,Five.,focus,neutral,neutral
+00:15:54.476984,00:15:55.476984,Four.,Four.,focus,neutral,neutral
+00:15:57.476984,00:15:58.476984,Three.,Three.,focus,neutral,neutral
+00:16:00.476984,00:16:01.476984,Two.,Two.,focus,neutral,neutral
+00:16:02.476984,00:16:03.476984,One.,One.,focus,neutral,neutral
+00:16:05.476984,00:16:07.476984,Kirby in trouble right out of the gate.,Kirby in trouble right out of the gate.,concern,fear,mild
+00:16:10.476984,00:16:11.476984,"Oh, nice save.","Oh, nice save.",relief,happiness,mild
+00:16:12.476984,00:16:14.476984,Now it's getting a little more difficult.,Now it's getting a little more difficult.,challenge,fear,mild
+00:16:14.476984,00:16:17.476984,You really have to pay attention.,You really have to pay attention.,alertness,fear,mild
+00:16:18.476984,00:16:20.476984,It's all about the timing.,It's all about the timing.,focus,neutral,neutral
+00:16:31.476984,00:16:32.476984,One.,One.,focus,neutral,neutral
+00:16:32.476984,00:16:33.476984,Two.,Two.,focus,neutral,neutral
+00:16:33.476984,00:16:34.476984,Three.,Three.,focus,neutral,neutral
+00:16:34.476984,00:16:35.476984,Four.,Four.,focus,neutral,neutral
+00:16:35.476984,00:16:36.476984,Five.,Five.,focus,neutral,neutral
+00:16:36.476984,00:16:37.476984,Six.,Six.,focus,neutral,neutral
+00:16:37.476984,00:16:38.476984,Seven.,Seven.,neutrality,neutral,neutral
+00:16:38.476984,00:16:39.476984,Eight.,Eight.,neutrality,neutral,neutral
+00:16:39.476984,00:16:40.476984,Nine.,Nine.,neutrality,neutral,neutral
+00:16:40.476984,00:16:41.476984,Ten.,Ten.,neutrality,neutral,neutral
+00:16:41.476984,00:16:42.476984,Eleven.,Eleven.,neutrality,neutral,neutral
+00:16:42.476984,00:16:43.476984,Twelve.,Twelve.,neutrality,neutral,neutral
+00:16:43.476984,00:16:44.476984,Thirteen.,Thirteen.,neutrality,neutral,neutral
+00:16:44.476984,00:16:45.476984,Fourteen.,Fourteen.,neutrality,neutral,neutral
+00:16:45.476984,00:16:47.476984,"There it is, counting to himself.","There it is, counting to himself.",contemplation,neutral,mild
+00:16:49.476984,00:16:52.476984,Trying to make the timing as accurate as possible.,Trying to make the timing as accurate as possible.,concentration,neutral,mild
+00:16:52.476984,00:16:53.476984,Six.,Six.,neutrality,neutral,neutral
+00:16:53.476984,00:16:54.476984,Seven.,Seven.,neutrality,neutral,neutral
+00:16:54.476984,00:16:55.476984,Eight.,Eight.,neutrality,neutral,neutral
+00:16:55.476984,00:16:56.476984,Nine.,Nine.,neutrality,neutral,neutral
+00:16:56.476984,00:16:57.476984,Ten.,Ten.,neutrality,neutral,neutral
+00:16:57.476984,00:16:58.476984,Eleven.,Eleven.,neutrality,neutral,neutral
+00:16:59.476984,00:17:02.476984,Everyone's settling into a nice rhythm.,Everyone's settling into a nice rhythm.,contentment,happiness,mild
+00:17:05.476984,00:17:06.476984,All right.,All right.,acceptance,neutral,neutral
+00:17:06.476984,00:17:08.476984,We're going to add another ball.,We're going to add another ball.,anticipation,happiness,mild
+00:17:08.476984,00:17:10.476984,A live transition.,A live transition.,anticipation,surprise,mild
+00:17:10.476984,00:17:13.476984,"If you drop, you are out.","If you drop, you are out.",warning,fear,mild
+00:17:16.476984,00:17:18.476984,You have 15 seconds.,You have 15 seconds.,pressure,fear,moderate
+00:17:18.476984,00:17:19.476984,Three.,Three.,neutrality,neutral,neutral
+00:17:19.476984,00:17:20.476984,Four.,Four.,neutrality,neutral,neutral
+00:17:20.476984,00:17:21.476984,Five.,Five.,neutrality,neutral,neutral
+00:17:21.476984,00:17:22.476984,Six.,Six.,neutrality,neutral,neutral
+00:17:22.476984,00:17:23.476984,Seven.,Seven.,neutrality,neutral,neutral
+00:17:23.476984,00:17:24.476984,Eight.,Eight.,neutrality,neutral,neutral
+00:17:24.476984,00:17:25.476984,Nine.,Nine.,neutrality,neutral,neutral
+00:17:26.476984,00:17:27.476984,Five.,Five.,neutrality,neutral,neutral
+00:17:28.476984,00:17:29.476984,Four.,Four.,neutrality,neutral,neutral
+00:17:29.476984,00:17:30.476984,Three.,Three.,neutrality,neutral,neutral
+00:17:31.476984,00:17:32.476984,Two.,Two.,neutrality,neutral,neutral
+00:17:32.476984,00:17:33.476984,One.,One.,neutrality,neutral,neutral
+00:17:34.953991,00:17:36.953991,I... I f***ed it.,I... I f***ed it.,regret,sadness,intense
+00:17:49.953991,00:17:52.953991,Caroline drops. She's out.,Caroline drops. She's out.,disappointment,sadness,moderate
+00:17:59.953991,00:18:03.953991,Kirby gets to it just barely.,Kirby gets to it just barely.,relief,happiness,mild
+00:18:04.953991,00:18:07.953991,"One, two, three, four, five.","One, two, three, four, five.",neutrality,neutral,neutral
+00:18:13.953991,00:18:15.953991,"Mark, nice save.","Mark, nice save.",appreciation,happiness,mild
+00:18:15.953991,00:18:19.953991,"One, two, three, four, five.","One, two, three, four, five.",neutrality,neutral,neutral
+00:18:19.953991,00:18:22.953991,Ferris continues to count.,Ferris continues to count.,focus,neutral,neutral
+00:18:22.953991,00:18:24.953991,"Nine, ten.","Nine, ten.",anticipation,surprise,mild
+00:18:24.953991,00:18:26.953991,Taking no risks.,Taking no risks.,caution,fear,mild
+00:18:26.953991,00:18:30.953991,"One, two, three, four.","One, two, three, four.",neutrality,neutral,neutral
+00:18:30.953991,00:18:35.953991,"You are constantly in motion, running up and down.","You are constantly in motion, running up and down.",restlessness,neutral,moderate
+00:18:35.953991,00:18:37.953991,44 days out here.,44 days out here.,resignation,sadness,moderate
+00:18:37.953991,00:18:40.953991,That is not going to be easy.,That is not going to be easy.,apprehension,fear,mild
+00:18:40.953991,00:18:44.953991,You're going to have to dig on this one.,You're going to have to dig on this one.,challenge,neutral,mild
+00:18:44.953991,00:18:46.953991,All right.,All right.,acceptance,neutral,neutral
+00:18:46.953991,00:18:50.953991,We're going to add the fourth ball.,We're going to add the fourth ball.,anticipation,surprise,mild
+00:18:50.953991,00:18:55.953991,This is where timing will become super critical.,This is where timing will become super critical.,anticipation,fear,moderate
+00:18:55.953991,00:18:59.953991,So make sure that you adjust before you add that ball.,So make sure that you adjust before you add that ball.,caution,fear,mild
+00:19:04.953991,00:19:07.953991,"One, two, three.","One, two, three.",neutrality,neutral,neutral
+00:19:07.953991,00:19:09.953991,"All right, here we go.","All right, here we go.",readiness,neutral,neutral
+00:19:09.953991,00:19:13.953991,You have 15 seconds to add that fourth ball.,You have 15 seconds to add that fourth ball.,pressure,fear,moderate
+00:19:20.953991,00:19:22.953991,Five.,Five.,neutrality,neutral,neutral
+00:19:22.953991,00:19:24.953991,Four.,Four.,neutrality,neutral,neutral
+00:19:25.953991,00:19:27.953991,Three.,Three.,neutrality,neutral,neutral
+00:19:28.953991,00:19:30.953991,Two.,Two.,neutrality,neutral,neutral
+00:19:31.953991,00:19:33.953991,One.,One.,neutrality,neutral,neutral
+00:19:33.953991,00:19:35.953991,F***!,F***!,frustration,anger,intense
+00:19:52.953991,00:19:54.953991,F***!,F***!,frustration,anger,intense
+00:19:58.953991,00:20:00.953991,Kirby is in trouble.,Kirby is in trouble.,concern,fear,moderate
+00:20:05.953991,00:20:07.953991,F***!,F***!,frustration,anger,intense
+00:20:07.953991,00:20:10.953991,She is out. No shot at immunity.,She is out. No shot at immunity.,resignation,sadness,moderate
+00:20:15.953991,00:20:21.953991,"It's now Mark, Ferris and Raymond","It's now Mark, Ferris and Raymond",expectation,neutral,neutral
+00:20:21.953991,00:20:23.953991,fighting for that necklace.,fighting for that necklace.,determination,anger,moderate
+00:20:23.953991,00:20:25.953991,Neither of them have had it before.,Neither of them have had it before.,uncertainty,neutral,neutral
+00:20:25.953991,00:20:28.953991,They would love to walk out of here with it.,They would love to walk out of here with it.,desire,happiness,moderate
+00:20:30.953991,00:20:33.953991,Now the pace has really picked up.,Now the pace has really picked up.,anticipation,surprise,mild
+00:20:33.953991,00:20:35.953991,"Two, three.","Two, three.",neutrality,neutral,neutral
+00:20:35.953991,00:20:38.953991,You do not get a breather now.,You do not get a breather now.,pressure,fear,moderate
+00:20:43.953991,00:20:46.953991,Nice save from Ferris.,Nice save from Ferris.,appreciation,happiness,mild
+00:20:47.953991,00:20:49.953991,F***!,F***!,frustration,anger,intense
+00:20:49.953991,00:20:51.953991,Come on.,Come on.,impatience,anger,mild
+00:20:51.953991,00:20:54.953991,Raymond drops. He's out.,Raymond drops. He's out.,disappointment,sadness,moderate
+00:20:55.953991,00:20:59.953991,Now we have a showdown between Mark and Ferris.,Now we have a showdown between Mark and Ferris.,anticipation,surprise,moderate
+00:21:05.953991,00:21:10.953991,Both boys working hard up and down that ladder.,Both boys working hard up and down that ladder.,admiration,happiness,mild
+00:21:17.953991,00:21:22.953991,"It gets exhausting, all that back and forth.","It gets exhausting, all that back and forth.",fatigue,sadness,moderate
+00:21:23.953991,00:21:27.953991,"One mistake, that's all it takes.","One mistake, that's all it takes.",apprehension,fear,moderate
+00:21:41.953991,00:21:44.953991,Ferris getting gassed.,Ferris getting gassed.,concern,fear,moderate
+00:21:46.953991,00:21:48.953991,F***!,F***!,frustration,anger,intense
+00:21:54.953991,00:21:56.953991,F***!,F***!,frustration,anger,intense
+00:22:00.953991,00:22:03.953991,"And he drops, and that is it.","And he drops, and that is it.",finality,neutral,neutral
+00:22:03.953991,00:22:07.953991,Mark wins individual immunity.,Mark wins individual immunity.,triumph,happiness,moderate
+00:22:12.953991,00:22:14.953991,F***!,F***!,frustration,anger,intense
+00:22:16.953991,00:22:18.953991,F***!,F***!,frustration,anger,intense
+00:22:18.953991,00:22:20.953991,F***!,F***!,frustration,anger,intense
+00:22:20.953991,00:22:22.953991,F***!,F***!,frustration,anger,intense
+00:22:22.953991,00:22:24.953991,F***!,F***!,frustration,anger,intense
+00:22:45.953991,00:22:48.953991,"Mark, come on over.","Mark, come on over.",invitation,neutral,neutral
+00:22:48.953991,00:22:50.953991,"Let's go, John.","Let's go, John.",encouragement,happiness,mild
+00:22:53.953991,00:22:56.953991,First individual immunity win.,First individual immunity win.,pride,happiness,moderate
+00:22:56.953991,00:22:58.953991,You finally got the cigar.,You finally got the cigar.,satisfaction,happiness,mild
+00:22:58.953991,00:23:00.953991,How does that feel?,How does that feel?,curiosity,neutral,neutral
+00:23:00.953991,00:23:01.953991,It feels amazing.,It feels amazing.,elation,happiness,intense
+00:23:01.953991,00:23:03.953991,These are some really good competitors.,These are some really good competitors.,admiration,happiness,mild
+00:23:03.953991,00:23:05.953991,"That was a really tough challenge,","That was a really tough challenge,",struggle,sadness,moderate
+00:23:05.953991,00:23:07.953991,"but I was really determined today,","but I was really determined today,",determination,happiness,moderate
+00:23:07.953991,00:23:09.953991,"and I knew if it came down to focus, I'd get it.","and I knew if it came down to focus, I'd get it.",confidence,happiness,moderate
+00:23:09.953991,00:23:10.953991,So I'm really happy.,So I'm really happy.,contentment,happiness,intense
+00:23:10.953991,00:23:11.953991,"Well, you did.","Well, you did.",resentment,anger,mild
+00:23:11.953991,00:23:15.953991,Guaranteed a one in four shot at winning this game.,Guaranteed a one in four shot at winning this game.,hope,happiness,mild
+00:23:15.953991,00:23:16.953991,"As for the rest of you,","As for the rest of you,",anticipation,neutral,neutral
+00:23:16.953991,00:23:17.953991,"Tribal Council tonight,","Tribal Council tonight,",anticipation,surprise,mild
+00:23:17.953991,00:23:20.953991,"where somebody's going to become the seventh member of our jury,","where somebody's going to become the seventh member of our jury,",anticipation,surprise,mild
+00:23:20.953991,00:23:21.953991,won't be you.,won't be you.,rejection,sadness,mild
+00:23:21.953991,00:23:22.953991,Well done.,Well done.,appreciation,happiness,mild
+00:23:22.953991,00:23:23.953991,Head back to camp.,Head back to camp.,determination,neutral,neutral
+00:23:23.953991,00:23:25.953991,I'll see you tonight.,I'll see you tonight.,expectation,happiness,mild
+00:23:25.953991,00:23:26.953991,Thank you again.,Thank you again.,gratitude,happiness,mild
+00:23:26.953991,00:23:27.953991,"Lead us out, bro.","Lead us out, bro.",encouragement,happiness,mild
+00:23:27.953991,00:23:28.953991,"Yeah, lead us out.","Yeah, lead us out.",expectation,neutral,neutral
+00:23:28.953991,00:23:29.953991,Thanks.,Thanks.,gratitude,happiness,mild
+00:23:40.953991,00:23:44.953991,"Mark, having that necklace hurts my heart.","Mark, having that necklace hurts my heart.",heartache,sadness,moderate
+00:23:44.953991,00:23:46.953991,I hate not being in control.,I hate not being in control.,frustration,anger,moderate
+00:23:46.953991,00:23:51.953991,And I know that I am 100% in trouble tonight.,And I know that I am 100% in trouble tonight.,apprehension,fear,moderate
+00:24:12.953991,00:24:13.953991,18.,18.,neutrality,neutral,neutral
+00:24:13.953991,00:24:14.953991,Solid effort.,Solid effort.,appreciation,happiness,mild
+00:24:14.953991,00:24:15.953991,"Yeah, thank you.","Yeah, thank you.",gratitude,happiness,mild
+00:24:15.953991,00:24:16.953991,"I mean, I couldn't get it.","I mean, I couldn't get it.",frustration,sadness,mild
+00:24:16.953991,00:24:17.953991,I got it.,I got it.,understanding,neutral,neutral
+00:24:17.953991,00:24:19.953991,"Once you get that first one, it's like a screw.","Once you get that first one, it's like a screw.",anticipation,happiness,mild
+00:24:19.953991,00:24:20.953991,I know.,I know.,certainty,neutral,neutral
+00:24:20.953991,00:24:21.953991,Thank you.,Thank you.,gratitude,happiness,mild
+00:24:21.953991,00:24:23.953991,Everyone made a great effort.,Everyone made a great effort.,appreciation,happiness,mild
+00:24:25.953991,00:24:28.953991,"Honestly, I feel extremely defeated.","Honestly, I feel extremely defeated.",defeat,sadness,intense
+00:24:28.953991,00:24:33.953991,"I'm always so close to winning, but not close enough.","I'm always so close to winning, but not close enough.",frustration,sadness,moderate
+00:24:33.953991,00:24:36.953991,And the fact that Mark has won,And the fact that Mark has won,acknowledgment,neutral,neutral
+00:24:36.953991,00:24:41.953991,"has really put a halt in my plans moving forward,","has really put a halt in my plans moving forward,",frustration,sadness,moderate
+00:24:41.953991,00:24:44.953991,because he was supposed to be the one going home.,because he was supposed to be the one going home.,resentment,anger,moderate
+00:24:44.953991,00:24:45.953991,"Well, I'm starving.","Well, I'm starving.",craving,happiness,moderate
+00:24:45.953991,00:24:46.953991,I'm starving.,I'm starving.,craving,sadness,moderate
+00:24:46.953991,00:24:47.953991,I need food.,I need food.,craving,neutral,mild
+00:24:49.953991,00:24:52.953991,Kirby's more likely to take me to the final two,Kirby's more likely to take me to the final two,hope,happiness,mild
+00:24:52.953991,00:24:54.953991,compared to Caroline.,compared to Caroline.,comparison,neutral,neutral
+00:24:54.953991,00:24:56.953991,So the ideal scenario for me tonight,So the ideal scenario for me tonight,anticipation,happiness,mild
+00:24:56.953991,00:24:59.953991,is we send Caroline home.,is we send Caroline home.,uncertainty,neutral,neutral
+00:25:03.953991,00:25:06.953991,I have good model.,I have good model.,pride,happiness,mild
+00:25:06.953991,00:25:07.953991,"Yeah, I know.","Yeah, I know.",resignation,neutral,mild
+00:25:07.953991,00:25:08.953991,So it's right.,So it's right.,certainty,neutral,neutral
+00:25:08.953991,00:25:10.953991,So it's pretty much between them two.,So it's pretty much between them two.,resignation,neutral,mild
+00:25:10.953991,00:25:11.953991,Yeah.,Yeah.,agreement,neutral,neutral
+00:25:11.953991,00:25:12.953991,Who do you want to call?,Who do you want to call?,curiosity,neutral,mild
+00:25:12.953991,00:25:15.953991,I want to know who you will call.,I want to know who you will call.,inquisitiveness,neutral,mild
+00:25:15.953991,00:25:19.953991,Think about what the jury will say.,Think about what the jury will say.,concern,fear,moderate
+00:25:19.953991,00:25:20.953991,Yeah.,Yeah.,agreement,neutral,neutral
+00:25:20.953991,00:25:24.953991,"You take Kirby through this boat,","You take Kirby through this boat,",visualization,neutral,neutral
+00:25:24.953991,00:25:27.953991,and she gets to the end.,and she gets to the end.,anticipation,neutral,mild
+00:25:27.953991,00:25:29.953991,You look like a mad person.,You look like a mad person.,judgment,disgust,moderate
+00:25:39.953991,00:25:41.953991,I'll be honest.,I'll be honest.,candor,neutral,neutral
+00:25:41.953991,00:25:43.953991,I actually don't know whether or not,I actually don't know whether or not,uncertainty,fear,mild
+00:25:43.953991,00:25:46.953991,I'd be able to take Kirby out in the end.,I'd be able to take Kirby out in the end.,doubt,fear,moderate
+00:25:46.953991,00:25:49.953991,"I believe I've done amazing moves,","I believe I've done amazing moves,",pride,happiness,mild
+00:25:49.953991,00:25:52.953991,but Kirby has done more visible moves.,but Kirby has done more visible moves.,admiration,happiness,mild
+00:25:52.953991,00:25:56.953991,It's just a matter of if the jury believes what I have to say.,It's just a matter of if the jury believes what I have to say.,uncertainty,fear,moderate
+00:26:03.953991,00:26:04.953991,"Yeah, I know.","Yeah, I know.",resignation,neutral,mild
+00:26:04.953991,00:26:06.953991,Kirby has to go tonight.,Kirby has to go tonight.,determination,anger,moderate
+00:26:06.953991,00:26:09.953991,"She's had full control over this game the entire time,","She's had full control over this game the entire time,",confidence,happiness,moderate
+00:26:09.953991,00:26:12.953991,and now she thinks that she has full control over you.,and now she thinks that she has full control over you.,resentment,anger,moderate
+00:26:15.953991,00:26:19.953991,"Ray, that means I have to win tomorrow's challenge.","Ray, that means I have to win tomorrow's challenge.",determination,fear,moderate
+00:26:19.953991,00:26:22.953991,It's a hard one because I still need to get out of here.,It's a hard one because I still need to get out of here.,frustration,sadness,moderate
+00:26:22.430998,00:26:26.750998,get to the end and Kirby is such a challenge beast.,get to the end and Kirby is such a challenge beast.,admiration,happiness,moderate
+00:26:26.750998,00:26:30.510998,She can most likely win the next challenge,She can most likely win the next challenge,confidence,happiness,mild
+00:26:30.510998,00:26:34.230998,and she promised to take me to the final two.,and she promised to take me to the final two.,hope,happiness,mild
+00:26:34.230998,00:26:37.790998,That's pretty much a golden ticket for me to the end.,That's pretty much a golden ticket for me to the end.,optimism,happiness,moderate
+00:26:46.510998,00:26:47.350998,You okay?,You okay?,concern,fear,mild
+00:26:47.350998,00:26:48.229998,Am I okay?,Am I okay?,uncertainty,fear,mild
+00:26:48.229998,00:26:49.069998,Yeah.,Yeah.,agreement,neutral,neutral
+00:26:50.630998,00:26:51.870998,It's either you or me.,It's either you or me.,confrontation,anger,moderate
+00:26:51.950998,00:26:54.030998,Because Paris has got to be an idol.,Because Paris has got to be an idol.,admiration,happiness,mild
+00:26:56.830998,00:26:57.869998,I haven't got an idol.,I haven't got an idol.,indifference,neutral,neutral
+00:26:59.630998,00:27:01.430998,This is not how I wanted this to go.,This is not how I wanted this to go.,disappointment,sadness,moderate
+00:27:03.069998,00:27:03.910998,You know that.,You know that.,assertion,neutral,neutral
+00:27:03.910998,00:27:05.069998,Yeah.,Yeah.,agreement,neutral,neutral
+00:27:05.069998,00:27:05.910998,Me either.,Me either.,agreement,neutral,neutral
+00:27:08.069998,00:27:11.310998,I know that my name's gonna be put down tonight.,I know that my name's gonna be put down tonight.,apprehension,fear,moderate
+00:27:11.310998,00:27:14.349998,I'm now kind of questioning who's voting for me?,I'm now kind of questioning who's voting for me?,doubt,fear,moderate
+00:27:14.349998,00:27:15.349998,How many people?,How many people?,curiosity,neutral,neutral
+00:27:22.869998,00:27:24.670998,I'm just going to make an assumption.,I'm just going to make an assumption.,uncertainty,neutral,mild
+00:27:27.470998,00:27:28.309998,Really?,Really?,skepticism,surprise,mild
+00:27:31.309998,00:27:32.910998,"No, I'm good to talk.","No, I'm good to talk.",readiness,neutral,neutral
+00:27:35.910998,00:27:38.029998,"Yeah, I think you know where I'm going to vote tonight.","Yeah, I think you know where I'm going to vote tonight.",certainty,neutral,mild
+00:27:38.029998,00:27:38.870998,Yeah.,Yeah.,agreement,neutral,neutral
+00:27:39.669998,00:27:42.470998,But you never know what's going to happen.,But you never know what's going to happen.,uncertainty,fear,mild
+00:27:42.470998,00:27:44.550998,You still don't know where this vote's going to land.,You still don't know where this vote's going to land.,uncertainty,fear,moderate
+00:27:44.550998,00:27:45.550998,"No, it's not over.","No, it's not over.",defiance,anger,moderate
+00:27:45.550998,00:27:47.029998,It's not over until those names are read out.,It's not over until those names are read out.,anticipation,fear,moderate
+00:27:47.029998,00:27:50.470998,"But I think realistically,","But I think realistically,",caution,neutral,mild
+00:27:50.669998,00:27:53.510998,nobody really wants to stand next to me there.,nobody really wants to stand next to me there.,rejection,sadness,moderate
+00:27:53.510998,00:27:55.669998,Knowing that Mark and Caroline,Knowing that Mark and Caroline,anticipation,neutral,neutral
+00:27:55.669998,00:27:57.069998,are both going to put my name down.,are both going to put my name down.,expectation,neutral,mild
+00:27:57.069998,00:27:59.629998,I'm putting all my trust in both Raymond and Ferris,I'm putting all my trust in both Raymond and Ferris,hope,happiness,moderate
+00:27:59.629998,00:28:01.190998,for me to stay in this game.,for me to stay in this game.,determination,neutral,mild
+00:28:01.190998,00:28:04.709998,And that makes me nervous because Raymond's unpredictable.,And that makes me nervous because Raymond's unpredictable.,anxiety,fear,moderate
+00:28:05.709998,00:28:06.669998,"Oh, God damn it.","Oh, God damn it.",frustration,anger,moderate
+00:28:10.910998,00:28:11.910998,That thing's gorgeous.,That thing's gorgeous.,admiration,happiness,mild
+00:28:11.910998,00:28:13.110998,Good.,Good.,satisfaction,happiness,mild
+00:28:13.110998,00:28:14.750998,Where are you at?,Where are you at?,curiosity,neutral,neutral
+00:28:14.750998,00:28:16.150998,Obviously Caroline tonight.,Obviously Caroline tonight.,certainty,neutral,neutral
+00:28:21.470998,00:28:22.870998,"Okay, we're sticking to the plan.","Okay, we're sticking to the plan.",determination,neutral,mild
+00:28:22.870998,00:28:23.709998,Yeah.,Yeah.,agreement,neutral,neutral
+00:28:23.709998,00:28:24.550998,"Okay, sweet.","Okay, sweet.",contentment,happiness,mild
+00:28:24.550998,00:28:25.389998,Seriously?,Seriously?,skepticism,surprise,moderate
+00:28:25.389998,00:28:26.230998,I think so.,I think so.,uncertainty,neutral,mild
+00:28:26.230998,00:28:27.309998,Yeah.,Yeah.,agreement,neutral,neutral
+00:28:27.309998,00:28:28.470998,I trust Ferris.,I trust Ferris.,trust,happiness,mild
+00:28:28.470998,00:28:29.510998,I don't trust Raymond.,I don't trust Raymond.,suspicion,fear,moderate
+00:28:29.510998,00:28:31.709998,And Raymond is now that middle vote,And Raymond is now that middle vote,anticipation,surprise,mild
+00:28:31.709998,00:28:32.989998,"to be able to swing vote,","to be able to swing vote,",anticipation,neutral,mild
+00:28:32.989998,00:28:35.189998,to be able to get me or Caroline.,to be able to get me or Caroline.,apprehension,fear,mild
+00:28:36.390998,00:28:39.230998,"I know that my game is on the line,","I know that my game is on the line,",anxiety,fear,moderate
+00:28:39.230998,00:28:42.469998,but I'm somebody that just won't give up.,but I'm somebody that just won't give up.,determination,happiness,moderate
+00:28:42.469998,00:28:44.670998,My game plan to get to the end,My game plan to get to the end,determination,neutral,mild
+00:28:44.670998,00:28:46.709998,is to control what I can control.,is to control what I can control.,determination,neutral,mild
+00:28:46.709998,00:28:50.150998,And I think that I can have a strong influence,And I think that I can have a strong influence,confidence,happiness,moderate
+00:28:50.430998,00:28:52.750998,with Ferris because I know how he works.,with Ferris because I know how he works.,confidence,neutral,mild
+00:28:52.750998,00:28:54.430998,And he trusts me.,And he trusts me.,validation,happiness,mild
+00:28:54.430998,00:28:57.469998,"I'm here to now win $500,000.","I'm here to now win $500,000.",determination,happiness,moderate
+00:28:57.469998,00:29:00.230998,And I have a one in five chance of doing that.,And I have a one in five chance of doing that.,uncertainty,fear,mild
+00:29:01.189998,00:29:02.670998,"And if the opportunity is there,","And if the opportunity is there,",hope,happiness,mild
+00:29:02.670998,00:29:04.230998,I'm not going to let that slip.,I'm not going to let that slip.,determination,anger,moderate
+00:29:08.030998,00:29:08.870998,Sit here.,Sit here.,command,neutral,neutral
+00:29:14.150998,00:29:15.349998,"Oh, God.","Oh, God.",dread,fear,moderate
+00:29:15.349998,00:29:16.989998,Finally I just bloody won today.,Finally I just bloody won today.,triumph,happiness,intense
+00:29:17.590998,00:29:19.950998,All I know is that Mark wants me gone,All I know is that Mark wants me gone,rejection,sadness,moderate
+00:29:19.950998,00:29:22.510998,"and Caroline would have to write my name down, right?","and Caroline would have to write my name down, right?",uncertainty,fear,mild
+00:29:22.510998,00:29:23.349998,Yeah.,Yeah.,agreement,neutral,neutral
+00:29:23.349998,00:29:25.269998,And Raymond can just decide.,And Raymond can just decide.,resentment,anger,mild
+00:29:25.269998,00:29:27.670998,And he makes me nervous.,And he makes me nervous.,anxiety,fear,moderate
+00:29:29.030998,00:29:30.030998,And I question him.,And I question him.,doubt,neutral,mild
+00:29:31.510998,00:29:34.950998,"I trust Raymond, but at this point in the game,","I trust Raymond, but at this point in the game,",uncertainty,fear,mild
+00:29:34.950998,00:29:38.069998,I don't know about how he thinks.,I don't know about how he thinks.,uncertainty,neutral,mild
+00:29:39.390998,00:29:40.950998,Because this is the situation.,Because this is the situation.,resignation,sadness,mild
+00:29:42.950998,00:29:44.189998,I get voted out tonight.,I get voted out tonight.,resignation,sadness,moderate
+00:29:44.189998,00:29:45.030998,Yep.,Yep.,agreement,neutral,neutral
+00:29:45.150998,00:29:45.989998,You're next.,You're next.,threat,fear,moderate
+00:29:47.069998,00:29:48.069998,And then Mark and Caroline,And then Mark and Caroline,anticipation,neutral,neutral
+00:29:48.069998,00:29:50.109998,will be standing in the two at the end.,will be standing in the two at the end.,expectation,neutral,neutral
+00:29:50.109998,00:29:50.950998,Yeah.,Yeah.,agreement,neutral,neutral
+00:29:52.310998,00:29:55.629998,So would you consider playing your idol for me?,So would you consider playing your idol for me?,hope,happiness,mild
+00:30:16.030998,00:30:18.109998,I didn't think it was me.,I didn't think it was me.,doubt,sadness,mild
+00:30:18.109998,00:30:19.150998,I simply helped you because you didn't know,I simply helped you because you didn't know,helpfulness,neutral,neutral
+00:30:19.150998,00:30:20.629998,who you should be playing for.,who you should be playing for.,confusion,neutral,neutral
+00:30:20.629998,00:30:23.629998,"I want you to decide for yourself,","I want you to decide for yourself,",encouragement,neutral,mild
+00:30:23.629998,00:30:25.390998,do you want to have something to say to me?,do you want to have something to say to me?,curiosity,neutral,mild
+00:30:25.390998,00:30:26.430998,Yeah.,Yeah.,agreement,neutral,neutral
+00:30:27.709998,00:30:28.790998,"Well, let me tell you,","Well, let me tell you,",anticipation,neutral,mild
+00:30:28.790998,00:30:31.069998,I didn't think it wasn't me.,I didn't think it wasn't me.,confusion,neutral,mild
+00:30:31.069998,00:30:33.390998,"At some point, I thought it was going to be me.","At some point, I thought it was going to be me.",apprehension,fear,moderate
+00:30:33.390998,00:30:34.829998,And going to wear the spoof hat.,And going to wear the spoof hat.,playfulness,happiness,mild
+00:30:34.829998,00:30:36.629998,"When the result was given by the judges,","When the result was given by the judges,",anticipation,surprise,moderate
+00:30:36.629998,00:30:38.549998,"I knew I'd had to go for it,","I knew I'd had to go for it,",determination,happiness,moderate
+00:30:38.549998,00:30:41.070998,because it was already me.,because it was already me.,resignation,sadness,mild
+00:30:41.070998,00:30:43.509998,But I wanted to try and remind myself,But I wanted to try and remind myself,reflection,neutral,mild
+00:30:43.509998,00:30:44.870998,"I didn't, I didn't, I didn't,","I didn't, I didn't, I didn't,",denial,fear,intense
+00:30:44.870998,00:30:46.590998,that thought didn't even come in my head.,that thought didn't even come in my head.,bewilderment,surprise,mild
+00:30:49.669998,00:30:52.630998,Ferris needs to play his idol for me,Ferris needs to play his idol for me,expectation,neutral,mild
+00:30:52.630998,00:30:55.430998,because he knows I'm a guaranteed vote with him.,because he knows I'm a guaranteed vote with him.,resignation,neutral,neutral
+00:30:55.430998,00:30:58.470998,And tonight's vote will determine,And tonight's vote will determine,anticipation,surprise,mild
+00:30:58.470998,00:31:00.910998,who probably sits at the end.,who probably sits at the end.,curiosity,neutral,mild
+00:31:00.910998,00:31:02.109998,"When I win, you win.","When I win, you win.",encouragement,happiness,mild
+00:31:02.109998,00:31:03.310998,"When you win, I win, right?","When you win, I win, right?",hope,happiness,mild
+00:31:03.310998,00:31:04.150998,Yeah.,Yeah.,agreement,neutral,neutral
+00:31:04.150998,00:31:06.709998,I would love to sit next to Ferris in the final two.,I would love to sit next to Ferris in the final two.,desire,happiness,moderate
+00:31:06.709998,00:31:10.269998,And I know that I can beat him in this game.,And I know that I can beat him in this game.,confidence,happiness,moderate
+00:31:10.269998,00:31:12.229998,"We have to stick together, you and me.","We have to stick together, you and me.",solidarity,happiness,moderate
+00:31:14.389998,00:31:17.590998,"Okay, I play my idol for you.","Okay, I play my idol for you.",resignation,neutral,mild
+00:31:17.590998,00:31:18.430998,Yeah.,Yeah.,agreement,neutral,neutral
+00:31:18.430998,00:31:21.269998,And then Caroline goes home.,And then Caroline goes home.,acceptance,neutral,neutral
+00:31:21.269998,00:31:22.109998,Yeah.,Yeah.,agreement,neutral,neutral
+00:31:24.750998,00:31:27.669998,"Okay, that's a good plan that you've come up with.","Okay, that's a good plan that you've come up with.",approval,happiness,mild
+00:31:27.669998,00:31:30.669998,I need to think of all the possible scenarios now.,I need to think of all the possible scenarios now.,anticipation,fear,moderate
+00:31:30.669998,00:31:32.150998,I'm going to go for a swim.,I'm going to go for a swim.,anticipation,happiness,mild
+00:31:32.150998,00:31:33.430998,"Okay, Cubs.","Okay, Cubs.",acceptance,neutral,neutral
+00:31:33.430998,00:31:34.430998,Thank you so much.,Thank you so much.,gratitude,happiness,mild
+00:31:43.630998,00:31:45.190998,Did you tell her that you were voting for her?,Did you tell her that you were voting for her?,curiosity,neutral,mild
+00:31:45.190998,00:31:46.030998,Yeah.,Yeah.,agreement,neutral,neutral
+00:31:46.030998,00:31:46.870998,Yeah.,Yeah.,agreement,neutral,neutral
+00:31:46.870998,00:31:49.750998,"Like, don't beat around the bush.","Like, don't beat around the bush.",impatience,anger,mild
+00:31:49.750998,00:31:51.030998,Winning the challenge today,Winning the challenge today,pride,happiness,moderate
+00:31:51.030998,00:31:54.030998,"through a spanner in the works for the OG Rebels,","through a spanner in the works for the OG Rebels,",frustration,anger,mild
+00:31:54.030998,00:31:55.630998,I feel so proud.,I feel so proud.,pride,happiness,moderate
+00:31:55.630998,00:31:57.430998,I feel so happy.,I feel so happy.,joy,happiness,intense
+00:31:57.430998,00:32:00.630998,But I also feel like I'm not finished yet.,But I also feel like I'm not finished yet.,incompletion,sadness,mild
+00:32:00.630998,00:32:02.310998,"I'm actually really close to Kirby,","I'm actually really close to Kirby,",affection,happiness,mild
+00:32:02.310998,00:32:03.669998,so it's a bit hard for me.,so it's a bit hard for me.,struggle,sadness,mild
+00:32:04.750998,00:32:08.549998,So the battle lines tonight for me are clear.,So the battle lines tonight for me are clear.,determination,neutral,mild
+00:32:08.549998,00:32:09.630998,"Kirby,","Kirby,",neutrality,neutral,neutral
+00:32:09.630998,00:32:10.750998,I'm going to win.,I'm going to win.,confidence,happiness,moderate
+00:32:10.750998,00:32:12.669998,"For me, I'm clear.","For me, I'm clear.",certainty,neutral,neutral
+00:32:12.669998,00:32:13.989998,"Kirby,","Kirby,",neutrality,neutral,neutral
+00:32:13.989998,00:32:15.989998,she's finally lost an immunity challenge,she's finally lost an immunity challenge,relief,happiness,mild
+00:32:15.989998,00:32:17.150998,and she's on one knee.,and she's on one knee.,anticipation,surprise,mild
+00:32:17.150998,00:32:18.789998,We've just got to finish her off.,We've just got to finish her off.,determination,anger,moderate
+00:32:20.750998,00:32:23.070998,"I think from both of our perspectives,","I think from both of our perspectives,",consideration,neutral,mild
+00:32:24.229998,00:32:25.350998,"in terms of jury,","in terms of jury,",curiosity,neutral,neutral
+00:32:26.470998,00:32:28.310998,"jury's going to look at us both and be like,","jury's going to look at us both and be like,",apprehension,fear,mild
+00:32:28.310998,00:32:29.430998,"you know what,","you know what,",anticipation,surprise,mild
+00:32:29.430998,00:32:30.750998,"we're blue, so we have to get up.","we're blue, so we have to get up.",resignation,sadness,mild
+00:32:30.750998,00:32:31.590998,Yeah.,Yeah.,agreement,neutral,neutral
+00:32:31.590998,00:32:32.430998,Incorporated.,Incorporated.,neutrality,neutral,neutral
+00:32:32.430998,00:32:33.709998,We're never going to knock Kirby.,We're never going to knock Kirby.,respect,neutral,neutral
+00:32:33.709998,00:32:34.549998,Yeah.,Yeah.,agreement,neutral,neutral
+00:32:34.549998,00:32:35.389998,Right.,Right.,agreement,neutral,neutral
+00:32:35.389998,00:32:36.229998,Finally.,Finally.,relief,happiness,mild
+00:32:37.229998,00:32:39.030998,You can destroy your entire game.,You can destroy your entire game.,threat,fear,moderate
+00:32:41.590998,00:32:42.430998,"The thing is, Marky,","The thing is, Marky,",hesitation,neutral,mild
+00:32:42.430998,00:32:44.709998,I don't know if I'm a part of your top three.,I don't know if I'm a part of your top three.,insecurity,sadness,moderate
+00:32:45.709998,00:32:47.229998,But we can be.,But we can be.,hope,happiness,mild
+00:32:47.229998,00:32:50.430998,"If you can look me in the eye and say,","If you can look me in the eye and say,",challenge,anger,mild
+00:32:50.430998,00:32:51.750998,"I will take you to the top three,","I will take you to the top three,",determination,happiness,mild
+00:32:51.750998,00:32:54.150998,because we're going to cycle you into mine as well.,because we're going to cycle you into mine as well.,inclusion,neutral,neutral
+00:32:54.150998,00:32:55.470998,"Yeah, of course.","Yeah, of course.",acceptance,neutral,neutral
+00:32:55.470998,00:32:57.949998,"Whichever deal I do, any day of the week.","Whichever deal I do, any day of the week.",confidence,happiness,mild
+00:32:57.949998,00:32:58.789998,Absolutely.,Absolutely.,agreement,happiness,mild
+00:33:00.509998,00:33:04.389998,A final three deal in order to send Kirby home tonight.,A final three deal in order to send Kirby home tonight.,calculation,neutral,neutral
+00:33:04.389998,00:33:05.829998,I look at him dead in the eye.,I look at him dead in the eye.,determination,neutral,moderate
+00:33:05.829998,00:33:06.669998,I don't blink.,I don't blink.,defiance,neutral,neutral
+00:33:07.630998,00:33:09.870998,"Right now, I'm in a position to say,","Right now, I'm in a position to say,",hesitation,neutral,mild
+00:33:09.949998,00:33:11.669998,I'm in a position of power,I'm in a position of power,confidence,happiness,moderate
+00:33:11.669998,00:33:15.150998,and I'm going to use the situation to my advantage.,and I'm going to use the situation to my advantage.,calculation,neutral,mild
+00:33:15.150998,00:33:15.989998,Show your gun.,Show your gun.,demand,anger,moderate
+00:33:16.870998,00:33:17.709998,It's easy.,It's easy.,confidence,happiness,mild
+00:33:20.070998,00:33:23.070998,"I'm a final three, just don't see if you can go with showdown.","I'm a final three, just don't see if you can go with showdown.",uncertainty,fear,mild
+00:33:25.190998,00:33:26.470998,I've just done a deal.,I've just done a deal.,satisfaction,happiness,mild
+00:33:26.470998,00:33:28.949998,That means I'm guaranteed in the final three.,That means I'm guaranteed in the final three.,confidence,happiness,moderate
+00:33:29.870998,00:33:32.109998,All I need to do is beat Ferris,All I need to do is beat Ferris,determination,happiness,moderate
+00:33:32.109998,00:33:34.789998,at that final immunity challenge.,at that final immunity challenge.,anticipation,neutral,neutral
+00:33:34.789998,00:33:37.229998,"And then between me and Caroline,","And then between me and Caroline,",anticipation,neutral,mild
+00:33:37.229998,00:33:40.030998,it is going to be an epic knife fight right to the end.,it is going to be an epic knife fight right to the end.,anticipation,surprise,moderate
+00:33:53.310998,00:33:56.829998,If anybody knows about a different pathway,If anybody knows about a different pathway,curiosity,neutral,mild
+00:33:56.829998,00:33:58.910998,"to be in final three, it's me.","to be in final three, it's me.",confidence,happiness,moderate
+00:33:59.989998,00:34:03.590998,I've thought about every possible combination of players.,I've thought about every possible combination of players.,contemplation,neutral,mild
+00:34:03.590998,00:34:05.509998,"So if Kirby goes home,","So if Kirby goes home,",uncertainty,fear,mild
+00:34:05.509998,00:34:08.430998,I want a guarantee to get myself to the end.,I want a guarantee to get myself to the end.,determination,neutral,moderate
+00:34:11.030998,00:34:13.949998,"Caroline, do you mind if we chat whenever you're ready?","Caroline, do you mind if we chat whenever you're ready?",politeness,neutral,mild
+00:34:13.949998,00:34:14.789998,You and me?,You and me?,curiosity,surprise,mild
+00:34:14.789998,00:34:16.030998,"Yeah, go for it.","Yeah, go for it.",encouragement,happiness,mild
+00:34:16.030998,00:34:16.989998,Of course.,Of course.,acceptance,neutral,neutral
+00:34:16.989998,00:34:18.669998,Where do you want to go?,Where do you want to go?,curiosity,neutral,neutral
+00:34:18.669998,00:34:20.630998,"Let's go to the, do you want to go to the wheel?","Let's go to the, do you want to go to the wheel?",curiosity,neutral,mild
+00:34:20.630998,00:34:21.470998,"Yeah, let's do that.","Yeah, let's do that.",agreement,neutral,mild
+00:34:21.470998,00:34:22.310998,So we can speak properly.,So we can speak properly.,hope,happiness,mild
+00:34:22.310998,00:34:23.150998,Yeah.,Yeah.,agreement,neutral,neutral
+00:34:29.470998,00:34:31.190998,"I'm trying to pick your brain, Caroline.","I'm trying to pick your brain, Caroline.",curiosity,neutral,mild
+00:34:31.190998,00:34:32.229998,"Pick my brain, babe.","Pick my brain, babe.",invitation,neutral,mild
+00:34:33.229998,00:34:35.590998,So I'm playing my idol tonight.,So I'm playing my idol tonight.,anticipation,happiness,moderate
+00:34:35.590998,00:34:36.430998,Yeah.,Yeah.,agreement,neutral,neutral
+00:34:36.430998,00:34:37.509998,So I'm safe.,So I'm safe.,relief,happiness,mild
+00:34:37.509998,00:34:39.030998,I know you're safe.,I know you're safe.,reassurance,happiness,mild
+00:34:39.030998,00:34:40.229998,I know you're safe.,I know you're safe.,reassurance,happiness,mild
+00:34:40.229998,00:34:41.350998,It comes down to you and Kirby.,It comes down to you and Kirby.,anticipation,surprise,moderate
+00:34:41.350998,00:34:42.630998,That's right.,That's right.,agreement,neutral,neutral
+00:34:42.630998,00:34:43.470998,I know that.,I know that.,certainty,neutral,neutral
+00:34:44.949998,00:34:47.109998,"What I need from you, Caroline,","What I need from you, Caroline,",expectation,neutral,mild
+00:34:47.109998,00:34:48.630998,"and I need to know,","and I need to know,",curiosity,neutral,mild
+00:34:48.630998,00:34:53.630998,"tomorrow, when it comes down to me, you, Raymond, and Mark,","tomorrow, when it comes down to me, you, Raymond, and Mark,",anticipation,neutral,mild
+00:34:56.070998,00:34:57.830998,let's just say tomorrow I win the challenge.,let's just say tomorrow I win the challenge.,anticipation,happiness,mild
+00:34:57.830998,00:34:58.669998,Yeah.,Yeah.,agreement,neutral,neutral
+00:35:00.109998,00:35:01.630998,Can you look me in the eye and promise me,Can you look me in the eye and promise me,doubt,fear,moderate
+00:35:01.830998,00:35:03.549998,you'll write down Mark's name?,you'll write down Mark's name?,curiosity,neutral,mild
+00:35:03.549998,00:35:04.390998,Yeah.,Yeah.,agreement,neutral,neutral
+00:35:05.950998,00:35:10.950998,I am definitely willing to make that deal with you.,I am definitely willing to make that deal with you.,willingness,happiness,moderate
+00:35:09.907982,00:35:17.707982,you let's go to final three together I'm I'm ready I am so ready,you let's go to final three together I'm I'm ready I am so ready,eagerness,happiness,intense
+00:35:17.707982,00:35:23.587982,Caroline is definitely someone I can use to get to the end but she could be very,Caroline is definitely someone I can use to get to the end but she could be very,calculation,neutral,mild
+00:35:23.587982,00:35:32.107982,easily just lying to me who do I trust this is the dilemma I'm in it's gonna be,easily just lying to me who do I trust this is the dilemma I'm in it's gonna be,distrust,fear,moderate
+00:35:32.107982,00:35:34.626982,a big night tonight,a big night tonight,anticipation,happiness,moderate
+00:35:39.907982,00:35:55.506982,today is definitely one of the hardest days I've had Kelly feels like my older,today is definitely one of the hardest days I've had Kelly feels like my older,struggle,sadness,intense
+00:35:55.506982,00:36:02.026982,sister I really made a proper sibling connection with her who would you want,sister I really made a proper sibling connection with her who would you want,affection,happiness,moderate
+00:36:02.026982,00:36:06.227982,to see next door again you'd be the most competitive for me,to see next door again you'd be the most competitive for me,longing,sadness,mild
+00:36:06.227982,00:36:10.947982,serious I want to be the best of the best,serious I want to be the best of the best,determination,happiness,intense
+00:36:12.546982,00:36:26.506982,but now I am the person that holds her fate in my hands I need a pray pray why,but now I am the person that holds her fate in my hands I need a pray pray why,responsibility,fear,moderate
+00:36:26.506982,00:36:32.866982,I have gone from the smiling assassin to the frowning assassin today,I have gone from the smiling assassin to the frowning assassin today,disappointment,sadness,moderate
+00:36:32.866982,00:36:40.746982,are you a hundred percent yeah,are you a hundred percent yeah,uncertainty,neutral,mild
+00:36:40.746982,00:36:46.587982,that doesn't sound very reassuring now is it,that doesn't sound very reassuring now is it,doubt,fear,mild
+00:36:48.947982,00:36:54.267982,I'm just saying you know if I go he goes you go,I'm just saying you know if I go he goes you go,warning,fear,mild
+00:37:03.866982,00:37:12.307982,I'll be honest playing my idol for Kirby seems so attractive it really really,I'll be honest playing my idol for Kirby seems so attractive it really really,temptation,happiness,moderate
+00:37:12.307982,00:37:14.506982,does,does,uncertainty,neutral,neutral
+00:37:15.186982,00:37:21.147982,she could take me to the end it'll be a great end game for me to be,she could take me to the end it'll be a great end game for me to be,hope,happiness,mild
+00:37:21.147982,00:37:25.746982,sitting next to Kirby and for Kirby to be sitting beside me I think it'll,sitting next to Kirby and for Kirby to be sitting beside me I think it'll,anticipation,happiness,mild
+00:37:25.746982,00:37:31.666982,literally just be like okay guys we each picked each and every one of you,literally just be like okay guys we each picked each and every one of you,inclusion,happiness,mild
+00:37:31.666982,00:37:36.946982,off who do you reckon deserves it more,off who do you reckon deserves it more,curiosity,neutral,mild
+00:38:26.427982,00:38:37.787982,we'll now bring in the members of our jury Eileen Jaden Valeria Alex Rihanna,we'll now bring in the members of our jury Eileen Jaden Valeria Alex Rihanna,anticipation,neutral,mild
+00:38:37.787982,00:38:44.186982,and Kitty voted out lost tribal council,and Kitty voted out lost tribal council,disappointment,sadness,moderate
+00:38:45.826982,00:38:52.707982,so mark you won that necklace for the first time today you saving that win for,so mark you won that necklace for the first time today you saving that win for,curiosity,neutral,mild
+00:38:52.707982,00:38:58.306982,when you needed it the most I mean if only I could say that was true I've,when you needed it the most I mean if only I could say that was true I've,regret,sadness,moderate
+00:38:58.306982,00:39:03.026982,tried every single time to win immunity but today I felt like I really needed it,tried every single time to win immunity but today I felt like I really needed it,urgency,fear,moderate
+00:39:03.026982,00:39:07.867982,and yeah it feels really really good to have this around my neck it was a,and yeah it feels really really good to have this around my neck it was a,contentment,happiness,moderate
+00:39:07.867982,00:39:14.826982,special day for me so does that necklace change your gameplay knowing that you're,special day for me so does that necklace change your gameplay knowing that you're,curiosity,surprise,mild
+00:39:14.826982,00:39:19.826982,not going anywhere I mean that's a pretty big part of it is knowing that,not going anywhere I mean that's a pretty big part of it is knowing that,resignation,sadness,moderate
+00:39:19.826982,00:39:26.466982,I'm not going home tonight and yeah the game continues but it gives me,I'm not going home tonight and yeah the game continues but it gives me,resignation,sadness,mild
+00:39:26.466982,00:39:33.627982,confidence around camp when the when the decisions are so important Ferris you,confidence around camp when the when the decisions are so important Ferris you,uncertainty,fear,mild
+00:39:33.627982,00:39:38.507982,gave mark a good run for his money today was that because you needed the necklace,gave mark a good run for his money today was that because you needed the necklace,curiosity,neutral,mild
+00:39:38.507982,00:39:42.026982,or you were trying to keep someone else from getting the necklace I would have,or you were trying to keep someone else from getting the necklace I would have,suspicion,fear,moderate
+00:39:42.026982,00:39:47.706982,loved that necklace I've been just falling short over a lot of immunity,loved that necklace I've been just falling short over a lot of immunity,longing,sadness,moderate
+00:39:47.706982,00:39:55.667982,challenges and I really wanted to win today just to feel that much safer so,challenges and I really wanted to win today just to feel that much safer so,desire,happiness,moderate
+00:39:55.667982,00:40:00.667982,you don't feel safe this evening I will say and this is the full truth I feel,you don't feel safe this evening I will say and this is the full truth I feel,unease,fear,moderate
+00:40:00.667982,00:40:09.227982,safer than others so mark you'll win today potentially put Caroline in the,safer than others so mark you'll win today potentially put Caroline in the,expectation,neutral,mild
+00:40:09.227982,00:40:14.947982,hot seat yeah there's five people so everyone who has a one of these around,hot seat yeah there's five people so everyone who has a one of these around,anticipation,surprise,mild
+00:40:14.947982,00:40:19.146982,their necks or a hidden immunity idol in their pocket is safe tonight if they,their necks or a hidden immunity idol in their pocket is safe tonight if they,anticipation,surprise,mild
+00:40:19.146982,00:40:24.227982,play them so unfortunately for Caroline you know that does potentially put a,play them so unfortunately for Caroline you know that does potentially put a,concern,sadness,mild
+00:40:24.227982,00:40:29.706982,bigger target on her back but I think also amongst the tribe you know we look,bigger target on her back but I think also amongst the tribe you know we look,speculation,neutral,mild
+00:40:29.706982,00:40:32.507982,down the line and we look at each other and we're all thinking about how do I,down the line and we look at each other and we're all thinking about how do I,contemplation,neutral,mild
+00:40:32.507982,00:40:38.387982,get to the end and how can I potentially win and I think we all need to think,get to the end and how can I potentially win and I think we all need to think,determination,happiness,moderate
+00:40:38.387982,00:40:45.227982,carefully about what the jury is expecting of us right now it's a bit,carefully about what the jury is expecting of us right now it's a bit,uncertainty,fear,mild
+00:40:45.227982,00:40:50.146982,like this I think that there are a few options tonight do you choose someone,like this I think that there are a few options tonight do you choose someone,curiosity,neutral,mild
+00:40:50.146982,00:40:55.426982,who someone else might take to the end or do you go with someone who is gonna,who someone else might take to the end or do you go with someone who is gonna,uncertainty,fear,moderate
+00:40:55.426982,00:41:02.907982,still be the biggest target going forward so Ferris could an argument be,still be the biggest target going forward so Ferris could an argument be,uncertainty,neutral,mild
+00:41:02.907982,00:41:07.146982,made that it's worth keeping a shield at this point even though it's so late in,made that it's worth keeping a shield at this point even though it's so late in,calculation,neutral,mild
+00:41:07.146982,00:41:12.146982,the game yeah look that has been my argument for the past couple of tribals,the game yeah look that has been my argument for the past couple of tribals,assertion,neutral,neutral
+00:41:12.146982,00:41:18.227982,where a lot of people wanted to take out a certain big shield and I didn't want,where a lot of people wanted to take out a certain big shield and I didn't want,reluctance,fear,mild
+00:41:18.227982,00:41:26.426982,that happening because they were shielding me in some ways I agree with,that happening because they were shielding me in some ways I agree with,acceptance,neutral,mild
+00:41:26.426982,00:41:34.266982,Ferris but also this game is about timing absolutely I mean I've got three,Ferris but also this game is about timing absolutely I mean I've got three,focus,neutral,neutral
+00:41:34.266982,00:41:40.947982,sleeps to go so I think if you're not taking out the biggest threats now to,sleeps to go so I think if you're not taking out the biggest threats now to,concern,fear,moderate
+00:41:40.947982,00:41:46.667982,push your game forward then it's gonna be too late,push your game forward then it's gonna be too late,urgency,fear,moderate
+00:41:47.347982,00:41:52.746982,so Kirby you're clearly feeling vulnerable without the necklace tonight,so Kirby you're clearly feeling vulnerable without the necklace tonight,vulnerability,sadness,moderate
+00:41:52.746982,00:41:57.547982,it was it was the only thing keeping me in the game I was the only one keeping,it was it was the only thing keeping me in the game I was the only one keeping,desperation,sadness,moderate
+00:41:57.547982,00:42:02.026982,me in this game so I know that I played hard I've done what I've needed to do,me in this game so I know that I played hard I've done what I've needed to do,satisfaction,happiness,moderate
+00:42:02.026982,00:42:06.986982,and no one wants to stand next to me in the top two,and no one wants to stand next to me in the top two,rejection,sadness,moderate
+00:42:06.986982,00:42:15.067982,and that's because they're not I guess too sure of their own game that's how I,and that's because they're not I guess too sure of their own game that's how I,doubt,fear,mild
+00:42:15.067982,00:42:18.746982,see it that I want to compete with me at the end and that's just what it is,see it that I want to compete with me at the end and that's just what it is,determination,happiness,moderate
+00:42:18.746982,00:42:28.266982,Kirby doesn't scare me if I sat next to her I wouldn't flinch I honestly wouldn't,Kirby doesn't scare me if I sat next to her I wouldn't flinch I honestly wouldn't,confidence,neutral,mild
+00:42:28.266982,00:42:33.426982,a lot of people might think I should flinch but a lot of people haven't seen,a lot of people might think I should flinch but a lot of people haven't seen,defiance,anger,moderate
+00:42:33.426982,00:42:36.306982,half the moves I've done,half the moves I've done,regret,sadness,mild
+00:42:38.146982,00:42:43.266982,so Raymond everyone's busy trying to build their resume right now are you,so Raymond everyone's busy trying to build their resume right now are you,curiosity,neutral,mild
+00:42:43.266982,00:42:49.986982,thinking about what the jury is looking at right now maybe I think that everyone,thinking about what the jury is looking at right now maybe I think that everyone,curiosity,neutral,mild
+00:42:49.986982,00:42:55.866982,has different values I think that every single person has different,has different values I think that every single person has different,reflection,neutral,neutral
+00:42:55.907982,00:43:03.507982,characteristics and things that appeal to different people,characteristics and things that appeal to different people,curiosity,neutral,neutral
+00:43:03.947982,00:43:10.827982,people are here and did I it was perfect as the perfect time my conversation was,people are here and did I it was perfect as the perfect time my conversation was,contentment,happiness,mild
+00:43:10.827982,00:43:21.507982,pretty boring anyway the tribal has taken another interesting turn look,pretty boring anyway the tribal has taken another interesting turn look,curiosity,surprise,mild
+00:43:21.507982,00:43:27.746982,Jonathan I think people have speculated known believed that there are idols in,Jonathan I think people have speculated known believed that there are idols in,curiosity,neutral,mild
+00:43:27.746982,00:43:33.146982,player definitely Ferris has been in that that Venn diagram we all saw Raymond,player definitely Ferris has been in that that Venn diagram we all saw Raymond,recognition,neutral,neutral
+00:43:33.146982,00:43:38.266982,find hidden immunity idol so I'm expecting to see a lot of bling tonight,find hidden immunity idol so I'm expecting to see a lot of bling tonight,anticipation,happiness,mild
+00:43:38.266982,00:43:43.946982,Raymond is that the case it's just between Kirby and Caroline now yeah,Raymond is that the case it's just between Kirby and Caroline now yeah,curiosity,neutral,mild
+00:43:43.946982,00:43:50.187982,you're safe tonight yeah get it out,you're safe tonight yeah get it out,reassurance,happiness,mild
+00:43:57.384989,00:44:05.144989,"He's having his little theatrics, he has a little plan to do it.","He's having his little theatrics, he has a little plan to do it.",skepticism,disgust,mild
+00:44:05.144989,00:44:10.704989,"So Kirby, if it is one of you two tonight, why should the tribe keep you?","So Kirby, if it is one of you two tonight, why should the tribe keep you?",curiosity,neutral,mild
+00:44:10.704989,00:44:16.744989,"Because I think that I've fought my way through this whole game and I've played it on my terms,","Because I think that I've fought my way through this whole game and I've played it on my terms,",pride,happiness,moderate
+00:44:16.744989,00:44:21.744989,"I've stepped back when I needed to, I've fought when I had to and I've won three of those","I've stepped back when I needed to, I've fought when I had to and I've won three of those",pride,happiness,moderate
+00:44:21.744989,00:44:24.943989,"things because I've had to, so.","things because I've had to, so.",resignation,sadness,mild
+00:44:24.943989,00:44:30.224989,"Well, I've also fought since day one to be here.","Well, I've also fought since day one to be here.",determination,happiness,moderate
+00:44:30.224989,00:44:35.864989,"I know that I might not be a challenge beast, but I have absolutely given every single challenge","I know that I might not be a challenge beast, but I have absolutely given every single challenge",determination,happiness,moderate
+00:44:35.864989,00:44:40.823989,150% effort.,150% effort.,determination,happiness,intense
+00:44:40.823989,00:44:47.624989,And I think every decision that we're all making right now is critical.,And I think every decision that we're all making right now is critical.,concern,fear,moderate
+00:44:47.624989,00:44:54.023989,"And yeah, it needs to be well thought out, but of course, I'm thinking about what the","And yeah, it needs to be well thought out, but of course, I'm thinking about what the",contemplation,neutral,mild
+00:44:54.023989,00:44:58.384989,jury's going to think about.,jury's going to think about.,anticipation,neutral,mild
+00:44:58.384989,00:45:02.343989,"Just have to see where the, where the votes go.","Just have to see where the, where the votes go.",uncertainty,neutral,mild
+00:45:02.343989,00:45:06.064989,"And on that, it is time to vote.","And on that, it is time to vote.",resolution,neutral,neutral
+00:45:24.023989,00:45:31.023989,"Kirby, you're up.","Kirby, you're up.",expectation,neutral,neutral
+00:45:31.023989,00:45:52.023989,I'm just hoping it's you and not me.,I'm just hoping it's you and not me.,apprehension,fear,moderate
+00:45:53.023989,00:46:02.023989,I'm voting for you tonight because I have no choice.,I'm voting for you tonight because I have no choice.,resignation,sadness,moderate
+00:46:02.023989,00:46:04.023989,There is no one else to vote for.,There is no one else to vote for.,resignation,sadness,moderate
+00:46:04.023989,00:46:12.023989,They're all good immunity idols.,They're all good immunity idols.,approval,happiness,mild
+00:46:12.023989,00:46:17.023989,"Kirby, I've been trying to back you off for far too long now.","Kirby, I've been trying to back you off for far too long now.",frustration,anger,moderate
+00:46:17.023989,00:46:20.023989,I really hope that Ferris and Ray back me in.,I really hope that Ferris and Ray back me in.,hope,happiness,moderate
+00:46:47.023989,00:47:15.023989,I'll go count the votes.,I'll go count the votes.,determination,neutral,neutral
+00:47:15.023989,00:47:43.023989,"If anyone has an immunity idol and they'd like to play it, now'd be the time to do so.","If anyone has an immunity idol and they'd like to play it, now'd be the time to do so.",anticipation,surprise,moderate
+00:47:44.023989,00:47:48.023989,Not so much hidden.,Not so much hidden.,dismissiveness,neutral,mild
+00:47:48.023989,00:47:53.023989,I'm so glad I get to finally play this bloody thing.,I'm so glad I get to finally play this bloody thing.,relief,happiness,intense
+00:47:53.023989,00:48:03.023989,"There's been ifs, ands or buts if Ferris has an idol and now it's very obvious I've got one.","There's been ifs, ands or buts if Ferris has an idol and now it's very obvious I've got one.",revelation,surprise,moderate
+00:48:03.023989,00:48:10.023989,This was actually the idol that Raymond found.,This was actually the idol that Raymond found.,revelation,surprise,mild
+00:48:11.023989,00:48:17.024989,"Yeah, I found that idol yesterday to try and throw you guys off the scent.","Yeah, I found that idol yesterday to try and throw you guys off the scent.",cunning,neutral,mild
+00:48:17.024989,00:48:22.024989,It was actually my idol and we planted it.,It was actually my idol and we planted it.,pride,happiness,mild
+00:48:22.024989,00:48:29.024989,I realized today that Kirby's fate lies within this idol.,I realized today that Kirby's fate lies within this idol.,revelation,surprise,moderate
+00:48:29.024989,00:48:34.024989,"Kirby, we've had our ups and downs.","Kirby, we've had our ups and downs.",nostalgia,sadness,mild
+00:48:34.024989,00:48:47.024989,We started off really at each other's throats and then we realized we're very similar.,We started off really at each other's throats and then we realized we're very similar.,reconciliation,happiness,moderate
+00:48:47.024989,00:48:52.024989,You're like a sister to me and I thought it was going to be simple.,You're like a sister to me and I thought it was going to be simple.,disappointment,sadness,moderate
+00:48:52.024989,00:49:01.024989,But then I started to realize I haven't been backing myself.,But then I started to realize I haven't been backing myself.,self-doubt,sadness,moderate
+00:49:01.024989,00:49:09.024989,"So JLP, I know nobody has played this correctly and I know I'm probably not going to play this correctly.","So JLP, I know nobody has played this correctly and I know I'm probably not going to play this correctly.",resignation,sadness,moderate
+00:49:09.024989,00:49:13.024989,But I think tonight I'm backing myself.,But I think tonight I'm backing myself.,confidence,happiness,moderate
+00:49:13.024989,00:49:17.024989,I'd like to play this for me.,I'd like to play this for me.,desire,happiness,mild
+00:49:17.024989,00:49:28.024989,I finally get to land this shot.,I finally get to land this shot.,satisfaction,happiness,moderate
+00:49:28.024989,00:49:34.024989,This is a hidden immunity idol and any votes cast for Ferris will not count.,This is a hidden immunity idol and any votes cast for Ferris will not count.,anticipation,surprise,moderate
+00:49:34.024989,00:49:38.024989,I'll read the votes.,I'll read the votes.,anticipation,surprise,mild
+00:49:38.024989,00:49:47.024989,"First vote, Caroline.","First vote, Caroline.",anticipation,surprise,mild
+00:49:47.024989,00:49:49.024989,Kirby.,Kirby.,neutrality,neutral,neutral
+00:49:49.024989,00:49:56.024989,"That's one vote Caroline, one vote Kirby.","That's one vote Caroline, one vote Kirby.",anticipation,surprise,mild
+00:49:56.024989,00:49:58.024989,Kirby.,Kirby.,neutrality,neutral,neutral
+00:49:58.024989,00:50:07.024989,"That's two votes Kirby, one vote Caroline.","That's two votes Kirby, one vote Caroline.",anticipation,surprise,mild
+00:50:07.024989,00:50:14.024989,"20th person voted out, 7th member of our jury, Kirby.","20th person voted out, 7th member of our jury, Kirby.",finality,neutral,neutral
+00:50:14.024989,00:50:16.024989,"That's three votes, that's enough.","That's three votes, that's enough.",satisfaction,happiness,mild
+00:50:16.024989,00:50:21.024989,Need to ring your torch.,Need to ring your torch.,urgency,neutral,mild
+00:50:21.024989,00:50:22.024989,That's very lovely.,That's very lovely.,appreciation,happiness,mild
+00:50:22.024989,00:50:23.024989,"Well played, Ryan.","Well played, Ryan.",appreciation,happiness,mild
+00:50:23.024989,00:50:24.024989,That's awesome.,That's awesome.,admiration,happiness,moderate
+00:50:24.024989,00:50:26.024989,Bye.,Bye.,farewell,neutral,neutral
+00:50:26.024989,00:50:36.024989,Wonderful.,Wonderful.,appreciation,happiness,mild
+00:50:36.024989,00:50:39.024989,"Kirby, the tribe has spoken.","Kirby, the tribe has spoken.",finality,neutral,neutral
+00:50:39.024989,00:50:43.024989,They have.,They have.,neutrality,neutral,neutral
+00:50:43.024989,00:50:44.024989,Thank you.,Thank you.,gratitude,happiness,mild
+00:50:44.024989,00:50:45.024989,"Bye, Kirby.","Bye, Kirby.",farewell,sadness,mild
+00:50:45.024989,00:50:46.024989,"Love you, Kirby.","Love you, Kirby.",affection,happiness,mild
+00:50:46.024989,00:50:57.024989,"Love you, Kirby.","Love you, Kirby.",affection,happiness,mild
+00:50:57.024989,00:51:03.024989,"Well, it seems this season there was no such thing as a simple vote.","Well, it seems this season there was no such thing as a simple vote.",resignation,sadness,mild
+00:51:03.024989,00:51:06.024989,"Grab your torches, head back to camp.","Grab your torches, head back to camp.",resignation,neutral,neutral
+00:51:06.024989,00:51:22.024989,Good night.,Good night.,calm,neutral,neutral
+00:51:22.024989,00:51:25.024989,Next time on Australian Survivor.,Next time on Australian Survivor.,anticipation,surprise,mild
+00:51:25.024989,00:51:28.024989,Kirby has been my safety net.,Kirby has been my safety net.,gratitude,happiness,mild
+00:51:28.024989,00:51:30.024989,She was the main target and I wasn't.,She was the main target and I wasn't.,relief,happiness,mild
+00:51:30.024989,00:51:33.024989,With no shield to protect him.,With no shield to protect him.,vulnerability,fear,moderate
+00:51:33.024989,00:51:38.024989,I haven't won an immunity challenge and this is the challenge that matters.,I haven't won an immunity challenge and this is the challenge that matters.,pressure,fear,moderate
+00:51:38.024989,00:51:42.024989,Can Ferris win his way to the top three?,Can Ferris win his way to the top three?,curiosity,surprise,mild
+00:51:42.024989,00:51:45.024989,"Right now, Mark is standing between me and half a million dollars.","Right now, Mark is standing between me and half a million dollars.",frustration,anger,moderate
+00:51:45.024989,00:51:46.024989,Go!,Go!,urgency,surprise,intense
+00:51:46.024989,00:51:49.024989,Or will he make a half million dollar mistake?,Or will he make a half million dollar mistake?,apprehension,fear,moderate
+00:51:49.024989,00:51:51.024989,"Ferris, I'm coming for you.","Ferris, I'm coming for you.",determination,anger,moderate
+00:51:51.024989,00:51:59.024989,I'm going to back myself to win the title of Soul Survivor.,I'm going to back myself to win the title of Soul Survivor.,confidence,happiness,moderate
+00:51:59.024989,00:52:02.024989,I didn't expect Ferris to do that.,I didn't expect Ferris to do that.,bewilderment,surprise,moderate
+00:52:02.024989,00:52:07.024989,I think they all took me out tonight because I was their biggest threat,I think they all took me out tonight because I was their biggest threat,suspicion,fear,moderate
+00:52:07.024989,00:52:11.024989,and I don't think they would have thought that they could have won against me.,and I don't think they would have thought that they could have won against me.,confidence,happiness,mild
+00:52:11.024989,00:52:16.024989,Ferris is now the biggest target and he has to win every single challenge from this point on.,Ferris is now the biggest target and he has to win every single challenge from this point on.,pressure,fear,moderate
+00:52:16.024989,00:52:18.024989,This is the girl.,This is the girl.,neutrality,neutral,neutral
+00:52:18.024989,00:52:24.024989,I never thought I'd be upset that I'd be writing her name down.,I never thought I'd be upset that I'd be writing her name down.,regret,sadness,moderate
+00:52:24.024989,00:52:25.024989,But he's finally done it.,But he's finally done it.,relief,happiness,moderate
+00:52:25.024989,00:52:28.024989,He's landed his big shot and good on him.,He's landed his big shot and good on him.,approval,happiness,mild

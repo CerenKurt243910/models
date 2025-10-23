@@ -1,0 +1,821 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+00:00:00,00:00:10.400000,"Szeretném, ha mi össze tudnánk játszani és partnerek tudnánk lenni.",I would like us to be able to play together and be partners.,hope,happiness,mild
+00:00:10.400000,00:00:14,"Az előző adásban láthatták, hogy Gyula és Marianna döntése értelmében","In the previous episode, you could see that according to the decision of Gyula and Marianna",anticipation,neutral,neutral
+00:00:14,00:00:17,Bence nem állhatsz Nezsi mögé a párválasztó ceremónián.,"Bence, you can't stand behind Nezsi at the pairing ceremony.",prohibition,anger,moderate
+00:00:17,00:00:23.400000,"Miatt választom őket, mert ha most okosan gondolkodnak és jól választanak,","That's why I choose them, because if they think wisely now and make good choices,",hope,happiness,mild
+00:00:23.400000,00:00:26.799000,akkor van esélyünk folytatni a játékot.,then we have a chance to continue the game.,anticipation,happiness,mild
+00:00:26.799000,00:00:35.799000,"Ettől a fiatal kezdve, Nezsi és Bence nem alkothat egy pár a holnapi párválasztó ceremónián.","From this moment on, Nezsi and Bence cannot form a couple at tomorrow's couple selection ceremony.",disappointment,sadness,moderate
+00:00:57.799000,00:01:01.799000,Jó estét! Több kérdés is nyitva maradt a mai párválaszt előtt.,Good evening! Several questions remained open before today's couple selection.,uncertainty,fear,mild
+00:01:01.799000,00:01:07.800000,"Egyrészt sikerült-e megmenteni Bence-t, vagy Marian eléri célját és távozik az Eden Hotelből?","On the one hand, was Bence saved, or will Marian achieve her goal and leave the Eden Hotel?",curiosity,surprise,moderate
+00:01:07.800000,00:01:10.800000,"Másrészt a két szingli fiú, Ádám és Gyula szeretnénk játszani.","On the other hand, the two single guys, Ádám and Gyula, would like to play.",desire,happiness,mild
+00:01:10.800000,00:01:12.800000,Aztán a párválasztó ceremónián.,Then at the partner selection ceremony.,anticipation,happiness,mild
+00:01:12.800000,00:01:14.800000,Aztán a párválasztó ceremónián.,Then at the partner selection ceremony.,anticipation,happiness,mild
+00:01:14.800000,00:01:15.800000,Aztán a párválasztó ceremónián.,Then at the partner selection ceremony.,anticipation,happiness,mild
+00:01:15.800000,00:01:16.800000,Aztán a párválasztó ceremónián.,Then at the partner selection ceremony.,anticipation,happiness,mild
+00:01:16.800000,00:01:17.800000,Aztán a párválasztó ceremónián.,Then at the partner selection ceremony.,anticipation,happiness,mild
+00:01:17.800000,00:01:18.800000,Aztán a párválasztó ceremónián.,Then at the partner selection ceremony.,anticipation,happiness,mild
+00:01:18.800000,00:01:22.800000,Jó estét! Több kérdés is nyitva maradt a mai párválasztó ceremónián.,Good evening! Several questions remained unanswered at today's couple selection ceremony.,uncertainty,surprise,mild
+00:01:22.800000,00:01:27.800000,"Egyrészt sikerült-e megmenteni Bence-t, vagy Marian eléri célját és távozik az Eden Hotelből?","On the one hand, was Bence saved, or will Marian achieve her goal and leave the Eden Hotel?",curiosity,surprise,moderate
+00:01:27.800000,00:01:30.800000,"Másrészt a két szingli fiú, Ádám és Gyula szeretnénk játszani.","On the other hand, the two single guys, Ádám and Gyula, would like to play.",desire,happiness,mild
+00:01:30.800000,00:01:31.800000,Aztán a párválasztó ceremónián.,Then at the partner selection ceremony.,anticipation,happiness,mild
+00:01:31.800000,00:01:32.800000,Aztán a párválasztó ceremónián.,Then at the partner selection ceremony.,anticipation,happiness,mild
+00:01:32.800000,00:01:37.800000,"Egyrészt sikerült-e megmenteni Bence-t, vagy Marian eléri célját és távozik az Eden Hotelből?","On the one hand, was Bence saved, or will Marian achieve her goal and leave the Eden Hotel?",curiosity,surprise,moderate
+00:01:37.800000,00:01:40.800000,"Másrészt a két szingli fiú, Ádám és Gyula szeretnénk játszani.","On the other hand, the two single guys, Ádám and Gyula, would like to play.",desire,happiness,mild
+00:01:40.800000,00:01:41.800000,Élveztem.,I enjoyed it.,enjoyment,happiness,mild
+00:01:41.800000,00:01:45.800000,"A mai adásban kiderül, melyik fiúnak kell búcsúzni a játéktól.","In today's episode, it will be revealed which boy has to say goodbye to the game.",anticipation,surprise,moderate
+00:01:51.800000,00:01:54.800000,Zsapjunk bele a hetedik párválasztó ceremóniába!,Let's get into the seventh pairing ceremony!,enthusiasm,happiness,moderate
+00:02:41.800000,00:02:43.800000,Egész éjjel nem tudtam aludni.,I couldn't sleep all night.,restlessness,sadness,moderate
+00:02:43.800000,00:02:50.800000,"Az ágyamban forgogultam, mert azon gondolkoztam, hogy Bence-nek kellene menni.",I was tossing and turning in my bed because I was thinking that Bence should go.,unease,sadness,moderate
+00:02:57.800000,00:03:03.800000,"Tapika egész éjjel gondolkodtam, méghozzá annyira, hogy nem tudtam aludni se.","Tapika, I was thinking all night, so much so that I couldn't even sleep.",rumination,sadness,moderate
+00:03:04.800000,00:03:08.800000,És összeraktam prókontra a dolgokat.,And I weighed the pros and cons of things.,contemplation,neutral,mild
+00:03:08.800000,00:03:12.800000,"Hallgatlak, és nem tehetjük meg azt, hogy nem lépjük meg.","I'm listening to you, and we can't afford not to take this step.",determination,neutral,moderate
+00:03:12.800000,00:03:17.800000,Egyszer volt esélyünk megtörni a dögöt.,We once had a chance to break the beast.,regret,sadness,moderate
+00:03:17.800000,00:03:19.800000,Nem éltünk ele.,We did not live it.,regret,sadness,mild
+00:03:19.800000,00:03:22.800000,"Többet nem biztos, hogy lesz ilyen lehetőségünk.",We may not have such an opportunity again.,apprehension,fear,moderate
+00:03:22.800000,00:03:25.800000,"Mert aki bármennyi időt adunk le, lehet, hogy megerősödik.","Because whoever we give any amount of time to, might get stronger.",apprehension,fear,mild
+00:03:25.800000,00:03:31.800000,"A Patrick-Adiel dúónál én el tudom intézni, hogy ne haragudjanak senkire.","With the Patrick-Adiel duo, I can arrange it so that they don't get angry at anyone.",confidence,neutral,mild
+00:03:31.800000,00:03:34.800000,"Az Ádám, hogyha...","Adam, if...",anticipation,neutral,neutral
+00:03:34.800000,00:03:36.800000,Most jöjjön.,Now let it come.,anticipation,surprise,mild
+00:03:36.800000,00:03:38.800000,Jöjjön.,Let him/her/it come.,acceptance,neutral,neutral
+00:03:38.800000,00:03:44.800000,"Hogyha az Ádám benn marad úgy, hogy nem a Bence esik ki,","If Ádám stays in, so that Bence is not eliminated,",speculation,neutral,neutral
+00:03:44.800000,00:03:46.800000,akkor nem fog bennünk bízni.,then he/she will not trust us.,distrust,fear,moderate
+00:03:46.800000,00:03:49.800000,"Úgyhogy ha elkezdte neki tartani, hogy végig kell ünnünk.",So if he started to insist to her that we have to sit through it.,resignation,sadness,mild
+00:03:49.800000,00:03:51.800000,Nehéz döntés.,Difficult decision.,uncertainty,sadness,moderate
+00:03:52.800000,00:03:56.800000,"Roki azt gondolta, hogy Bence-nek kell mennie,","Roki thought that Bence had to go,",resignation,sadness,mild
+00:03:56.800000,00:04:00.800000,"mert ezt beszéltük meg Mariannával, ezt beszéltük meg egész héten,","because this is what we agreed with Marianna, this is what we agreed on all week,",insistence,anger,moderate
+00:04:00.800000,00:04:02.800000,és hogy ez lesz a jó döntés.,and that this will be the right decision.,hope,happiness,mild
+00:04:02.800000,00:04:07.800000,"Azonban sokat gondolkodtam rajta, és nem lehet ez jó döntés,","However, I have thought about it a lot, and this cannot be a good decision,",doubt,sadness,moderate
+00:04:07.800000,00:04:12.800000,"hiszen saját magunkat köpnénk szembe azzal, hogyha Bence-t kitennénk,","after all, we would be spitting in our own faces if we were to kick Bence out,",conflict,disgust,moderate
+00:04:12.800000,00:04:15.800000,és a saját játékunkat lehetetlenítenénk el.,and we would make our own game impossible.,resignation,sadness,mild
+00:04:16.799000,00:04:18.799000,"Jó reggelt, nagyon jó reggelt, anyuka!","Good morning, very good morning, mom!",warmth,happiness,mild
+00:04:18.799000,00:04:19.799000,Na itt vagytok!,So here you are!,relief,happiness,mild
+00:04:19.799000,00:04:21.799000,Szíved várunk.,We are waiting for your heart.,longing,sadness,mild
+00:04:24.799000,00:04:25.799000,Jó.,Good.,approval,happiness,mild
+00:04:26.799000,00:04:27.799000,Mindenki.,Everyone.,inclusion,neutral,neutral
+00:04:28.799000,00:04:30.799000,"Eljutottunk a 35. napra egy olyan szintre,","We have reached such a level on day 35,",progress,happiness,mild
+00:04:30.799000,00:04:34.799000,"hogy a szintre, hogy azért nem volt szebb,","to the level, that it wasn't more beautiful,",regret,sadness,mild
+00:04:34.799000,00:04:36.799000,"mert a helyzet hosszú,","because the situation is long,",resignation,sadness,mild
+00:04:36.799000,00:04:38.799000,"hogy nincs egy olyan rossz szintről,","that there is not such a bad level,",doubt,neutral,mild
+00:04:38.799000,00:04:41.799000,"egy olyan szintről, hogy nincs egy olyan szintről,","about a level, that there is not such a level,",confusion,neutral,mild
+00:04:41.799000,00:04:44.799000,"eljutottunk a 35. napra egy olyan szintre,","we have reached such a level by day 35,",progress,happiness,mild
+00:04:44.799000,00:04:49.799000,"hogy még mindig fethetetlen vagyok a többiek szemében,","that I am still blameless in the eyes of others,",validation,happiness,mild
+00:04:49.799000,00:04:56.799000,"és még mindig jó, illetve pozitív hősként állok a többiek szemében,","and I am still seen as good, or rather as a positive hero in the eyes of others,",validation,happiness,mild
+00:04:56.799000,00:05:03.799000,"és nagyon korai lenne a 35. napon ezt a gyönyörű képet megalázni,","and it would be very early to humiliate this beautiful picture on the 35th day,",reluctance,sadness,mild
+00:05:03.799000,00:05:05.799000,illetve átfesteni.,and repaint it.,indifference,neutral,neutral
+00:05:05.799000,00:05:06.799000,Nem.,No.,rejection,anger,mild
+00:05:06.799000,00:05:08.799000,Tehetjük ki a Bence-t.,We can kick Bence out.,contemplation,neutral,neutral
+00:05:08.799000,00:05:09.799000,Mehet.,It can go.,acceptance,neutral,neutral
+00:05:11.799000,00:05:15.799000,Mert mindenki meg fog ránk hallani.,Because everyone will hear us.,apprehension,fear,moderate
+00:05:15.799000,00:05:16.799000,"Mindenki, mindenki.","Everyone, everyone.",inclusion,neutral,neutral
+00:05:16.799000,00:05:17.799000,Mindenki.,Everyone.,neutrality,neutral,neutral
+00:05:17.799000,00:05:20.799000,"Mondom, mindenki meg fog ránk hallani.","I'm telling you, everyone will hear us.",apprehension,fear,moderate
+00:05:20.799000,00:05:21.799000,"Azt hiszem, azt hiszem.","I think so, I think so.",uncertainty,neutral,mild
+00:05:21.799000,00:05:22.799000,De én meg tudom.,But I can do it.,confidence,happiness,mild
+00:05:22.799000,00:05:24.799000,"Csak azt kell összegyúrni, hogy a praktik maga az alkot.",You just have to combine it so that the practice itself creates.,contemplation,neutral,neutral
+00:05:24.799000,00:05:26.799000,Én ki tenném a Bence-t.,I would vote Bence out.,determination,neutral,mild
+00:05:26.799000,00:05:28.799000,"Egész héten ezt beszéltük meg,","We agreed on this all week,",frustration,anger,mild
+00:05:28.799000,00:05:31.799000,"és én is a zöntésemet ennek alapján hoztam meg,","and I also made my decision based on this,",resolution,neutral,neutral
+00:05:31.799000,00:05:33.799000,"hogy melyik párt szedjük szét,","which party should we break up,",uncertainty,neutral,neutral
+00:05:33.799000,00:05:36.799000,"és most nem tartom annyira korrektnek,","and now I don't consider it so fair,",disapproval,anger,mild
+00:05:36.799000,00:05:38.799000,hogy ezen az utolsó pillanatban változtatnak.,that they are changing at the last moment.,frustration,anger,moderate
+00:05:38.799000,00:05:39.799000,"Mert én azért tenném,","Because I would do it,",intention,neutral,neutral
+00:05:39.799000,00:05:41.799000,"szóval én most tényleg azt hiszem neki milyen jó,","so now I really think how good it is for him,",envy,sadness,mild
+00:05:41.799000,00:05:42.799000,és hogy nekem is milyen jó.,and how good it is for me too.,envy,sadness,mild
+00:05:42.799000,00:05:43.799000,Én ezt értem.,I understand this.,comprehension,neutral,neutral
+00:05:43.799000,00:05:45.799000,"És nem fogok egy olyan embert hitteni,","And I will not believe such a person,",distrust,disgust,moderate
+00:05:45.799000,00:05:46.799000,"aki mellettem van,","who is by my side,",gratitude,happiness,mild
+00:05:46.799000,00:05:48.799000,"ahelyett, aki ellenem van.",instead of the one who is against me.,resentment,anger,mild
+00:05:48.799000,00:05:50.799000,"És a jövő időn az az, hogy én eszek ki.","And in the future tense, it is that I will eat out.",anticipation,happiness,mild
+00:05:50.799000,00:05:51.799000,"Akkor meg nagyon egyszerű,","Then it's very simple,",certainty,neutral,neutral
+00:05:51.799000,00:05:52.799000,"azt kell csinálni,","that needs to be done,",determination,neutral,neutral
+00:05:52.799000,00:05:54.799000,hogy a Bence-t be kell állítani mögé.,that Bence needs to be put behind him.,resignation,neutral,neutral
+00:05:54.799000,00:05:56.799000,"Nem fog beállni mögé,","He/She will not stand behind it/him/her,",reluctance,disgust,mild
+00:05:56.799000,00:05:57.799000,mert erre már nincs ennyi idő.,because there is no longer enough time for this.,resignation,sadness,mild
+00:05:57.799000,00:05:58.799000,Hogyne lenne?,How could it not be?,skepticism,surprise,mild
+00:05:58.799000,00:05:59.799000,Csak ezt beszéltük meg.,We only agreed on this.,insistence,neutral,neutral
+00:05:59.799000,00:06:01.799000,"Tegnapan a Snezsi nekem ezt magyarázta,","Yesterday Snezsi explained this to me,",recollection,neutral,neutral
+00:06:01.799000,00:06:03.799000,hogy a Bence-t be kell állítani mögé.,that Bence needs to be put behind him.,determination,neutral,neutral
+00:06:03.799000,00:06:04.799000,Akkor álljon be mögé.,Then stand behind him/her.,instruction,neutral,neutral
+00:06:04.799000,00:06:05.799000,Ezt magyarázta a Snezsi.,This is what Snezsi explained.,explanation,neutral,neutral
+00:06:05.799000,00:06:07.799000,De akkor Loki te meg nem agyél meg.,"But then Loki, you don't die yet.",confusion,surprise,mild
+00:06:07.799000,00:06:09.799000,Na te hogy nem?,"Well, how could you not?",skepticism,surprise,mild
+00:06:09.799000,00:06:10.799000,"Hát álljon be, aludj kis mögé,","Well, stand in, sleep behind the little one,",instruction,neutral,neutral
+00:06:10.799000,00:06:12.799000,és te viszed ki a Bence-t.,and you are taking Bence out.,expectation,neutral,neutral
+00:06:12.799000,00:06:13.799000,"Ja, jó.","Yes, good.",acceptance,happiness,mild
+00:06:13.799000,00:06:14.799000,"Ezt fogom még gondolni,","I will still think about this,",contemplation,neutral,mild
+00:06:14.799000,00:06:16.799000,"hogy hogy lenne a legjobb,","how would be the best,",uncertainty,neutral,mild
+00:06:16.799000,00:06:19.799000,"meg hogy érdemes-e most Bence-t hazaküldeni,","and whether it is worth sending Bence home now,",uncertainty,neutral,mild
+00:06:19.799000,00:06:21.799000,vagy esetleg menjen más.,or maybe someone else should go.,resignation,sadness,mild
+00:06:21.799000,00:06:23.799000,Végig fogom gondolni.,I will think it through.,reflection,neutral,neutral
+00:06:28.799000,00:06:29.799000,Jó reggelt!,Good morning!,greeting,neutral,neutral
+00:06:29.799000,00:06:30.799000,Jó reggelt!,Good morning!,greeting,neutral,neutral
+00:06:31.799000,00:06:33.799000,Jó aludtál?,Did you sleep well?,curiosity,neutral,neutral
+00:06:33.799000,00:06:34.799000,Csak keveset.,Just a little.,reservation,neutral,mild
+00:06:34.799000,00:06:35.799000,"Vagy hogy nem keveset,","Or that it's not a little,",doubt,neutral,mild
+00:06:35.799000,00:06:36.799000,de fáradtnak érzem magam.,but I feel tired.,fatigue,sadness,mild
+00:06:36.799000,00:06:38.799000,"Mióta az én párom szegény nem tud aludni,","Since my poor partner hasn't been able to sleep,",concern,sadness,moderate
+00:06:38.799000,00:06:39.799000,"mert én meg nem tudok aludni,","because I can't sleep either,",restlessness,sadness,mild
+00:06:39.799000,00:06:41.799000,"és valamikor mindig piszkálom,","and sometimes I always tease him,",teasing,happiness,mild
+00:06:41.799000,00:06:42.799000,akivel aludszom.,the one I sleep with.,curiosity,neutral,neutral
+00:06:42.799000,00:06:43.799000,Ne aludjon!,Don't sleep!,urgency,fear,moderate
+00:06:43.799000,00:06:44.799000,Ha már én sem.,If not even I anymore.,resignation,sadness,mild
+00:06:53.799000,00:06:57.799000,"Hogy a francba találjuk ki,","How the hell do we figure it out,",frustration,anger,moderate
+00:06:57.799000,00:06:59.799000,hogy mi legyen?,what should it be?,uncertainty,neutral,mild
+00:06:59.799000,00:07:01.799000,"Szegény Bence azt várja tőlünk,","Poor Bence expects that from us,",sympathy,sadness,mild
+00:07:01.799000,00:07:03.799000,hogy rábulítsunk a megoldásra.,so that we can come up with a solution.,determination,neutral,mild
+00:07:03.799000,00:07:05.799000,"Marianna azt várja tőlünk,","Marianna expects from us,",expectation,neutral,mild
+00:07:05.799000,00:07:06.799000,hogy kitegyük Bence-t.,to kick Bence out.,rejection,anger,moderate
+00:07:06.799000,00:07:08.799000,"Ádám azt várja tőlünk,","Ádám expects that from us,",expectation,neutral,mild
+00:07:08.799000,00:07:09.799000,"hogy kitegyük Bence-t,","to kick Bence out,",rejection,anger,moderate
+00:07:09.799000,00:07:11.799000,benn maradjon ő.,let him stay inside.,insistence,neutral,neutral
+00:07:11.799000,00:07:12.799000,"Gyula azt várja tőlünk,","Gyula expects from us,",expectation,neutral,mild
+00:07:12.799000,00:07:15.799000,"hogy Nóri mögé beálljon,","so that he/she stands behind Nóri,",expectation,neutral,neutral
+00:07:15.799000,00:07:17.799000,és az én ne tegyek ki.,and I shouldn't expose myself.,reservation,fear,mild
+00:07:17.799000,00:07:20.799000,Horrásan egy kavarodás van.,There is a terrible mess.,confusion,fear,moderate
+00:07:20.799000,00:07:21.799000,Hát az.,"Well, that.",resignation,neutral,neutral
+00:07:21.799000,00:07:22.799000,"És az a baj,","And that's the problem,",concern,sadness,mild
+00:07:22.799000,00:07:24.799000,hogy ezt saját magunknak kavartuk.,that we brought this upon ourselves.,regret,sadness,mild
+00:07:24.799000,00:07:26.799000,"Egyértelműen kijelenthetjük,","We can clearly state,",certainty,neutral,neutral
+00:07:26.799000,00:07:29.799000,"hogy Peti az a férfi itt a hótában,","that Peti is the man here in the snow,",recognition,neutral,neutral
+00:07:29.799000,00:07:31.799000,"akiben tényleg mindenki megbízik,","whom everyone really trusts,",trust,neutral,neutral
+00:07:31.799000,00:07:33.799000,"és Petinek a szobára mindenki alud,","and in Peti's room everyone was sleeping,",calm,neutral,neutral
+00:07:33.799000,00:07:34.799000,"de kivételnél,","but at the exception,",uncertainty,neutral,neutral
+00:07:34.799000,00:07:37.799000,"akkor a Petinek hatalmas nagy érhatalom van a kezében,","then Peti has enormous power in his hands,",awe,surprise,moderate
+00:07:37.799000,00:07:40.799000,ami vásárnyal vissza is lehet élni.,which can also be abused as a privilege.,caution,fear,mild
+00:07:40.799000,00:07:41.799000,Jó reggelt!,Good morning!,greeting,neutral,neutral
+00:07:41.799000,00:07:42.799000,Jó reggelt!,Good morning!,greeting,neutral,neutral
+00:07:42.799000,00:07:43.799000,Helló!,Hello!,greeting,neutral,neutral
+00:07:43.799000,00:07:44.799000,Megnézhetem a macit?,Can I see the teddy bear?,curiosity,neutral,mild
+00:07:44.799000,00:07:45.799000,"Igen, jöjjön!","Yes, let him/her/it come!",readiness,happiness,mild
+00:07:45.799000,00:07:46.799000,Megnézhetem.,I can take a look.,curiosity,neutral,neutral
+00:07:46.799000,00:07:47.799000,Mit csinálsz most vele?,What are you doing with it now?,curiosity,neutral,mild
+00:07:47.799000,00:07:48.799000,Csak apukája életben vagyok.,Only her father is alive.,loneliness,sadness,moderate
+00:07:48.799000,00:07:50.799000,Legyen szép napodban!,Have a nice day!,well-wishing,happiness,mild
+00:07:50.799000,00:07:51.799000,Neked is!,You too!,reciprocity,neutral,neutral
+00:07:51.799000,00:07:53.799000,"Kicsit tartsa, úristen!","Hold it a little, oh my God!",alarm,fear,moderate
+00:07:54.799000,00:07:57.799000,"Majd ígérem, a játék után megmutatom.","I promise, I'll show you after the game.",reassurance,happiness,mild
+00:07:57.799000,00:07:58.799000,Oké!,Oké!,acceptance,neutral,neutral
+00:08:02.799000,00:08:06.799000,Borotva habba az egész tükrünket befelítette.,Shaving foam covered our entire mirror.,annoyance,anger,mild
+00:08:06.799000,00:08:07.799000,Ki?,What?,confusion,surprise,mild
+00:08:07.799000,00:08:08.799000,Gondolom ő.,I suppose it's him/her.,assumption,neutral,neutral
+00:08:08.799000,00:08:10.799000,"Mondtam a Petinek,","I told Peti,",assertiveness,neutral,neutral
+00:08:10.799000,00:08:12.799000,"ha az Ádámot szeretnék kirakni,","if they want to vote out Ádám,",suspicion,fear,mild
+00:08:12.799000,00:08:14.799000,én nem szeretnék róla tudni.,I don't want to know about it.,avoidance,fear,mild
+00:08:14.799000,00:08:17.799000,"Hát az, hogy milyen jobb vagyunk az Ádámhoz.","Well, that we are somehow better to Ádám.",superiority,happiness,mild
+00:08:17.799000,00:08:20.799000,Én nem szeretném őt.,I would not want him/her.,rejection,disgust,mild
+00:08:20.799000,00:08:21.799000,Nem akarsz?,Don't you want to?,rejection,sadness,mild
+00:08:21.799000,00:08:25.799000,"Én ezt az egyet kértem Petitől,","I asked only this one thing from Peti,",disappointment,sadness,mild
+00:08:25.799000,00:08:27.799000,"hogy ne is mondják el,","so that they don't even say it,",apprehension,fear,mild
+00:08:27.799000,00:08:29.799000,ha most őt akarják kirakni.,if now they want to kick him/her out.,apprehension,fear,moderate
+00:08:29.799000,00:08:31.799000,Nem is akarok róla tudni.,I don't even want to know about it.,avoidance,disgust,moderate
+00:08:31.799000,00:08:34.799000,"Csak könyörgöm, ne nekem kelljen hazaküldeni.","I just beg you, don't make me be the one to send them home.",dread,fear,moderate
+00:08:34.799000,00:08:37.799000,"Gyula nagyon kiismerhetetlen,","Gyula is very inscrutable,",uncertainty,neutral,mild
+00:08:37.799000,00:08:39.799000,nagyon furcsán viselkedik.,He/She is behaving very strangely.,unease,surprise,moderate
+00:08:39.799000,00:08:41.799000,"Nem biztos, hogy jó lesz,","I'm not sure it will be good,",doubt,fear,mild
+00:08:41.799000,00:08:42.799000,hogyha itt marad.,if he/she stays here.,uncertainty,neutral,neutral
+00:08:42.799000,00:08:46.799000,Én az elejére óta a kettőjük között,I have been between the two of them since the beginning,conflict,neutral,mild
+00:08:47.799000,00:08:49.799000,egyetemig kitámogatok.,I will support you until university.,commitment,happiness,mild
+00:08:49.799000,00:08:51.799000,Szerintem Ádámnak van itt a helye.,I think Ádám belongs here.,conviction,neutral,mild
+00:08:51.799000,00:08:54.799000,"Nem gondoljátok, hogy előjön belőle a bosszú vágy,",Don't you think that the desire for revenge will come out of him?,vengefulness,anger,moderate
+00:08:54.799000,00:08:57.799000,"és rajtam kicsit kezd el bosszút állni,","and he/she is starting to take a little revenge on me,",resentment,anger,mild
+00:08:57.799000,00:08:59.799000,hogyha esetleg párok lennénk?,What if we were a couple?,curiosity,neutral,mild
+00:08:59.799000,00:09:00.799000,Kivel?,With whom?,curiosity,neutral,mild
+00:09:00.799000,00:09:01.799000,Az Ádámmal.,With Ádám.,neutrality,neutral,neutral
+00:09:01.799000,00:09:02.799000,Nem fog belőle előnyi.,Nothing will come out of it.,resignation,sadness,mild
+00:09:02.799000,00:09:05.799000,"Az Ádámnak egy emberrel van baja,","Ádám has a problem with one person,",irritation,anger,mild
+00:09:05.799000,00:09:06.799000,és az a Loki.,and that's Loki.,recognition,neutral,neutral
+00:09:06.799000,00:09:10.799000,"Nem tethettél arról, hogy téged választott a Loki.",You couldn't help that Loki chose you.,resignation,sadness,mild
+00:09:10.799000,00:09:13.799000,Ádámnak semmi bosszú vágya nincs.,Ádám has no desire for revenge.,acceptance,neutral,neutral
+00:09:14.799000,00:09:18.799000,Ádámmal egyébként most már tényleg valóban szimpatizálok.,"By the way, I really do genuinely sympathize with Ádám now.",affinity,happiness,mild
+00:09:18.799000,00:09:22.799000,"Az elején nagyon nem tartottam jófánynak,","At the beginning, I really didn't think it was a good idea,",doubt,disgust,moderate
+00:09:22.799000,00:09:25.799000,meg ellenségesek voltunk egymással.,we were hostile to each other.,hostility,anger,moderate
+00:09:25.799000,00:09:27.799000,"De most, hogy kiesett a barátnőjem,","But now that my girlfriend is out,",disappointment,sadness,moderate
+00:09:27.799000,00:09:29.799000,"teljesen megváltozott,","completely changed,",bewilderment,surprise,moderate
+00:09:29.799000,00:09:31.799000,és tényleg egy-egy szeretett.,and really each one loved.,affection,happiness,mild
+00:09:31.387982,00:09:35.767982,"lehethető ember lett belőle. Remélem, hogy ez nem azért van,","He has become a manageable person. I hope this is not because,",concern,fear,mild
+00:09:35.867982,00:09:39.447982,"mert megjátsz magát, és csak közel akar maga az édesgetni,","because he is pretending, and just wants to lure you closer to himself,",suspicion,disgust,moderate
+00:09:39.547982,00:09:41.747982,"hogy hitelne, aki tegyen.","that he should believe, who should act.",doubt,neutral,mild
+00:10:01.387982,00:10:14.326982,"Töltösen izgulok, de popika, igaz? Fejezd be. Tényleg.","I'm totally nervous, but popika, right? Stop it. Really.",anxiety,fear,moderate
+00:10:14.427982,00:10:17.846982,"Légy szíves, mert most már az ellenszenvet váltott ki ezzel.","Please, because now you have provoked aversion with this.",aversion,disgust,moderate
+00:10:17.947982,00:10:23.127982,"És ezt nem szeretném. Jó? Úgyhogy most már ne izguljál,","And I don't want that. Okay? So now don't worry anymore,",reassurance,happiness,mild
+00:10:23.227982,00:10:27.207982,"ne túrásztass magad ezen, nem jutass senki felé,","don't torment yourself over this, don't let anyone know,",restraint,neutral,mild
+00:10:27.287982,00:10:34.067982,"legyél magabiztos, és hogyha beszélni kell majd, akkor jól átgondolt,","be confident, and if you have to speak, then be well-considered,",encouragement,happiness,mild
+00:10:34.166982,00:10:39.827982,"megfontolt mondatok. Tényleg, ezt a legjobb szándékkal mondom.","considered sentences. Really, I say this with the best intentions.",sincerity,neutral,mild
+00:10:39.927982,00:10:44.547982,Kétféle verzió van most gondolati szinten jelen nálam.,Two versions are currently present in my mind on a conceptual level.,contemplation,neutral,neutral
+00:10:44.647982,00:10:49.346982,"Az egyik az, hogy ez valami őrült nagy ellenem",One is that this is something insanely big against me,paranoia,fear,moderate
+00:10:49.446982,00:10:53.666982,"irányuló taktikai lépés a részükről, a másik pedig az,","a tactical move on their part, and the other is that,",calculation,neutral,neutral
+00:10:53.747982,00:10:57.007982,hogy ez egy teljesen véletlen generálta folyamat.,that this is a completely randomly generated process.,acceptance,neutral,neutral
+00:10:57.107982,00:11:00.287982,"Ne álljál be nekem este. Jó, azt gondoltam.","Don't come at me in the evening. Okay, I thought that.",irritation,anger,mild
+00:11:00.387982,00:11:05.486982,"Nóri. Nem hiszem, hogy Gyula-t fogja választani, hozzájálljon.","Nóri. I don't think she will choose Gyula, or go along with him.",doubt,sadness,mild
+00:11:05.586982,00:11:07.486982,"Nem hiszed, hogy Gyula-t fogja választani?",Don't you believe that she will choose Gyula?,doubt,surprise,mild
+00:11:07.586982,00:11:13.247982,"Nem hiszem, hogy téged választ, Nóri. Már nem jön ki a Gyula-ma.","I don't think he'll choose you, Nóri. Gyula doesn't get along with you anymore.",doubt,sadness,moderate
+00:11:13.346982,00:11:16.207982,"Tehát nem tud kiállni senki el, és mindenki úgy gondolja,","So no one can stand up, and everyone thinks that,",resignation,sadness,mild
+00:11:16.207982,00:11:22.346982,hogy Gyula egy gyengébb. Jó?,that Gyula is a weaker one. Okay?,judgment,disgust,mild
+00:11:22.446982,00:11:27.207982,"Jó. Viszont nem van, mert Gyula nem fogja tudni, hogy adálsz.","Okay. But it's not, because Gyula won't know that you are giving.",concern,fear,mild
+00:11:27.486982,00:11:29.086982,Jó.,Good.,approval,happiness,mild
+00:11:31.007982,00:11:35.067982,"Oké, de hát alapban így volt ez, hogy gondoltam.","Okay, but this was basically how I thought it would be.",acceptance,neutral,neutral
+00:11:35.166982,00:11:40.086982,"Igen. Csak tiszteljük be, mert majd dönteni kell.","Yes. Just submit it, because we will have to decide later.",determination,neutral,mild
+00:11:40.726982,00:11:46.306982,És ott lesz biztos helyed. Jó.,And there you will have a guaranteed place. Good.,reassurance,happiness,mild
+00:11:46.407982,00:11:49.347982,"És várj végig, tudod, mindig.","And wait all the way through, you know, always.",patience,neutral,mild
+00:11:49.446982,00:11:52.946982,Mi Adam-mal nagyon-nagyon jóban vagyunk. Nagyon jó barátság,"Adam and I are very, very good friends. Very good friendship",affection,happiness,moderate
+00:11:53.047982,00:11:56.066982,"kötődött itt az Eden Hotelbe köztünk, és nagyon sajnálnám,","He/she became attached here at the Eden Hotel between us, and I would be very sorry,",regret,sadness,moderate
+00:11:56.166982,00:12:02.047982,"hogyha ő menne el. Jó. Tehát, hogy maga biztosan","if he were the one to leave. Okay. So, that you are confident",assurance,neutral,mild
+00:12:03.127982,00:12:06.146982,"az Adamnak is tudod, hogy mi az egyetlenegy ütőkártyája.","You know, Adam also has only one trump card.",resignation,sadness,mild
+00:12:06.306982,00:12:10.926982,"Azt, hogy phlegma, magabiztos, és nagy arca van.","That he is phlegmatic, confident, and has a big ego.",judgment,disgust,mild
+00:12:11.026982,00:12:18.987982,"Igaz, hogy nincsen semmire, de ezért tudta kivépni mindenkinél","It's true that he has nothing, but that's why he was able to surpass everyone else",pride,happiness,mild
+00:12:19.107982,00:12:23.166982,"azt a nem is azt mondom, hogy tiszteletet, vagy félelmet,","not even that I would say respect, or fear,",uncertainty,neutral,mild
+00:12:23.267982,00:12:27.726982,"hanem inkább azt mondom, hogy magabiztosságot,","but rather I say confidence,",confidence,happiness,mild
+00:12:27.827982,00:12:31.547982,amit az első napről mindenkinek mutatott.,what he showed everyone from the first day.,reminiscence,neutral,neutral
+00:12:32.026982,00:12:37.526982,"Tehát, hogy nincs mögötte semmi, de a marketinge jó.","So, there's nothing behind it, but its marketing is good.",skepticism,disgust,mild
+00:12:37.627982,00:12:41.526982,"Nálad meg jelen pillanatban az van, hogy sok minden van mögötte.","With you, at the moment, it's that there is a lot behind it.",reflection,neutral,mild
+00:12:41.627982,00:12:47.426982,"Nagyon jó a tartalom, csak éppen most már kezdőd a rosszul eladni.","The content is very good, but now it's starting to be sold badly.",disappointment,sadness,moderate
+00:12:47.547982,00:12:50.967982,"Tehát a Fading fiúcskák időszaka lejárt,","So the era of the Fading boys is over,",resignation,sadness,mild
+00:12:51.066982,00:12:56.566982,"légy szíves, fogad meg ezt a tanácsot, mert ez óriási nagy baklövés lehet","please, take this advice, because this could be a huge mistake",concern,fear,moderate
+00:12:56.666982,00:13:00.066982,"számodra, ahol játékot hosszú távon nézzük.","for you, where we look at the game in the long term.",reflection,neutral,neutral
+00:13:02.547982,00:13:06.566982,"Fading fiúcskák időszaka lejárt,","The era of fading boys is over,",dismissal,disgust,mild
+00:13:06.666982,00:13:10.487982,"légy szíves, fogad meg ezt a tanácsot,","please, take this advice,",solicitude,neutral,mild
+00:13:10.586982,00:13:14.487982,mert ez óriási nagy baklövés lehet,because this could be a huge blunder,apprehension,fear,moderate
+00:13:14.586982,00:13:18.487982,"számodra, ahol játékot hosszú távon nézzük.","for you, where we look at the game in the long term.",reflection,neutral,neutral
+00:13:18.586982,00:13:22.487982,"számodra, ahol játékot hosszú távon nézzük.","for you, where we look at the game in the long term.",reflection,neutral,neutral
+00:13:22.586982,00:13:25.487982,"számodra, ahol játékot hosszú távon nézzük.","for you, where we look at the game in the long term.",reflection,neutral,neutral
+00:13:31.586982,00:13:36.487982,"Úristen, fiúk egyre jobbakat csináltak, ezt most komolyan mondom.","Oh my God, guys, you keep doing better and better, I'm serious now.",admiration,happiness,moderate
+00:13:36.586982,00:13:40.487982,"Úristen, fiúk egyre jobbakat csináltak, ezt most komolyan mondom.","Oh my God, the boys have been doing better and better, I'm serious now.",admiration,happiness,moderate
+00:13:54.587982,00:13:58.487982,"A medencés buli nagyon-nagyon jó volt, jó koktélokat csináltak a fiúk,","The pool party was really, really good, the boys made good cocktails,",satisfaction,happiness,moderate
+00:13:58.527982,00:14:01.427982,"nagyon jó zeneszt volt, nagyon jól éreztük magunkat.","It was a very good concert, we had a really good time.",enjoyment,happiness,intense
+00:14:01.527982,00:14:03.427982,"Megpróbálom hangosan mondani nektek,","I will try to say it to you out loud,",determination,neutral,mild
+00:14:03.527982,00:14:08.427982,ezt a koktélt kifejezetten részletekre készítettem el.,I made this cocktail specifically for the details.,pride,happiness,mild
+00:14:08.527982,00:14:15.427982,"A neve éden koktél, és az ízében lehet édes, keserű és savanyú egyben.","Its name is Eden cocktail, and its taste can be sweet, bitter, and sour at the same time.",curiosity,neutral,mild
+00:14:15.527982,00:14:17.427982,Tehát minden tulajdonságot van benne.,So it has every property in it.,certainty,neutral,neutral
+00:14:17.527982,00:14:20.427982,"Nagyon sok színű, nagyon sok összeteműrvől áll.","It is very colorful, it consists of many components.",appreciation,happiness,mild
+00:14:20.527982,00:14:23.427982,"Vannak benne pirosak, vannak benne zöldek,","There are reds in it, there are greens in it,",observation,neutral,neutral
+00:14:23.527982,00:14:27.427982,"és amint említettem, savanyú is és egyben édes,","and as I mentioned, it is both sour and sweet,",appreciation,happiness,mild
+00:14:27.466982,00:14:30.367982,hogy a számokban sok szeretettel.,that in the numbers with much love.,affection,happiness,mild
+00:14:42.466982,00:14:46.367982,"Gyula nagyon furcsa. Egyrészt furcsa arckifejezéseket vág,","Gyula is very strange. On the one hand, he makes strange facial expressions,",bewilderment,surprise,moderate
+00:14:46.466982,00:14:50.367982,"tehát ilyen, hogy mondjam, ahakalomhoz nem illő.","so this is, how should I say, inappropriate for the occasion.",disapproval,disgust,mild
+00:14:50.466982,00:14:53.367982,"Tehát nem tudom, mire vélni, meg olyan összevitt.","So I don't know what to make of it, and it's all so mixed up.",confusion,surprise,moderate
+00:14:53.466982,00:14:56.367982,"Néha olyan hülyesekeket mondva, hogy olyan rossz a humora.","Sometimes saying such stupid things, his sense of humor is so bad.",annoyance,disgust,moderate
+00:14:56.406982,00:14:58.307982,"Olyan, mint egy földönkívüli.",It's like an alien.,curiosity,surprise,mild
+00:15:02.406982,00:15:03.307982,Bevetted az egészet?,Did you wet the whole thing?,curiosity,neutral,mild
+00:15:03.406982,00:15:05.307982,Nekem kisebb a dolgokat adtak.,They gave me the smaller things.,resentment,sadness,moderate
+00:15:05.406982,00:15:08.307982,"Ekkora volt, de hát tényleg, nem láttad?","It was this big, really, didn't you see?",incredulity,surprise,moderate
+00:15:08.406982,00:15:09.807982,Nem vetted észre?,Didn't you notice?,bewilderment,surprise,mild
+00:15:09.906982,00:15:12.307982,"Ekkora, nekem ekkora volt.","This big, for me it was this big.",reminiscence,neutral,neutral
+00:15:16.406982,00:15:18.307982,"Tényleg, ha nem ér a meleg, kisebb a dolgokat.","Really, if the heat doesn't reach it, things are smaller.",reflection,neutral,neutral
+00:15:18.406982,00:15:20.307982,Mert az ő lenyűlt.,Because he/she sat down.,confusion,neutral,neutral
+00:15:22.406982,00:15:24.307982,"Amit mondta, hogy nem mosolok semmit,","He said that I don't smile at all,",resentment,sadness,mild
+00:15:24.346982,00:15:27.246982,"meg a szobában is mindig, most sészat a hajamon.","even always in the room, now sészat on my hair.",confusion,neutral,mild
+00:15:29.346982,00:15:31.246982,Ő nem mosolok senkire?,He doesn't smile at anyone?,isolation,sadness,mild
+00:15:31.346982,00:15:33.246982,"Nem, csak valaki szintetizál.","No, someone is just synthesizing.",indifference,neutral,neutral
+00:15:33.346982,00:15:36.246982,De honnan tudod beszélgetni? Mert a fiúkkal szintetizál.,But how do you know how to converse? Because she synthesizes with the boys.,curiosity,surprise,mild
+00:15:38.346982,00:15:40.246982,"Bocsi, ne ragudj!","Sorry, don't be mad!",remorse,sadness,mild
+00:15:40.346982,00:15:41.246982,Nem beszélek.,I do not speak.,withdrawal,sadness,mild
+00:15:41.346982,00:15:42.246982,Áhó!,Áhó!,exclamation,surprise,mild
+00:15:43.346982,00:15:44.246982,Magyarul nem beszélsz.,You don't speak Hungarian.,disappointment,sadness,mild
+00:15:44.346982,00:15:45.246982,Figyelj!,Listen!,command,neutral,neutral
+00:15:47.346982,00:15:48.246982,Nem értesz?,Don't you understand?,confusion,surprise,moderate
+00:15:48.346982,00:15:50.246982,"Nem értem, nem értem.","I don't understand, I don't understand.",confusion,sadness,moderate
+00:15:52.346982,00:15:53.246982,De figyelj!,But listen!,insistence,anger,moderate
+00:15:53.286982,00:15:56.186982,Mert ezt akartam.,Because I wanted this.,satisfaction,happiness,mild
+00:15:58.286982,00:16:00.186982,"Ezt akartam, hogy hát ide figyelj!","This is what I wanted, so listen here!",insistence,anger,moderate
+00:16:00.286982,00:16:03.186982,Magyarul miért ne figyelhetne ide?,Why couldn't he pay attention here in Hungarian?,curiosity,neutral,mild
+00:16:03.286982,00:16:05.186982,Mert nem érti.,Because he doesn't understand.,confusion,sadness,mild
+00:16:05.286982,00:16:06.186982,És?,And?,curiosity,neutral,neutral
+00:16:06.286982,00:16:08.186982,"Arra nézd, én már így.","Look at that, I'm already like this.",resignation,sadness,mild
+00:16:08.286982,00:16:10.186982,És akkor mi volt mindjárt a fejem?,And then what was immediately my head?,confusion,surprise,mild
+00:16:10.286982,00:16:14.186982,"Megmondom őszintén, hogy Gyura, amikor megértezett, nagyon szimpatikus volt.","I'll be honest, when Gyura arrived, he was very likeable.",liking,happiness,mild
+00:16:14.286982,00:16:16.186982,Viszont ezt nagyon hamar lerombolta bennem.,But he/she destroyed this in me very quickly.,disappointment,sadness,moderate
+00:16:16.286982,00:16:20.186982,"Ez a stílus, amit megenged magának, ez egyre jobban nem tetszik.","This style that he allows himself, I like it less and less.",disapproval,disgust,moderate
+00:16:20.226982,00:16:23.126982,"Most már megértem azt, hogy miért nem fogyaszta alkoholt,","Now I understand why you didn't consume alcohol,",understanding,neutral,mild
+00:16:23.226982,00:16:25.126982,"mivel ő alapjáraton is egy paraszt,","since he is basically a jerk anyway,",contempt,disgust,moderate
+00:16:25.226982,00:16:29.126982,"úgyhogy nem tudom, hogy mit hoznak ki belőle azt, hogyha alkoholt fogyasztaná.",So I don't know what they would make of it if he/she were to consume alcohol.,uncertainty,fear,mild
+00:16:42.226982,00:16:46.126982,Mit szólsz Gyulának a megnyilvánulásaihoz?,What do you think about Gyula's remarks?,curiosity,neutral,mild
+00:16:46.226982,00:16:48.126982,Nem tudom mostani például.,"I don't know the current one, for example.",uncertainty,neutral,mild
+00:16:48.166982,00:16:51.066982,"Hát, amiket folyamatosan csinál.","Well, the things he keeps doing.",annoyance,anger,mild
+00:16:51.166982,00:16:55.066982,"Mert amennyire szimpatikus volt nekem az elején, amikor megjött,","Because as much as I found him likeable at the beginning, when he arrived,",nostalgia,happiness,mild
+00:16:55.166982,00:16:57.066982,ezt így annyira így...,this is just so like this...,hesitation,neutral,mild
+00:16:59.166982,00:17:02.066982,Ezt számomra teljesen unszimpatikus emberről vált.,"For me, he turned into a completely unsympathetic person.",disapproval,disgust,moderate
+00:17:02.166982,00:17:04.066982,"Nem tudom, te hogy vagy bele.",I don't know how you feel about it.,uncertainty,neutral,mild
+00:17:06.166982,00:17:08.066982,Vannak dolgai.,He has things to do.,detachment,neutral,neutral
+00:17:08.166982,00:17:10.066982,"De nem plikti, az biztos.","But it's not an obligation, that's for sure.",certainty,neutral,neutral
+00:17:12.166982,00:17:15.066982,"Vannak dolgai, amiket nem értek.",There are things about him that I don't understand.,confusion,sadness,mild
+00:17:15.166982,00:17:18.066982,És nem is fogok szerint.,"And I won't either, I think.",resignation,sadness,mild
+00:17:18.166982,00:17:20.066982,Soha megérteni.,Never understand.,resignation,sadness,moderate
+00:17:20.166982,00:17:23.066982,Hát ezt már nem fogok megérteni szerintem is.,"Well, I don't think I'll ever understand this either.",resignation,sadness,mild
+00:17:25.166982,00:17:26.066982,Tükör.,Mirror.,neutrality,neutral,neutral
+00:17:26.166982,00:17:28.066982,"Jó lett, ha csinálom.",It would have been good if I had done it.,regret,sadness,mild
+00:17:28.166982,00:17:30.066982,"Majd, ha megszered, akkor jobban lesz.","Later, when you love it, it will get better.",hope,happiness,mild
+00:17:30.166982,00:17:32.066982,"De már most is látszik, hogy így szőkébb lett.",But even now it is clear that this way it became blonder.,observation,neutral,neutral
+00:17:32.166982,00:17:33.066982,Mit csináltok?,What are you doing?,curiosity,neutral,mild
+00:17:33.166982,00:17:34.066982,Cigizünk.,Let's smoke.,invitation,neutral,neutral
+00:17:34.166982,00:17:35.066982,Zavarok?,Quarrel?,conflict,anger,mild
+00:17:35.166982,00:17:36.066982,Aha.,Aha.,realization,surprise,mild
+00:17:36.166982,00:17:37.066982,Menjek el?,Should I go away?,uncertainty,fear,mild
+00:17:37.166982,00:17:38.066982,Igen.,Yes.,agreement,neutral,neutral
+00:17:38.166982,00:17:39.066982,Oké.,Oké.,acceptance,neutral,neutral
+00:17:44.166982,00:17:46.066982,Ülj be egy kicsit a dzsákocikból.,Sit down for a bit from the little sacks.,encouragement,neutral,mild
+00:17:46.107982,00:17:48.006982,És kicsit gondolkozz.,And think a little.,impatience,anger,mild
+00:17:48.107982,00:17:50.006982,Az szerintem most rád fér.,I think you could use that right now.,concern,neutral,mild
+00:17:50.107982,00:17:52.006982,Majd később.,Later.,postponement,neutral,neutral
+00:18:00.107982,00:18:03.006982,Az általában a barbi mögé fog állni.,He will usually stand behind the Barbie.,expectation,neutral,neutral
+00:18:05.106982,00:18:07.006982,És a Peti pedig...,"And Peti, on the other hand...",anticipation,neutral,mild
+00:18:11.106982,00:18:13.006982,Be fogok kavarodni.,I am going to get confused.,confusion,fear,moderate
+00:18:13.046982,00:18:14.946982,"És nem, hogy este is bekavarodja.",And not that he messes it up in the evening too.,annoyance,anger,mild
+00:18:15.046982,00:18:16.946982,Nagyon tartok ettől.,I'm very afraid of this.,apprehension,fear,intense
+00:18:37.046982,00:18:37.946982,Levél!,Letter!,anticipation,surprise,mild
+00:18:38.046982,00:18:38.946982,Köszönöm.,Thank you.,gratitude,happiness,mild
+00:18:43.046982,00:18:44.946982,Kedves vendégek!,Dear guests!,welcome,happiness,mild
+00:18:45.046982,00:18:47.946982,"Fiúk, pakoljátok össze a bőröndjeiteket,","Boys, pack your suitcases,",expectation,neutral,neutral
+00:18:48.046982,00:18:51.946982,és készüljétek a hetedik párválasztó ceremónián!,and get ready for the seventh couple selection ceremony!,anticipation,surprise,moderate
+00:19:02.775986,00:19:04.775986,Fél óra múlva gyűlökezzetek a nappaliban.,Gather in the living room in half an hour.,expectation,neutral,neutral
+00:19:04.775986,00:19:06.775986,Glatt time!,Glatt time!,excitement,happiness,moderate
+00:19:08.775986,00:19:11.775986,"Én vagyok a Glatterek, és egész nap csak lettelek.","I am the Glatters, and all day I just put you down.",resentment,anger,moderate
+00:19:32.775986,00:19:34.775986,"Lévő mai, forrán cigaripp biztonsági beszűség.","Existing today, hot cigarette security shortage.",confusion,neutral,mild
+00:19:34.775986,00:19:36.775986,Fél óra!,Half an hour!,impatience,anger,mild
+00:19:36.775986,00:19:38.775986,www.félóratbiziton.hu,www.félóratbiziton.hu,neutrality,neutral,neutral
+00:19:38.775986,00:19:40.775986,metrogypáció i.a.,metrogypation i.a.,neutrality,neutral,neutral
+00:19:40.775986,00:19:42.775986,Forduló segítőkッ,Turning helpersッ,curiosity,neutral,neutral
+00:19:54.775986,00:19:56.775986,"Nagyon bízom abban, hogy mindenki a lellető",I really trust that everyone is the provider,hope,happiness,moderate
+00:19:56.775986,00:19:59.775986,"legjobb döntést fogja melyünk a pár impozíció ceremónián,","will make the best decision for us at the couple's imposition ceremony,",hope,happiness,mild
+00:19:59.775986,00:20:02.775986,"és senki olyan nem fog sérülni,","and no one like that will get hurt,",reassurance,happiness,mild
+00:20:02.775986,00:20:05.775986,aki közel áll a közösség szívjéhez és lelkéhez.,who is close to the heart and soul of the community.,affection,happiness,mild
+00:20:12.775986,00:20:15.775986,"Laki nekem azt mondta, hogy ő is mellettem áll",Laki told me that he is also by my side,reassurance,happiness,mild
+00:20:15.775986,00:20:18.775986,"abban a dologban, hogy Bence-t kéne hazaküldeni,","in that matter, that Bence should be sent home,",reluctance,neutral,mild
+00:20:18.775986,00:20:22.775986,"de Peti most elnene van,","but Peti is away now,",absence,sadness,mild
+00:20:22.775986,00:20:24.775986,"úgyhogy nem tudom, mi lesz a vége.",so I don't know how it will end.,uncertainty,fear,mild
+00:20:25.775986,00:20:27.775986,Sziasztok!,Hello everyone!,greeting,neutral,neutral
+00:20:27.775986,00:20:29.775986,Sziasztok!,Hello everyone!,greeting,neutral,neutral
+00:20:29.775986,00:20:31.775986,"Na, megújult külső.","Well, a renewed appearance.",appreciation,happiness,mild
+00:20:31.775986,00:20:33.775986,"Nem is olyan rossz, és még a jókedv is megvan.","It's not so bad, and the good mood is still there.",contentment,happiness,mild
+00:20:33.775986,00:20:35.775986,"Kíváncsiak, hogy a napvégén is így marad-e.",They are curious whether it will stay like this at the end of the day.,curiosity,neutral,mild
+00:20:35.775986,00:20:38.775986,Elérkeztünk a hetedik párvalasztott ceremóniához.,We have arrived at the seventh couple selection ceremony.,anticipation,surprise,mild
+00:20:38.775986,00:20:41.775986,"Ma a fiúk választanak párt, és aki egyedül marad,","Today the boys choose a partner, and whoever is left alone,",anticipation,fear,mild
+00:20:41.775986,00:20:44.775986,az távozik az Édenhotálba.,he/she is leaving for the Eden Hotel.,departure,neutral,neutral
+00:20:44.775986,00:20:48.775986,A mai napon elérkeztünk a játék feléhez.,Today we have reached the halfway point of the game.,acknowledgment,neutral,neutral
+00:20:48.775986,00:20:52.775986,A kezdőjátékosok 35 napja vannak az Édenhotálban.,The starting players have been in the Eden Hotel for 35 days.,factuality,neutral,neutral
+00:20:52.775986,00:20:55.775986,"Ádám, úgy emlékszem, hogy már csak két nap volt hátra,","Ádám, I remember that there were only two days left,",reminiscence,neutral,mild
+00:20:55.775986,00:20:58.775986,amikor Beus kiesett a játékból.,when Beus was eliminated from the game.,disappointment,sadness,mild
+00:20:58.775986,00:21:00.775986,Azóta te hogy érzed?,How have you felt since then?,curiosity,neutral,mild
+00:21:00.775986,00:21:03.775986,Sikerült közelebb kerülnöd a hölgyekhez?,Did you manage to get closer to the ladies?,curiosity,neutral,mild
+00:21:03.775986,00:21:05.775986,Próbáltál?,Did you try?,curiosity,neutral,neutral
+00:21:05.775986,00:21:08.775986,Milyen esélyekkel indulsz a mai párválaszton szerinted?,What chances do you think you have at today's couple selection?,curiosity,neutral,mild
+00:21:08.775986,00:21:11.775986,"Én úgy érzem, hogy sikerült közelebb kerülni a hölgyekhez,","I feel that I managed to get closer to the ladies,",satisfaction,happiness,mild
+00:21:11.775986,00:21:14.775986,"és ilyen nagyon reménykedek benne,","and I really hope for it,",hope,happiness,intense
+00:21:14.775986,00:21:17.775986,hogy párt is fogok találni.,that I will also find a partner.,hope,happiness,mild
+00:21:17.775986,00:21:20.775986,"Reménykedek benne, hogy bombabiztos lesz a mai tervem.",I hope that my plan for today will be foolproof.,hope,happiness,mild
+00:21:20.775986,00:21:23.775986,"Én azt szeretem, hogy az Ádám maradjon az Édenhotálban.",I like that Ádám stays in the Édenhotel.,preference,happiness,mild
+00:21:23.775986,00:21:26.775986,"Lehet, hogy a jövőben ő engem simán hátba szúrna,","It is possible that in the future he would easily stab me in the back,",distrust,fear,moderate
+00:21:26.775986,00:21:29.775986,"de jelen pillanatban a játék szempontjából erősebb, ha itt van.","but at the moment, from the perspective of the game, it is stronger if he is here.",pragmatism,neutral,neutral
+00:21:29.775986,00:21:32.775986,"Marian, te vagy az Édenhotál nagy visszatérője.","Marian, you are the big returnee of Édenhotál.",recognition,happiness,mild
+00:21:32.775986,00:21:35.775986,"Úgy, ahogy visszajöttél, azért elég sok minden történt itt.","The way you came back, quite a lot has happened here.",reflection,neutral,mild
+00:21:35.775986,00:21:37.775986,"Igen, eléggé.","Yes, quite a lot.",agreement,neutral,mild
+00:21:37.775986,00:21:40.775986,"Ugye? Köztük az első régi nagy barátnőddel meg is romlott a viszonyod,","Right? Among them, your relationship with your first old close girlfriend also deteriorated,",regret,sadness,moderate
+00:21:40.775986,00:21:42.775986,Snezsivel.,With Snezsi.,neutrality,neutral,neutral
+00:21:42.775986,00:21:44.775986,"Teljesen eltávadtunk egymástól Snezsivel,","We have completely grown apart from each other with Snezsi,",alienation,sadness,moderate
+00:21:44.775986,00:21:46.775986,"és Bencevel, és az elmúlt Snezsi is.","with Bence, and the last Snezsi too.",reminiscence,neutral,neutral
+00:21:46.775986,00:21:48.775986,"És tényleg itt vagyok egy hete,","And I really have been here for a week,",realization,surprise,mild
+00:21:48.775986,00:21:52.775986,"és nem volt olyan pillanat, amikor hiheskedtünk volna,","and there was never a moment when we would have joked around,",regret,sadness,mild
+00:21:52.775986,00:21:55.775986,vagy bármit nevettünk volna együtt.,or if we had laughed at anything together.,nostalgia,sadness,mild
+00:21:55.775986,00:21:58.775986,"Én megígértem Mariannak, hogy ugyanúgy bízhat bennem, számíthat rám.","I promised Mariann that she can trust me the same way, she can count on me.",reassurance,happiness,mild
+00:21:58.775986,00:22:01.775986,"Én elmondtam neki egyszer, lehet, hogy még mindig nem hisznek rám.","I told him once, maybe they still don't believe me.",doubt,sadness,moderate
+00:22:01.775986,00:22:04.775986,Nem fogom soha hátba döntni.,I will never stab him in the back.,loyalty,neutral,mild
+00:22:04.775986,00:22:07.775986,"Szenssi szerintem befolyásolja Bencet,","I think Szenssi influences Bence,",suspicion,neutral,mild
+00:22:07.775986,00:22:10.775986,"akár a velem való kapcsolatban is,","even in the relationship with me,",reflection,neutral,neutral
+00:22:10.775986,00:22:12.775986,"mert nem hiszem, hogy ha ilyen jó pár voltunk,","because I don't believe that if we were such a good couple,",doubt,sadness,mild
+00:22:12.775986,00:22:14.775986,így kellene viselkednünk.,This is how we should behave.,expectation,neutral,neutral
+00:22:14.775986,00:22:19.775986,Bence most kicsit belesodrodott egy rossz irányba Snezi miatt.,I think Bence has now drifted a bit in a bad direction because of Snezi.,concern,fear,mild
+00:22:19.775986,00:22:21.775986,"Mit szóltatok egyébként ahhoz,","By the way, what did you think about that,",curiosity,neutral,mild
+00:22:21.775986,00:22:23.775986,"hogy Gyula és Marian döntözett arról,","that Gyula and Marian decided about that,",uncertainty,neutral,neutral
+00:22:23.775986,00:22:25.775986,"hogy egy párt szétbombázzon,","for a party to be blown apart,",destruction,anger,moderate
+00:22:25.775986,00:22:27.775986,"aki nem állhat ma a szeremonián egymás mögé,","who cannot stand behind each other at the ceremony today,",exclusion,sadness,mild
+00:22:27.775986,00:22:29.775986,és pont ti voltatok azok?,and was it exactly you?,suspicion,surprise,mild
+00:22:29.775986,00:22:31.775986,Engem nem lepett meg.,I was not surprised.,indifference,neutral,neutral
+00:22:31.775986,00:22:34.775986,Igazából inkább Patrikékra gondoltam.,"Actually, I was thinking more about Patrik and his group.",preference,neutral,mild
+00:22:34.775986,00:22:36.775986,"Kicsit meggondolatnagynak tartom,","I find it a bit overthought,",doubt,neutral,mild
+00:22:36.775986,00:22:38.775986,"de nyilván ketten döntöttek erről,","but obviously two people decided about this,",resignation,neutral,mild
+00:22:38.775986,00:22:42.775986,úgyhogy kicsit mást is érzek ebbe a dologba.,so I feel something a bit different about this thing.,uncertainty,neutral,mild
+00:22:43.775986,00:22:45.775986,"Mi az, amit érzel még benne?",What is it that you still feel in it?,curiosity,neutral,mild
+00:22:46.775986,00:22:48.775986,"Kicsit volt benne olyan, hogy szerintem,","There was a bit of it that, in my opinion,",hesitation,neutral,mild
+00:22:48.775986,00:22:51.775986,"hogy minket szétszedni,","to separate us,",apprehension,fear,mild
+00:22:51.775986,00:22:53.775986,"és ketten döntöttek erről,","and the two of them decided about this,",resignation,neutral,neutral
+00:22:53.775986,00:22:55.775986,"és úgy gondolom, hogy nem a Gyula volt az egyik,","and I think that Gyula was not one of them,",doubt,neutral,mild
+00:22:55.775986,00:22:56.775986,csak ugye aki döntött.,"just, of course, the one who decided.",resentment,anger,mild
+00:22:56.775986,00:22:57.775986,Ketten döntöttek.,Two people decided.,certainty,neutral,neutral
+00:22:57.775986,00:22:58.775986,"Igen, ketten.","Yes, two of us.",confirmation,neutral,neutral
+00:22:59.775986,00:23:02.775986,"Tehát úgy gondolod, hogy Marian befolyásolta a döntésében Gyulát?",So you think that Marian influenced Gyula in his decision?,curiosity,neutral,mild
+00:23:02.775986,00:23:04.775986,Nyilván egymásban folyasoltak.,"Obviously, they influenced each other.",recognition,neutral,neutral
+00:23:04.775986,00:23:06.775986,A Bence szerintem engem választana.,I think Bence would choose me.,hope,happiness,mild
+00:23:06.775986,00:23:08.775986,"Csak az a baj, hogy nem lehet a pár.",The only problem is that they can't be a couple.,longing,sadness,moderate
+00:23:08.775986,00:23:11.775986,Nyilván most mi vagyunk Bencével veszélyben.,Obviously now Bence and I are in danger.,apprehension,fear,moderate
+00:23:11.775986,00:23:14.775986,"Gyula, milyen érzés volt mások sorsáról dönteni,","Gyula, what was it like to decide the fate of others,",curiosity,neutral,mild
+00:23:14.775986,00:23:15.775986,döntést hozni?,to make a decision?,uncertainty,fear,mild
+00:23:17.775986,00:23:21.775986,Ez egy nagyon kemény és különleges érzés volt számomra.,This was a very tough and special feeling for me.,awe,surprise,intense
+00:23:21.775986,00:23:23.775986,De élvezted?,But did you enjoy it?,curiosity,neutral,mild
+00:23:23.775986,00:23:25.775986,"Igen, élveztem.","Yes, I enjoyed it.",enjoyment,happiness,mild
+00:23:25.775986,00:23:26.775986,Akkor jó helyen vagy.,Then you are in the right place.,reassurance,happiness,mild
+00:23:26.775986,00:23:27.775986,Úgy gondolom.,I think so.,contemplation,neutral,neutral
+00:23:28.775986,00:23:31.775986,"Megvoldottátok az egyik párnak a sorsát ma este,","You decided the fate of one of the couples tonight,",finality,neutral,neutral
+00:23:31.775986,00:23:33.775986,"viszont többen vagytok fiúk,","but there are more of you boys,",observation,neutral,neutral
+00:23:33.775986,00:23:34.775986,"és az egyik fiú távozik,","and one of the boys leaves,",resignation,sadness,mild
+00:23:34.775986,00:23:37.775986,"és akár még te is belekerülhetsz abba,","and you could even get into that,",apprehension,fear,mild
+00:23:37.775986,00:23:40.775986,hogy neked kell ma akár egy hét után távoznod az Édenből.,"that you have to leave Eden today, even after just a week.",resignation,sadness,moderate
+00:23:41.775986,00:23:43.775986,"Én úgy gondolom, hogy nem fogok távozni.",I think that I will not leave.,determination,neutral,mild
+00:23:43.775986,00:23:44.775986,"A melegtől izdadsz,","You sweat from the heat,",discomfort,disgust,mild
+00:23:44.775986,00:23:46.775986,"vagy attól, hogy esetleg tartasz egy picit ettől?",or is it that you might be a little afraid of this?,apprehension,fear,mild
+00:23:46.775986,00:23:47.775986,A melegtől.,From the heat.,discomfort,disgust,mild
+00:23:47.775986,00:23:49.775986,Tehát akkor nem izgulsz.,So you're not nervous then.,curiosity,neutral,neutral
+00:23:49.775986,00:23:51.775986,Atom biztosan te be vagy az Édenhotelben.,You are definitely in the Eden Hotel.,certainty,neutral,moderate
+00:23:51.775986,00:23:56.775986,A döntésemben nincs probléma.,There is no problem with my decision.,confidence,neutral,neutral
+00:23:57.775986,00:23:58.775986,"Beszélgettem a Gyulával,","I talked with Gyula,",calm,neutral,neutral
+00:23:58.775986,00:24:01.775986,"konkrétan szerintem fogalma sincs arról,","specifically, I think he has no idea about it,",dismissiveness,disgust,mild
+00:24:01.775986,00:24:03.775986,hogy merre van arccal.,which way (he/she/it) is facing.,curiosity,neutral,neutral
+00:24:04.775986,00:24:06.775986,"Állandóan szerepeket próbáljátszani,","Constantly trying to play roles,",frustration,anger,moderate
+00:24:06.775986,00:24:08.775986,nagyon rosszul csinálja.,He/she does it very badly.,disapproval,disgust,moderate
+00:24:08.775986,00:24:10.775986,"Nem tudom kihez kéne járni ahhoz,","I don't know who I should go to for that,",uncertainty,fear,mild
+00:24:10.775986,00:24:15.775986,hogy bármilyen szerepet is hitelesen magára tudjam ölteni.,so that I can authentically take on any role.,determination,neutral,mild
+00:24:15.775986,00:24:18.775986,Csapjunk bele a hetedik párválasztott szeremoniába.,Let's get into the seventh couple selection ceremony.,anticipation,happiness,mild
+00:24:19.775986,00:24:20.775986,A játék szabályai nem változtak.,The rules of the game have not changed.,certainty,neutral,neutral
+00:24:20.775986,00:24:23.775986,A fiúk egyesével foglalkoznak most benneteket szólítani.,The boys are now going to call you one by one.,expectation,neutral,neutral
+00:24:23.775986,00:24:25.775986,"Szálljatok be annak a lánynak a háta mögé,","Get in behind that girl,",command,neutral,neutral
+00:24:25.775986,00:24:27.775986,akivel szeretnétek folytatni az Édenhotelt.,with whom you would like to continue the Eden Hotel.,curiosity,neutral,neutral
+00:24:28.775986,00:24:31.775986,"Aki ma este egyedül marad, az repülhet is haza.",Whoever stays alone tonight can just fly home.,threat,anger,moderate
+00:24:32.775986,00:24:34.775986,"Patrik, te kezded a mai párválasztást.","Patrik, you start today's couple selection.",expectation,neutral,neutral
+00:24:34.775986,00:24:36.775986,"Állj be kérlek annak a lánynak a háta mögé,","Please stand behind that girl,",request,neutral,mild
+00:24:36.775986,00:24:37.775986,akivel folytatni szeretnéd a játékot.,with whom you would like to continue the game.,preference,neutral,neutral
+00:24:41.775986,00:24:43.775986,Maradtál Adriannél. Miért?,You stayed at Adriann's. Why?,suspicion,surprise,moderate
+00:24:44.775986,00:24:47.775986,"Volt ez a lehetőség, ugye, a Mariannanak meg a Gyulának,","There was this opportunity, you know, for Marianna and Gyula,",reminiscence,neutral,mild
+00:24:47.775986,00:24:49.775986,hogy szét tud robbantani két párt.,that he can blow up two parties.,threat,anger,moderate
+00:24:49.775986,00:24:50.775986,"Nem minket, tehát...","Not us, so...",uncertainty,neutral,mild
+00:24:51.775986,00:24:53.775986,"most nem minket robbantottak szét,","this time it wasn't us who got blown up,",relief,happiness,mild
+00:24:53.775986,00:24:56.775986,"így hát ez egyértelművé vált, hogy Adrian mögött folytatom.",so it became clear that I will continue behind Adrian.,acceptance,neutral,neutral
+00:24:57.775986,00:24:59.775986,"Loki, te vagy a következő. Válaszl magadnak párt.","Loki, you are next. Choose a partner for yourself.",expectation,neutral,mild
+00:24:59.775986,00:25:02.775986,Marianna volt? Már egyszer a párod.,Was it Marianna? She was your partner once already.,curiosity,neutral,mild
+00:25:02.775986,00:25:03.775986,Ennyire bejött?,Did you like it that much?,curiosity,neutral,mild
+00:25:03.775986,00:25:04.775986,Hát...,Well...,hesitation,neutral,mild
+00:25:04.775986,00:25:05.775986,Egyszer kvisszatérnek.,One day they will return.,hope,happiness,mild
+00:25:05.775986,00:25:06.775986,Ennyi.,That's it.,finality,neutral,neutral
+00:25:07.775986,00:25:09.775986,Nem tudok erre mit mondani. Marianna.,I don't know what to say to this. Marianna.,resignation,sadness,mild
+00:25:10.775986,00:25:11.775986,Sportautó.,Sports car.,neutrality,neutral,neutral
+00:25:11.775986,00:25:13.775986,Én nagyon szeretek a sportautóban is örögni.,I really love to have fun in the sports car too.,enjoyment,happiness,moderate
+00:25:13.775986,00:25:14.775986,Meg...,Meg...,uncertainty,neutral,neutral
+00:25:14.775986,00:25:15.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:15.775986,00:25:16.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:16.775986,00:25:17.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:17.775986,00:25:18.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:18.775986,00:25:19.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:19.775986,00:25:20.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:20.775986,00:25:21.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:21.775986,00:25:22.775986,a kis...,the little...,anticipation,neutral,neutral
+00:25:22.775986,00:25:23.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:23.775986,00:25:24.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:24.775986,00:25:25.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:25.775986,00:25:26.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:26.775986,00:25:27.775986,a kis...,the little...,anticipation,neutral,neutral
+00:25:27.775986,00:25:28.775986,a kis...,the little...,anticipation,neutral,mild
+00:25:28.775986,00:25:29.775986,"ha valaha kell bejönnék,","if I ever had to come in,",uncertainty,fear,mild
+00:25:29.775986,00:25:30.775986,meg...,meg...,hesitation,neutral,mild
+00:25:30.775986,00:25:32.775986,mást is csinálnék.,I would do something else too.,boredom,sadness,mild
+00:25:33.775986,00:25:35.775986,Egyértelműen Mariannával gondolkodok.,I'm clearly thinking with Marianna.,certainty,neutral,mild
+00:25:35.775986,00:25:36.775986,"Lehet, hogy a vesztemberiollok",Maybe the human scissors are my doom,apprehension,fear,mild
+00:25:36.775986,00:25:37.775986,"mint egy borbont,","like a bourbon,",yearning,neutral,mild
+00:25:37.775986,00:25:38.775986,de...,de...,uncertainty,neutral,mild
+00:25:38.775986,00:25:39.775986,"bízom benne, hogy nem.",I hope not.,hope,happiness,mild
+00:25:39.775986,00:25:40.775986,"Meglátjuk, hogy kinevet a végén.",We'll see who laughs in the end.,defiance,anger,mild
+00:25:40.775986,00:25:41.775986,"Én minden shows azt képem,","I picture that in every show,",imagination,neutral,neutral
+00:25:41.775986,00:25:42.775986,hogy élvezd ki a sportautó.,so that you enjoy the sports car.,enthusiasm,happiness,mild
+00:25:42.775986,00:25:44.775986,Adta örömeket!,He/she/it gave joys!,gratitude,happiness,mild
+00:25:44.775986,00:25:46.775986,Régzségi biztos működik.,The old one definitely works.,certainty,neutral,neutral
+00:25:47.775986,00:25:48.775986,Bence!,Bence!,alertness,surprise,mild
+00:25:48.775986,00:25:49.775986,Ugye te ma nem állhatsz?,"You can't stand today, can you?",concern,fear,mild
+00:25:49.775986,00:25:50.775986,"Sarazsin mögénknél kíváncsiak várom,","I am waiting curiously behind Sarazsin,",curiosity,surprise,mild
+00:25:50.775986,00:25:51.775986,hogy kit válaszchaft az.,who to choose.,uncertainty,neutral,neutral
+00:25:51.775986,00:25:53.775986,"進duljál, kérlek!",Please go ahead!,encouragement,happiness,mild
+00:25:59.775986,00:26:01.775986,Ti is alkotatok már egy párt Barbie-val.,You have already formed a couple with Barbie too.,curiosity,neutral,neutral
+00:26:01.775986,00:26:02.775986,Ezért...,Therefore...,anticipation,neutral,neutral
+00:26:02.775986,00:26:03.775986,Ezért tálod be a mellé?,Is that why you're snitching to her?,suspicion,anger,moderate
+00:26:03.775986,00:26:05.775986,"Igen, csak nem ír a tártozat.","Yes, it just doesn't write the thesis.",frustration,anger,mild
+00:26:05.775986,00:26:06.775986,Semmi más.,Nothing else.,resignation,sadness,mild
+00:26:06.775986,00:26:07.775986,Nincs a dolog mögött.,There is nothing behind it.,emptiness,neutral,neutral
+00:26:07.775986,00:26:10.775986,"Barbiől megbízok, és szerintem...","I trust Barbi, and I think...",trust,happiness,mild
+00:26:11.775986,00:26:13.775986,nem állít neki innen engem.,he/she/it won't stop me from here.,defiance,anger,moderate
+00:26:13.775986,00:26:15.775986,Peti és Barbie ugye elég erőspáros.,"Peti and Barbie are quite a strong couple, right?",admiration,happiness,mild
+00:26:15.775986,00:26:16.775986,"Nem félsz attól,","Aren't you afraid of that,",apprehension,fear,mild
+00:26:16.775986,00:26:17.775986,"hogyha Peti beáll Barbie mögé,","if Peti stands behind Barbie,",anticipation,neutral,mild
+00:26:17.775986,00:26:19.775986,akkor települsz ma haza?,so are you moving home today?,curiosity,neutral,mild
+00:26:19.775986,00:26:21.775986,Petivel olyan kapcsolatok majd,"With Peti, such relationships later",expectation,neutral,neutral
+00:26:21.775986,00:26:22.775986,"a hotelben, hogy nem féllek attól,","in the hotel, that I am not afraid of that,",reassurance,neutral,mild
+00:26:22.775986,00:26:23.775986,hogy beállna Barbie mögé,that she would stand behind Barbie,support,happiness,mild
+00:26:23.775986,00:26:24.775986,jelen helyzetben.,in the current situation.,resignation,sadness,mild
+00:26:24.775986,00:26:25.775986,És ugye még ne feledkezzünk meg,"And of course, let's not forget yet",reminder,neutral,neutral
+00:26:25.775986,00:26:27.775986,"arról sem, hogy Ádám sem választott.",Nor that Ádám didn't choose either.,resignation,sadness,mild
+00:26:28.775986,00:26:30.775986,"Sőt, még Gyula sem.","In fact, not even Gyula.",exclusion,sadness,mild
+00:26:30.775986,00:26:31.775986,Én Bence és Ádám között,Me between Bence and Ádám,uncertainty,neutral,neutral
+00:26:31.775986,00:26:33.775986,"semmiféleképpen nem szeretnék dönteni,","I don't want to decide in any way,",reluctance,fear,moderate
+00:26:33.775986,00:26:35.775986,"mert Bencevel régebben megbeszéltük,","because we discussed it with Bence earlier,",recollection,neutral,neutral
+00:26:35.775986,00:26:37.775986,"hogy kiállunk egymásért,","that we stand up for each other,",solidarity,happiness,mild
+00:26:37.775986,00:26:40.775986,és számomra ez egy nagyon-nagyon rossz,and for me this is a very-very bad,dismay,sadness,intense
+00:26:40.775986,00:26:41.775986,"helyzet lenne,","it would be a situation,",uncertainty,neutral,neutral
+00:26:41.775986,00:26:43.775986,"hogyha pont ketten állnának be mellé,","if exactly two people were to stand next to him,",speculation,neutral,neutral
+00:26:43.775986,00:26:46.775986,mert konkrétan az eszem és a szívem,because literally my mind and my heart,conflict,sadness,moderate
+00:26:46.775986,00:26:49.775986,egymás ellen fordulna ebben az esetben.,they would turn against each other in this case.,conflict,anger,moderate
+00:26:49.775986,00:26:51.775986,"Ádám, te ugye szingli vagy,","Ádám, you are single, right,",curiosity,neutral,mild
+00:26:51.775986,00:26:54.775986,úgyhogy most te választalsz magadnak párt.,so now you will choose a partner for yourself.,expectation,neutral,neutral
+00:26:54.775986,00:26:56.775986,"Kíváncsian várom, hogy ki mögé állsz be.",I am curiously waiting to see who you will support.,curiosity,surprise,mild
+00:26:56.775986,00:26:57.775986,Parancsolj!,Here you go!,offering,neutral,neutral
+00:27:08.775986,00:27:10.775986,"Kicsit mintha elgondolkodtál volna Barbinál,","It seemed like you were a bit lost in thought with Barbi,",curiosity,neutral,mild
+00:27:10.775986,00:27:11.775986,vagy ott lassítottál.,or you slowed down there.,doubt,neutral,mild
+00:27:11.775986,00:27:13.775986,"Nem, nem gondolkodtam el Barbin.","No, I haven't thought about Barbi.",indifference,neutral,neutral
+00:27:14.775986,00:27:16.775986,Mindenképp Nórit akartam választani.,I definitely wanted to choose Nóri.,determination,neutral,moderate
+00:27:16.775986,00:27:17.775986,Miért?,Why?,confusion,surprise,mild
+00:27:17.775986,00:27:20.775986,Nórival napról napra jobb a kapcsolatunk.,My relationship with Nóri is getting better day by day.,contentment,happiness,mild
+00:27:20.775986,00:27:23.775986,"Bízom abban, hogy ha bárki más ide állna,","I trust that if anyone else stood here,",hope,happiness,mild
+00:27:23.775986,00:27:25.775986,akkor ő engem fog választani.,then he/she will choose me.,hope,happiness,mild
+00:27:25.775986,00:27:27.775986,"Egyetlen egy pillanatra megfordult a fejemben,","For a single moment, it crossed my mind,",contemplation,neutral,mild
+00:27:27.775986,00:27:29.775986,hogy Ádám nem engem fog választani.,that Ádám will not choose me.,rejection,sadness,moderate
+00:27:29.775986,00:27:32.775986,"De én 99%-ig biztos voltam abban,","But I was 99% sure that,",certainty,neutral,moderate
+00:27:32.775986,00:27:34.775986,hogy mögém fog beállni.,that he will stand behind me.,expectation,neutral,mild
+00:27:34.775986,00:27:35.775986,És így is lett.,And so it was.,acceptance,neutral,neutral
+00:27:35.775986,00:27:37.775986,"Peti, te vagy a következő.","Peti, you are next.",expectation,neutral,neutral
+00:27:37.775986,00:27:39.775986,"Kérlek, válaszd magadnak egy hölgyet.","Please, choose a lady for yourself.",encouragement,neutral,mild
+00:27:40.775986,00:27:42.775986,Miért pont Smezsi?,Why Smezsi in particular?,curiosity,neutral,mild
+00:27:43.775986,00:27:45.775986,"Egy jó út ott segít, ahol tudsz.",A good road helps where you can.,encouragement,happiness,mild
+00:27:47.775986,00:27:51.775986,És ezen a héten ugye Marianna és Gyula döntésének értelmében,"And this week, according to Marianna and Gyula's decision",expectation,neutral,neutral
+00:27:51.775986,00:27:55.775986,"Smezsana nem választhatta, vagy Bence nem választhatta Smezsanát.","Smezsana could not choose, or Bence could not choose Smezsana.",confusion,sadness,mild
+00:27:56.775986,00:27:59.775986,"Így, mivel én teljes mértékben","So, since I completely",anticipation,neutral,neutral
+00:27:59.775986,00:28:01.775986,"nem tudtam valamit változtatni,","I couldn't change something,",frustration,sadness,mild
+00:28:01.775986,00:28:03.775986,"nem tudtam valamit változtatni,","I couldn't change something,",frustration,sadness,mild
+00:28:03.775986,00:28:05.775986,"nem tudtam valamit változtatni,","I couldn't change something,",frustration,sadness,mild
+00:28:05.775986,00:28:07.775986,"nem tudtam valamit változtatni,","I couldn't change something,",frustration,sadness,mild
+00:28:07.775986,00:28:11.775986,"így, mivel én teljes mértékig megbízom Barbarában,","so, since I completely trust Barbara,",trust,happiness,moderate
+00:28:11.775986,00:28:13.775986,"együttesen úgy döntöttünk,","we decided together,",agreement,neutral,neutral
+00:28:13.775986,00:28:17.775986,"hogy nyújtsunk segítő jobbot ennek a párosnak,","how to lend a helping hand to this couple,",concern,neutral,mild
+00:28:17.775986,00:28:21.775986,és ne sodorjunk ezzel veszélybe senki mást.,and let's not put anyone else in danger with this.,concern,fear,moderate
+00:28:21.775986,00:28:25.775986,"Így úgy gondoltuk, hogy ez lesz a legjobb megoldás arra,","So we thought that this would be the best solution for that,",confidence,neutral,mild
+00:28:25.775986,00:28:28.775986,hogy mindenki itt maradjon a játékban.,so that everyone stays in the game.,hope,happiness,mild
+00:28:28.775986,00:28:30.775986,"Snezi, Peti.","Snezi, Peti.",neutrality,neutral,neutral
+00:28:30.775986,00:28:33.775986,"Szerintem nagyon jó, hogy egymás mellé kerültek,","I think it's very good that they ended up next to each other,",approval,happiness,mild
+00:28:33.775986,00:28:35.775986,Peti.,Peti.,neutrality,neutral,neutral
+00:28:34.163991,00:28:38.223991,"hogy tudja manipulálni Snezit, de el tudja vele idetni,","that he can manipulate Snezi, but he can lure her here with it,",cunning,neutral,mild
+00:28:38.323991,00:28:40.623991,"hogy ez fordítva van, hogy Snezi manipulálja Petit.","that it's the other way around, that Snezi is manipulating Peti.",suspicion,fear,moderate
+00:28:40.723991,00:28:43.503991,"Gyula, remélem kitaláltad, hogy te következel.","Gyula, I hope you figured out that you're next.",expectation,surprise,mild
+00:28:43.603991,00:28:46.143991,"Tudnod kell, hogy amelyik lány mögé fogsz most beállni,","You need to know that whichever girl you are about to stand behind now,",anticipation,surprise,mild
+00:28:46.243991,00:28:49.323991,annak a lánynak a kezébe adod a sorsodat.,You are putting your fate in that girl's hands.,vulnerability,fear,moderate
+00:28:53.443991,00:28:57.323991,"Gyula, akkor itt is menjél, és állj a választottad mögé.","Gyula, then go here as well, and stand behind your chosen one.",expectation,neutral,neutral
+00:29:04.163991,00:29:13.743991,Miért pont Nóri?,Why Nóri in particular?,curiosity,neutral,mild
+00:29:13.843991,00:29:19.743991,"Megbíztam bennük, és benne is.","I trusted them, and him/her too.",trust,neutral,mild
+00:29:19.843991,00:29:21.663991,"Észrevetted, hogy áll mögötte már egy fiú?",Did you notice that there is already a boy standing behind her?,curiosity,surprise,mild
+00:29:21.762991,00:29:23.582991,Igen.,Yes.,agreement,neutral,neutral
+00:29:23.683991,00:29:26.302991,Tehát ennek tudatában álltál be Nóri mögé?,"So, knowing this, did you stand behind Nóri?",suspicion,surprise,moderate
+00:29:26.403991,00:29:27.802991,Igen.,Yes.,acceptance,neutral,neutral
+00:29:30.563991,00:29:32.782991,Ő került hozzám a legközelebbikben.,He/she was the one who got the closest to me.,closeness,happiness,mild
+00:29:33.023991,00:29:35.723991,"Az előbb elhangzott, hogy Ádám mennyire bízik Nóriban.",It was just mentioned how much Ádám trusts Nóri.,trust,happiness,mild
+00:29:35.823991,00:29:39.802991,"Ettől függetlenül te elindultál innen, és beálltál Nóri mögé.","Nevertheless, you left from here and stood behind Nóri.",resignation,neutral,mild
+00:29:39.902991,00:29:42.442991,"Ennél egyértelműebben, szerintem egyik ők se tudta volna","More clearly than this, I don't think any of them could have done it",certainty,neutral,mild
+00:29:42.542991,00:29:45.722991,"kimondani, hogy köztük egy bizalmi kapcsolat alakult ki.",to say that a relationship of trust has developed between them.,trust,happiness,mild
+00:29:45.823991,00:29:48.423991,"Mit érzel most, Gyula, félsz?","What do you feel now, Gyula, are you afraid?",apprehension,fear,moderate
+00:29:51.023991,00:29:54.203991,"Úgy érzem, hogy sikerült kiátszaniuk.",I feel like they managed to outsmart me.,betrayal,sadness,moderate
+00:29:54.302991,00:29:56.762991,Tehát átvertek sokan.,So many people deceived me.,betrayal,sadness,moderate
+00:29:56.862991,00:30:02.203991,"Tehát azt gondolod, hogy Nóri Ádámot fogja választani?",So you think that Nóri will choose Ádám?,curiosity,neutral,mild
+00:30:02.203991,00:30:04.182991,Én most úgy gondolom.,I think so now.,contemplation,neutral,neutral
+00:30:04.283991,00:30:08.103991,"Azzal, hogy mi ennek az egésznek az elbe.",With what is the point of all this.,confusion,neutral,mild
+00:30:08.203991,00:30:11.703991,"Tehát, hogy ki esik ki, és hogyan esik ki.","So, who gets eliminated, and how they get eliminated.",curiosity,neutral,mild
+00:30:11.802991,00:30:16.182991,"Én egy picit megvezethető voltam, és be is kavarodtam.","I was a little bit easy to mislead, and I also got confused.",confusion,sadness,mild
+00:30:16.283991,00:30:18.983991,Én nem erre a felállásra számítottam.,I did not expect this arrangement.,disappointment,sadness,mild
+00:30:19.082991,00:30:23.783991,"Ádám, most te megint szorult helyzetbe vagy.","Ádám, now you are in a tight spot again.",concern,fear,moderate
+00:30:23.883991,00:30:26.343991,"Hogy érzed, Nóri bent tart éged?","How do you feel, does Nóri keep you inside?",curiosity,neutral,mild
+00:30:26.442991,00:30:28.902991,"Reménykedem benne, hogy Nóri bent fog engem tartani.",I hope that Nóri will keep me in.,hope,happiness,moderate
+00:30:28.983991,00:30:32.243991,"Nóri, számítottál erre a helyzetre, hogy ma este neked kell döntened?","Nóri, did you expect this situation, that you would have to decide tonight?",curiosity,neutral,mild
+00:30:32.343991,00:30:35.762991,"Igen. Szerettem volna elkerülni ezt a helyzetet,","Yes. I would have liked to avoid this situation,",regret,sadness,mild
+00:30:35.862991,00:30:37.523991,de sajnos nem sikerült.,but unfortunately it didn't work out.,disappointment,sadness,mild
+00:30:37.622991,00:30:39.523991,"Jó, hát nem is fogod elkerülni ezt a helyzetet,","Well, you won't avoid this situation either,",resignation,sadness,mild
+00:30:39.622991,00:30:41.762991,"úgyhogy kérlek benneteket, hogy gyertek ide a másik oldalra.",so I ask you to come over here to the other side.,request,neutral,neutral
+00:30:41.862991,00:30:44.222991,"Nóri, Ádám és Gyula.","Nóri, Ádám and Gyula.",neutrality,neutral,neutral
+00:30:45.543991,00:30:49.043991,"Mind a kettő színgés srácot kérdezem, Gyulát és Ádámot is,","I'm asking both of the singing guys, Gyula and Ádám as well,",curiosity,neutral,neutral
+00:30:49.142991,00:30:54.403991,"viszont páromként, úgy érzem, hogy párként egyikkel semmi ennék jól.","However, as a partner, I feel that as a couple I wouldn't be happy with any of them.",disappointment,sadness,moderate
+00:30:54.502991,00:30:57.362991,"Itt azonosítanak az emberek az én párommal,","Here people identify me with my partner,",recognition,neutral,neutral
+00:30:57.922991,00:31:01.582991,"tehát hogyha párom úgymond nem normális, akkor engem is elkönyvelnek annak.","So if my partner is, so to speak, not normal, then I will also be labeled as such.",insecurity,fear,moderate
+00:31:01.683991,00:31:05.263991,Én meg nem szeretnék bulond címén tetszelegni.,"I, on the other hand, do not want to parade around as a fool.",embarrassment,sadness,moderate
+00:31:05.362991,00:31:08.062991,"Gyula és Ádám, mivel mindketten Nóri mögé álltatok,","Gyula and Ádám, since you both stood behind Nóri,",expectation,neutral,neutral
+00:31:08.163991,00:31:11.263991,"így Nóri fogja eldönteni, hogy melyikőtökkel fog továbbjátszani,","so Nóri will decide which one of you she will continue to play with,",anticipation,neutral,mild
+00:31:11.362991,00:31:15.263991,és így versenyben maradhat a 20 millió forintos főnyereménnyel.,and thus can stay in the competition for the 20 million forint grand prize.,hope,happiness,mild
+00:31:15.362991,00:31:20.142991,"Nóri, először szeretném hallani Ádámról és Gyuláról a véleményedet,","Nóri, first I would like to hear your opinion about Ádám and Gyula,",curiosity,neutral,mild
+00:31:20.243991,00:31:24.763991,"és utána, hogy melyikőjük az a játékos, akivel szeretnéd folytatni a játékot.","and then, which of them is the player with whom you would like to continue the game.",curiosity,neutral,neutral
+00:31:25.722991,00:31:30.983991,"Mint már az előbb említettem, szeretem volna elkerülni ezt a helyzetet,","As I mentioned earlier, I wanted to avoid this situation,",regret,sadness,mild
+00:31:31.082991,00:31:38.883991,"nem akartam bárkinek is a sorzsa felől dönteni, de sajnos így alakult.","I didn't want to decide anyone's fate, but unfortunately that's how it turned out.",regret,sadness,moderate
+00:31:39.963991,00:31:44.642991,"Bárki is fog kiesni, ma nagyon fogom sajnálni, és tényleg őszintén.","Whoever gets eliminated today, I will be very sorry, and truly, sincerely.",compassion,sadness,intense
+00:31:45.642991,00:31:51.222991,"Ádám, mikor bejött a hotelbe, nem szimpatizáltam vele,","Ádám, when he came into the hotel, I didn't like him,",dislike,disgust,mild
+00:31:51.302991,00:31:57.043991,"én sem és ő sem, de miután kiesett a barátnője Melani,","neither me nor him, but after his girlfriend Melani was eliminated,",resignation,sadness,mild
+00:31:57.142991,00:32:02.142991,tényleg sikerült közelebb kerülnünk egymáshoz és többet beszélgetni.,we really managed to get closer to each other and talk more.,connection,happiness,mild
+00:32:03.142991,00:32:09.603991,"Gyula pedig napokban érkezett, vele azonnal megtaláltam a közös hangot,","Gyula arrived in the past few days, and I immediately found common ground with him,",connection,happiness,mild
+00:32:09.702991,00:32:15.842991,"és elég sok hosszú beszélgetésünk volt, ami szerintem utartalmasnak is nevezhető,","and we had quite a few long conversations, which I think can be called meaningful,",reflection,neutral,mild
+00:32:15.922991,00:32:21.342991,"úgyhogy rengeteget vívottam azon, hogy miként döntsek,","so I struggled a lot with how to decide,",indecision,sadness,moderate
+00:32:21.442991,00:32:26.543991,"és arra jutottam, hogy a saját érdekeimet fogom nézni,","and I have decided that I will look after my own interests,",determination,neutral,mild
+00:32:26.642991,00:32:31.422991,"és nem azt, amit a többiek elvárnának tőlem, tehát nem azt szerint","and not what others would expect from me, so not according to that",assertiveness,neutral,mild
+00:32:31.523991,00:32:37.002991,"fogok dönteni, ahogyan a többség szeretné, hanem most","I will decide not as the majority would like, but now",determination,neutral,moderate
+00:32:37.163991,00:32:41.763991,"önző leszek, és azt nézem, hogy nekem mi a jó.","I will be selfish, and I will look at what is good for me.",selfishness,neutral,moderate
+00:32:50.363991,00:32:54.823991,"Rengeteget vívottam azon, hogy miként döntsek,","I struggled a lot with how to decide,",indecision,sadness,moderate
+00:32:54.923991,00:33:00.022991,"és arra jutottam, hogy a saját érdekeimet fogom nézni,","and I have decided that I will look after my own interests,",determination,neutral,mild
+00:33:00.122991,00:33:06.182991,"és nem azt, amit a többiek elvárnának tőlem, tehát nem azt szerint fogok dönteni,","and not what others would expect from me, so I will not decide according to that,",assertiveness,neutral,mild
+00:33:06.263991,00:33:12.163991,"ahogyan a többség szeretné, hanem most önző leszek,","not as the majority would like, but now I will be selfish,",assertiveness,anger,moderate
+00:33:12.263991,00:33:16.163991,"és azt nézem, hogy nekem mi a jó. Nóri, akkor ennek tudatában kérlek,","and I look at what is good for me. Nóri, then with this in mind, please,",self-interest,neutral,neutral
+00:33:16.263991,00:33:20.062991,"nevezd meg azt a fiút, akivel folytatni szeretnéd a játékot.",Name the boy with whom you would like to continue the game.,expectation,neutral,neutral
+00:33:20.902991,00:33:24.083991,"Az ígéret szép szó, ha megtartják úgy jó, de jobb lesz neked,","A promise is a beautiful word, it's good if it's kept, but it will be better for you,",resignation,sadness,mild
+00:33:24.182991,00:33:28.643991,"mert lányival álltál, nem arra koncs. Jólával szeretném folytatni.","because you stood with the girl, that's not the point. I would like to continue with Jola.",preference,neutral,mild
+00:33:28.742991,00:33:32.323991,"Ádám, úgy tűnik kettőből kettő, kétszer vertek át benneteket.","Ádám, it seems like two out of two, you have been deceived twice.",disappointment,sadness,moderate
+00:33:32.423991,00:33:35.282991,Úgy tűnik ez a játék nem nekem való volt.,It seems this game was not for me.,disappointment,sadness,mild
+00:33:35.363991,00:33:39.902991,"Hát ugye Nóriban csalódtam nagyon-nagyot, mivel ő elhitette velem végig,","Well, I was very disappointed in Nóri, because she made me believe all along,",disappointment,sadness,intense
+00:33:40.002991,00:33:43.022991,"hogy ilyen nyugodtan álljak mellé. Tehát így most bebizonyosult,","that I stand next to him so calmly. So now it has been proven,",acceptance,neutral,mild
+00:33:43.122991,00:33:48.122991,"hogy egy hazudnőről van szó. Ha csalódtál, akkor miben csalódtál?","that it is about a liar. If you were disappointed, what were you disappointed in?",disappointment,sadness,moderate
+00:33:48.242991,00:33:56.143991,"Hát én azt hittem, hogy segíteni fog nekem Barbi is.","Well, I thought that Barbi would help me too.",disappointment,sadness,mild
+00:33:56.242991,00:34:00.863991,"Ugye ők nagyon jó kattsalata tápolnak. Barbi tényleg segített neked,","You know, they really feed you very good cat food. Barbi really helped you,",appreciation,happiness,mild
+00:34:00.942991,00:34:04.603991,"és Barbi minden energiáját arra fordította az utóbbi pár napban,","and Barbi has devoted all her energy to it in the past few days,",dedication,neutral,mild
+00:34:04.703991,00:34:11.483991,"hogy engem úgymond rád beszéljen. És voltak olyan pillanataim,","so that, so to speak, they would talk me into you. And there were moments when,",reluctance,sadness,mild
+00:34:11.583991,00:34:17.483991,"amikor hallgattam is rá, viszont én ottól tartottam.","when I listened to him, but I was afraid of that.",apprehension,fear,mild
+00:34:17.583991,00:34:22.583991,"Megmondom őszintén, hogy más döntés nem is tudtam volna nagyon hozni.","I'll be honest, I really couldn't have made any other decision.",resignation,sadness,mild
+00:34:25.182991,00:34:27.883991,"De nem baj, mert legalább ha minden jól megy,","But it's okay, because at least if everything goes well,",hope,happiness,mild
+00:34:27.962991,00:34:31.062991,akkor nem sokan láthatom a gyönyörű barátnőmet.,then I can't see my beautiful girlfriend very often.,longing,sadness,moderate
+00:34:31.163991,00:34:35.703991,"Ádámot szerintem azért szerettem meg, mert nagyon egy úron voltunk.",I think I fell in love with Ádám because we were very much on the same path.,affection,happiness,mild
+00:34:35.803991,00:34:39.303991,"Én úgy érzem, mindig el tudtunk beszélgetni, elhűltünk.","I feel like we could always talk, we grew cold.",regret,sadness,moderate
+00:34:39.402991,00:34:41.703991,"Szerintem nagyon jól el voltunk. Nóra egyébként mi volt az,","I think we had a really good time. By the way, Nóra, what was that,",contentment,happiness,mild
+00:34:41.803991,00:34:45.203991,ami leginkább befolyásolta a döntésedet?,what influenced your decision the most?,curiosity,neutral,mild
+00:34:48.363991,00:34:52.022991,Igazából a megbízhatóság alapján döntöttem.,"Actually, I decided based on reliability.",trust,neutral,neutral
+00:34:52.122991,00:34:54.823991,"Én úgy gondolom, hogy Urában sokkal inkább meg tudnék bízni,","I think I could trust Ura much more,",trust,happiness,mild
+00:34:54.823991,00:34:58.962991,"mint Ádámban, hiszen előző héten én is közrejátszottam abban,","like in Ádám, since last week I also played a part in that,",reflection,neutral,mild
+00:34:59.062991,00:35:01.842991,"hogy a barátnője kiesett, és kicsit úgy éreztem,","that his girlfriend was eliminated, and I felt a little like,",empathy,sadness,mild
+00:35:01.942991,00:35:06.083991,"hogy nekem ebből még bajom származhat, ha Ádám lenne a párom.","that I could still get into trouble because of this, if Ádám were my partner.",apprehension,fear,moderate
+00:35:06.182991,00:35:13.122991,"Valamint az is közrejátszott, hogy Beus kiejtésében","Also, it was a factor that in Beus's pronunciation",reflection,neutral,neutral
+00:35:13.222991,00:35:15.043991,is nagy szerepet játszott Ádám.,Ádám also played a big role.,recognition,neutral,neutral
+00:35:15.143991,00:35:19.043991,Most nagyon különleges érzések kavarognak bennem.,"Right now, very special feelings are swirling inside me.",curiosity,surprise,moderate
+00:35:19.143991,00:35:22.562991,"Nagyon örül a lelkem, hogy még továbbra is részthabulja",My soul is very happy that it can still participate,gratitude,happiness,intense
+00:35:22.643991,00:35:26.543991,lehetek ennek a számomra nagyon különleges játéknak.,I can be part of this game that is very special to me.,appreciation,happiness,moderate
+00:35:26.643991,00:35:29.103991,"Barbi, hogy érzed most magad?","Barbi, how do you feel right now?",curiosity,neutral,neutral
+00:35:29.203991,00:35:34.043991,Nagyon rosszul. Én próbáltam segíteni Ádámmal.,Very badly. I tried to help with Ádám.,frustration,sadness,moderate
+00:35:34.163991,00:35:35.742991,De hogyan?,But how?,confusion,surprise,mild
+00:35:35.842991,00:35:41.242991,"Nórit egész nap győzködtem, egész nap beszélgettem vele Ádámról.","I was persuading Nóri all day, I talked to her about Ádám all day.",concern,neutral,moderate
+00:35:42.562991,00:35:45.163991,És aztán van egy barátom.,And then I have a friend.,connection,happiness,mild
+00:35:45.163991,00:35:52.263991,"Ádám, tíz napot töltöttél az Édenhotálban.","Ádám, you spent ten days in the Eden Hotel.",reflection,neutral,neutral
+00:35:52.363991,00:35:54.983991,"Örülünk, hogy megismertünk. Kérlek, búcsúzzal a többiektől,","We are glad to have met you. Please say goodbye to the others,",warmth,happiness,mild
+00:35:55.083991,00:35:58.242991,"majd pedig hagyd el a hotelt. Köszönöm, hogy itt lehettem.",then leave the hotel. Thank you for letting me be here.,gratitude,happiness,mild
+00:35:58.803991,00:36:01.803991,Sziasztok!,Hello everyone!,greeting,neutral,neutral
+00:36:16.242991,00:36:18.863991,Barbival nagyon jó párost alkottunk volna. A Petivel is sikerült,We would have made a very good pair with Barbi. I managed with Peti too,regret,sadness,mild
+00:36:18.962991,00:36:22.703991,"egy nagyon jó kapcsolatot kiépíteni. Ő és a Barbi, ő az a két személye","to build a very good relationship. She and Barbi, she is those two people",affection,happiness,mild
+00:36:22.803991,00:36:26.462991,"házban, akik nem hazudnak és normálisan játsszák ezt a játékot,","in the house, who do not lie and play this game normally,",expectation,neutral,mild
+00:36:26.543991,00:36:31.803991,"mert itt rajta kívül az egész bagázs, a varógép között, úgy,","because here, apart from him, the whole bunch, among the sewing machines, like that,",exclusion,sadness,mild
+00:36:31.902991,00:36:35.323991,"hogy van. Sziasztok, köszönöm!","How are you. Hi, thank you!",gratitude,happiness,mild
+00:36:35.423991,00:36:37.483991,Sziasztok! Jó útot haza!,Hi everyone! Have a good trip home!,warmth,happiness,mild
+00:36:37.583991,00:36:40.923991,"Na hát, úgy gondolom, hogy elég kemény hét után Nóri és Gyula,","Well, I think that after a pretty tough week, Nóri and Gyula,",reflection,neutral,mild
+00:36:41.022991,00:36:45.782991,"az Édenhotál ötödik párja. Kérlek, fáradjatok vissza a helyettekre.","the fifth couple of Édenhotál. Please, return to your places.",instruction,neutral,neutral
+00:36:57.423991,00:37:00.682991,"Amint láthatátok, a héten akár egy veszekedés miatt is elveszíthetitek","As you could see, this week you could even lose because of an argument",warning,fear,moderate
+00:37:00.782991,00:37:06.282991,"a páratokat. Ez az Édenhotál, ahol bármi megtörténhet. Sziasztok!","your couples. This is Eden Hotel, where anything can happen. Hello!",anticipation,surprise,mild
+00:37:06.382991,00:37:10.842991,"Sziasztok! Megtartom a szokásunkat, illetve a szokásomat is.","Hi everyone! I will keep our tradition, and also my own habit.",continuity,neutral,neutral
+00:37:10.943991,00:37:14.762991,Furcsa párost fogunk alkotni Gyulával.,We will make a strange pair with Gyula.,curiosity,surprise,mild
+00:37:14.863991,00:37:19.003991,"Én majd próbálom Gyulát lebeszélni a hülye megjegyzéseiről,","I will try to talk Gyula out of his stupid remarks,",determination,neutral,mild
+00:37:19.103991,00:37:22.923991,"meg majd nem tudom, megkérem arra, hogy közben szedjen össze engem,","and then I don't know, I'll ask him to pick me up in the meantime,",uncertainty,neutral,mild
+00:37:22.923991,00:37:28.243991,"és ne csináljak ekkora kúplára, hogy figyeljék oda jobban a saját környezetemre.",and I shouldn't make such a fuss so that they pay more attention to my own environment.,frustration,anger,moderate
+00:37:33.642991,00:37:38.423991,"Most mindenképpen azzal fogok foglalkozni, hogy a Nórinak",Now I will definitely focus on making sure that for Nóri,determination,neutral,mild
+00:37:38.522991,00:37:44.743991,"valahogy megháláljam a segítségét. Nyilván ez a tetejében is megnyilvánul majd,","Somehow I want to repay his help. Obviously, this will also be reflected in the tip,",gratitude,happiness,mild
+00:37:44.842991,00:37:51.142991,"illetve kap tőlem sokkal több figyelmet, mint eddig. Ez lesz a hálám első jele.",and will receive much more attention from me than before. This will be the first sign of my gratitude.,gratitude,happiness,mild
+00:37:51.142991,00:37:55.022991,Aztán megpróbálok mindenki felé egy kicsit kinyílni.,Then I try to open up a little to everyone.,openness,neutral,mild
+00:38:05.551995,00:38:07.551995,Úgy van. Úgy van.,That's right. That's right.,agreement,neutral,neutral
+00:38:08.551995,00:38:10.551995,Úgy van.,That's right.,agreement,neutral,neutral
+00:38:21.551995,00:38:23.551995,Most tulajdonképpen jól érzem magam.,"Right now, I actually feel good.",contentment,happiness,mild
+00:38:23.551995,00:38:27.551995,"Kicsit tartottam attól, hogy mit fognak szólni a többiek,","I was a little afraid of what the others would say,",apprehension,fear,mild
+00:38:27.551995,00:38:32.551995,"és Ádám is hogyan fog reagálni, mikor kiderül, hogy ő esett ki.",and how Ádám will react when it turns out that he is the one who was eliminated.,anticipation,fear,moderate
+00:38:32.551995,00:38:34.551995,De végül is egész jó volt.,"But in the end, it was pretty good.",satisfaction,happiness,mild
+00:38:36.551995,00:38:38.551995,Jöjjünk Ádámra!,Let's move on to Ádám!,transition,neutral,neutral
+00:38:39.551995,00:38:41.551995,Oh my God! Egészségedre!,Oh my God! Cheers!,excitement,surprise,intense
+00:38:41.551995,00:38:43.551995,Egészség!,Bless you!,courtesy,neutral,neutral
+00:38:43.551995,00:38:45.551995,Egészségedre!,Cheers!,goodwill,happiness,mild
+00:38:45.551995,00:38:47.551995,Én arra nem hiszok.,I don't believe in that.,skepticism,neutral,mild
+00:38:47.551995,00:38:49.551995,Inkább hiszok erre.,I'd rather drink to this.,resignation,sadness,mild
+00:38:50.551995,00:38:51.551995,Erre!,Erre!,frustration,anger,mild
+00:38:52.551995,00:38:54.551995,"Nem, a Ádira, a Ádira.","No, Ádira, Ádira.",insistence,anger,mild
+00:38:55.551995,00:39:00.551995,"Ádám ment, együtt fog ünnepelni mostantól a kisbarátnével,","Ádám left, from now on he will celebrate together with his little girlfriend,",resentment,sadness,moderate
+00:39:00.551995,00:39:03.551995,"majd utazgathannak együtt, megverekedhetnek az utcán,","then they could travel together, they could get into fights on the street,",imagination,neutral,mild
+00:39:03.551995,00:39:06.551995,"meg ordináriuskodhatnak, sőt, akár összeszep is érhetnek,","they can act vulgar, moreover, they can even get together,",contempt,disgust,mild
+00:39:06.551995,00:39:10.551995,és nagyon sok sikert kívántunk ehhez a csodás élethez.,and we wished a lot of success for this wonderful life.,well-wishing,happiness,mild
+00:39:10.551995,00:39:14.551995,"Azt akartam, hogy belépünk az ajtótól, és onnantól legyen tisztelep,","I wanted us to enter from the door, and from then on there should be respect,",expectation,neutral,mild
+00:39:14.551995,00:39:16.551995,"és én ugyanúgy szeretlek, és tényleg nem akarlak áldoldotni soha,","and I love you just the same, and I really never want to lose you,",devotion,happiness,intense
+00:39:16.551995,00:39:18.551995,és bízhatsz bennem. Jó?,and you can trust me. Okay?,reassurance,happiness,mild
+00:39:18.551995,00:39:19.551995,Jó.,Good.,acceptance,happiness,mild
+00:39:19.551995,00:39:22.551995,"Ne haragudj, ha mondtam valamelyet, nem akartalak megbántani.","Don't be angry if I said something, I didn't mean to hurt you.",remorse,sadness,mild
+00:39:22.551995,00:39:24.551995,"Hát bávam, mert biztos nem fogsz aváni, ha tényleg azt mondka neked,","Well, I'm afraid, because you definitely won't believe it if I really tell you,",apprehension,fear,moderate
+00:39:24.551995,00:39:26.551995,hogy miért sugáltam neki.,why I suggested it to him.,curiosity,neutral,mild
+00:39:26.551995,00:39:28.551995,"Nem tudom, miért mondod ilyet.",I don't know why you say such a thing.,confusion,surprise,mild
+00:39:28.551995,00:39:31.551995,"Volt benne az, hogy sokan szét akartak szedni minket, nem tudom.","There was the fact that many people wanted to break us up, I don't know.",uncertainty,sadness,moderate
+00:39:31.551995,00:39:34.551995,"Én nem is voltam benne ebben, hogy most ők hípárok minket,","I wasn't even involved in this, that now they are judging us,",confusion,surprise,mild
+00:39:34.551995,00:39:36.551995,nem is akartam meg elgőzni.,I didn't even want to win over you.,indifference,neutral,neutral
+00:39:36.551995,00:39:40.551995,"Én mondtam Peti-nek, hogy ezt megcsináljuk.",I told Peti that we will do this.,determination,neutral,mild
+00:39:40.551995,00:39:45.551995,"Úgyhogy szeretném, ha ugyanúgy lennénk, mint régen.",So I would like us to be the way we used to be.,longing,sadness,moderate
+00:39:45.551995,00:39:46.551995,Jó?,Good?,uncertainty,neutral,mild
+00:39:46.551995,00:39:48.551995,"Csak tudod, nekem is nehezebben úgy van, hogy most adok,","You know, it's harder for me too, that now I'm the one giving,",reluctance,sadness,moderate
+00:39:48.551995,00:39:50.551995,mert én nagyon sokáig tudom.,because I can do it for a very long time.,confidence,happiness,moderate
+00:39:50.551995,00:39:52.551995,"Sokszor már ő is ki akart lenni, meg én is őt.","Many times he wanted to get out, and I wanted him out too.",frustration,anger,moderate
+00:39:52.551995,00:39:55.551995,"Szóval innentől kezdve, tudod, nekem én nem annyira bízok benne,","So from now on, you know, I don't really trust him that much,",distrust,fear,moderate
+00:39:55.551995,00:39:59.551995,"mert a te pár életében nem tudok neked ugyanúgy, mint régen mindent elmondani.",because in your partner's life I can't tell you everything the same way as I used to.,regret,sadness,moderate
+00:39:59.551995,00:40:02.551995,"Pedig te lennél az első, aki az oda rohannék és elmondanék mindent.",Yet you would be the first one I would run to and tell everything.,trust,happiness,moderate
+00:40:02.551995,00:40:05.551995,"Csak a te meg nyilván párodból fogsz a legjobban bízni,","You will only trust yourself and obviously your partner the most,",trust,happiness,mild
+00:40:05.551995,00:40:08.551995,"neki mondasz el mindent, csak azért nem tudok annyira.","You tell them everything, that's the only reason I don't know as much.",exclusion,sadness,mild
+00:40:08.551995,00:40:12.551995,"De nyilván, ha jön egy új lány be, akkor mindent most már elmondok neked,","But obviously, if a new girl comes in, then I will tell you everything from now on,",assurance,happiness,mild
+00:40:12.551995,00:40:17.551995,"és nem lesz az, hogy nem annyit beszélek, hogy például ne egysen ki téged.","and it won't be that I don't talk as much, so for example I don't balance you out.",concern,fear,mild
+00:40:17.551995,00:40:18.551995,Jó?,Good?,uncertainty,neutral,mild
+00:40:18.551995,00:40:19.551995,De ennyi.,But that's it.,resignation,sadness,mild
+00:40:19.551995,00:40:22.551995,Színesben én egyáltalán nem bízok meg.,I don't trust color at all.,distrust,disgust,moderate
+00:40:22.551995,00:40:25.551995,"Lehet, hogy fogunk beszélgetni, meg azt fogja hinni,","Maybe we will talk, and he will think that,",uncertainty,neutral,mild
+00:40:25.551995,00:40:28.551995,"hogy jobb kapcsolatban vagyunk, mint amikor bejöttem.",that we are in a better relationship than when I came in.,contentment,happiness,mild
+00:40:28.551995,00:40:33.551995,"Én nem tervezek vele semmit, mert nem tudok megbízni benne.",I don't plan anything with him because I can't trust him.,distrust,disgust,moderate
+00:40:53.551995,00:40:55.551995,Az egész játékkal kapcsolatban.,About the whole game.,uncertainty,neutral,neutral
+00:40:55.551995,00:40:59.551995,"Ezt, amit most mondok, ezt senkinek, de senkinek nem mondhatom.","What I'm about to say, I can't tell anyone, absolutely anyone.",secrecy,fear,moderate
+00:41:00.551995,00:41:04.551995,"Életpillanatban az a helyzet alakult ki, hogy én védtem a...","In a moment of life, the situation arose that I was defending the...",recollection,neutral,neutral
+00:41:06.551995,00:41:08.551995,"Ezt nem tudom, sejtetted, vagy nem.",I don't know if you suspected this or not.,uncertainty,neutral,mild
+00:41:08.551995,00:41:09.551995,Igen.,Yes.,acceptance,neutral,neutral
+00:41:09.551995,00:41:11.551995,De konkrétan...,But specifically...,curiosity,neutral,mild
+00:41:13.551995,00:41:14.551995,téged.,you.,neutrality,neutral,neutral
+00:41:14.551995,00:41:18.551995,Tehát nem kívánatos személyiség lettél a játékban.,So you became an undesirable person in the game.,rejection,sadness,moderate
+00:41:18.551995,00:41:19.551995,Máshol?,Elsewhere?,curiosity,neutral,neutral
+00:41:19.551995,00:41:21.551995,Bizonyos játékos társadalmunk által.,Certain players by our society.,confusion,neutral,neutral
+00:41:21.551995,00:41:23.551995,"Nem mondok neveket senkit, ezért is mondom,","I won't name anyone, that's why I'm saying,",caution,fear,mild
+00:41:23.551995,00:41:25.551995,"hogy ezt, amit most mondok, senkinek nem mondhatod velem,","that what I am about to tell you, you cannot tell anyone with me,",secrecy,fear,moderate
+00:41:25.551995,00:41:27.551995,hogy ezt ne csinálj semmit.,so that you don't do anything.,resignation,sadness,mild
+00:41:27.551995,00:41:29.551995,Nagyon örösen fogjuk csinálni.,We will do it very happily.,enthusiasm,happiness,intense
+00:41:29.551995,00:41:33.551995,"Nem, én is, hogy párok vagyunk, én is azon vagyok, hogy az én párom.","No, me too, that we are a couple, I also want to be that my partner.",connection,happiness,mild
+00:41:33.551995,00:41:36.551995,"De nem akarok téged először, hogy te vagy a legjobb pára mindig.","But I don't want you first, that you are always the best partner.",conflict,sadness,moderate
+00:41:36.551995,00:41:37.551995,Tényleg?,Really?,incredulity,surprise,mild
+00:41:37.551995,00:41:39.551995,"Komolyan, hogy téged szeretek a legjobban.","Seriously, I love you the most.",affection,happiness,moderate
+00:41:39.551995,00:41:40.551995,Még emberileg is.,Even as a person.,admiration,happiness,mild
+00:41:40.551995,00:41:41.551995,De miért?,But why?,curiosity,surprise,mild
+00:41:41.551995,00:41:43.551995,"Hát miért, mert tök király arcod, és úgyhogy a legjobb is elmondtam,","Well, why, because you have a totally cool face, and so I also told you the best,",admiration,happiness,mild
+00:41:43.551995,00:41:47.551995,"hogy jó, ízé, tehát a három pozitív és három negatív tulajdonosságban is elmondtam.","so, um, I mentioned it in both the three positive and three negative qualities.",reflection,neutral,neutral
+00:41:47.551995,00:41:48.551995,Túl sokat készült.,Prepared too much.,criticism,disgust,mild
+00:41:48.551995,00:41:50.551995,"És nem tudtam negatív tulajdonosságot mondani,","And I couldn't say a negative trait,",hesitation,neutral,mild
+00:41:50.551995,00:41:52.551995,és akkor ezt kénytel voltam előbb bemondani.,and then I was forced to say this first.,reluctance,sadness,mild
+00:41:52.551995,00:41:55.551995,"De ennyit tudtam bemondani, hogy túl sokat foglalkozom magaddal.","But that's all I could say, that I care too much about you.",confession,sadness,mild
+00:41:55.551995,00:41:58.551995,"Aztán érzel be, ható, ható negatív dolog.","Then you feel, like, a negative thing.",unease,sadness,mild
+00:41:58.551995,00:42:00.551995,"Hú, de milyen negatív dolog.","Wow, what a negative thing.",disapproval,disgust,mild
+00:42:00.551995,00:42:02.551995,"Jó, most sírtam a hajjal.","Okay, now I cried with the hair.",embarrassment,sadness,mild
+00:42:02.551995,00:42:04.551995,Most így először marultam.,Now I was confused for the first time.,confusion,surprise,mild
+00:42:04.551995,00:42:06.551995,Bármikor nem mondtad.,You never said it at any time.,disappointment,sadness,mild
+00:42:06.551995,00:42:08.551995,"Azért, mert velem.","Because, with me.",connection,happiness,mild
+00:42:09.551995,00:42:11.551995,Mi jó párt alkotunk a játékban.,We make a good couple in the game.,companionship,happiness,moderate
+00:42:11.551995,00:42:13.551995,"Nem azt mondom, hogy szerelmes vagyok belé.",I'm not saying that I'm in love with him/her.,clarification,neutral,neutral
+00:42:13.551995,00:42:16.551995,"Nem azt mondom, hogy nélküled nem tudok élni.",I'm not saying that I can't live without you.,clarification,neutral,neutral
+00:42:16.551995,00:42:21.551995,"Hanem azt, hogy az ő személye számomra fontosabb jelen pillanatban,","But rather that his/her person is more important to me at this moment,",priority,happiness,mild
+00:42:21.551995,00:42:24.551995,mint egy szimpla játékos társ.,like a simple playmate.,simplicity,neutral,neutral
+00:42:24.551995,00:42:26.551995,"Nem akarom azt, hogy kiessél.",I don't want you to be eliminated.,concern,fear,moderate
+00:42:26.551995,00:42:29.551995,"Én is azt hittem, hogy ágában esett ki.",I also thought that it fell out of the branch.,confusion,surprise,mild
+00:42:29.551995,00:42:32.551995,Ehhez is volt némi közelem.,I had some involvement in this too.,recollection,neutral,mild
+00:42:32.551995,00:42:35.551995,"Én is azt hittem, hogy ágában esett ki.",I also thought that it fell out of the branch.,confusion,surprise,mild
+00:42:36.551995,00:42:38.551995,Ehhez is volt némi közelem.,I had some involvement in this too.,acknowledgment,neutral,mild
+00:42:38.551995,00:42:41.551995,"Azért, mert nem akartam azt hittem, hogy kiessél.","Because I didn't want to, I thought you would fall out.",concern,fear,moderate
+00:42:42.551995,00:42:46.551995,Ezek után papika nagyon figyelődődik a játékra.,"After this, grandpa becomes very attentive to the game.",attentiveness,neutral,moderate
+00:42:46.551995,00:42:48.551995,Mert Bogondujba lesz Nezsibe.,Because Bogondujba will be in Nezsi.,expectation,neutral,neutral
+00:42:48.551995,00:42:50.551995,Játékot szemmel.,Game with eyes.,curiosity,neutral,neutral
+00:42:50.551995,00:42:54.551995,"És azon legyünk, hogy tényleg ott eljönünk ebben a finálmében.",And let's make sure that we really show up there in this final.,determination,happiness,moderate
+00:42:55.551995,00:43:00.551995,És ez az egész dolog most így alakult.,And this whole thing turned out this way now.,resignation,sadness,mild
+00:43:00.551995,00:43:01.551995,Mert melemlek.,Because I love you.,love,happiness,intense
+00:43:01.551995,00:43:02.551995,És került így.,And it turned out this way.,resignation,sadness,mild
+00:43:02.551995,00:43:03.551995,És került így.,And it turned out like this.,resignation,sadness,mild
+00:43:03.551995,00:43:05.551995,Csak a jövőt most megtartsuk meg.,Let's just keep the future now.,hope,happiness,mild
+00:43:05.551995,00:43:12.551995,"És ne legyen az, hogy nagyisten idejekorán kiessem az elméletet.","And let it not be that, God forbid, I forget the theory too soon.",apprehension,fear,mild
+00:43:12.551995,00:43:16.551995,De miért lettem? Nem kimondott személy abban a párom miatt?,But why did I become? Not an explicit person in that because of my partner?,confusion,sadness,moderate
+00:43:16.551995,00:43:18.551995,Nem kimondott.,Not spoken.,reservation,neutral,neutral
+00:43:21.551995,00:43:28.551995,Bence a négy szemközti beszélgetéseinket szerintem mindig jó tanásként veszi.,I think Bence always takes our one-on-one conversations as good advice.,appreciation,happiness,mild
+00:43:28.551995,00:43:30.551995,Illetve fogadja meg.,Or take it to heart.,encouragement,neutral,neutral
+00:43:30.551995,00:43:35.551995,"Úgyhogy nagyon remélem azt, hogy Bence újra vissza fog térni a játékba.",So I really hope that Bence will return to the game again.,hope,happiness,moderate
+00:43:35.551995,00:43:38.551995,Nem csak Snezsivel fog foglalkozni.,He/She will not only deal with Snezsi.,expectation,neutral,neutral
+00:43:42.551995,00:43:47.551995,"Snezsi szerintem a saját anyját is hátba döfni azért, hogy megnyerje a 20 millió forintot.",I think Snezsi would stab even her own mother in the back to win the 20 million forints.,contempt,disgust,moderate
+00:43:47.551995,00:43:50.551995,Úgyhogy Snezsi egyáltalán nem megbízható.,So Snezsi is not reliable at all.,distrust,disgust,moderate
+00:43:50.551995,00:43:58.551995,Ezért aztán a következő öt napban nagyon kellemes perceket élhet meg mellettem szerintem.,"Therefore, in my opinion, you can have very pleasant moments with me in the next five days.",optimism,happiness,mild
+00:43:58.551995,00:44:04.551995,"Legalábbis én azon leszek, hogy kicsit visszavegyen az arcából.",At least I will try to make him tone down his attitude a bit.,determination,anger,mild
+00:44:20.551995,00:44:22.551995,A halaszon megy hozzád.,The one with the fish is coming to you.,expectation,neutral,mild
+00:44:22.551995,00:44:23.551995,"Megy, jó?","Is it working, okay?",uncertainty,neutral,mild
+00:44:23.551995,00:44:24.551995,Jó.,Okay.,acceptance,neutral,neutral
+00:44:29.551995,00:44:33.551995,"Ugye én Peti felé jobban húzok, Snezsi jobban húz Bence felé.","You know, I lean more towards Peti, Snezsi leans more towards Bence.",preference,neutral,mild
+00:44:33.551995,00:44:35.551995,Azért ez számunkra veszélyes.,But this is dangerous for us.,apprehension,fear,moderate
+00:44:35.551995,00:44:38.551995,"Tehát a jövő héten hogyha lány, hogyha fiú érkezik.","So next week, whether a girl or a boy arrives.",anticipation,surprise,mild
+00:44:38.551995,00:44:43.551995,De egymás mellett ki fogunk állni és remélem túlvészeljük ezt a hetet.,But we will stand by each other and I hope we get through this week.,hope,happiness,moderate
+00:44:58.551995,00:45:10.551995,"Jó, ezt hiszed elrakom?","Okay, do you really think I'll put this away?",skepticism,disgust,mild
+00:45:10.551995,00:45:12.551995,Akkor pedig ez az a nyomgász.,Then this is the detective.,certainty,neutral,neutral
+00:45:12.551995,00:45:15.551995,"Mariannának is nagyon jól esik ezt, hogy én foglalkozok vele.",Marianna also feels very good about the fact that I pay attention to her.,appreciation,happiness,moderate
+00:45:15.551995,00:45:17.551995,Ez szemmel látható.,This is visible to the eye.,certainty,neutral,neutral
+00:45:17.551995,00:45:19.551995,"Értetően neki is jó esik, hogy foglalkozhatok valakivel.","Understandably, it also feels good for him that I can take care of someone.",contentment,happiness,mild
+00:45:19.551995,00:45:22.551995,"Az neki tudja, hogy hová vezet ez a kis kedveskedés.",He knows where this little kindness will lead.,suspicion,fear,mild
+00:45:28.551995,00:45:41.551995,Egy abszolút kettőség van bennem.,There is an absolute duality within me.,conflict,sadness,moderate
+00:45:41.551995,00:45:44.551995,"És ez néha játék, néha valóság.","And this is sometimes a game, sometimes reality.",contemplation,neutral,mild
+00:45:44.551995,00:45:52.551995,"És igyekszem úgy használni a váltokozó személyiségemet, hogy az még nekem előnyömre válhasson.",And I try to use my changing personality in a way that it can be to my advantage.,hopefulness,happiness,mild
+00:45:52.551995,00:45:56.551995,Nyilván nem vagyok ennyire szimpatikus itt a társaságnak.,"Obviously, I'm not this likable to the group here.",insecurity,sadness,moderate
+00:45:56.551995,00:45:59.551995,"Egy különc vagyok, de erre is készültem fel.","I am an eccentric, but I was prepared for this too.",acceptance,neutral,mild
+00:45:59.551995,00:46:22.551995,Tehát én ezt a utat választottam magamnak.,So I chose this path for myself.,acceptance,neutral,neutral
+00:46:22.551995,00:46:25.551995,Ádám bombabiztos terve jó nagyot robbant.,Ádám's foolproof plan made a big bang.,admiration,happiness,moderate
+00:46:25.551995,00:46:27.551995,Egészen Magyarországig repítette őt.,He/she/it flew him/her all the way to Hungary.,wonder,surprise,mild
+00:46:27.551995,00:46:29.551995,Egy haragos barátnője is megbékéhel.,Even an angry girlfriend makes peace.,reconciliation,happiness,mild
+00:46:29.551995,00:46:35.551995,"Holnaptól viszont újra beindul a gépezet, és megtudhatjuk, mennyire jó emberismerők a játékosok, hiszen két új csábító jelkezik.","But from tomorrow, the machine will start up again, and we will find out how good the players are at reading people, as two new tempters are arriving.",anticipation,surprise,moderate
+00:46:35.551995,00:46:39.551995,"Azt is mondhatnám, hogy Amazonok viadala lesz a következő napokban.",I could also say that it will be a battle of Amazons in the coming days.,anticipation,surprise,mild
+00:46:39.551995,00:46:44.551995,"Jövünk hétfőn, viszlát!","We are coming on Monday, goodbye!",farewell,neutral,neutral
+00:46:44.551995,00:46:48.551995,A következő adásban két lány is beköltözik az Édenhotelbe.,"In the next episode, two girls will also move into the Eden Hotel.",anticipation,surprise,mild
+00:46:48.551995,00:46:50.551995,Kedves Barbara és Tina!,Dear Barbara and Tina!,affection,happiness,mild
+00:46:50.551995,00:46:56.551995,"Menjetek fel a szingli szobába, és maradjatok ott addig, amíg a többiek nem szólítanak benneteket.",Go up to the single room and stay there until the others call you.,instruction,neutral,neutral
+00:46:56.551995,00:46:58.551995,Ez nagyon izgi!,This is very exciting!,excitement,happiness,intense
+00:46:58.551995,00:47:01.551995,"Döntsetek, melyik lánynak adjátok az aranyszalagot.",Decide which girl you will give the golden ribbon to.,expectation,neutral,neutral
+00:47:01.551995,00:47:05.551995,A titokzatos aranyszalag pedig komoly fejtörést okoz a játékosoknak.,The mysterious golden ribbon is causing serious puzzlement for the players.,confusion,surprise,moderate
+00:47:05.551995,00:47:07.551995,Tehát akkor most palakkiá megy haza.,So now palakkiá is going home.,resignation,neutral,neutral
+00:47:18.551995,00:47:22.551995,Feliratok az Amara.org közösségétől,Subtitles from the Amara.org community,neutrality,neutral,neutral

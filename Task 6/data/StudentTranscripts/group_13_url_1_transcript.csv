@@ -1,0 +1,947 @@
+Start Time,End Time,Sentence,Translation,Emotion_fine,Emotion_core,Intensity
+00:00:00,00:00:17,Є питання. 100 людей відповідали на поставлені нами запитання.,There is a question. 100 people answered the questions we asked.,curiosity,neutral,neutral
+00:00:17,00:00:23,"Тепер дві команди намагаються відгадати найпопулярніші відповіді тих, кого ми опитували.",Now two teams are trying to guess the most popular answers of those we surveyed.,anticipation,neutral,mild
+00:00:23,00:00:27,"Кількість балів – це кількість людей, які відповіли однаково.",The number of points is the number of people who answered the same way.,explanation,neutral,neutral
+00:00:27,00:00:31,"Якщо команда помиляється двічі, суперник має єдиний шанс –","If the team makes two mistakes, the opponent has a single chance –",anticipation,surprise,mild
+00:00:31,00:00:35,"вгадати та забрати усі бали, що накопичились за раунд.",guess and take all the points accumulated for the round.,anticipation,happiness,mild
+00:00:35,00:00:40,"Якщо й суперник помиляється, бали залишаються у першої команді.","Even if the opponent makes a mistake, the points remain with the first team.",assurance,neutral,neutral
+00:00:40,00:00:44,Зустрічайте – ведуча Леся Нікітюк!,Please welcome – the host Lesia Nikitiuk!,enthusiasm,happiness,moderate
+00:00:44,00:00:56,Найдобріші вітання глядачам нового каналу!,The kindest greetings to the viewers of the new channel!,warmth,happiness,moderate
+00:00:56,00:00:59,"Знаєте, яка різниця між мною і командами, які сьогодні грають?",Do you know what the difference is between me and the teams playing today?,curiosity,neutral,mild
+00:00:59,00:01:06,"У мене в Інстаграмі 4,5 мільйони підписників, а в них 5,5. Правда на всіх.","I have 4.5 million followers on Instagram, and they have 5.5. Actually, on all of them.",comparison,neutral,neutral
+00:01:06,00:01:11,Це шоу «Є питання» і сьогодні у нас грають команда зірок Інтернету,This is the show 'There is a Question' and today we have a team of Internet stars playing with us,introduction,neutral,neutral
+00:01:12,00:01:14,і команда зірок Гумору.,and the team of Humor Stars.,excitement,happiness,mild
+00:01:19,00:01:24,"Друзі, хочеться сказати, що завдяки Гумору в Інтернеті ми трималися на початку повномасштабної війни,","Friends, I want to say that thanks to humor on the Internet, we held on at the beginning of the full-scale war,",gratitude,happiness,moderate
+00:01:24,00:01:29,а завдяки нашим захисникам і захисницям ми тримаємося з вами вже набагато довше.,"And thanks to our defenders, male and female, we have been holding on with you for much longer.",gratitude,happiness,moderate
+00:01:29,00:01:33,"Тому дякую всім, хто нас боронить і захищає нашу землю.","Therefore, I thank everyone who defends us and protects our land.",gratitude,happiness,moderate
+00:01:33,00:01:35,Слава Україні! Героям слава!,Glory to Ukraine! Glory to the heroes!,patriotism,happiness,intense
+00:01:35,00:01:37,Слава нації! Смерть ворогам!,Glory to the nation! Death to the enemies!,defiance,anger,intense
+00:01:37,00:01:39,Україна! Понад усе!,Ukraine! Above all!,pride,happiness,intense
+00:01:39,00:01:42,"Путін! Ой, у лузі!","Putin! Oh, in the meadow!",mockery,disgust,mild
+00:01:42,00:01:45,Чедрик-ведрик! Дайте вареник!,Chedryk-vedryk! Give me a dumpling!,playfulness,happiness,mild
+00:01:45,00:01:48,"Нормально, нормально. Нормально, зроботається.","It's fine, it's fine. It's fine, it'll work out.",reassurance,neutral,mild
+00:01:52,00:01:55,А наша гра складається з п'яти раундів і фіналу.,And our game consists of five rounds and a final.,explanation,neutral,neutral
+00:01:55,00:01:58,Кожен раунд розпочинається з розіграшу ходу.,Each round begins with a draw for the move.,expectation,neutral,neutral
+00:01:58,00:02:04,"І для того, щоб визначити, яка команда буде грати першою, я викликаю на цю сцену капітанів.","And in order to determine which team will play first, I am calling the captains to this stage.",anticipation,neutral,mild
+00:02:04,00:02:07,Юрій Ткацький і Олександр Лошин.,Yuriy Tkatskyi and Oleksandr Loshyn.,neutrality,neutral,neutral
+00:02:09,00:02:14,"Я, з вашого дозволу, розпочну з Саші. Хоча навіщо мені ваш дозвіл?","I, with your permission, will start with Sasha. Although, why do I need your permission?",defiance,anger,mild
+00:02:14,00:02:17,Опа! Доброго дня.,Opa! Good day.,greeting,happiness,mild
+00:02:17,00:02:23,Це ж ти оцей відомий блогер. Я знаю все про тебе.,You are that famous blogger. I know everything about you.,curiosity,surprise,moderate
+00:02:23,00:02:25,Все про формулу Волошина.,Everything about the Voloshin formula.,curiosity,neutral,neutral
+00:02:25,00:02:27,І не прийшла.,And did not come.,disappointment,sadness,mild
+00:02:27,00:02:29,Ти ж не запрошував.,"You didn't invite (me), after all.",resentment,anger,mild
+00:02:29,00:02:31,Як не запрошував? Запрошував.,How did I not invite you? I did invite you.,indignation,anger,moderate
+00:02:31,00:02:33,Ніхто мені нічого не казав.,No one told me anything.,isolation,sadness,mild
+00:02:33,00:02:35,Ми потім з тобою вирішимо.,We will decide with you later.,uncertainty,neutral,neutral
+00:02:35,00:02:37,Тут є дуже важливе питання.,There is a very important question here.,anticipation,surprise,moderate
+00:02:37,00:02:43,"Анна Т. з міста Києва запитує, чи ваше серце вільне?","Anna T. from the city of Kyiv asks, is your heart free?",curiosity,neutral,mild
+00:02:43,00:02:45,Зараз вільне.,Now it's free.,calm,neutral,neutral
+00:02:45,00:02:47,Вільне.,Free.,liberation,happiness,mild
+00:02:47,00:02:49,Значить прийду на формулу Волошина.,"So, I will come to Voloshin's formula.",determination,neutral,mild
+00:02:49,00:02:51,Чудово.,Wonderful.,satisfaction,happiness,mild
+00:02:51,00:02:53,Ви ж про Аню Тараненко?,Are you talking about Anya Taranenko?,curiosity,neutral,mild
+00:02:53,00:02:55,Звичайно.,Of course.,agreement,neutral,neutral
+00:02:55,00:02:57,Тарасенко.,Tarasenko.,neutrality,neutral,neutral
+00:02:57,00:02:59,З Київщини. Біла церква.,From Kyiv region. Bila Tserkva.,neutrality,neutral,neutral
+00:02:59,00:03:04,"Розкажи, будь ласка, трошечки детальніше нашим глядачам про формулу Волошина.",Please tell our viewers a little more about the Voloshin formula.,curiosity,neutral,mild
+00:03:04,00:03:14,"Це проєкт, в який я запрошую людей, у яких або класна кар'єра, або були якісь цікаві інфопереводи, або цікава професія.","This is a project in which I invite people who either have a great career, or have had some interesting information breakthroughs, or have an interesting profession.",curiosity,neutral,mild
+00:03:14,00:03:16,І вони діляться своєю формулею успіху.,And they share their formula for success.,curiosity,neutral,neutral
+00:03:16,00:03:20,"Розповідають, як досягти класних результатів в своїй сфері.",They are telling how to achieve great results in their field.,inspiration,happiness,mild
+00:03:20,00:03:22,І розповідають про своє життя.,And they talk about their life.,openness,neutral,neutral
+00:03:22,00:03:29,"Дякую, Сашко. Юр, ти постійно береш участь в спортивних благодійних заходах.","Thank you, Sashko. Yur, you constantly participate in sports charity events.",appreciation,happiness,mild
+00:03:29,00:03:32,"Ну, власне, по тобі і дуже стало.","Well, actually, it really showed on you.",concern,sadness,mild
+00:03:32,00:03:38,"Витко, як казала моя бабця, застібнулася.","Vitko, as my grandmother used to say, buttoned up.",nostalgia,neutral,mild
+00:03:38,00:03:42,Досягнення у Юри застібнулося.,Yura's achievement has been unlocked.,pride,happiness,mild
+00:03:42,00:03:47,"Насправді, дуже велика робота над собою.","In fact, a very big work on oneself.",reflection,neutral,mild
+00:03:47,00:03:54,"Але ту роботу, яку ти проводиш над собою, взагалі не зрівняти з тією роботою, яку ти ведеш в благодійному просторі, можна сказати.","But the work you do on yourself cannot be compared at all to the work you do in the charitable sphere, one might say.",reflection,neutral,neutral
+00:03:54,00:03:55,Тобі велике дякую.,Thank you very much.,gratitude,happiness,moderate
+00:03:55,00:03:56,Ми дякуємо збройним силам.,We thank the armed forces.,gratitude,happiness,mild
+00:03:56,00:03:57,Розкажи нам трошки про це.,Tell us a little about it.,curiosity,neutral,mild
+00:03:57,00:04:01,"Зараз дуже багато благодійних спортивних заходів, дитячих заходів.","There are currently a lot of charity sports events, children's events.",observation,neutral,neutral
+00:04:01,00:04:05,"Співпрацюємо з різними фондами, збираємо гроші і наближаємо нашу перемогу.","We cooperate with various foundations, raise money, and bring our victory closer.",hope,happiness,moderate
+00:04:05,00:04:06,Що казати?,What to say?,uncertainty,neutral,mild
+00:04:06,00:04:07,Молодець.,Well done.,approval,happiness,mild
+00:04:07,00:04:17,"Всі ці люди заслуговують увазі, тому що всі, реально всі, хто в цій студії, не тільки в сьогоднішній програмі, а й в наступних випусках, всі донатять, всі допомагають.","All these people deserve attention, because everyone, really everyone, who is in this studio, not only in today's program, but also in the next episodes, everyone donates, everyone helps.",appreciation,happiness,moderate
+00:04:17,00:04:18,Я це особисто знаю.,I know this personally.,certainty,neutral,mild
+00:04:18,00:04:20,"Якби цього не було, я б їх не запрошувала.","If this hadn't happened, I wouldn't have invited them.",regret,sadness,mild
+00:04:20,00:04:22,"Отже, друзі, перед вами дві кнопки.","So, friends, in front of you are two buttons.",anticipation,neutral,mild
+00:04:22,00:04:24,Раджу вже поставити туди свою руку.,I suggest putting your hand there already.,encouragement,neutral,mild
+00:04:24,00:04:26,Я ставлю вам запитання.,I am asking you a question.,curiosity,neutral,neutral
+00:04:26,00:04:29,"Хто швидше на неї натисне, той і першим буде відповідати.",Whoever presses it faster will be the first to answer.,anticipation,neutral,mild
+00:04:29,00:04:32,"А відповіді, схожі за значенням, ми зараховуємо.","And answers that are similar in meaning, we accept.",assurance,neutral,neutral
+00:04:32,00:04:39,"Якщо це буде найпопулярніша відповідь, це означає, що ваша команда здобуває право грати в першому раунді.","If this is the most popular answer, it means your team gets the right to play in the first round.",anticipation,happiness,mild
+00:04:39,00:04:40,Раунд вже починається.,The round is already starting.,anticipation,surprise,mild
+00:04:40,00:04:45,"Отже, перед вами вісім найпопулярніших відповідей.","So, here are the eight most popular answers in front of you.",presentation,neutral,neutral
+00:04:45,00:04:50,"Ми опитали, хто дівчат, та попросили їх продовжити наступну фразу.",We interviewed some girls and asked them to continue the following phrase.,curiosity,neutral,neutral
+00:04:50,00:04:51,Увага.,Attention.,alertness,surprise,mild
+00:04:51,00:04:53,Важко знайти доброго...,It's hard to find a good one...,longing,sadness,mild
+00:04:56,00:04:57,Продовжуй.,Continue.,expectation,neutral,neutral
+00:04:58,00:05:00,"Юрій, я тобі віддам таку фразу.","Yuriy, I will give you such a phrase.",anticipation,neutral,mild
+00:05:00,00:05:01,Просто натисніть кнопку.,Just press the button.,calmness,neutral,neutral
+00:05:02,00:05:04,Важко знайти доброго...,It's hard to find a good one...,longing,sadness,mild
+00:05:05,00:05:06,Кого? Чого?,Whom? Of what?,confusion,surprise,mild
+00:05:06,00:05:07,"Якщо дівчата, то хлопця.","If girls, then a boy.",expectation,neutral,neutral
+00:05:07,00:05:09,Я приймаю цю відповідь. Увага на екран.,I accept this answer. Attention to the screen.,acceptance,neutral,neutral
+00:05:11,00:05:12,"Хлопця, чоловіка.","A guy, a man.",neutrality,neutral,neutral
+00:05:12,00:05:14,"Відповідь схожа, зараховуємо.","The answer is similar, we accept it.",acceptance,neutral,neutral
+00:05:14,00:05:15,14 балів.,14 points.,neutrality,neutral,neutral
+00:05:15,00:05:22,Але у Волошина є можливість вгадати більш популярнішу відповідь і тим самим завоювати право грати в першому раунді своїй команді.,But Voloshyn has the opportunity to guess a more popular answer and thus win the right for his team to play in the first round.,hope,happiness,mild
+00:05:23,00:05:24,"Можливо, в тебе є варіант?",Maybe you have an option?,curiosity,neutral,mild
+00:05:24,00:05:25,Коханця.,Lover.,longing,happiness,mild
+00:05:25,00:05:26,Важко знайти доброго...,It's hard to find a good one...,longing,sadness,mild
+00:05:26,00:05:27,Коханця.,Lover.,longing,happiness,mild
+00:05:27,00:05:29,Я приймаю цю відповідь. Увага на екран.,I accept this answer. Attention to the screen.,acceptance,neutral,neutral
+00:05:29,00:05:30,"Ой, як важко.","Oh, how hard it is.",struggle,sadness,moderate
+00:05:31,00:05:38,"7 балів, але у Юри більш популярніша відповідь, тому починає грати в перший раунд команда зіркових гумористів.","7 points, but Yura has a more popular answer, so the team of star comedians starts playing the first round.",anticipation,neutral,mild
+00:05:38,00:05:40,"Саша, до своєї команди.","Sasha, to your team.",direction,neutral,neutral
+00:05:41,00:05:43,Слава Україні!,Glory to Ukraine!,pride,happiness,moderate
+00:05:44,00:05:45,"Юра, пач.","Yura, pack.",neutrality,neutral,neutral
+00:05:45,00:05:46,Так.,So.,neutrality,neutral,neutral
+00:05:46,00:05:48,"Розкажи, хто прийшов з тобою сьогодні, не є питанням.",Tell me who came with you today is not a question.,assertion,neutral,neutral
+00:05:48,00:05:51,"Ну, це одні з найкращих людей в країні.","Well, these are some of the best people in the country.",admiration,happiness,mild
+00:05:51,00:05:53,Одні? Це ж таки не найкращі.,Alone? These are not the best after all.,disappointment,sadness,mild
+00:05:53,00:05:55,"Ну, ви одні найкращі.","Well, you are one of the best.",admiration,happiness,mild
+00:05:55,00:05:56,Дякую.,Thank you.,gratitude,happiness,mild
+00:05:57,00:05:58,Ми досі одні.,We are still alone.,loneliness,sadness,moderate
+00:05:58,00:06:08,"Значить, ну що, акторка, гумористка, сценаристка, дівчина Свято, Настюшка Оруджо.","So, well, actress, comedian, screenwriter, girl of the holiday, Nastyushka Orudzho.",introduction,neutral,neutral
+00:06:08,00:06:10,Настю Оруджо. Скільки регалій.,Nastya Orujo. So many titles.,admiration,happiness,mild
+00:06:10,00:06:11,Регалій.,Regalia.,neutrality,neutral,neutral
+00:06:11,00:06:16,"Акторка, секундочку, гумористка, сценаристка.","Actress, one second, comedian, screenwriter.",curiosity,neutral,neutral
+00:06:17,00:06:20,"А скажи просто бізнес-вумен, ну просто, хоч десь.","Just say businesswoman, just, at least somewhere.",frustration,anger,mild
+00:06:20,00:06:24,"В мене бізнесу немає. Може і причепиться, і спрацює, знаєш.","I don't have a business. Maybe it will stick and work out, you know.",uncertainty,neutral,mild
+00:06:24,00:06:27,"Дівчина бізнес-вумен, Саша Машлятіна.","Businesswoman girl, Sasha Mashlyatina.",neutrality,neutral,neutral
+00:06:27,00:06:30,"Так, Саша. Олександра, рада бути, рада бути.","Yes, Sasha. Oleksandra, glad to be here, glad to be here.",contentment,happiness,mild
+00:06:31,00:06:36,"А от той хлопець, актор, резидент стадіум фемілі, Ванечка Кухарчук.","And that guy, the actor, resident of Stadium Family, Vanechka Kukharchuk.",recognition,neutral,neutral
+00:06:37,00:06:39,Іван.,Ivan.,neutrality,neutral,neutral
+00:06:39,00:06:41,А я ж Іванівна. А я ж знаю.,But I am Ivanivna. But I know.,assertion,neutral,neutral
+00:06:41,00:06:45,Зараз по черзі ви будете відповідати на те саме питання.,"Now, in turn, you will answer the same question.",expectation,neutral,neutral
+00:06:45,00:06:47,"Не радимося, не підказуємо один одному.","We do not consult, we do not prompt each other.",disconnection,sadness,moderate
+00:06:47,00:06:51,"Якщо ваша команда зробить дві помилки, хід автоматично переходить до команди суперника,","If your team makes two mistakes, the turn automatically passes to the opposing team,",anticipation,neutral,neutral
+00:06:51,00:06:56,і ведучий автоматично переходить на правий фланг нашої студії.,and the host automatically moves to the right flank of our studio.,routine,neutral,neutral
+00:06:56,00:07:02,"Якщо вони помиляються, то ви виграєте, а якщо вони кажуть правильну відповідь,","If they make a mistake, you win, and if they give the correct answer,",anticipation,neutral,mild
+00:07:02,00:07:06,то команда суперник виграє всі зароблені вами бали.,then the opposing team wins all the points you have earned.,resignation,sadness,mild
+00:07:06,00:07:08,"В бізнесі так само, як бізнес-вумен.","In business, it's the same as a businesswoman.",equanimity,neutral,neutral
+00:07:10,00:07:14,"Ну, давайте. Я вам бажаю заробити гарний стартовий капітал для вашого бізнесу.","Well, let's do it. I wish you to earn a good starting capital for your business.",encouragement,happiness,mild
+00:07:14,00:07:15,Дякую.,Thank you.,gratitude,happiness,mild
+00:07:15,00:07:18,"Точніше, ми продовжуємо перший раунд грати з тобою.","More precisely, we continue to play the first round with you.",engagement,neutral,neutral
+00:07:18,00:07:21,І запитання звучить так само.,And the question sounds the same.,indifference,neutral,neutral
+00:07:21,00:07:23,Важко знайти доброго кого?,"It's hard to find a good one, isn't it?",longing,sadness,mild
+00:07:23,00:07:28,"Знаєш, Леся, я так скажу. Я все ж таки також дівчина.","You know, Lesya, I'll say this. After all, I am also a girl.",assertion,neutral,neutral
+00:07:29,00:07:33,"Тому я скажу, важко знайти доброго гінеколога.","So I will say, it is hard to find a good gynecologist.",frustration,sadness,moderate
+00:07:35,00:07:37,А чи важко знайти гарного гінеколога?,Is it hard to find a good gynecologist?,uncertainty,fear,mild
+00:07:37,00:07:39,"Зараз ми подивимось, як відповідали люди. Увага на екран.",Now we will see how people answered. Attention to the screen.,anticipation,surprise,mild
+00:07:41,00:07:44,Лікаря. Підходить. Будь ласка. Прекрасно.,Doctor. Fits. Please. Wonderful.,satisfaction,happiness,mild
+00:07:45,00:07:50,От що значить розумна Настя Оруджева прийшла на програму «Є питання». Молодець.,That's what it means for the smart Nastya Orujeeva to come to the program 'There Are Questions.' Well done.,admiration,happiness,mild
+00:07:51,00:07:55,"Олександра, крім чоловіка, лікаря і коханця, кого важко знайти?","Oleksandra, besides a husband, a doctor, and a lover, who else is hard to find?",curiosity,neutral,mild
+00:07:55,00:08:00,Який неодноразово доводилось стрихтися самій кухонними ножицями.,Which I repeatedly had to cut my own hair with kitchen scissors.,resignation,sadness,mild
+00:08:00,00:08:03,"Я, напевно, би спробувала перукаря.",I would probably try a hairdresser.,curiosity,neutral,mild
+00:08:04,00:08:05,Перукаря.,Hairdresser.,neutrality,neutral,neutral
+00:08:05,00:08:06,Яка точна відповідь?,What is the exact answer?,curiosity,neutral,neutral
+00:08:06,00:08:11,"Хто я така, щоб забороняти тобі пробувати знайти хорошого перукаря?",Who am I to forbid you from trying to find a good hairdresser?,resignation,neutral,mild
+00:08:11,00:08:12,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:08:13,00:08:18,Є. Це просто команда переможців. Як вони зразу почали грати.,Yeah. This is just a team of winners. The way they started playing right away.,admiration,happiness,moderate
+00:08:18,00:08:26,"Але це було доти, доки ми не підійшли з тим самим запитанням до Івана Кохарчука.",But that was until we approached Ivan Kokharchuk with the same question.,curiosity,neutral,mild
+00:08:26,00:08:30,"Іван, скажіть, будь ласка, окрім перукаря, лікаря, чоловіка і коханця,","Ivan, please tell me, besides the hairdresser, doctor, husband, and lover,",curiosity,neutral,mild
+00:08:30,00:08:34,кого так важко знайти? Доброго.,Who is so hard to find? A good person.,yearning,sadness,mild
+00:08:34,00:08:36,"Я не знаю, що сказати. Важко знайти.",I don't know what to say. It's hard to find.,uncertainty,sadness,moderate
+00:08:36,00:08:40,"А що ти робив перед цим? Ось весь цей час, коли я спілкувалась з Олександрою.",And what were you doing before this? All this time while I was talking to Oleksandra.,curiosity,neutral,mild
+00:08:40,00:08:41,Подругу. Давайте подругу.,A friend. Let's have a friend.,suggestion,neutral,neutral
+00:08:41,00:08:44,Важко знайти доброго подруга.,It's hard to find a good friend.,longing,sadness,moderate
+00:08:44,00:08:45,Подружку.,Girlfriend.,longing,sadness,mild
+00:08:45,00:08:46,І словник.,And the dictionary.,expectation,neutral,neutral
+00:08:46,00:08:47,Або друга.,Or a friend.,uncertainty,neutral,neutral
+00:08:47,00:08:48,Або друга.,Or a friend.,uncertainty,neutral,neutral
+00:08:48,00:08:49,Так.,So.,neutrality,neutral,neutral
+00:08:49,00:08:51,"Добре, давайте подивимось. Увага на екран.","Alright, let's take a look. Attention to the screen.",focus,neutral,neutral
+00:08:51,00:08:55,"Будь ласка, найпопулярніша відповідь Івана Кохарчука.","Please, the most popular answer of Ivan Kokharchuk.",curiosity,neutral,mild
+00:08:55,00:08:56,23 балли.,23 points.,neutrality,neutral,neutral
+00:08:56,00:08:57,Та ви що!,Come on!,astonishment,surprise,moderate
+00:08:57,00:09:01,"Я повертаюся до тебе, Юра, і починаємо нове коло.","I am coming back to you, Yura, and we are starting a new round.",renewal,neutral,neutral
+00:09:01,00:09:04,У нас залишилися ще невідкриті варіанти.,We still have unopened options left.,hope,happiness,mild
+00:09:04,00:09:05,Ми зараз можемо продовжувати.,We can continue now.,readiness,neutral,neutral
+00:09:05,00:09:07,"Як думаєш, ми продовжуємо.","What do you think, are we continuing?",uncertainty,neutral,mild
+00:09:07,00:09:11,"Кого, на думку опитаних нами дівчат, важко знайти доброго?","Who, according to the girls we interviewed, is hard to find a good one?",curiosity,neutral,mild
+00:09:11,00:09:12,Доброго.,Good day.,politeness,neutral,neutral
+00:09:12,00:09:13,Доброго...,Good...,uncertainty,neutral,neutral
+00:09:13,00:09:14,Доброго...,Good...,greeting,neutral,neutral
+00:09:14,00:09:17,Бурячка такого на базарі на борщ.,Such beetroot at the market for borscht.,anticipation,happiness,mild
+00:09:19,00:09:20,Хліба давай.,Give me bread.,demand,anger,mild
+00:09:20,00:09:22,"Юречка, обнулісь, обнулісь, обнулісь.","Yurechka, reset, reset, reset.",encouragement,neutral,mild
+00:09:22,00:09:23,Хліба.,Bread.,desire,neutral,neutral
+00:09:23.427982,00:09:26.427982,Ведучого давай.,Give me the host.,impatience,anger,mild
+00:09:26.427982,00:09:28.427982,Я приймаю цю відповідь. Увага на екран.,I accept this answer. Attention to the screen.,acceptance,neutral,neutral
+00:09:28.427982,00:09:31.427982,Нужно було хліб казати.,It was necessary to say bread.,regret,sadness,mild
+00:09:31.427982,00:09:34.427982,Ще одна помилочка і я від вас піду.,One more mistake and I will leave you.,threat,anger,moderate
+00:09:34.427982,00:09:37.427982,Ви мені дозволяєте цю похибку?,Do you allow me this mistake?,uncertainty,fear,mild
+00:09:37.427982,00:09:39.427982,"А хто ми такі, щоб тобі дозволити?",And who are we to allow you?,defiance,anger,moderate
+00:09:39.427982,00:09:41.427982,Ніхто. Правда.,No one. Really.,resignation,sadness,mild
+00:09:41.427982,00:09:44.427982,"Хто ми такі, щоб тобі заборонити?",Who are we to forbid you?,resignation,neutral,mild
+00:09:44.427982,00:09:48.427982,Все. Доброго прораба.,That's all. Good foreman.,closure,neutral,neutral
+00:09:49.427982,00:09:53.427982,Олександра.,Oleksandra.,neutrality,neutral,neutral
+00:09:53.427982,00:09:57.427982,Тут вже залишилось буквально два варіанти.,There are literally only two options left here.,resignation,neutral,mild
+00:09:57.427982,00:10:00.427982,Важко знайти доброго співрозмовника.,It's hard to find a good conversationalist.,longing,sadness,mild
+00:10:00.427982,00:10:03.427982,Я приймаю цей варіант. Увага на екран.,I accept this option. Attention to the screen.,acceptance,neutral,neutral
+00:10:03.427982,00:10:05.427982,Дякую.,Thank you.,gratitude,happiness,mild
+00:10:05.427982,00:10:07.427982,Нічого страшного.,Nothing terrible.,reassurance,neutral,mild
+00:10:07.427982,00:10:09.427982,Ну як ти могла?,How could you?,betrayal,anger,moderate
+00:10:09.427982,00:10:11.427982,Шановні друзі.,Dear friends.,respect,neutral,neutral
+00:10:11.427982,00:10:15.427982,"Треба, щоб ти, Олександр, зараз представив свою команду.","You, Oleksandr, need to introduce your team now.",expectation,neutral,neutral
+00:10:15.427982,00:10:17.427982,І ми перейдемо до варіанту відповіді.,And we will move on to the answer option.,anticipation,neutral,neutral
+00:10:17.427982,00:10:28.427982,"Чоловічок, який власними силами, завдяки своєму інстаграму, збирає мільйони гривень на ЗСУ.","A man who, by his own efforts and thanks to his Instagram, raises millions of hryvnias for the Armed Forces of Ukraine.",admiration,happiness,moderate
+00:10:28.427982,00:10:32.427982,"Він зі своєю родиною створює тренди, які набирають сотні мільйонів переглядів.",He and his family create trends that gain hundreds of millions of views.,admiration,happiness,mild
+00:10:32.427982,00:10:33.427982,Сотні мільйонів?,Hundreds of millions?,bewilderment,surprise,moderate
+00:10:33.427982,00:10:35.427982,"Мільйонів, на секундочку.","Millions, for a second.",astonishment,surprise,mild
+00:10:35.427982,00:10:37.427982,"Сумарно, так.","In summary, yes.",acceptance,neutral,neutral
+00:10:37.427982,00:10:39.427982,А ми ж про це й говоримо.,But that's what we're talking about.,assertion,neutral,neutral
+00:10:39.427982,00:10:42.427982,"Ну і по сумісництву, мій рідненький кум.","And also, my dear godfather.",affection,happiness,mild
+00:10:42.427982,00:10:45.427982,Лето!,Summer!,excitement,happiness,moderate
+00:10:45.427982,00:10:47.427982,"Гарно так представив, кум.","You introduced it so nicely, buddy.",appreciation,happiness,mild
+00:10:49.427982,00:10:51.427982,"Далі, прекрасна дівчина.","Next, a beautiful girl.",admiration,happiness,mild
+00:10:51.427982,00:10:53.427982,Людина.,Person.,neutrality,neutral,neutral
+00:10:53.427982,00:11:00.427982,"Людина, чоловік, прекрасна дівчина, яка точно підійшла б на головну роль в кінестрійці Барбі.","A person, a man, a beautiful girl who would definitely be perfect for the lead role in the Barbie movie trilogy.",admiration,happiness,mild
+00:11:00.427982,00:11:06.427982,"Дівчина, яка має більше 8 мільйонів підписників в соцмережах.",A girl who has more than 8 million followers on social media.,admiration,happiness,mild
+00:11:06.427982,00:11:08.427982,"І що, друзі?","So, friends?",curiosity,neutral,neutral
+00:11:08.427982,00:11:09.427982,Це вже телеграмі.,This is already in Telegram.,acceptance,neutral,neutral
+00:11:09.427982,00:11:11.427982,Це є нью!,This is new!,curiosity,surprise,mild
+00:11:12.427982,00:11:14.427982,Знаєте?,Do you know?,curiosity,neutral,neutral
+00:11:14.427982,00:11:15.427982,"Є, це є.","Yes, it is.",acceptance,neutral,neutral
+00:11:15.427982,00:11:17.427982,Це Кенді.,This is Kendi.,neutrality,neutral,neutral
+00:11:17.427982,00:11:19.427982,Що за Кен?,What kind of Ken?,confusion,surprise,mild
+00:11:19.427982,00:11:20.427982,Це Кен.,This is Ken.,neutrality,neutral,neutral
+00:11:20.427982,00:11:23.427982,П'ять разів виграв шоу розсміши коміка.,Won the show 'Make the Comedian Laugh' five times.,pride,happiness,moderate
+00:11:23.427982,00:11:24.427982,П'ять разів.,Five times.,resignation,neutral,neutral
+00:11:24.427982,00:11:27.427982,"Найсмішніший, на мою думку, український блогер.","The funniest, in my opinion, Ukrainian blogger.",admiration,happiness,mild
+00:11:27.427982,00:11:31.427982,Василь Коризма!,Vasyl Koryzma!,neutrality,neutral,neutral
+00:11:31.427982,00:11:33.427982,"Друзі, я зараз нагадаю вам коротенько.","Friends, I will remind you briefly now.",calmness,neutral,neutral
+00:11:33.427982,00:11:36.427982,"Ви маєте порадитись, я думаю, що у вас вже було на цей час.","You have to consult, I think you already had it by this time.",expectation,neutral,mild
+00:11:36.427982,00:11:39.427982,"І зараз маєте дати мені одну відповідь, якщо воно буде правильно.","And now you have to give me one answer, if it will be correct.",expectation,neutral,mild
+00:11:39.427982,00:11:42.427982,"Ви забираєте ті всі бали, які зараз є в банку.",You take all the points that are currently in the bank.,expectation,neutral,neutral
+00:11:42.427982,00:11:44.427982,І ви граєте цей раунд.,And you play this round.,expectation,neutral,neutral
+00:11:44.427982,00:11:46.427982,Якщо даєте неправильну відповідь...,If you give the wrong answer...,apprehension,fear,mild
+00:11:46.427982,00:11:47.427982,Ви програєте.,You are losing.,superiority,anger,moderate
+00:11:47.427982,00:11:50.427982,"То я просто так кланяюсь вам і кажу, що ви програли.",So I just bow to you and say that you lost.,mockery,disgust,moderate
+00:11:50.427982,00:11:53.427982,Ми випитали 100 дівчат і попросили їх продовжити фразу.,We interviewed 100 girls and asked them to continue the phrase.,curiosity,neutral,neutral
+00:11:53.427982,00:11:58.427982,Важко знайти такого доброго...,It's hard to find someone so kind...,yearning,sadness,mild
+00:11:58.427982,00:12:00.427982,У нас є питання одне.,We have one question.,curiosity,neutral,neutral
+00:12:00.427982,00:12:05.427982,"Наприклад, чи майстер манікюру – це ти сам шоперокар, тобто майстер краси, чи ні?","For example, is a manicurist the same as a 'shopperocar', that is, a beauty master, or not?",curiosity,neutral,mild
+00:12:05.427982,00:12:09.427982,"Скажи, тебе б майстер педикюру і манікюру пострич би?","Tell me, would a pedicure and manicure master suit you?",curiosity,neutral,mild
+00:12:09.427982,00:12:11.427982,"Все, майстер манікюру.","That's it, the manicurist.",resignation,sadness,mild
+00:12:11.427982,00:12:13.427982,Полюбе.,Of course.,assurance,happiness,mild
+00:12:14.427982,00:12:19.427982,Важко знайти доброго майстра з манікюру.,It's hard to find a good manicurist.,frustration,sadness,mild
+00:12:29.427982,00:12:34.427982,"Виходить, що команда «Зірок Інтернету» дали мені правильний варіант відповіді.",It turns out that the 'Internet Stars' team gave me the correct answer option.,satisfaction,happiness,mild
+00:12:34.427982,00:12:37.427982,І автоматично забрали всі бали з банку.,And they automatically took all the points from the bank.,frustration,anger,moderate
+00:12:37.427982,00:12:39.427982,Тепер вони у них.,Now they have them.,resignation,sadness,mild
+00:12:39.427982,00:12:42.427982,"Гляньте, засранці. Одне слово, вгадали і все вже.","Look, you bastards. One word, you guessed it and that's it already.",contempt,disgust,moderate
+00:12:42.427982,00:12:45.427982,"Давайте відкриємо ще один варіант, якщо вам цікаво.","Let's open another option, if you're interested.",curiosity,neutral,mild
+00:12:45.427982,00:12:47.427982,"Відкрите нам, будь ласка, варіант номер 8.","Open for us, please, option number 8.",request,neutral,neutral
+00:12:47.427982,00:12:48.427982,"Стоп, я думаю, це тренер.","Stop, I think it's the coach.",suspicion,surprise,mild
+00:12:48.427982,00:12:49.427982,Тренер.,Coach.,neutrality,neutral,neutral
+00:12:49.427982,00:12:51.427982,Хорошо.,Okay.,acceptance,neutral,neutral
+00:12:51.427982,00:12:56.427982,Рахунок – 80-0 на користь команди «Зірки Інтернету».,The score is 80-0 in favor of the 'Internet Stars' team.,triumph,happiness,moderate
+00:12:57.427982,00:13:00.427982,Як це погано. 80-0.,How bad this is. 80-0.,disappointment,sadness,moderate
+00:13:01.427982,00:13:04.427982,"Бо я зразу казав, що йдемо всі на манікюр.",Because I said right away that we are all going to get a manicure.,assertiveness,neutral,neutral
+00:13:07.427982,00:13:11.427982,"Другий раунд шоу «Є питання», я продовжую запрошувати до себе зірок.","The second round of the show 'There Are Questions', I continue to invite stars to join me.",enthusiasm,happiness,mild
+00:13:11.427982,00:13:15.427982,Хочу бачити ближче Настю Оруджеву і Лесика.,I want to see Nastya Oruzheva and Lesik closer.,longing,happiness,mild
+00:13:24.427982,00:13:28.427982,"Лесик, ти, будь ласка, адаптовуйся, а я поки з Анастасією поговорю.","Lesyk, please adapt, and I'll talk to Anastasia for now.",consideration,neutral,mild
+00:13:28.427982,00:13:35.427982,"Настя, в твій інстаграм, в твоїй соцмережі постійно збирають донати і закривають дуже багато питань.","Nastya, in your Instagram, in your social network, donations are constantly being collected and a lot of issues are being resolved.",admiration,happiness,mild
+00:13:35.427982,00:13:37.427982,Скільки ви зібрали тоді грошей на зупинку «Укриття»?,How much money did you collect then for the 'Shelter' stop?,curiosity,neutral,neutral
+00:13:37.427982,00:13:38.427982,Скільки?,How much?,curiosity,neutral,mild
+00:13:38.427982,00:13:39.427982,60 тисяч.,60 thousand.,neutrality,neutral,neutral
+00:13:39.427982,00:13:41.427982,Там їх декілька ставили.,They put several of them there.,recall,neutral,neutral
+00:13:41.427982,00:13:43.427982,Дві зупинки. Поставили дві зупинки.,Two stops. They put up two stops.,observation,neutral,neutral
+00:13:43.427982,00:13:46.427982,Ще дуже гарно ми там від себе написали.,We also wrote very nicely there from ourselves.,pride,happiness,mild
+00:13:46.427982,00:13:49.427982,"Ще ми всі різні, але головне, що ми єдині.","We are all different, but the main thing is that we are united.",unity,happiness,mild
+00:13:49.427982,00:13:50.427982,А в яких містах вони були?,And in which cities were they?,curiosity,neutral,mild
+00:13:50.427982,00:13:51.427982,В Херсоні.,In Kherson.,neutrality,neutral,neutral
+00:13:51.427982,00:13:55.427982,"Тому що було влучання в нашу зупинку, і вона зараз повністю зруйнована.","Because there was a strike on our bus stop, and it is now completely destroyed.",devastation,sadness,intense
+00:13:56.427982,00:14:03.427982,"Це говорить про те, що потрібно не зупинятися, і ми щоденно маємо щось робити задля нашої країни.","This means that we must not stop, and we must do something every day for our country.",determination,happiness,moderate
+00:14:03.427982,00:14:04.427982,Дякую тобі.,Thank you.,gratitude,happiness,mild
+00:14:04.427982,00:14:07.427982,Немає за що. Це нормальна справа зараз.,You're welcome. It's a normal thing nowadays.,acceptance,neutral,neutral
+00:14:07.427982,00:14:12.427982,Ви разом з дівчатами тріо різні. У вас є шоу «Порадниця».,You and the girls are a different trio. You have the show 'Advisor'.,curiosity,neutral,mild
+00:14:12.427982,00:14:13.427982,Так.,So.,neutrality,neutral,neutral
+00:14:13.427982,00:14:18.427982,Чи можу я звертатися з якимись порадами? Мені так постійно щось хочеться спитати.,Can I ask for some advice? I constantly want to ask something.,curiosity,neutral,mild
+00:14:18.427982,00:14:20.427982,"Леся, ми там про пісюни розмовляємо.","Lesya, we're talking about penises there.",amusement,happiness,mild
+00:14:21.427982,00:14:22.427982,Можна мені теж?,Can I have some too?,desire,happiness,mild
+00:14:24.427982,00:14:27.427982,"Продовжуючи тему пісунів. Лесик, як ти?","Continuing the topic of 'pisuns'. Lesyk, how are you?",curiosity,neutral,mild
+00:14:29.427982,00:14:30.427982,Леся.,Lesya.,neutrality,neutral,neutral
+00:14:30.427982,00:14:31.427982,Леся.,Lesya.,neutrality,neutral,neutral
+00:14:31.427982,00:14:34.427982,Ти мав сказати Лесик. Чи ти теж Леся?,You were supposed to say Lesyk. Are you also Lesya?,confusion,surprise,mild
+00:14:34.427982,00:14:37.427982,Давай спочатку. Я спереживав просто.,Let's start over. I just got worried.,worry,fear,mild
+00:14:37.427982,00:14:38.427982,Леся.,Lesya.,neutrality,neutral,neutral
+00:14:38.427982,00:14:39.427982,Лесик.,Lesik.,neutrality,neutral,neutral
+00:14:41.427982,00:14:46.427982,"Мені б хотілося дізнатися, скільки авто ти пригнав на фронт за весь час.",I would like to know how many cars you have delivered to the front over all this time.,curiosity,neutral,mild
+00:14:46.427982,00:14:49.427982,"Буду говорити не особисто я, а з командою вже більше двісті авто.","It will not be me personally speaking, but with the team, already more than two hundred cars.",pride,happiness,mild
+00:14:49.427982,00:14:51.427982,Більше двісті авто. Це заслуговує оплески.,More than two hundred cars. This deserves applause.,pride,happiness,moderate
+00:14:51.427982,00:14:56.427982,Дякую. Це насправді все завдяки підписникам моїм. Бусін вам. Хто вам? Де?,Thank you. It's really all thanks to my subscribers. Busin to you. Who to you? Where?,gratitude,happiness,mild
+00:14:57.427982,00:15:01.427982,"Добре, друзі. Перед вами дві кнопки. Ручки. Можете покласти на них.","Alright, friends. In front of you are two buttons. Handles. You can put your hands on them.",instruction,neutral,neutral
+00:15:01.427982,00:15:04.427982,"Робимо все так само, як перед вами робили ваші капітани.",We do everything the same way as your captains did before you.,conformity,neutral,neutral
+00:15:04.427982,00:15:10.427982,"Я задаю запитання. Той, хто перший натискає, має право сказати мені відповідь.",I ask a question. The one who presses first has the right to tell me the answer.,anticipation,neutral,neutral
+00:15:10.427982,00:15:14.427982,"Якщо ця відповідь буде більш популярніша за відповідь вашого суперника,","If this answer is more popular than your opponent's answer,",anticipation,happiness,mild
+00:15:14.427982,00:15:18.427982,ваша команда починає грати в другий тур першою.,your team starts playing the second round first.,anticipation,surprise,mild
+00:15:18.427982,00:15:25.427982,У нас є вісім найпопулярніших відповідей. Ми опитали сто людей і поставили їм наступне запитання.,We have eight most popular answers. We surveyed one hundred people and asked them the following question.,anticipation,neutral,mild
+00:15:25.427982,00:15:32.427982,"Увага. Якби ви могли вибирати собі сусідом будь-якого відомого українця, хто б це міг бути?","Attention. If you could choose any famous Ukrainian as your neighbor, who would it be?",curiosity,neutral,mild
+00:15:32.427982,00:15:33.427982,Зеленський.,Zelensky.,neutrality,neutral,neutral
+00:15:34.427982,00:15:36.427982,Лесик натиснув перший.,Lesyk pressed first.,anticipation,surprise,mild
+00:15:36.427982,00:15:39.427982,"Настена, золотко моє, я тебе щиро вітаю.","Nastena, my darling, I sincerely congratulate you.",affection,happiness,mild
+00:15:40.427982,00:15:43.427982,Твій варіант. Я попрошу не списувати.,Your version. I ask you not to copy.,assertiveness,anger,mild
+00:15:43.427982,00:15:45.427982,Я думаю президент.,I think president.,contemplation,neutral,neutral
+00:15:47.427982,00:15:49.427982,Я ж просила не списувати.,I asked you not to copy.,frustration,anger,moderate
+00:15:49.427982,00:15:51.427982,В смислі? Мої зразу сказали.,What do you mean? Mine said it right away.,confusion,surprise,moderate
+00:15:51.427982,00:15:54.427982,Яке зразу твої сказали? Вони не мають права підказувати.,Which ones did yours say right away? They have no right to prompt.,indignation,anger,moderate
+00:15:54.427982,00:15:56.427982,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:15:58.427982,00:16:00.427982,Володимир Олександрович Зеленський.,Volodymyr Oleksandrovych Zelenskyy.,neutrality,neutral,neutral
+00:16:00.427982,00:16:03.427982,Десять людей думає так само.,Ten people think the same way.,agreement,neutral,neutral
+00:16:04.427982,00:16:06.427982,Це третій варіант.,This is the third option.,acceptance,neutral,neutral
+00:16:06.427982,00:16:10.427982,"Анастасія, там я дивлюсь і номер два, і номер один.","Anastasia, there I am watching both number two and number one.",observation,neutral,neutral
+00:16:10.427982,00:16:12.427982,І це більш популярніші відповіді.,And these are the more popular answers.,objectivity,neutral,neutral
+00:16:12.427982,00:16:15.427982,"Якщо ти зараз гадаєш, твоя команда буде відповідати першою.","If you are guessing now, your team will answer first.",anticipation,surprise,mild
+00:16:15.427982,00:16:17.427982,"Знаєш, що моя дорогенька?","Do you know what, my dear?",affection,happiness,mild
+00:16:17.427982,00:16:19.427982,Моя відповідь Леся Нікітюк.,My answer is Lesia Nikitiuk.,certainty,neutral,neutral
+00:16:22.427982,00:16:25.427982,"Хто я така, щоб не прийняти відповідь?",Who am I to not accept the answer?,humility,neutral,mild
+00:16:27.427982,00:16:29.427982,Леся Іванівна Нікітюк.,Lesya Ivanivna Nikityuk.,neutrality,neutral,neutral
+00:16:29.427982,00:16:31.427982,Аж це міцька. Увага на екран.,"Wow, that's powerful. Attention to the screen.",admiration,surprise,mild
+00:16:34.427982,00:16:43.427982,"Просто зібралася людина, якої перед цим просто вкрали відповідь.","Just a person gathered, whose answer was simply stolen before that.",resentment,anger,moderate
+00:16:43.427982,00:16:45.427982,Нагло вкрали.,Blatantly stolen.,indignation,anger,moderate
+00:16:45.427982,00:16:49.427982,Першими у другому раунді грають зірки гумору.,The stars of humor play first in the second round.,anticipation,happiness,mild
+00:16:49.427982,00:16:53.427982,"Лесик, дякую. Скоро до вас повернусь, а може і ні.","Lesyk, thank you. I will return to you soon, or maybe not.",uncertainty,sadness,mild
+00:16:53.427982,00:16:55.427982,"Настя, я йду з тобою.","Nastya, I'm going with you.",support,happiness,mild
+00:16:55.427982,00:16:57.427982,"Відомий українець, але хто?","A famous Ukrainian, but who?",curiosity,surprise,mild
+00:16:57.427982,00:17:02.427982,Я продовжую другий раунд і починаю грати з тобою.,I continue the second round and start playing with you.,engagement,happiness,mild
+00:17:02.427982,00:17:05.427982,"Олександра, і повторюю запитання.","Oleksandra, and I repeat the question.",patience,neutral,neutral
+00:17:05.427982,00:17:09.427982,Ми опитали 100 людей і поставили їм наступне запитання.,We surveyed 100 people and asked them the following question.,curiosity,neutral,neutral
+00:17:09.427982,00:17:16.427982,"Якби ви могли обирати собі сусіда, будь-якого відомого українця, хто б це міг бути?","If you could choose a neighbor for yourself, any famous Ukrainian, who could it be?",curiosity,neutral,mild
+00:17:16.427982,00:17:18.427982,Олександра?,Oleksandra?,prompting,neutral,neutral
+00:17:18.427982,00:17:20.427982,Артем Пивоваров.,Artem Pivovarov.,assertion,neutral,neutral
+00:17:20.427982,00:17:27.427982,"Це тако зранку встаєш, а там вже ранди-ранди-ранде-ву.","It's like you wake up in the morning, and there's already randy-randy-rande-vu.",bewilderment,surprise,mild
+00:17:27.427982,00:17:29.427982,Я приймаю відповідь Артем Пивоваров.,I accept the answer Artem Pivovarov.,acceptance,neutral,neutral
+00:17:29.427982,00:17:31.427982,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:17:33.427982,00:17:36.427982,"Цей звук означає, що відповідь правильна.",This sound means the answer is correct.,satisfaction,happiness,mild
+00:17:36.427982,00:17:40.427982,І вона приносить 7 балів.,And it brings 7 points.,satisfaction,happiness,mild
+00:17:40.427982,00:17:43.427982,7 людей хотіли б собі в сусіди Артема Пивоварова.,7 people would like Artem Pivovarov as their neighbor.,interest,neutral,neutral
+00:17:43.427982,00:17:49.427982,"Далі Іван, Івасико, Івась, Івсент.","Next Ivan, Ivasyko, Ivas, Ivsent.",anticipation,neutral,neutral
+00:17:49.427982,00:17:54.427982,"Скажіть, будь ласка, як думаєте, як відповідали люди, коли ми поставили їм запитання,","Tell me, please, what do you think, how did people respond when we asked them the question,",curiosity,neutral,mild
+00:17:54.427982,00:18:01.427982,"якби ви обирали собі сусіда, кого б з відомих українців ви б хотіли бачити біля себе?","If you could choose a neighbor for yourself, which famous Ukrainian would you like to see next to you?",curiosity,neutral,mild
+00:18:01.427982,00:18:03.427982,"Притула, притула.","Prytula, Prytula.",neutrality,neutral,neutral
+00:18:03.427982,00:18:05.427982,"Ну, притула, так притула. Увага на екран.","Well, Prytula, so Prytula. Attention to the screen.",expectation,neutral,neutral
+00:18:08.427982,00:18:11.427982,Продовжую гру з командою зірків гумору.,I continue the game with the team of humor stars.,enthusiasm,happiness,mild
+00:18:11.427982,00:18:13.427982,"Юрій Цкач, дайте відповідь на запитання.","Yuriy Tkach, please answer the question.",expectation,neutral,neutral
+00:18:13.427982,00:18:17.427982,"Якби ви обирали собі сусіда, хто б з відомих українців, хто міг би бути?","If you could choose a neighbor for yourself, which famous Ukrainian could it be?",curiosity,neutral,mild
+00:18:17.427982,00:18:20.427982,"Лесенка, Лесенка Китючка, що ж ти так давиш на мене?","Lesenka, Lesenka Kityuchka, why are you pressing on me so much?",oppression,sadness,moderate
+00:18:20.427982,00:18:23.427982,"У мене або Буданов, або Залужний.",I have either Budanov or Zaluzhny.,indecision,neutral,mild
+00:18:23.427982,00:18:27.427982,"А якщо Буданов твій сусід, ти все одно про це не будеш знати.","And if Budanov is your neighbor, you still won't know about it.",suspicion,fear,mild
+00:18:27.427982,00:18:29.427982,Тоді давайте з Залужним.,Then let's go with Zaluzhny.,acceptance,neutral,neutral
+00:18:30.427982,00:18:32.427982,"Я приймаю цю відповідь, увага на екран.","I accept this answer, attention to the screen.",acceptance,neutral,neutral
+00:18:32.427982,00:18:35.427982,"Я нічого не приймаю, окрім відповідей.",I accept nothing except answers.,determination,neutral,neutral
+00:18:35.427982,00:18:37.427982,"І ця відповідь є, Валерій Залужний.","And this answer is, Valerii Zaluzhnyi.",certainty,neutral,neutral
+00:18:37.427982,00:18:39.427982,П'ятеро людей хотіли б собі такого сусіда.,Five people would like to have such a neighbor for themselves.,approval,happiness,mild
+00:18:39.427982,00:18:41.427982,Шестеро. Я.,Six. Me.,isolation,sadness,mild
+00:18:41.427982,00:18:46.427982,"Настя, кого хочуть собі люди з відомих українців?","Nastya, whom do people want for themselves from famous Ukrainians?",curiosity,neutral,neutral
+00:18:46.855986,00:18:49.855986,"Тіна Кароль. Ну, може бути така відповідь?","Tina Karol. Well, could that be an answer?",uncertainty,neutral,mild
+00:18:49.855986,00:18:50.855986,"Може бути, звичайно.","Maybe, of course.",uncertainty,neutral,mild
+00:18:50.855986,00:18:51.855986,Тому моя відповідь – Тіна Кароль.,"Therefore, my answer is Tina Karol.",certainty,neutral,neutral
+00:18:51.855986,00:18:52.855986,Звичайно.,Of course.,agreement,neutral,neutral
+00:18:52.855986,00:18:53.855986,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:18:53.855986,00:18:54.855986,О-о-о!,Oh-oh-oh!,astonishment,surprise,moderate
+00:18:54.855986,00:18:55.855986,"Все, що нормально.",Everything is fine.,contentment,happiness,mild
+00:18:55.855986,00:18:56.855986,"Ще один, ще один.","One more, one more.",eagerness,happiness,moderate
+00:18:56.855986,00:18:58.855986,"Не підведіть, Ріні, не підведіть, будь ласка.","Don't let me down, Rini, don't let me down, please.",pleading,fear,moderate
+00:18:58.855986,00:18:59.855986,Але твоя сусідка…,But your neighbor…,curiosity,neutral,mild
+00:18:59.855986,00:19:01.855986,"Тіна Кароль. Ну, куди?","Tina Karol. Well, where to?",confusion,surprise,mild
+00:19:01.855986,00:19:03.855986,Трішечки не вгадала з сусідкою.,I didn't quite guess right with the neighbor.,regret,sadness,mild
+00:19:03.855986,00:19:04.855986,Розумієш?,Do you understand?,curiosity,neutral,mild
+00:19:04.855986,00:19:09.855986,"І тепер, якщо буде ще одна допущена вашою командою помилка, я просто розвернусь і піду.","And now, if your team makes one more mistake, I will just turn around and leave.",threat,anger,moderate
+00:19:09.855986,00:19:13.855986,"Я готова ризикувати. Ви готові, щоб я знову зробила другу?",I am ready to take a risk. Are you ready for me to do the second one again?,determination,happiness,moderate
+00:19:13.855986,00:19:14.855986,Давай.,Let's do it.,readiness,neutral,mild
+00:19:14.855986,00:19:23.855986,"Після запитання, якби ви могли обирати собі сусідів, будь-якого відомого українця чи українку, хто б це міг бути?","After the question, if you could choose your neighbors, any famous Ukrainian man or woman, who could it be?",curiosity,neutral,mild
+00:19:25.855986,00:19:27.855986,Хто тримає цей район?,Who controls this area?,curiosity,neutral,neutral
+00:19:27.855986,00:19:28.855986,Пес Патрон.,Dog Patron.,neutrality,neutral,neutral
+00:19:28.855986,00:19:29.855986,Пес Патрон.,Dog Patron.,neutrality,neutral,neutral
+00:19:29.855986,00:19:30.855986,Пес Патрон.,Dog Patron.,neutrality,neutral,neutral
+00:19:30.855986,00:19:31.855986,Пес Патрон.,Dog Patron.,neutrality,neutral,neutral
+00:19:31.855986,00:19:32.855986,Я приймаю цю відповідь.,I accept this answer.,acceptance,neutral,neutral
+00:19:32.855986,00:19:33.855986,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:19:33.855986,00:19:34.855986,Кретінка.,Idiot (female).,contempt,disgust,moderate
+00:19:34.855986,00:19:35.855986,"Так, хорошо.","Okay, good.",acceptance,neutral,neutral
+00:19:36.855986,00:19:42.855986,"Я сказала Пес Патрон, я питала, хто тримає цей район? Буданов! Буданов!","I said Dog Patron, I asked, who controls this district? Budanov! Budanov!",pride,happiness,moderate
+00:19:44.855986,00:19:45.855986,Вийду від вас.,I will leave you.,resignation,sadness,moderate
+00:19:45.855986,00:19:49.855986,Ми страшно раді бачити вашу походку до нас сюди.,We are terribly glad to see your walk towards us here.,delight,happiness,intense
+00:19:49.855986,00:19:51.855986,Ті бідні стараються.,Those poor ones are trying.,compassion,sadness,mild
+00:19:51.855986,00:19:52.855986,А ми виграємо.,And we will win.,confidence,happiness,moderate
+00:19:52.855986,00:19:57.855986,"Заробляють бали, а ви просто на ізі забираєте всі ті бали собі в бан.","They earn points, and you just easily take all those points for yourself in the bank.",resentment,anger,moderate
+00:19:57.855986,00:19:59.855986,У нас було дуже багато варіантів.,We had a lot of options.,reflection,neutral,neutral
+00:19:59.855986,00:20:05.855986,"Ми думали, що або Кухарчук, але хто хоче жити в Житомирі?","We thought maybe Kukharchuk, but who wants to live in Zhytomyr?",dismissiveness,disgust,mild
+00:20:06.855986,00:20:09.855986,"Або Кухарчук, або Надя Дорофєєва.",Either Kukharchuk or Nadya Dorofeeva.,indecision,neutral,neutral
+00:20:09.855986,00:20:12.855986,А Надя Дорофєєва – це ваші особисті фантазії?,And Nadya Dorofeeva – is that your personal fantasy?,curiosity,neutral,mild
+00:20:12.855986,00:20:14.855986,"Ні, в мене є фантазії.","No, I have fantasies.",imagination,neutral,mild
+00:20:14.855986,00:20:15.855986,Мені дуже приємно.,I am very pleased.,pleasure,happiness,moderate
+00:20:15.855986,00:20:16.855986,Давайте так.,Let's do it this way.,suggestion,neutral,neutral
+00:20:16.855986,00:20:18.855986,Це що я роблю? Треба ж навпаки.,What am I doing? It should be the other way around.,confusion,surprise,moderate
+00:20:20.855986,00:20:21.855986,Порадували.,They made me happy.,gratitude,happiness,mild
+00:20:21.855986,00:20:26.855986,"Якби ви могли вибирати собі сусідом будь-якого відомого українця чи українку, ви б обрали?","If you could choose any famous Ukrainian man or woman as your neighbor, would you choose?",curiosity,neutral,mild
+00:20:26.855986,00:20:28.855986,Надію Дорофєєву.,Nadiya Dorofeeva.,neutrality,neutral,neutral
+00:20:28.855986,00:20:30.855986,Надію Дорофєєву.,Nadiya Dorofeeva.,neutrality,neutral,neutral
+00:20:30.855986,00:20:31.855986,До-до.,Do-do.,neutrality,neutral,neutral
+00:20:31.855986,00:20:32.855986,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:20:32.855986,00:20:33.855986,Давай!,Let's go!,encouragement,happiness,moderate
+00:20:36.855986,00:20:42.855986,"Я вже не чую на праве луко добре, що я можу розмовляти і сказати вам, що в цьому раунді перемагає команда «Зірок Інтернету».","I can no longer hear in my right ear, but it's good that I can talk and tell you that in this round the 'Internet Stars' team wins.",resignation,sadness,mild
+00:20:43.855986,00:20:45.855986,Я все зрозуміла.,I understood everything.,comprehension,neutral,neutral
+00:20:45.855986,00:20:49.855986,"Подивимося, які ще два варіанти у нас залишились невідкритими.",Let's see which two options we still have left unopened.,curiosity,surprise,mild
+00:20:49.855986,00:20:50.855986,Варіант №7.,Option No. 7.,neutrality,neutral,neutral
+00:20:51.855986,00:20:52.855986,"А, Буданов.","Ah, Budanov.",recognition,neutral,neutral
+00:20:55.855986,00:20:56.855986,Саша.,Sasha.,neutrality,neutral,neutral
+00:20:56.855986,00:20:57.855986,Степан.,Stepan.,neutrality,neutral,neutral
+00:20:57.855986,00:20:58.855986,І №4.,And No. 4.,neutrality,neutral,neutral
+00:20:58.855986,00:20:59.855986,Ткач.,Weaver.,neutrality,neutral,neutral
+00:20:59.855986,00:21:00.855986,Абрусік.,Abrusik.,neutrality,neutral,neutral
+00:21:00.855986,00:21:01.855986,Як так?,How so?,confusion,surprise,mild
+00:21:01.855986,00:21:02.855986,А як так?,But how so?,confusion,surprise,mild
+00:21:02.855986,00:21:03.855986,А знаєте чому?,Do you know why?,curiosity,neutral,mild
+00:21:03.855986,00:21:04.855986,А знаєте чому?,And do you know why?,curiosity,neutral,mild
+00:21:04.855986,00:21:10.855986,Тому що як так кожного вечора своїй сусідці чи сусідові брав би гітару і...,"Because if so, every evening I would take a guitar to my neighbor, whether she or he, and...",contemplation,neutral,mild
+00:21:10.855986,00:21:13.855986,Уночі.,At night.,calm,neutral,neutral
+00:21:13.855986,00:21:18.855986,І я тобі так просто під гітару заспіваю всі свої дні.,And I will simply sing to you all my days to the guitar.,tenderness,happiness,mild
+00:21:18.855986,00:21:20.855986,"А я думав, що як так робив опитування, ти понів?","And I thought that when I did the survey like that, you got it?",confusion,surprise,mild
+00:21:21.855986,00:21:22.855986,Але круто.,But cool.,admiration,happiness,mild
+00:21:22.855986,00:21:24.855986,"Дякую, раунд зіграно.","Thank you, the round is played.",satisfaction,happiness,mild
+00:21:24.855986,00:21:28.855986,За рахунком 145-0 на користь команди «Зірок інтернет».,With a score of 145-0 in favor of the 'Internet Stars' team.,astonishment,surprise,intense
+00:21:28.855986,00:21:29.855986,"Незнайомі, які шанси.","Strangers, what are the chances.",uncertainty,fear,mild
+00:21:39.855986,00:21:41.855986,Третій раунд шоу «Є питання?»,The third round of the show 'Any Questions?',anticipation,neutral,neutral
+00:21:41.855986,00:21:46.855986,І я запрошую до себе поближче Олександру Машляцину і Кенді Суперстар.,And I invite Oleksandra Mashlyatsyna and Kendi Superstar to come closer to me.,invitation,neutral,neutral
+00:21:47.855986,00:21:48.855986,"Да, Кенді!","Yes, Kendi!",affirmation,happiness,mild
+00:21:49.855986,00:21:50.855986,"О, ти!","Oh, you!",affection,happiness,mild
+00:21:53.855986,00:21:55.855986,"Кенді, а як вам ті імена роздають?","Kendi, and how do they give you those names?",curiosity,neutral,mild
+00:21:55.855986,00:22:02.855986,"От приходить Свєта, Валя і Катерина, сідають за такий великий стіл,","Then Sveta, Valya, and Kateryna come in, they sit down at such a big table,",expectation,neutral,mild
+00:22:02.855986,00:22:07.855986,"і якийсь дядько каже, так, ти будеш парезорт,","and some man says, yes, you will be a paresort,",confusion,surprise,mild
+00:22:07.855986,00:22:11.855986,"ти будеш аква-блум, а ти будеш Кенді Суперстар.","You will be Aqua-Bloom, and you will be Candy Superstar.",playfulness,happiness,mild
+00:22:11.855986,00:22:12.855986,"Ні, ти повиляєшся.","No, you are lying.",accusation,anger,moderate
+00:22:12.855986,00:22:13.855986,Чи як це відбувається?,Or how does it happen?,curiosity,neutral,mild
+00:22:13.855986,00:22:17.855986,В цій рожевій голові постійно народжуються геніальні ідеї.,"In this pink head, brilliant ideas are constantly being born.",pride,happiness,mild
+00:22:17.855986,00:22:20.855986,Кенді Суперстар – це геніальна ідея.,Candy Superstar is a brilliant idea.,admiration,happiness,moderate
+00:22:20.855986,00:22:23.855986,За що дякували наші воїни?,What were our warriors thankful for?,curiosity,neutral,neutral
+00:22:23.855986,00:22:29.855986,"Два автомобіля, дрони, старлінки, тонни гуманітарної допомоги, засобів гігієни.","Two cars, drones, Starlinks, tons of humanitarian aid, hygiene products.",generosity,happiness,mild
+00:22:29.855986,00:22:32.855986,"За це, власне, і маю такі невеличкі приємні подяки.","For this, in fact, I have such small pleasant thanks.",gratitude,happiness,mild
+00:22:32.855986,00:22:34.855986,"Молодець, Кенді Суперстар, ти молодець.","Well done, Kandy Superstar, well done.",praise,happiness,moderate
+00:22:34.855986,00:22:36.855986,"Дякую, дуже приємно.","Thank you, it's very pleasant.",gratitude,happiness,mild
+00:22:37.855986,00:22:44.855986,"Олександра, Сашенька, Сашулічка, моє таке зузя.","Oleksandra, Sashenka, Sashulichka, my little darling.",affection,happiness,mild
+00:22:44.855986,00:22:46.855986,Разом з дівчатами триорізні.,"Together with the girls, we are different.",camaraderie,happiness,mild
+00:22:46.855986,00:22:51.855986,"Ви багато працюєте, багато збираєте допомоги, постійно виставляєте збори.","You work a lot, collect a lot of aid, constantly organize fundraisers.",admiration,happiness,mild
+00:22:51.855986,00:22:52.855986,Як ви фільтруєте збори?,How do you filter meetings?,curiosity,neutral,neutral
+00:22:52.855986,00:22:56.855986,Я не встигаю брати запити від якихось дуже незнайомих людей.,I don't have time to take requests from some very unfamiliar people.,overwhelm,sadness,moderate
+00:22:56.855986,00:23:05.855986,"Тому що просто є коло людей, яким ти довіряєш, у котрих воює брат, кум, чоловік, наречений.","Because there is simply a circle of people you trust, whose brother, godfather, husband, or fiancé is fighting.",solidarity,neutral,mild
+00:23:05.855986,00:23:10.855986,І тому ти цим людям апріорі довіряєш і просто ці збори намагаєшся підтримувати.,And so you trust these people a priori and just try to support these gatherings.,trust,happiness,mild
+00:23:10.855986,00:23:11.855986,Дякую тобі.,Thank you.,gratitude,happiness,mild
+00:23:11.855986,00:23:13.855986,Це заслуговує оплески.,This deserves applause.,admiration,happiness,mild
+00:23:14.855986,00:23:16.855986,"Отже, у нас є п'ять найпопулярніших відповідей.","So, we have the five most popular answers.",anticipation,neutral,neutral
+00:23:16.855986,00:23:20.855986,Ми опитали сто людей і поставили їм наступне запитання.,We surveyed one hundred people and asked them the following question.,anticipation,neutral,neutral
+00:23:20.855986,00:23:22.855986,В яких піснях згадуються напої?,In which songs are drinks mentioned?,curiosity,neutral,neutral
+00:23:22.855986,00:23:24.855986,Напої?,Drinks?,curiosity,neutral,neutral
+00:23:24.855986,00:23:36.855986,"Несе Галя воду, корови слугнеться, а за нею кухарчук, як барвина криється.","Galya carries water, the cows bow down, and behind her the cook's assistant hides like a periwinkle.",tenderness,happiness,mild
+00:23:36.855986,00:23:38.855986,"Я гаймаю, це відповідь, увага на екран.","I think this is the answer, attention to the screen.",expectation,neutral,mild
+00:23:38.855986,00:23:42.855986,"Несе Галя воду, найпопулярніший відповідь.","Galya carries water, the most popular answer.",curiosity,neutral,neutral
+00:23:42.855986,00:23:44.855986,Молодець.,Well done.,approval,happiness,mild
+00:23:44.855986,00:23:48.855986,"Кендзі, Андрій, найду до вас, бо ви починаєте грати першими.","Kenji, Andriy, I'll come to you because you are starting to play first.",readiness,neutral,neutral
+00:23:48.855986,00:23:50.855986,Наступний раунд.,Next round.,anticipation,neutral,mild
+00:23:50.855986,00:23:55.855986,"По нашій стратегії ми мали програти, але раз ми вже виграли, у нас є версія.","According to our strategy, we were supposed to lose, but since we have already won, we have a version.",bewilderment,surprise,moderate
+00:23:55.855986,00:23:57.855986,Я починаю з Василя Харізми.,I am starting with Vasyl Kharizma.,anticipation,happiness,mild
+00:23:57.855986,00:24:01.855986,В яких піснях є згадка про напій?,In which songs is there a mention of a drink?,curiosity,neutral,neutral
+00:24:01.855986,00:24:05.855986,"Вакарчука, океанельзе, я налею собі вина.","Vakarchuk, Okeanelze, I will pour myself some wine.",nostalgia,sadness,mild
+00:24:05.855986,00:24:09.855986,Ти взяла моє життя і не віддала.,You took my life and did not give it back.,resentment,anger,intense
+00:24:09.855986,00:24:15.855986,"Хто ти є, ти випила мою кров, від п'яною впала.","Who are you, you drank my blood, you fell from being drunk.",betrayal,anger,moderate
+00:24:15.855986,00:24:19.855986,"Твої очі кличуть, хочуть мене.","Your eyes are calling, they want me.",desire,happiness,moderate
+00:24:19.855986,00:24:21.855986,Ведуть вже поза собою.,They are already being led away.,resignation,sadness,moderate
+00:24:21.855986,00:24:23.855986,"Давайте подивимось на екран, а я доспіваю.","Let's look at the screen, and I'll finish singing.",cooperation,neutral,neutral
+00:24:23.855986,00:24:29.855986,"Хто ти є і ким би не була ти, я не здався без твоїх.","Who you are and whoever you may be, I did not give up without yours.",longing,sadness,moderate
+00:24:29.855986,00:24:31.855986,20 балів Вася Харізма приносить своїй команді.,Vasya Kharizma brings 20 points to his team.,pride,happiness,mild
+00:24:31.855986,00:24:35.855986,"Ще є багато пісень, в яких є згадка про напій.",There are still many songs that mention a drink.,reflection,neutral,neutral
+00:24:35.855986,00:24:39.855986,"Скажіть мені, будь ласка, в якій пісні ще є згадка про напій?","Tell me, please, in which song is there also a mention of a drink?",curiosity,neutral,mild
+00:24:39.855986,00:24:43.855986,Це може бути пісня моєї колишньої дружини.,This could be my ex-wife's song.,nostalgia,sadness,mild
+00:24:43.855986,00:24:45.855986,Так. А який звати?,So. And what is the name?,curiosity,neutral,mild
+00:24:45.855986,00:24:47.855986,Анна Леонідівна Трінчер.,Anna Leonidivna Trincher.,neutrality,neutral,neutral
+00:24:47.855986,00:24:49.855986,Яка називається «Ти робив мені каву».,Which is called 'You made me coffee.',nostalgia,happiness,mild
+00:24:49.855986,00:24:51.855986,Про напої.,About drinks.,neutrality,neutral,neutral
+00:24:51.855986,00:24:53.855986,Ти робив мені каву і приносив у ліжко.,You made me coffee and brought it to bed.,nostalgia,happiness,mild
+00:24:53.855986,00:24:55.855986,Я тебе цілувала.,I kissed you.,affection,happiness,mild
+00:24:55.855986,00:24:57.855986,Ти обіймала мене ніжно.,You hugged me gently.,tenderness,happiness,mild
+00:24:57.855986,00:24:59.855986,"Так, всього ця пісня.","Yes, that's the whole song.",acceptance,neutral,neutral
+00:24:59.855986,00:25:01.855986,Дивимось на цей екран.,We are looking at this screen.,focus,neutral,neutral
+00:25:05.855986,00:25:09.855986,"А не красиво, що ви не поставили мою куму в цей телевізор, будь ласка.","It's not nice that you didn't put my godmother on this TV, please.",resentment,anger,mild
+00:25:09.855986,00:25:13.855986,"Олесик, не знаю, чи ти ще пам'ятаєш такого кума, як Волошин.","Olesyk, I don't know if you still remember a godfather like Voloshyn.",uncertainty,neutral,mild
+00:25:13.855986,00:25:15.855986,Але він щойно жорстко підставив вашу команду.,But he just seriously set up your team.,betrayal,anger,moderate
+00:25:15.855986,00:25:17.855986,"Вже є одна помилка, зараз ще є одна помилка.","There is already one mistake, now there is another mistake.",frustration,anger,moderate
+00:25:17.855986,00:25:19.855986,І я іду до ваших конкурентів.,And I am going to your competitors.,defiance,anger,moderate
+00:25:19.855986,00:25:23.855986,"Назви мені пісню, в якій є згадка про напої.",Name me a song that mentions drinks.,curiosity,neutral,mild
+00:25:23.855986,00:25:27.855986,"Я думаю, що це «А моя мила любить пиво».",I think it's 'And my darling loves beer.',contemplation,neutral,mild
+00:25:27.855986,00:25:29.855986,«Моя мила любить пиво».,My darling loves beer.,fondness,happiness,mild
+00:25:29.855986,00:25:31.855986,"Нарешті збулась мрія, дяді Жори.","Finally, Uncle Zhora's dream came true.",fulfillment,happiness,moderate
+00:25:31.855986,00:25:33.855986,На новому.,On the new one.,anticipation,happiness,mild
+00:25:33.855986,00:25:35.855986,Пісня.,Song.,neutrality,neutral,neutral
+00:25:35.855986,00:25:37.855986,На шоу є питання.,There is a question on the show.,curiosity,neutral,neutral
+00:25:37.855986,00:25:39.855986,«Моя мила любить пиво».,My darling loves beer.,affection,happiness,mild
+00:25:39.855986,00:25:41.855986,"Зараз подивимось, чи вона є ось там.",Now let's see if she is over there.,curiosity,surprise,mild
+00:25:41.855986,00:25:43.855986,Немає.,There is none.,emptiness,sadness,mild
+00:25:43.855986,00:25:45.855986,Не пробився дядя Жора на новий канал.,Uncle Zhora didn't make it onto the new channel.,disappointment,sadness,mild
+00:25:45.855986,00:25:47.855986,Я пішла.,I left.,resignation,sadness,mild
+00:25:47.855986,00:25:49.855986,"Шановна команда гумористів, ви вже порадились.","Dear team of comedians, have you already discussed it?",sarcasm,disgust,mild
+00:25:49.855986,00:25:51.855986,"І зараз на три, два, один.","And now on three, two, one.",anticipation,surprise,mild
+00:25:51.855986,00:25:55.855986,"Назвіть мені пісню, в якій є присутній напій.",Name me a song that features a drink.,curiosity,neutral,neutral
+00:25:55.855986,00:25:57.855986,Ми її заспіваємо.,We will sing it.,anticipation,happiness,mild
+00:25:57.855986,00:25:59.855986,"Давайте. Три, чотири.","Let's go. Three, four.",readiness,neutral,neutral
+00:25:59.855986,00:26:05.855986,"Лиш вона, лиш вона, сидітиме сумна.","Only she, only she, will sit sad.",melancholy,sadness,moderate
+00:26:05.855986,00:26:08.855986,"Буде пити, не п'яніти.","He will drink, not get drunk.",confidence,happiness,mild
+00:26:08.855986,00:26:11.855986,Від дешевого вина.,From cheap wine.,disdain,disgust,mild
+00:26:11.855986,00:26:18.855986,"Моя дівчинка печальна, моя доле золота.","My girl is sad, my golden fate.",melancholy,sadness,moderate
+00:26:18.855986,00:26:24.855986,"Я продовжую кричати, ніч безмежна і пуста.","I keep screaming, the night is boundless and empty.",despair,sadness,intense
+00:26:25.855986,00:26:27.855986,Я приймаю цю відповідь. Увага на екран.,I accept this answer. Attention to the screen.,acceptance,neutral,neutral
+00:26:31.855986,00:26:33.855986,"Знаєте, що це означає?",Do you know what this means?,curiosity,neutral,mild
+00:26:33.855986,00:26:38.855986,"Що тепер тіво напрягались, а тіво забрали собі всі бали.","So now those guys worked hard, but those guys took all the points for themselves.",resentment,anger,moderate
+00:26:38.855986,00:26:39.855986,Добрий вечір.,Good evening.,politeness,neutral,neutral
+00:26:39.855986,00:26:42.855986,"Кстаті, подивіться, це моє робоче давлення.","By the way, look, this is my working blood pressure.",sharing,neutral,neutral
+00:26:44.855986,00:26:46.855986,Давайте подивимося відео.,Let's watch a video.,suggestion,neutral,neutral
+00:26:46.855986,00:26:51.855986,"Щоб ви не думали, що я там собі щось попридумувала і вас тут обманюю.",So that you don't think that I made something up and am deceiving you here.,defensiveness,fear,moderate
+00:26:51.855986,00:26:52.855986,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:26:53.855986,00:26:56.855986,"Я налию собі, я налию тобі вина.","I will pour myself, I will pour you some wine.",generosity,happiness,mild
+00:26:56.855986,00:26:57.855986,Наливай.,Pour it.,impatience,anger,mild
+00:26:57.855986,00:26:58.855986,А хочеш з медом?,Do you want it with honey?,curiosity,neutral,mild
+00:26:58.855986,00:27:00.855986,Хочу з медом і з молочком.,I want it with honey and with milk.,desire,happiness,mild
+00:27:00.855986,00:27:02.855986,"Буде пити, не п'яніти.","Will drink, not get drunk.",expectation,neutral,neutral
+00:27:02.855986,00:27:04.855986,Від дешевого вина.,From cheap wine.,disdain,disgust,mild
+00:27:04.855986,00:27:08.855986,"Я танцюю під різки, не під пісні.","I dance to beats, not to songs.",individualism,neutral,neutral
+00:27:08.855986,00:27:09.855986,Несе галя воду.,Galya is carrying water.,calmness,neutral,neutral
+00:27:09.855986,00:27:10.855986,Несе галя воду.,Galya is carrying water.,calmness,neutral,neutral
+00:27:10.855986,00:27:12.855986,"А вода це ж напій, правда?","And water is a drink, right?",curiosity,neutral,neutral
+00:27:12.855986,00:27:13.855986,Несе галя воду.,Galya is carrying water.,calmness,neutral,neutral
+00:27:13.855986,00:27:15.855986,Несе галя воду.,Galya is carrying water.,neutrality,neutral,neutral
+00:27:15.855986,00:27:18.855986,"Добрий ранок, Україно.","Good morning, Ukraine.",greeting,neutral,neutral
+00:27:19.855986,00:27:21.855986,"Підайся вже, мала.","Give up already, girl.",impatience,anger,moderate
+00:27:21.855986,00:27:24.855986,Я несу тобі єдина.,"I bring to you, my only one.",devotion,happiness,mild
+00:27:24.855986,00:27:27.855986,Чашку кави і молока.,A cup of coffee and milk.,desire,neutral,neutral
+00:27:27.855986,00:27:30.855986,Чашку кави і молока.,A cup of coffee and milk.,desire,neutral,neutral
+00:27:30.855986,00:27:32.855986,Все з тобою добре було.,Everything was fine with you.,nostalgia,sadness,mild
+00:27:32.855986,00:27:34.855986,"Бухло, бухло, бухло.","Booze, booze, booze.",craving,happiness,moderate
+00:27:38.855986,00:27:39.855986,Давайте ж відкриємо.,Let's open it then.,readiness,neutral,mild
+00:27:39.855986,00:27:42.855986,Ще дві відповіді у нас залишились невідкритими.,We still have two answers left unopened.,expectation,neutral,mild
+00:27:42.855986,00:27:43.855986,Номер п'ять.,Number five.,neutrality,neutral,neutral
+00:27:44.855986,00:27:45.855986,Буревіємо.,We are storming.,turmoil,anger,moderate
+00:27:45.855986,00:27:46.855986,Я танцюю під різки.,I am dancing to the sticks.,playfulness,happiness,mild
+00:27:46.855986,00:27:47.855986,Не під пісні.,Not to songs.,disappointment,sadness,mild
+00:27:47.855986,00:27:48.855986,І номер три.,And number three.,anticipation,neutral,neutral
+00:27:49.855986,00:27:50.855986,"Добрий ранок, Україно.","Good morning, Ukraine.",greeting,neutral,neutral
+00:27:50.855986,00:27:55.855986,Загальний рахунок гри 145-52 на користь команди Зірок Інтернету.,The overall score of the game is 145-52 in favor of the Internet Stars team.,triumph,happiness,moderate
+00:27:55.855986,00:27:57.855986,Шоу «Є питання» продовжується.,The show 'There is a question' continues.,continuation,neutral,neutral
+00:27:58.855986,00:27:59.855986,Четвертий раунд.,Fourth round.,anticipation,neutral,neutral
+00:28:10.283991,00:28:19.023991,На черзі четвертий раунд. Я хочу бачити біля себе поближче наступних учасників. Це Іван Кухарчук і Василь Харизма.,The fourth round is up next. I want to see the following participants closer to me. They are Ivan Kukharchuk and Vasyl Kharizma.,anticipation,neutral,neutral
+00:28:19.023991,00:28:21.023991,"Харизма, Харизма, Харизма!","Charisma, Charisma, Charisma!",admiration,happiness,intense
+00:28:27.023991,00:28:34.023991,"Я була фанатом вашої команди «Влізі сміху» і наразі хочеться мені запитати, де ви виступаєте? Може, я таку прийшла?","I was a fan of your team 'Vlizі smikhu' and now I want to ask, where are you performing? Maybe I came to such a show?",curiosity,neutral,mild
+00:28:34.763991,00:28:47.763991,"30+, зараз в даний момент ми робимо знову благодійні концерти по Україні. Збираємо, допомагаємо, дзвонять, робимо. Нема за що, десь передалжуємо, беремо, допомагаємо.","30+, right now we are again organizing charity concerts across Ukraine. We collect, we help, people call, we act. We have nothing, sometimes we borrow, we take, we help.",dedication,neutral,moderate
+00:28:47.763991,00:28:54.763991,"Коли ви приходите на концерти 30+, пам'ятайте, що ви допомагаєте Україні. Дякую, дякую, Іване.","When you come to 30+ concerts, remember that you are helping Ukraine. Thank you, thank you, Ivan.",gratitude,happiness,moderate
+00:28:55.503991,00:29:07.503991,"Василь, ти той самий чоловік, який пише в дюрест відомим людям, повідомлення голосові, аудіо.","Vasyl, you are the same man who writes in direct messages to famous people, voice messages, audio.",curiosity,neutral,mild
+00:29:07.503991,00:29:15.503991,"Хто не знає, саундтрек до програми «Є питання», там звучить голос Василя Харизми. Включіть, будь ласка, ще раз нагадаю вам.","For those who don't know, the soundtrack to the program 'There Are Questions' features the voice of Vasyl Kharizma. Please play it again, I'll remind you.",reminder,neutral,neutral
+00:29:25.503991,00:29:38.503991,"Танки гризить Барбарес, а прем'єр Джонсонюк Борес. Танки гризить Барбарес, а прем'єр Джонсонюк Борес.","Barbares gnaws tanks, and Prime Minister Johnsonyuk is sad. Barbares gnaws tanks, and Prime Minister Johnsonyuk is sad.",mockery,happiness,moderate
+00:29:38.503991,00:29:40.503991,"Доброго дня, усім!","Good day, everyone!",greeting,happiness,mild
+00:29:40.503991,00:29:42.503991,Це тектоніка на TikTok.,This is tectonics on TikTok.,curiosity,neutral,neutral
+00:29:47.503991,00:29:49.503991,Розкажи про історію цього хіта.,Tell me about the history of this hit.,curiosity,neutral,mild
+00:29:50.242991,00:30:01.242991,"Записував голосове Боресу Джонсону легендарному. І в понеділок написали Muesli UA, що роблять пісню з голосового.","I recorded a voice message for the legendary Boris Johnson. And on Monday, Muesli UA wrote that they are making a song from the voice message.",excitement,happiness,moderate
+00:30:01.242991,00:30:05.242991,Можна до них звернутись? Куда? Туда? У яку камеру?,Can I approach them? Where? There? Which cell?,confusion,surprise,moderate
+00:30:05.242991,00:30:15.242991,"Хлопчики, пісня набрала 10 мільйонів в Ютубі. На цих музичних платформах, там взагалі цифри космічні.","Guys, the song got 10 million on YouTube. On these music platforms, the numbers are just astronomical.",pride,happiness,intense
+00:30:15.242991,00:30:17.242991,Де мої гроші?,Where is my money?,suspicion,anger,moderate
+00:30:17.982991,00:30:21.982991,Переходимо до розіграшу ходу.,We move on to the drawing of the move.,anticipation,surprise,mild
+00:30:21.982991,00:30:27.982991,"Ви ж про усіх сказали, що допомагають, а я один і глох. Ми теж допомагаємо.","You said that everyone helps, but I was alone and left out. We help too.",resentment,sadness,moderate
+00:30:27.982991,00:30:38.982991,"Маємо Ютуб канал, називається Патрон Бандери. І завдяки підписникам каналу Патрон Бандери зібрали для наших захисників 5 мільйонів гривень.","We have a YouTube channel called Patron Bandery. And thanks to the subscribers of the Patron Bandery channel, we collected 5 million hryvnias for our defenders.",pride,happiness,moderate
+00:30:39.723991,00:30:40.723991,Молодець.,Well done.,appreciation,happiness,mild
+00:30:40.723991,00:30:46.723991,"Чого ж, друзі, ми продовжуємо. І на черзі розіграш ходу. Будь ласка, поставте свої руки на кнопки.","Well, friends, we continue. And now it's time for the move draw. Please put your hands on the buttons.",anticipation,surprise,mild
+00:30:46.723991,00:30:51.723991,У нас є 8 найпопулярніших відповідей. Ми опитали 100 людей і поставили їм наступне запитання.,We have 8 most popular answers. We surveyed 100 people and asked them the following question.,anticipation,neutral,mild
+00:30:51.723991,00:30:55.723991,"Увага! Що, на вашу думку, зміцнює шлюб?","Attention! What, in your opinion, strengthens a marriage?",curiosity,neutral,neutral
+00:30:56.723991,00:30:58.723991,Іван? Діти.,Ivan? Children.,curiosity,neutral,neutral
+00:30:59.723991,00:31:03.723991,Діти. Зміцнюють шлюб. Зміцнюють шлюб діти.,Children. Strengthen the marriage. Children strengthen the marriage.,conviction,neutral,neutral
+00:31:04.462991,00:31:14.462991,"Є 9 балів, але є більш популярніші відповіді. Тому, Василь, у тебе є шанс зараз здобути право грати в цей раунд зі своєю командою першими.","There are 9 points, but there are more popular answers. So, Vasyl, you have a chance now to win the right for your team to play this round first.",encouragement,happiness,mild
+00:31:15.462991,00:31:18.462991,"Що, на вашу думку, зміцнює шлюб?","What, in your opinion, strengthens a marriage?",curiosity,neutral,neutral
+00:31:18.462991,00:31:23.462991,"Я не одружений, але маю дівчину Вероніченко. Вітання тобі.","I am not married, but I have a girlfriend Veronichenko. Greetings to you.",contentment,happiness,mild
+00:31:23.462991,00:31:25.462991,Не моє рожне.,Not my problem.,indifference,neutral,neutral
+00:31:25.462991,00:31:29.462991,"У нас шлюбу нема, але наші стосунки зміцнює секс.","We are not married, but our relationship is strengthened by sex.",contentment,happiness,mild
+00:31:29.462991,00:31:33.462991,Почекай. Секс до шлюбу?,Wait. Sex before marriage?,curiosity,surprise,mild
+00:31:34.202991,00:31:37.202991,"Вася, ти так ніколи грошей не побачиш.","Vasya, you will never see any money this way.",hopelessness,sadness,moderate
+00:31:37.202991,00:31:39.202991,А в Тернополі не можна так?,"And in Ternopil, is it not allowed like that?",curiosity,neutral,mild
+00:31:39.202991,00:31:41.202991,Я приймаю цю відповідь. Секс.,I accept this answer. Sex.,acceptance,neutral,neutral
+00:31:41.202991,00:31:43.202991,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:31:43.202991,00:31:46.202991,Є. Більш популярніший відповідь. 12 балів.,E. A more popular answer. 12 points.,preference,neutral,neutral
+00:31:46.202991,00:31:50.202991,У четвертому раунду першими грає команда зірки інтернету.,"In the fourth round, the team of internet stars plays first.",anticipation,neutral,mild
+00:31:50.202991,00:31:53.202991,Вася вже відпрацював. Ми починаємо з капітана.,Vasya has already finished his work. We are starting with the captain.,transition,neutral,neutral
+00:31:53.202991,00:31:57.202991,"Назвіть, будь ласка, що, на вашу думку, зміцнює шлюб?","Please tell me, in your opinion, what strengthens a marriage?",curiosity,neutral,mild
+00:31:57.202991,00:31:59.202991,"Ну, вже не ваш.","Well, not yours anymore.",resignation,sadness,mild
+00:31:59.943991,00:32:01.943991,"Ух, як то.","Oh, how it is.",bewilderment,surprise,mild
+00:32:01.943991,00:32:03.943991,Вибачаюсь.,I'm sorry.,remorse,sadness,mild
+00:32:03.943991,00:32:05.943991,Зміцнює шлюб подорожі?,Do travels strengthen a marriage?,curiosity,neutral,neutral
+00:32:05.943991,00:32:09.943991,"Подорожі. Так, дуже класно. Я от сама багато подорожувала.","Traveling. Yes, very cool. I myself have traveled a lot.",nostalgia,happiness,mild
+00:32:09.943991,00:32:11.943991,І до сих пір не заміжня.,And still not married.,resignation,sadness,mild
+00:32:11.943991,00:32:15.943991,Давайте подивимось на екран. Подорожі.,Let's look at the screen. Travels.,curiosity,neutral,mild
+00:32:15.943991,00:32:17.943991,5 балів. Дякую.,5 points. Thank you.,gratitude,happiness,mild
+00:32:17.943991,00:32:21.943991,"Лесик, що, на думку опитаних нами людей, зміцнює шлюб?","Lesyk, what, in the opinion of the people we interviewed, strengthens a marriage?",curiosity,neutral,neutral
+00:32:21.943991,00:32:24.943991,Це зовсім друге. На думку опитаних людей.,This is completely different. In the opinion of the respondents.,detachment,neutral,neutral
+00:32:25.682991,00:32:29.682991,"Я думаю, що це, може, попугаї домашні.",I think that maybe these are pet parrots.,curiosity,neutral,mild
+00:32:29.682991,00:32:33.682991,"Увага на екран. Попугаї, так вважає Леся.","Attention to the screen. Parrots, that's what Lesya thinks.",curiosity,neutral,mild
+00:32:33.682991,00:32:37.682991,"Попугаї. Немає, звичайно. Немає людей попугаїв.","Parrots. There aren't any, of course. There are no people-parrots.",resignation,sadness,mild
+00:32:37.682991,00:32:41.682991,"Кенді Андріївна. Ой, ви мені так сподобались сьогодні. Кенді Андріївна.","Kendi Andriivna. Oh, I liked you so much today. Kendi Andriivna.",admiration,happiness,moderate
+00:32:41.682991,00:32:43.682991,"Ой, ну все, давайте дружити.","Oh, that's it, let's be friends.",openness,happiness,mild
+00:32:43.682991,00:32:49.682991,"Давайте. От як думаєте, на думку опитаних нами людей, що зміцнює шлюб?","Let's. So, what do you think, according to the people we interviewed, strengthens a marriage?",curiosity,neutral,mild
+00:32:50.423991,00:32:54.423991,"Ну, звісно ж, кохання. Люди добрі.","Well, of course, love. Good people.",affection,happiness,mild
+00:32:54.423991,00:32:59.423991,"Це найперше, що треба було сказати. Кохання, а не секс.","This is the very first thing that should have been said. Love, not sex.",priority,neutral,neutral
+00:32:59.423991,00:33:01.423991,Ти пішла не по плану.,You went off plan.,disappointment,sadness,mild
+00:33:01.423991,00:33:03.423991,Увага на екран. Кохання.,Attention to the screen. Love.,affection,happiness,mild
+00:33:03.423991,00:33:05.423991,А по плану. Все по плану.,According to the plan. Everything is according to the plan.,resignation,neutral,neutral
+00:33:05.423991,00:33:09.423991,"Що зміцнює шлюб, на думку опитаних нами людей?","What strengthens marriage, according to the people we surveyed?",curiosity,neutral,neutral
+00:33:09.423991,00:33:11.423991,Давайте вірність. Вірність.,Let's have loyalty. Loyalty.,devotion,neutral,neutral
+00:33:11.423991,00:33:13.423991,Вірність. Вірність.,Loyalty. Loyalty.,devotion,neutral,neutral
+00:33:13.423991,00:33:15.423991,Приймаю цю відповідь. Увага на екран.,I accept this answer. Attention to the screen.,acceptance,neutral,neutral
+00:33:16.163991,00:33:18.163991,"Та йо, пересиде. Ну, що ж таке.","Come on, sit down. Well, what is this.",impatience,anger,mild
+00:33:18.163991,00:33:23.163991,"Що ж, не зміцнює шлюб вірність. Я пішла.","Well, fidelity does not strengthen a marriage. I left.",resignation,sadness,moderate
+00:33:23.163991,00:33:28.163991,"Значить, дивіться. Вже всі помилки зроблені до вас.","So, look. All the mistakes have already been made before you.",resignation,sadness,mild
+00:33:28.163991,00:33:30.163991,Вам залишається просто дати мені правильну відповідь.,You just have to give me the correct answer.,expectation,neutral,mild
+00:33:30.163991,00:33:35.163991,"Що, на думку наших людей, яких ми опитали, зміцнює шлюб?","What, in the opinion of our people whom we interviewed, strengthens marriage?",curiosity,neutral,mild
+00:33:35.163991,00:33:37.163991,"Нам здається, що спілкування.",It seems to us that communication.,contemplation,neutral,neutral
+00:33:37.163991,00:33:39.163991,Спілкування зміцнює шлюб.,Communication strengthens marriage.,appreciation,happiness,mild
+00:33:39.902991,00:33:41.902991,"Будь ласка, 21 бакс.","Please, 21 bucks.",request,neutral,neutral
+00:33:41.902991,00:33:43.902991,"Шість, двадцять.","Six, twenty.",neutrality,neutral,neutral
+00:33:43.902991,00:33:45.902991,"Команда, біля якої я стою.",The team I am standing by.,affiliation,neutral,neutral
+00:33:45.902991,00:33:47.902991,"Якщо ви залишаєтесь, то це я вам нагадаю.","If you stay, then I will remind you of this.",warning,anger,mild
+00:33:47.902991,00:33:49.902991,Це зірки гумору. В них нема шансів.,These are stars of humor. They have no chance.,dismissal,disgust,moderate
+00:33:49.902991,00:33:53.902991,"Давайте ж подивимося, що там ще залишилось у нас невідкритим.",Let's see what else we still have left unopened.,curiosity,surprise,mild
+00:33:53.902991,00:33:55.902991,"Відкрийте нам, будь ласка, номер вісім.",Please open number eight for us.,request,neutral,neutral
+00:33:55.902991,00:33:59.902991,"Гроші, на думку опитаних людей, зміцнює шлюб.","Money, according to the people surveyed, strengthens marriage.",confidence,neutral,neutral
+00:33:59.902991,00:34:01.902991,Номер п'ять.,Number five.,neutrality,neutral,neutral
+00:34:01.902991,00:34:03.902991,Спільні інтереси.,Common interests.,curiosity,neutral,neutral
+00:34:03.902991,00:34:05.902991,Спільні інтереси.,Common interests.,connection,happiness,mild
+00:34:05.902991,00:34:08.902991,"Бо коли люди займаються чимось спільним,","Because when people do something together,",connection,happiness,mild
+00:34:09.142991,00:34:11.142991,вони бачать один шлях на двох.,they see one path for the two of them.,unity,happiness,mild
+00:34:11.142991,00:34:13.142991,І по ньому йдуть. Це дуже важливо.,And they follow it. This is very important.,importance,neutral,moderate
+00:34:13.142991,00:34:15.142991,Олександр Волошин.,Oleksandr Voloshyn.,neutrality,neutral,neutral
+00:34:15.142991,00:34:17.142991,Що ж є сьогодні?,What is there today?,curiosity,neutral,neutral
+00:34:17.142991,00:34:19.142991,Номер раз.,Number one.,neutrality,neutral,neutral
+00:34:19.142991,00:34:21.142991,Вона не мене відпустить сьогодні.,She won't let me go today.,resignation,sadness,mild
+00:34:21.142991,00:34:23.142991,Це Хмельницького.,This is Khmelnytskoho.,neutrality,neutral,neutral
+00:34:25.142991,00:34:27.142991,"Відкрите нам, будь ласка, номер два.","Open number two for us, please.",politeness,neutral,neutral
+00:34:27.142991,00:34:29.142991,Довіра і чесність.,Trust and honesty.,trust,neutral,neutral
+00:34:29.142991,00:34:31.142991,А ти що взяв?,And what did you take?,curiosity,neutral,mild
+00:34:31.142991,00:34:33.142991,"Довірність, майже.","Trust, almost.",uncertainty,neutral,mild
+00:34:33.142991,00:34:35.142991,Я хотів правильно відповісти.,I wanted to answer correctly.,regret,sadness,mild
+00:34:35.142991,00:34:37.142991,"Дивиться на мене, як бомж на печу.",Looks at me like a homeless person at an oven.,resentment,disgust,moderate
+00:34:37.383991,00:34:39.383991,Розтягнувся.,Stretched out.,relief,happiness,mild
+00:34:39.383991,00:34:41.383991,Ви розробили харізму.,You have developed charisma.,admiration,happiness,mild
+00:34:41.383991,00:34:43.383991,"А ти такий сладенький, Васька, харізма.","And you are so sweet, Vaska, charisma.",affection,happiness,mild
+00:34:45.383991,00:34:47.383991,"Але мені не цікаві ті чоловіки, які",But I am not interested in those men who,disinterest,disgust,mild
+00:34:47.383991,00:34:49.383991,"займаються сексом до шлюбу, розумієш?","They have sex before marriage, you understand?",curiosity,neutral,mild
+00:34:51.383991,00:34:53.383991,Тому в цьому раунді перемагає,"Therefore, in this round, wins",anticipation,neutral,neutral
+00:34:53.383991,00:34:55.383991,команда Зірки Гумору.,team Stars of Humor.,neutrality,neutral,neutral
+00:34:55.383991,00:34:57.383991,А загальний рахунок 145-105,And the overall score is 145-105,report,neutral,neutral
+00:34:57.383991,00:34:59.383991,на користь команди,for the benefit of the team,support,happiness,mild
+00:34:59.383991,00:35:01.383991,Зірки Інтернету.,Internet stars.,curiosity,neutral,neutral
+00:35:07.142991,00:35:09.142991,"П'ятий раунд, у чому є питання.","Fifth round, what is the question.",curiosity,surprise,mild
+00:35:09.142991,00:35:11.142991,І в цьому раунді для розіграшу ходу,And in this round for the draw of the move,anticipation,neutral,neutral
+00:35:11.142991,00:35:13.142991,учасників вибираю особисто я.,I choose the participants personally.,control,neutral,neutral
+00:35:13.142991,00:35:15.142991,Леся Іванівна Нікітюк.,Lesya Ivanivna Nikityuk.,neutrality,neutral,neutral
+00:35:15.142991,00:35:17.142991,"Якщо хтось не знає, дивіться.","If someone doesn't know, watch.",instruction,neutral,neutral
+00:35:17.142991,00:35:19.142991,Тут написано.,It is written here.,certainty,neutral,neutral
+00:35:19.142991,00:35:21.142991,"Або в шапці профілю, дивіться.","Or in the profile header, look.",instruction,neutral,neutral
+00:35:21.142991,00:35:23.142991,"Отже, я хочу бачити біля себе","So, I want to see next to me",desire,happiness,mild
+00:35:23.142991,00:35:25.142991,"тут, у п'ятому раунді","here, in the fifth round",announcement,neutral,neutral
+00:35:25.142991,00:35:27.142991,Анастасію Руджеву і Лесика.,Anastasiia Rudzheva and Lesyk.,naming,neutral,neutral
+00:35:27.142991,00:35:29.142991,"Давай, брат.","Come on, brother.",encouragement,happiness,mild
+00:35:29.142991,00:35:31.142991,Взяла.,Got it.,confirmation,neutral,neutral
+00:35:31.142991,00:35:33.142991,На мене взяли?,Did they pick me?,curiosity,surprise,mild
+00:35:33.142991,00:35:35.142991,Настя.,Nastya.,calling,neutral,neutral
+00:35:35.142991,00:35:37.142991,Стояла нормально.,Stood normally.,reassurance,neutral,neutral
+00:35:37.142991,00:35:39.142991,Якось чіпала там.,Somehow touched there.,uncertainty,neutral,mild
+00:35:39.142991,00:35:41.142991,"Добре було, скажи.","It was good, say it.",seeking-approval,happiness,mild
+00:35:41.142991,00:35:43.142991,Так.,Yes.,agreement,neutral,neutral
+00:35:53.142991,00:35:55.142991,"Друзі, поїхали?","Friends, shall we go?",readiness,happiness,mild
+00:35:55.142991,00:35:57.142991,У нас є вісім найпопулярніших,We have eight most popular,announcement,neutral,neutral
+00:35:57.142991,00:35:59.142991,"відповідей, але це","answers, but this",contrast,neutral,neutral
+00:35:59.142991,00:36:01.142991,"не такий раунд, як",is not a round like,comparison,neutral,neutral
+00:36:01.142991,00:36:03.142991,були попередні. Цей раунд,the previous ones. This round,explanation,neutral,neutral
+00:36:03.142991,00:36:05.142991,"називається дитячий раунд, тому що","is called the children's round, because",explanation,neutral,neutral
+00:36:05.142991,00:36:07.142991,ми опитали дітей.,we surveyed children.,information,neutral,neutral
+00:36:07.142991,00:36:09.142991,І тим маленьким,And those little ones,tenderness,happiness,mild
+00:36:09.142991,00:36:11.142991,діткам українським розумашечкам,to the clever Ukrainian children,affection,happiness,mild
+00:36:11.142991,00:36:13.142991,ми ставили таке запитання.,we asked such a question.,curiosity,neutral,neutral
+00:36:13.142991,00:36:15.142991,Що найчастіше крадуть на весіллі?,What is most often stolen at a wedding?,curiosity,neutral,neutral
+00:36:15.142991,00:36:17.142991,Анастасія?,Anastasia?,curiosity,neutral,neutral
+00:36:17.142991,00:36:19.142991,Я вам так скажу.,I'll tell you this.,assertiveness,neutral,neutral
+00:36:19.142991,00:36:21.142991,"Діти, вони які?","Children, what are they like?",curiosity,neutral,neutral
+00:36:21.142991,00:36:23.142991,Вони малі?,Are they small?,curiosity,neutral,mild
+00:36:23.142991,00:36:25.142991,Це наша дівчинка.,This is our girl.,pride,happiness,mild
+00:36:25.142991,00:36:27.142991,Що вони бачать,What do they see,curiosity,neutral,mild
+00:36:27.142991,00:36:29.142991,перед собою?,in front of yourself?,curiosity,neutral,neutral
+00:36:29.142991,00:36:31.142991,"Стіл, от так.","Table, like this.",indifference,neutral,neutral
+00:36:31.142991,00:36:33.142991,Що ви бачите перед собою?,What do you see in front of you?,curiosity,neutral,neutral
+00:36:33.142991,00:36:35.142991,Це? Скарб.,This? Treasure.,curiosity,surprise,mild
+00:36:35.142991,00:36:37.142991,А скарб на весіллі,And a treasure at the wedding,curiosity,surprise,mild
+00:36:37.142991,00:36:39.142991,це що? Це торт.,What is this? This is a cake.,curiosity,surprise,mild
+00:36:39.142991,00:36:41.142991,Тому хай буде торт.,So let there be cake.,acceptance,neutral,neutral
+00:36:41.142991,00:36:43.142991,"Увага на екран, я приймаю цю відповідь.","Attention to the screen, I accept this answer.",acceptance,neutral,neutral
+00:36:43.142991,00:36:45.142991,Торт. 15 балів.,Cake. 15 points.,appreciation,happiness,mild
+00:36:45.142991,00:36:47.142991,Але це лише,But this is only,anticipation,neutral,mild
+00:36:47.142991,00:36:49.142991,друга сходинка. Є найбільш популярніша,second step. It is the most popular,preference,neutral,neutral
+00:36:49.142991,00:36:51.142991,відповідь. Якщо ви її назвете,answer. If you name it,curiosity,neutral,mild
+00:36:51.142991,00:36:53.142991,"Лесик, то ваша команда здобуде право","Lesik, then your team will earn the right",anticipation,happiness,mild
+00:36:53.142991,00:36:55.142991,першими грати в п'ятому раунді.,to play first in the fifth round.,anticipation,neutral,neutral
+00:36:55.142991,00:36:57.142991,"Лесик, скажи, будь ласка,","Lesik, please tell me,",request,neutral,mild
+00:36:57.142991,00:36:59.142991,"сонечко моє, як думаєш?","my sunshine, what do you think?",affection,happiness,mild
+00:36:59.142991,00:37:01.142991,Що найчастіше,What most often,curiosity,neutral,neutral
+00:37:01.142991,00:37:03.142991,крадуть на весіллі?,Do they steal at weddings?,suspicion,surprise,mild
+00:37:03.142991,00:37:05.142991,Крадуть молодого.,They are stealing the groom.,alarm,fear,moderate
+00:37:05.142991,00:37:07.142991,"Боже, який гарний хлопчик.","God, what a beautiful boy.",admiration,happiness,mild
+00:37:07.142991,00:37:09.142991,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:37:09.142991,00:37:11.142991,Вони спеціально,They did it on purpose,suspicion,anger,mild
+00:37:11.142991,00:37:13.142991,це зробили.,It was done.,resignation,neutral,neutral
+00:37:13.142991,00:37:15.142991,Вони спеціально це зробили.,They did it on purpose.,suspicion,anger,moderate
+00:37:17.142991,00:37:19.142991,Ми продовжуємо,We continue,determination,neutral,neutral
+00:37:19.142991,00:37:21.142991,"грати вже з тобою, Олександра.","to play with you already, Oleksandra.",eagerness,happiness,mild
+00:37:21.142991,00:37:23.142991,"Що, на думку дітей, найчастіше крадуть на весіллі?","What, in the opinion of children, is most often stolen at a wedding?",curiosity,neutral,mild
+00:37:23.142991,00:37:25.142991,"Крім пса патрона, будь ласка.","Except for the dog Patron, please.",preference,neutral,neutral
+00:37:25.142991,00:37:27.142991,"Я думаю, просто гроші.","I think, just money.",indifference,neutral,neutral
+00:37:27.142991,00:37:29.142991,Гроші. Деніжку.,Money. Some money.,desire,neutral,neutral
+00:37:29.142991,00:37:31.142991,Давайте подивимося. Бабки.,Let's see. Money.,curiosity,neutral,neutral
+00:37:33.711995,00:37:36.711995,"Це найпопулярніша відповідь. Зразу. Іван, ви ведете весілля?","This is the most popular answer. Right away. Ivan, do you host weddings?",curiosity,neutral,mild
+00:37:36.711995,00:37:42.711995,Так. Не треба було мене заректи. В першу часті Термінатор оцінив з ног до голови.,"Yes. You shouldn't have jinxed me. In the first part, the Terminator sized me up from head to toe.",resentment,anger,mild
+00:37:42.711995,00:37:50.711995,"Я вважаю, що діти ще могли відповісти, як, наприклад, взуття. Взуття нареченої. Тобто туфлю.","I think that the children could have also answered, for example, shoes. The bride's shoes. That is, a shoe.",reflection,neutral,neutral
+00:37:50.711995,00:37:51.711995,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:37:53.711995,00:37:54.711995,Опа. 10 балів.,Oops. 10 points.,satisfaction,happiness,mild
+00:37:54.711995,00:37:55.711995,Дякую.,Thank you.,gratitude,happiness,mild
+00:37:55.711995,00:37:56.711995,Умничка.,Clever girl.,appreciation,happiness,mild
+00:37:56.711995,00:37:57.711995,Юрій.,Yuriy.,neutrality,neutral,neutral
+00:37:57.711995,00:37:58.711995,Що?,What?,confusion,surprise,mild
+00:37:58.711995,00:37:59.711995,Ви ведете весілля?,Do you host weddings?,curiosity,neutral,neutral
+00:37:59.711995,00:38:04.711995,Так. З радістю. А вам що то треба?,Yes. With pleasure. And why do you need it?,curiosity,neutral,mild
+00:38:04.711995,00:38:07.711995,"Прикиньте, до сих пор ні.","Imagine, still no.",resignation,sadness,mild
+00:38:07.711995,00:38:16.711995,"А відповідає Юрій Костянтинович Ткач. На думку дітей, що найчастіше крадуть на весілля?","And Yuriy Kostiantynovych Tkach answers. In the opinion of children, what is most often stolen at weddings?",curiosity,surprise,mild
+00:38:16.711995,00:38:25.711995,"Я б крав їжу. Але мені здається, що класичне, стандартне, що крадуть нареченок.","I would steal food. But it seems to me that the classic, standard thing is that they steal brides.",mischief,neutral,mild
+00:38:25.711995,00:38:26.711995,Нареченок.,Fiancé.,anticipation,happiness,mild
+00:38:26.711995,00:38:27.711995,Нареченок.,Fiancé.,anticipation,happiness,mild
+00:38:27.711995,00:38:28.711995,Увага на екран.,Attention to the screen.,focus,neutral,neutral
+00:38:28.711995,00:38:30.711995,Нареченок. 12 балів.,Groom. 12 points.,evaluation,neutral,neutral
+00:38:30.711995,00:38:36.711995,"Анастасія. Я знов прийшла до вас тим самим за питанням, що на думку дітей найчастіше крадуть на весілля?",Anastasia. I have come to you again with the same question: what do children think is most often stolen at weddings?,curiosity,neutral,mild
+00:38:36.711995,00:38:37.711995,Букет. Квіти.,Bouquet. Flowers.,serenity,happiness,mild
+00:38:37.711995,00:38:43.711995,Квіти. Крадуть найчастіше на весілля. Дякую. Анастасія. Увага на екран.,Flowers. They are most often stolen for weddings. Thank you. Anastasia. Attention to the screen.,curiosity,neutral,neutral
+00:38:44.711995,00:38:49.711995,Перша помилка є. Що на думку дітей найчастіше крадуть на весілля? Олександра.,There is the first mistake. What do children think is most often stolen at weddings? Oleksandra.,disappointment,sadness,mild
+00:38:49.711995,00:38:50.711995,Подарунки.,Gifts.,anticipation,happiness,mild
+00:38:50.711995,00:38:53.711995,Подарунки. Звичайно. Подарунки. Увага на екран.,Gifts. Of course. Gifts. Attention to the screen.,anticipation,happiness,mild
+00:38:55.711995,00:38:56.711995,Дякую.,Thank you.,gratitude,happiness,mild
+00:38:57.711995,00:38:58.711995,Вибач.,Sorry.,remorse,sadness,mild
+00:38:58.711995,00:39:00.711995,А ви сьогодні будете без подарунка.,And today you will be without a gift.,disappointment,sadness,mild
+00:39:02.711995,00:39:03.711995,А що вони сказали?,And what did they say?,curiosity,neutral,mild
+00:39:03.711995,00:39:04.711995,Стой. Каблучка.,Stop. The ring.,alarm,fear,mild
+00:39:04.711995,00:39:05.711995,Каблучка.,Ring.,neutrality,neutral,neutral
+00:39:05.711995,00:39:06.711995,Каблучка.,Ring.,neutrality,neutral,neutral
+00:39:06.711995,00:39:07.711995,Каблучка.,Ring.,neutrality,neutral,neutral
+00:39:07.711995,00:39:08.711995,Каблучка.,Ring.,neutrality,neutral,neutral
+00:39:08.711995,00:39:09.711995,"Ти, капітан, ти вирішуєш.","You, captain, you decide.",deference,neutral,neutral
+00:39:09.711995,00:39:10.711995,Наша відповідь – каблучка.,Our answer is a ring.,certainty,neutral,neutral
+00:39:10.711995,00:39:12.711995,Я приймаю відповідь каблучку. Увага на екран.,I accept the answer 'ring'. Attention to the screen.,focus,neutral,neutral
+00:39:12.711995,00:39:13.711995,Блін. Блін.,Damn. Damn.,frustration,anger,mild
+00:39:16.711995,00:39:18.711995,Постійно закладає мені право вийти.,He constantly denies me the right to leave.,frustration,anger,moderate
+00:39:18.711995,00:39:22.711995,"А це означає, що знову перемагають у цьому раунду дзірки інтернету.","And this means that once again, the internet stars win this round.",satisfaction,happiness,mild
+00:39:22.711995,00:39:25.711995,Ви можете подивитися на них. Ось вони. Ось вони кричать.,You can look at them. Here they are. Here they are shouting.,alarm,fear,moderate
+00:39:25.711995,00:39:28.711995,Зробіть телевізор тихіше. Поки виграють дзірки інтернету.,"Turn down the TV. For now, the internet stars are winning.",annoyance,anger,mild
+00:39:29.711995,00:39:33.711995,"А це, до речі, мій тиск, коли мені вже швидково викликають. Ось.","And this, by the way, is my blood pressure when they are already calling an ambulance for me. Here.",anxiety,fear,moderate
+00:39:33.711995,00:39:35.711995,Давайте подивимося це відео. Воно моє улюблене.,Let's watch this video. It's my favorite.,fondness,happiness,mild
+00:39:35.711995,00:39:37.711995,Узнаюти дату весілля зазвичай дуже важко.,Finding out the wedding date is usually very difficult.,frustration,sadness,moderate
+00:39:37.711995,00:39:41.711995,"Тому що жінка хоче влітку, а чоловік хоче трішки пожити для себе.","Because the woman wants something in the summer, and the man wants to live a little for himself.",desire,neutral,mild
+00:39:41.711995,00:39:43.711995,"Діти, є питання.","Children, there is a question.",curiosity,neutral,neutral
+00:39:43.711995,00:39:44.711995,На весілля?,To the wedding?,curiosity,surprise,mild
+00:39:46.711995,00:39:47.711995,Гаманці.,Wallets.,neutrality,neutral,neutral
+00:39:47.711995,00:39:48.711995,Гроші.,Money.,neutrality,neutral,neutral
+00:39:48.711995,00:39:49.711995,Гроші.,Money.,neutrality,neutral,neutral
+00:39:50.711995,00:39:51.711995,Гроші.,Money.,neutrality,neutral,neutral
+00:39:51.711995,00:39:52.711995,Гроші.,Money.,neutrality,neutral,neutral
+00:39:52.711995,00:39:53.711995,Наречений.,Groom.,anticipation,happiness,mild
+00:39:53.711995,00:39:54.711995,Наречений.,Groom.,anticipation,happiness,mild
+00:39:54.711995,00:39:55.711995,Може якісь торти.,Maybe some cakes.,suggestion,neutral,neutral
+00:39:55.711995,00:39:56.711995,Торт.,Cake.,desire,neutral,neutral
+00:39:56.711995,00:39:57.711995,Торт.,Cake.,desire,neutral,neutral
+00:39:57.711995,00:39:59.711995,Туфелька наречений.,The bride's shoe.,anticipation,happiness,mild
+00:39:59.711995,00:40:00.711995,Зуця.,Zutsya.,neutrality,neutral,neutral
+00:40:00.711995,00:40:01.711995,Обручки.,Wedding rings.,anticipation,happiness,mild
+00:40:01.711995,00:40:02.711995,Платьця.,Dresses.,neutrality,neutral,neutral
+00:40:02.711995,00:40:03.711995,Жінки.,Women.,neutrality,neutral,neutral
+00:40:03.711995,00:40:04.711995,Платья.,Dresses.,neutrality,neutral,neutral
+00:40:04.711995,00:40:05.711995,Платья нареченої?,The bride's dresses?,curiosity,neutral,mild
+00:40:05.711995,00:40:06.711995,Так.,So.,neutrality,neutral,neutral
+00:40:06.711995,00:40:08.711995,Маму нареченої можуть вкрасти.,The bride's mother could be kidnapped.,apprehension,fear,moderate
+00:40:08.711995,00:40:10.711995,Маму нареченої.,The bride's mother.,neutrality,neutral,neutral
+00:40:10.711995,00:40:11.711995,Закуски.,Snacks.,neutrality,neutral,neutral
+00:40:11.711995,00:40:12.711995,Їзли.,They left.,resignation,sadness,mild
+00:40:12.711995,00:40:15.711995,"Бо вони їх їдять, значить, крадуть.","Because they eat them, it means they steal.",suspicion,disgust,moderate
+00:40:15.711995,00:40:16.711995,"Значить, крадуть.","So, they are stealing.",accusation,anger,moderate
+00:40:16.711995,00:40:17.711995,Логічно.,Logical.,acceptance,neutral,neutral
+00:40:17.711995,00:40:18.711995,"Вони їх їдять, значить, крадуть.","They eat them, which means they steal.",accusation,anger,moderate
+00:40:18.711995,00:40:19.711995,Логічно.,Logically.,acceptance,neutral,neutral
+00:40:19.711995,00:40:20.711995,Тут ти поспориш.,Here you will argue.,challenge,anger,mild
+00:40:20.711995,00:40:22.711995,Але саме чітко це платья нареченої.,"But most clearly, this is the bride's dress.",recognition,neutral,neutral
+00:40:22.711995,00:40:25.711995,Маму нареченої тебе не здивувало.,The bride's mother did not surprise you.,indifference,neutral,neutral
+00:40:25.711995,00:40:26.711995,Може тещу вкрасти.,You could steal the mother-in-law.,mischief,surprise,mild
+00:40:26.711995,00:40:28.711995,Давайте відкриємо ще невідкриті відповіді.,Let's open the still unopened answers.,curiosity,surprise,mild
+00:40:28.711995,00:40:29.711995,Номер 8.,Number 8.,neutrality,neutral,neutral
+00:40:30.711995,00:40:31.711995,Маму нареченої.,The bride's mother.,neutrality,neutral,neutral
+00:40:31.711995,00:40:32.711995,Номер 7.,Number 7.,neutrality,neutral,neutral
+00:40:32.711995,00:40:33.711995,Їжу.,I am eating.,contentment,happiness,mild
+00:40:34.711995,00:40:35.711995,І номер 6.,And number 6.,neutrality,neutral,neutral
+00:40:36.711995,00:40:37.711995,Сукню.,Dress.,neutrality,neutral,neutral
+00:40:37.711995,00:40:38.711995,Дякую.,Thank you.,gratitude,happiness,mild
+00:40:38.711995,00:40:39.711995,Раунд зіграно.,The round is played.,completion,neutral,neutral
+00:40:39.711995,00:40:40.711995,І рахунок наступний.,And the score is as follows.,report,neutral,neutral
+00:40:40.711995,00:40:44.711995,212-105 на користь команди «Зірки Інтернету».,212-105 in favor of the 'Internet Stars' team.,triumph,happiness,moderate
+00:40:46.711995,00:40:47.711995,Нічого страшного.,Nothing terrible.,reassurance,neutral,mild
+00:40:47.711995,00:40:48.711995,Ми прийдемо на автозверху і виграємо.,We will come to the auto top and win.,confidence,happiness,moderate
+00:40:53.711995,00:40:54.711995,Фінал шоу «Є питання»!,Final of the show 'There Are Questions'!,anticipation,surprise,moderate
+00:40:54.711995,00:40:56.711995,У фіналі грають лише капітани.,Only the captains play in the final.,expectation,neutral,neutral
+00:40:56.711995,00:41:00.711995,На все про все дається 30 секунд і 7 однакових запитань.,You are given 30 seconds for everything and 7 identical questions.,anticipation,neutral,mild
+00:41:00.711995,00:41:04.711995,"Відповідати ви будете по черзі, а виграні вами бали подвоюються.","You will answer in turn, and the points you win will be doubled.",anticipation,happiness,mild
+00:41:04.711995,00:41:08.711995,"Перший відповідатиме той капітан, у команди якого найменша кількість балів.",The first to answer will be the captain whose team has the lowest number of points.,anticipation,neutral,neutral
+00:41:08.711995,00:41:11.711995,А іншого капітана ми візьмемо на руки.,And we will take the other captain in our arms.,tenderness,happiness,mild
+00:41:11.711995,00:41:14.711995,І щоб він опинився в мене в гримерці.,And so that he would end up in my dressing room.,expectation,happiness,mild
+00:41:14.711995,00:41:15.711995,В бердичі.,In Berdychiv.,neutrality,neutral,neutral
+00:41:15.711995,00:41:17.711995,І лише потім його позвемо.,And only then will we call him.,expectation,neutral,neutral
+00:41:17.711995,00:41:19.711995,"Перший капітан, який виходить на цю сцену,","The first captain who comes out onto this stage,",anticipation,neutral,mild
+00:41:19.711995,00:41:23.711995,це капітан команди «Зірки» Юрій Ткач.,"This is the captain of the 'Zirky' team, Yuriy Tkach.",presentation,neutral,neutral
+00:41:23.711995,00:41:24.711995,Юра!,Yura!,calling,neutral,neutral
+00:41:25.711995,00:41:26.711995,Юра!,Yura!,calling,neutral,neutral
+00:41:26.711995,00:41:27.711995,Олександр!,Oleksandr!,calling,neutral,neutral
+00:41:27.711995,00:41:28.711995,На руки хтось буде брати?,Will someone pick me up?,longing,sadness,mild
+00:41:28.711995,00:41:29.711995,Ми на ручки тебе.,We will pick you up (in our arms).,affection,happiness,mild
+00:41:29.711995,00:41:31.711995,А куди ми йдемо?,And where are we going?,curiosity,surprise,mild
+00:41:31.711995,00:41:33.711995,Хай рот оплічає сам.,Let the mouth answer for itself.,defiance,anger,mild
+00:41:33.711995,00:41:34.711995,Юр.,Yur.,neutrality,neutral,neutral
+00:41:34.711995,00:41:35.711995,Да.,Yes.,acceptance,neutral,neutral
+00:41:35.711995,00:41:36.711995,Готовий?,Ready?,anticipation,surprise,mild
+00:41:36.711995,00:41:37.711995,Готовий.,Ready.,readiness,neutral,neutral
+00:41:37.711995,00:41:39.711995,"30 секунд, 7 запитань, час пішов.","30 seconds, 7 questions, time has started.",anticipation,surprise,moderate
+00:41:39.711995,00:41:41.711995,Назвіть область Заходу України.,Name a region of Western Ukraine.,curiosity,neutral,neutral
+00:41:41.711995,00:41:42.711995,Львівська.,Lvivska.,neutrality,neutral,neutral
+00:41:42.711995,00:41:43.711995,Є.,Є.,neutrality,neutral,neutral
+00:41:43.711995,00:41:46.711995,"Крім дня народження, коли ще чоловік повинен дарувати дружині квіти?","Besides her birthday, when else should a husband give his wife flowers?",curiosity,neutral,neutral
+00:41:46.711995,00:41:49.711995,На День коханих.,On Valentine's Day.,anticipation,happiness,mild
+00:41:49.711995,00:41:50.711995,На?,Well?,impatience,anger,mild
+00:41:50.711995,00:41:51.711995,На 14-го.,For the 14th.,anticipation,neutral,neutral
+00:41:51.711995,00:41:53.711995,"Назвіть продукт, який завжди є в холодильнику.",Name a product that is always in the refrigerator.,curiosity,neutral,neutral
+00:41:54.711995,00:41:55.711995,В холодильнику?,In the refrigerator?,confusion,surprise,mild
+00:41:55.711995,00:41:56.711995,Молоко.,Milk.,neutrality,neutral,neutral
+00:41:56.711995,00:41:58.711995,Що зазвичай беруть із собою на пляж?,What do people usually take with them to the beach?,curiosity,neutral,neutral
+00:41:58.711995,00:41:59.711995,На пляж?,To the beach?,curiosity,neutral,mild
+00:41:59.711995,00:42:00.711995,Воду.,Water.,request,neutral,neutral
+00:42:00.711995,00:42:02.711995,На що українці витрачають найбільше грошей?,What do Ukrainians spend the most money on?,curiosity,neutral,neutral
+00:42:02.711995,00:42:04.711995,На комуналку.,For the utilities.,resignation,sadness,mild
+00:42:04.711995,00:42:06.711995,"Назвіть тверину вуха, якої більше, ніж людини.",Name an animal whose ears are bigger than a human's.,curiosity,neutral,neutral
+00:42:06.711995,00:42:07.711995,"Більше, ніж людини?",More than a person?,curiosity,surprise,mild
+00:42:07.711995,00:42:08.711995,Зайчик.,Bunny.,affection,happiness,mild
+00:42:08.711995,00:42:10.711995,"Зайчик, ти не встиг відповісти на свої запитання.","Bunny, you didn't have time to answer your questions.",regret,sadness,mild
+00:42:10.711995,00:42:11.711995,Зайчика защитайте.,Protect the bunny.,concern,fear,moderate
+00:42:11.711995,00:42:12.711995,Зайчика ми защитаємо.,We will protect the bunny.,determination,happiness,moderate
+00:42:12.711995,00:42:13.711995,Такий глаз.,Such an eye.,curiosity,surprise,mild
+00:42:13.711995,00:42:16.711995,"Отже, Юрій Костянтинович, на перше запитання.","So, Yuriy Konstantynovych, to the first question.",anticipation,neutral,neutral
+00:42:16.711995,00:42:18.711995,Назвіть область Заходу України.,Name a region of Western Ukraine.,curiosity,neutral,neutral
+00:42:18.711995,00:42:20.711995,Ти сказав Львівська.,You said Lvivska.,confusion,surprise,mild
+00:42:20.711995,00:42:22.711995,Так думають люди.,That's what people think.,observation,neutral,neutral
+00:42:22.711995,00:42:24.711995,І таких людей 21.,And there are 21 such people.,reporting,neutral,neutral
+00:42:24.711995,00:42:26.711995,"Ага, із 100.","Yeah, out of 100.",acknowledgment,neutral,neutral
+00:42:26.711995,00:42:27.711995,Із 100.,Out of 100.,clarification,neutral,neutral
+00:42:27.711995,00:42:28.711995,На наступне запитання.,To the next question.,transition,neutral,neutral
+00:42:28.711995,00:42:31.711995,"Крім Дня народження, коли ще чоловік повинен дарувати дружині квіти?","Besides her birthday, when else should a husband give his wife flowers?",curiosity,neutral,neutral
+00:42:31.711995,00:42:33.711995,На День закоханих.,On Valentine's Day.,suggestion,neutral,neutral
+00:42:33.711995,00:42:35.711995,"Люди теж так відповіли, напевно.",People probably answered that too.,assumption,neutral,neutral
+00:42:35.711995,00:42:38.711995,І таких людей аж 9 людей.,And there are as many as 9 such people.,noticing,surprise,mild
+00:42:38.711995,00:42:39.711995,На третє запитання.,To the third question.,transition,neutral,neutral
+00:42:39.711995,00:42:41.711995,Назвіть область Заходу України.,Name a region of Western Ukraine.,inquiry,neutral,neutral
+00:42:41.711995,00:42:42.711995,Дев'ять.,Nine.,reporting,neutral,neutral
+00:42:42.711995,00:42:43.711995,На третє запитання.,To the third question.,transition,neutral,neutral
+00:42:43.711995,00:42:45.711995,"Назвіть продукт, який завжди є в холодильнику.",Name a product that is always in the fridge.,inquiry,neutral,neutral
+00:42:45.711995,00:42:47.711995,Ти сказав молоко.,You said milk.,confirmation,neutral,neutral
+00:42:47.711995,00:42:48.711995,Скільки людей так думає?,How many people think so?,curiosity,surprise,mild
+00:42:48.711995,00:42:49.711995,Дев'ять.,Nine.,reporting,neutral,neutral
+00:42:49.711995,00:42:52.711995,Що зазвичай беруть із собою на пляж?,What do people usually take with them to the beach?,inquiry,neutral,neutral
+00:42:52.711995,00:42:53.711995,Ти сказав воду.,You said water.,confirmation,neutral,neutral
+00:42:53.711995,00:42:55.711995,Так думають теж дев'ять людей.,Nine people think so too.,reporting,neutral,neutral
+00:42:55.711995,00:42:57.711995,Дев'ять людей.,Nine people.,neutrality,neutral,neutral
+00:42:57.711995,00:42:59.711995,Число долі твоєї.,The number of your destiny.,mystery,neutral,neutral
+00:42:59.711995,00:43:01.711995,Далі.,Next.,anticipation,neutral,neutral
+00:43:01.711995,00:43:03.711995,На що українці витрачають найбільше грошей?,What do Ukrainians spend the most money on?,curiosity,neutral,mild
+00:43:03.711995,00:43:05.711995,Ти невнятно сказав на комуналку.,You spoke unclearly about the utilities.,annoyance,anger,mild
+00:43:05.711995,00:43:06.711995,Я просто чіхну.,I will just sneeze.,indifference,neutral,neutral
+00:43:06.711995,00:43:08.711995,На комунальні платежі.,For utility payments.,resignation,sadness,mild
+00:43:08.711995,00:43:10.711995,П'ятнадцять людей.,Fifteen people.,neutrality,neutral,neutral
+00:43:10.711995,00:43:11.711995,П'ятнадцять людей.,Fifteen people.,neutrality,neutral,neutral
+00:43:11.711995,00:43:12.711995,І на наступне запитання.,And to the next question.,anticipation,surprise,mild
+00:43:12.711995,00:43:14.711995,"Назвіть тварину вуха, якої більше, ніж в людини.",Name an animal whose ears are bigger than a human's.,curiosity,neutral,neutral
+00:43:14.711995,00:43:16.711995,Ти сказав зайчики.,You said bunnies.,curiosity,neutral,neutral
+00:43:16.711995,00:43:18.711995,І з великими такими учнятками зайчик.,"And with such big pupils, a bunny.",affection,happiness,mild
+00:43:18.711995,00:43:19.711995,Дев'ятнадцять людей.,Nineteen people.,neutrality,neutral,neutral
+00:43:19.711995,00:43:20.711995,Так само сказав.,He said the same thing.,agreement,neutral,neutral
+00:43:20.711995,00:43:21.711995,Вісімдесят два.,Eighty-two.,neutrality,neutral,neutral
+00:43:21.711995,00:43:22.711995,Вісімдесят два бали.,Eighty-two points.,indifference,neutral,neutral
+00:43:22.711995,00:43:24.711995,Ти заробив для своєї команди у фіналі.,You earned for your team in the final.,pride,happiness,mild
+00:43:24.711995,00:43:27.711995,Далі ми зустрічаємо капітана Олександра Волошина.,"Next, we meet Captain Oleksandr Voloshyn.",anticipation,neutral,mild
+00:43:27.711995,00:43:29.711995,"Олександр, не переживай, це не розлучення.","Oleksandr, don't worry, this is not a divorce.",reassurance,happiness,mild
+00:43:29.711995,00:43:30.711995,Олександр.,Oleksandr.,neutrality,neutral,neutral
+00:43:30.711995,00:43:31.711995,"Так, якось.","Yes, somehow.",resignation,sadness,mild
+00:43:31.711995,00:43:34.711995,Зараз у вас буде 30 секунд і 7 запитань.,Now you will have 30 seconds and 7 questions.,anticipation,neutral,mild
+00:43:34.711995,00:43:36.711995,На них попередньо вже відповів ваш колега.,Your colleague has already answered them earlier.,indifference,neutral,neutral
+00:43:36.711995,00:43:39.711995,"І так як він вже відповідав, ваші відповіді можуть повторюватись.","And since he has already answered, your answers may be repeated.",resignation,neutral,neutral
+00:43:39.711995,00:43:44.711995,Тому коли ви будете давати мені відповідь на те чи інше запитання і почуєте ось цей звук.,So when you give me an answer to this or that question and hear this sound.,anticipation,neutral,mild
+00:43:44.711995,00:43:49.711995,"Це означає, що вам найшвидшим чином потрібно дати ще одну відповідь.",This means that you need to give another answer as quickly as possible.,urgency,fear,moderate
+00:43:49.711995,00:43:50.711995,Аби не повторюватись.,So as not to repeat myself.,restraint,neutral,neutral
+00:43:50.711995,00:43:51.711995,"Добре, я готовий.","Okay, I'm ready.",readiness,neutral,neutral
+00:43:51.711995,00:43:52.711995,"Увага, час пішов.","Attention, time has started.",alertness,surprise,moderate
+00:43:52.711995,00:43:54.711995,Назвіть область Заходу України.,Name a region of Western Ukraine.,curiosity,neutral,neutral
+00:43:54.711995,00:43:55.711995,Закарпатська.,Transcarpathian.,neutrality,neutral,neutral
+00:43:55.711995,00:43:59.711995,"Крім дня народження, коли ще чоловік повинен дарувати дружині квіти?","Besides her birthday, when else should a husband give his wife flowers?",curiosity,neutral,neutral
+00:43:59.711995,00:44:00.711995,На 8 березня.,For March 8th.,anticipation,neutral,neutral
+00:44:00.711995,00:44:02.711995,"Назвіть продукт, який завжди є в холодильнику.",Name a product that is always in the refrigerator.,curiosity,neutral,neutral
+00:44:02.711995,00:44:03.711995,Масло.,Butter.,neutrality,neutral,neutral
+00:44:03.711995,00:44:06.711995,Що зазвичай беруть з собою на пляж?,What do people usually take with them to the beach?,curiosity,neutral,neutral
+00:44:06.711995,00:44:07.711995,Покривало.,Blanket.,neutrality,neutral,neutral
+00:44:07.711995,00:44:09.711995,На що українці витрачають найбільше грошей?,What do Ukrainians spend the most money on?,curiosity,neutral,neutral
+00:44:09.711995,00:44:11.711995,На благодійність.,For charity.,generosity,happiness,mild
+00:44:11.711995,00:44:14.711995,"Назвіть тварину, вуха якої більші, ніж в людини.",Name an animal whose ears are bigger than a human's.,curiosity,neutral,neutral
+00:44:14.711995,00:44:17.711995,Кінгуру.,Kangaroo.,neutrality,neutral,neutral
+00:44:17.711995,00:44:21.711995,"Під час душу, яку частину тіла намилюють першою?","During a shower, which part of the body is soaped first?",curiosity,neutral,neutral
+00:44:21.711995,00:44:23.711995,Попуг.,Parrot.,neutrality,neutral,neutral
+00:44:23.711995,00:44:25.711995,В останню секунду.,At the last second.,anticipation,surprise,moderate
+00:44:25.711995,00:44:29.711995,Олександр Волошин дав відповідь на сьоме запитання.,Oleksandr Voloshyn answered the seventh question.,composure,neutral,neutral
+00:44:29.711995,00:44:34.711995,"Ми готові озвучити, яку кількість балів ти заробив для своєї команди у фіналі.",We are ready to announce how many points you earned for your team in the final.,anticipation,surprise,moderate
+00:44:34.711995,00:44:35.711995,На запитання.,To the question.,neutrality,neutral,neutral
+00:44:35.711995,00:44:38.711995,Назвіть область Заходу України.,Name a region of Western Ukraine.,curiosity,neutral,neutral
+00:44:38.711995,00:44:41.711995,"Ти відповів, Закарпатська.","You answered, Zakarpattia.",confusion,neutral,neutral
+00:44:41.711995,00:44:44.711995,І так думає 20 людей.,And 20 people think so.,agreement,neutral,neutral
+00:44:44.711995,00:44:46.711995,"Я думаю, Чернівецька найбільше.",I think Chernivtsi the most.,preference,neutral,neutral
+00:44:46.711995,00:44:47.711995,На наступне запитання.,To the next question.,readiness,neutral,neutral
+00:44:47.711995,00:44:50.711995,"Крім дня народження, коли ще чоловік повинен дарувати дружині квіти?","Besides her birthday, when else should a husband give his wife flowers?",curiosity,neutral,neutral
+00:44:50.711995,00:44:53.711995,Олександр Волошин сказав 8 березня.,Oleksandr Voloshyn said on March 8.,neutrality,neutral,neutral
+00:44:53.711995,00:44:58.711995,"Але давайте ми трошечки переформатуємо, тому що є свято весни.","But let's reformat a little, because there is the holiday of spring.",hopefulness,happiness,mild
+00:44:59.711995,00:45:02.711995,"Назвіть продукт, який завжди є в холодильнику.",Name a product that is always in the refrigerator.,curiosity,neutral,neutral
+00:45:02.711995,00:45:05.711995,Олександр Волошин сказав масло.,Oleksandr Voloshyn said butter.,confusion,surprise,mild
+00:45:05.711995,00:45:07.711995,Так думає 12 людей.,12 people think so.,agreement,neutral,neutral
+00:45:07.711995,00:45:10.711995,Що зазвичай беруть із собою на пляж?,What do people usually take with them to the beach?,curiosity,neutral,neutral
+00:45:10.711995,00:45:17.711995,"Капітан команди Зірки Інтернету сказав підстилку, щоб пісочок не прилипав.",The captain of the Internet Star team told to use a mat so that the sand wouldn't stick.,practicality,neutral,neutral
+00:45:17.711995,00:45:19.711995,Так думає аж 6 людей.,As many as 6 people think so.,curiosity,neutral,neutral
+00:45:19.711995,00:45:20.711995,На наступне запитання.,To the next question.,readiness,neutral,neutral
+00:45:20.711995,00:45:22.711995,На що українці витрачають найбільше коштів?,What do Ukrainians spend the most money on?,curiosity,neutral,neutral
+00:45:22.711995,00:45:24.711995,Олександр сказав на благодійність.,Oleksandr said for charity.,generosity,happiness,mild
+00:45:24.711995,00:45:27.711995,Так думає 20 людей.,20 people think so.,agreement,neutral,neutral
+00:45:27.711995,00:45:30.711995,"Назвіть тварину, вуха якої більшій, ніж в людини.",Name an animal whose ears are bigger than a human's.,curiosity,neutral,neutral
+00:45:30.711995,00:45:35.711995,"Тут він довго думав, але згадав, що в Австралії є кенгуру.","Here he thought for a long time, but remembered that there are kangaroos in Australia.",recollection,neutral,mild
+00:45:36.711995,00:45:38.711995,Люди так не вважають.,People don't think so.,disagreement,neutral,neutral
+00:45:39.711995,00:45:40.711995,І крайне запитання.,And the last question.,finality,neutral,neutral
+00:45:40.711995,00:45:44.711995,Під час душу яку шістину тіла намилюють першою?,"During a shower, which sixth of the body is soaped first?",curiosity,neutral,neutral
+00:45:44.711995,00:45:48.711995,Він в останню секунду сказав попа.,He said 'priest' at the last second.,surprise,surprise,moderate
+00:45:51.711995,00:45:54.711995,Не намилюють люди першу чергу попу.,People don't soap their butt first.,indifference,neutral,neutral
+00:45:54.711995,00:46:00.711995,"Як я і обіцяла на початку фіналу, ці ті бали, які ви заробили, під час нього подвоюються.","As I promised at the beginning of the final, the points you earned during it are doubled.",assurance,happiness,mild
+00:46:00.711995,00:46:03.711995,"Отже, ми подвоїмо бали.","So, we will double the points.",anticipation,happiness,mild
+00:46:03.711995,00:46:07.711995,"Додаємо до тих, що вже у вас є.",We add to those that you already have.,cooperation,neutral,neutral
+00:46:07.711995,00:46:10.711995,І я готова озвучити результат сьогоднішньої гри.,And I am ready to announce the result of today's game.,readiness,neutral,neutral
+00:46:10.711995,00:46:12.711995,Друге почесне місце.,Second honorable place.,pride,happiness,mild
+00:46:12.711995,00:46:17.711995,Сьогодні на шоу є питання з рахунком 269 балів.,Today on the show there is a question worth 269 points.,anticipation,surprise,mild
+00:46:17.711995,00:46:20.711995,Заробляє команда Зірки Гумору.,The Humor Stars team is earning.,pride,happiness,mild
+00:46:20.711995,00:46:22.711995,"Але друге, але нормально.","But the second one, but it's okay.",acceptance,neutral,mild
+00:46:23.711995,00:46:28.711995,Ну а перше місце сьогодні виграє команда Зірки Інтернету.,"Well, and first place today is won by the Internet Stars team.",pride,happiness,moderate
+00:46:28.711995,00:46:30.711995,352 бали.,352 points.,neutrality,neutral,neutral
+00:46:31.711995,00:46:34.711995,"Дякую, що балювали за нас.",Thank you for voting for us.,gratitude,happiness,mild
+00:46:49.711995,00:46:52.711995,"Вірте в себе, вірте в Україну, вірте в ЗСУ.","Believe in yourself, believe in Ukraine, believe in the Armed Forces of Ukraine.",hope,happiness,moderate
+00:46:52.711995,00:46:54.711995,Побачимось наступного разу.,See you next time.,farewell,neutral,neutral
