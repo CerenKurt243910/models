@@ -192,7 +192,7 @@ Per-class precision / recall / F1 and support:
 
 ## 6) Explainability and transparency (XAI)
 
-_To be added after Task 10 is completed._
+(https://github.com/BredaUniversityADSAI/fae2-nlpr-group-group-24/blob/main/Task%2010/Task%2010_XAI.pdf)_
 
 ---
 
