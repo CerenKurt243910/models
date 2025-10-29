@@ -1,4 +1,4 @@
-# Model Card — Emotion Tagger for TV Transcripts
+# Model Card - Emotion Tagger for TV Transcripts
 
 **Client**  
 Content Intelligence Agency. They build tools for media makers to analyse their content. Our job was to deliver the core of a pipeline that takes a video, transcribes it, translates the text to English, and tags one of six core emotions plus neutral per sentence.
