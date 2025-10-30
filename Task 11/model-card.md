@@ -240,7 +240,7 @@ Here we remove tokens starting from the most relevant and track the confidence c
 
 ---
 
-## Sustainability considerations
+## 8) Sustainability considerations
 
 **Training footprint (RTX 5090, 2 iterations)**
 - Pre-train 2:44 min + fine-tune 5:19 min ⇒ 8.05 min per run.  
