@@ -7,6 +7,7 @@ Content Intelligence Agency. They build tools for media makers to analyse their 
 - `transcripts_combined_core.csv` – merged in-domain training data  
 - `goemotions_collapsed_majority.csv` – GoEmotions after collapsing and majority vote  
 - [Error_Analysis.pdf](../Task%209/Error_Analysis.pdf) – detailed error analysis
+- [Task 10_XAI.pdf](https://github.com/BredaUniversityADSAI/fae2-nlpr-group-group-24/blob/main/Task%2010/Task%2010_XAI.pdf)
 
 ---
 
@@ -190,9 +191,33 @@ Per-class precision / recall / F1 and support:
 
 ---
 
-## 6) Explainability and transparency (XAI)
+## [Explainability and transparency (XAI)](https://github.com/BredaUniversityADSAI/fae2-nlpr-group-group-24/blob/main/Task%2010/Task%2010_XAI.pdf)
 
-(https://github.com/BredaUniversityADSAI/fae2-nlpr-group-group-24/blob/main/Task%2010/Task%2010_XAI.pdf)_
+**What we ran and why**  
+To see what the model pays attention to when it tags emotions, we applied three methods to our fine-tuned DeBERTa-v3-large: Gradient × Input, Conservative Propagation (LRP), and Input Perturbation. Together they show token importance from different angles and how stable a prediction is when we remove words.
+
+**Gradient × Input**  
+This highlights tokens that push the logits up or down for the predicted class by multiplying the output gradient with the input embeddings. On a neutral sentence like “Study hard, whatever for dinner service tomorrow night,” the model predicted happiness. Tokens such as “study,” “whatever,” and “tomorrow” had positive bars for happiness, while the rest went negative. This shows the model sometimes leans on surface words that often appear in upbeat contexts rather than on true emotional cues. It is a good quick check to catch when a correct-looking prediction is made for the wrong reasons.
+
+**Conservative Propagation (LRP)**  
+LRP redistributes the output score back through layers and attention heads and tends to give a cleaner picture with less noise from filler tokens. On the same sentence, LRP concentrated relevance on “hard” and “night,” which suggests a more balanced view of the sentence than Gradient × Input. In practice this made the explanations easier to read and closer to how a person would scan the line.
+
+**Input Perturbation**  
+Here we remove tokens starting from the most relevant and track the confidence curve. For the neutral example, confidence started below 0.5, dropped sharply toward ~0.29 after the first removals, then crept back up as more words were deleted. A steep early drop means the model relies on a few key tokens; the later recovery hints it will use backup cues if the top tokens are gone. The overall shape told us this specific prediction was fragile.
+
+**Takeaways for this model**  
+- The model can over-weight neutral or vaguely positive words and miss the real tone, especially in short lines. Gradient × Input made this visible.
+- LRP gave steadier, more readable heatmaps and reduced the noise from punctuation and stop-words. We will prefer LRP plots in the report.
+- Perturbation curves flagged brittle cases. When confidence collapses after one or two removals, we should be cautious with that prediction or ask for a bit more context.
+
+**How we will use this**  
+- Show LRP bars for a few sentences per class in the appendix so editors can see the model’s cues.
+- Mark low-stability lines from the perturbation test for human review. 
+- Add a few training examples that contrast surface-positive words used in neutral contexts, and keep a small context window during inference where possible.
+
+**Known limits**  
+- Explanations are local to a sentence and to one forward pass. They do not “prove” global behavior.  
+- Heatmaps can look clean while the prediction is still wrong. We treat them as diagnostics, not as ground truth.
 
 ---
 
