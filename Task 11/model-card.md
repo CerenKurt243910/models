@@ -240,16 +240,31 @@ Here we remove tokens starting from the most relevant and track the confidence c
 
 ---
 
-## 8) Sustainability considerations
+## Sustainability considerations
 
-- DeBERTa-v3-large is compute heavy. We kept total epochs low and used a short warm-start on GoEmotions to cut training time.  
-- Downsampling neutral reduces the number of updates and speeds training.  
-- If you deploy at scale, consider:  
-  - mixed precision and gradient checkpointing during re-training,  
-  - quantized inference (int8) for CPU users,  
-  - turning MC-Dropout off for bulk pre-tagging and on for audit samples,  
-  - caching sentence embeddings if you batch the same shows repeatedly.  
-- Re-train only when distribution shifts. Most fixes can be done with bias tuning and calibration rather than a full new run.
+**Training footprint (RTX 5090, 2 iterations)**
+- Pre-train 2:44 min + fine-tune 5:19 min ⇒ 8.05 min per run.  
+- We ran 2 iterations ⇒ 16.1 min = 0.268 h total.
+- Simple estimate `kWh = average_power_kW × hours`:
+  - GPU-only ~0.6 kW ⇒ 0.161 kWh
+  - Whole system mid ~0.7 kW ⇒ 0.188 kWh
+  - Busy system ~0.85 kW ⇒ 0.228 kWh
+- If grid intensity is 0.35 kg CO₂e/kWh, the mid case ≈ 0.066 kg CO₂e (about 66 g).  
+- Cost example at €0.30/kWh: mid case ≈ €0.056.
+
+**Inference footprint (rule-of-thumb)**
+Let `B` be batch size, `L` be average latency per batch (seconds), and `N` the number of sentences.  
+Time `t ≈ N × (L / B)` and energy `kWh ≈ 0.7 kW × t/3600` (replace 0.7 with your measured system draw).
+
+Example for `N=1,000`, `B=24`, `L=0.25 s` (conservative), single pass:
+- Time ≈ `1000 × 0.25/24 = 10.4 s`  
+- Energy ≈ `0.7 × 10.4/3600 = 0.0020 kWh`  
+- With MC-Dropout 12 passes ≈ **0.024 kWh**.  
+ASR and MT stages are usually the bigger energy users, so keeping the classifier lean helps but batching across the whole pipeline matters most.
+
+**What we already do**
+- Short fine-tuning with early stopping and a small warm-start stage.  
+- Transfer learning instead of training from scratch.
 
 ---
 
